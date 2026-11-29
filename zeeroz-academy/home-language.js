@@ -1,0 +1,190 @@
+import {
+  mountLiquidModel, mountSolidStructureModel, mountChemicalEquilibriumModel, mountCirculationModel
+} from "./visual-learning.js?v=language-switcher-2026-11-29";
+
+const $ = id => document.getElementById(id);
+const STORAGE_KEY = "zeerozCourseLanguage";
+const copy = {
+  en: {
+    language:"Language", nav:["Explore Learning","Video Lessons","Interactive Lab","Study Desk","Student Login","Install App"],
+    heroEyebrow:"Your learning journey starts here", heroIntro:"One growing platform for school education, competitive exam preparation and practical digital learning resources.",
+    labTitle:"Visual Learning Lab", labIntro:"Real, interactive science models that let you change a variable, observe the result and connect it with the lesson.",
+    projectile:"Projectile Motion", projectileIntro:"Change the launch speed and angle. Follow the path of an ideal projectile under constant gravity.",
+    launch:"Launch speed", angle:"Launch angle", flight:"Flight time", height:"Maximum height", range:"Horizontal range", reset:"Reset experiment",
+    mitosis:"Explore Mitosis", mitosisIntro:"Move through the main stages of cell division and observe how duplicated chromosomes are separated.",
+    previous:"← Previous stage", next:"Next stage →", restart:"Start again", cell:"Explore a Cell",
+    cellIntro:"Switch between a typical plant and animal cell, then select an organelle to discover its role.",
+    plant:"Plant cell", animal:"Animal cell", fluid:"Fluids: Pressure & Flow",
+    depth:"Depth", ratio:"Area ratio A₁/A₂", pressure:"Gauge pressure", wideSpeed:"Wide-pipe speed", narrowSpeed:"Narrow-pipe speed",
+    surface:"Surface", depthH:"Depth h", wide:"Wide section", narrow:"Narrow", all:"Explore all interactive experiments", fewer:"Show fewer experiments",
+    organelles:["Cell membrane","Nucleus","Mitochondrion","Chloroplast","Vacuole","Cell wall"],
+    stages:["Prophase","Metaphase","Anaphase","Telophase","Cytokinesis"],
+    stageNotes:[
+      "Chromosomes condense and become visible. The nuclear envelope begins to break down and the spindle starts to form.",
+      "Chromosomes line up near the cell equator. Spindle fibres attach to chromosome regions called kinetochores.",
+      "Sister chromatids separate and move towards opposite poles of the cell.",
+      "Chromosomes reach the poles and new nuclear envelopes begin to form around each set.",
+      "The cytoplasm divides, producing two daughter cells with the same chromosome number as the parent cell."
+    ],
+    cellInfo:[
+      ["Cell membrane","A selectively permeable boundary that regulates movement of substances into and out of the cell."],
+      ["Nucleus","Contains most of the cell's DNA. Gene expression helps regulate cell activities."],
+      ["Mitochondrion","Carries out most aerobic respiration in eukaryotic cells and produces much of the cell's ATP."],
+      ["Chloroplast","Contains chlorophyll and is the main site of photosynthesis in green plant cells."],
+      ["Large central vacuole","Stores cell sap and helps maintain turgor pressure in many plant cells."],
+      ["Cell wall","A cellulose-rich layer outside the plant cell membrane that supports and protects the cell."]
+    ]
+  },
+  ur: {
+    language:"زبان", nav:["سیکھنے کے مواقع","ویڈیو اسباق","انٹرایکٹو لیب","اسٹڈی ڈیسک","طالب علم لاگ اِن","ایپ انسٹال کریں"],
+    heroEyebrow:"آپ کے تعلیمی سفر کا آغاز یہاں سے", heroIntro:"اسکول کی تعلیم، مسابقتی امتحانات اور عملی ڈیجیٹل سیکھنے کے وسائل کے لیے ایک پلیٹ فارم۔",
+    labTitle:"بصری تعلیمی لیب", labIntro:"انٹرایکٹو سائنسی ماڈلز میں متغیر بدلیں، نتیجہ دیکھیں اور اسے سبق سے جوڑیں۔",
+    projectile:"پروجیکٹائل حرکت", projectileIntro:"ابتدائی رفتار اور زاویہ بدلیں اور مستقل کششِ ثقل میں جسم کا راستہ دیکھیں۔",
+    launch:"ابتدائی رفتار", angle:"زاویۂ پرواز", flight:"پرواز کا وقت", height:"زیادہ سے زیادہ بلندی", range:"افقی فاصلہ", reset:"تجربہ ری سیٹ کریں",
+    mitosis:"مائیٹوسس دیکھیں", mitosisIntro:"خلوی تقسیم کے اہم مراحل دیکھیں اور کروموسوم کی علیحدگی کا مشاہدہ کریں۔",
+    previous:"← پچھلا مرحلہ", next:"اگلا مرحلہ →", restart:"دوبارہ شروع کریں", cell:"خلیے کا مطالعہ",
+    cellIntro:"پودے اور جانور کے خلیے میں تبدیلی کریں، پھر کسی عضیے کو منتخب کر کے اس کا کام جانیں۔",
+    plant:"پودے کا خلیہ", animal:"جانور کا خلیہ", fluid:"سیال: دباؤ اور بہاؤ",
+    depth:"گہرائی", ratio:"رقبے کا تناسب A₁/A₂", pressure:"گیج دباؤ", wideSpeed:"چوڑے پائپ کی رفتار", narrowSpeed:"تنگ پائپ کی رفتار",
+    surface:"سطح", depthH:"گہرائی h", wide:"چوڑا حصہ", narrow:"تنگ حصہ", all:"تمام تجربات دیکھیں", fewer:"کم تجربات دکھائیں",
+    organelles:["خلوی جھلی","مرکزہ","مائٹوکانڈریا","کلوروپلاسٹ","ویکیول","خلوی دیوار"],
+    stages:["ابتدائی مرحلہ","وسطی مرحلہ","علیحدگی کا مرحلہ","اختتامی مرحلہ","خلوی تقسیم"],
+    stageNotes:[
+      "کروموسوم سکڑ کر واضح ہو جاتے ہیں۔ مرکزے کی جھلی ٹوٹنا شروع ہوتی ہے اور اسپنڈل بننے لگتا ہے۔",
+      "کروموسوم خلیے کے وسط میں قطار بناتے ہیں۔ اسپنڈل ریشے کائنیٹو کورز سے جڑتے ہیں۔",
+      "سسٹر کرومیٹڈز الگ ہو کر خلیے کے مخالف سروں کی طرف حرکت کرتے ہیں۔",
+      "کروموسوم سروں تک پہنچتے ہیں اور ہر مجموعے کے گرد نئی مرکزے کی جھلی بنتی ہے۔",
+      "سائٹوپلازم تقسیم ہو کر دو نئے خلیے بناتا ہے جن میں کروموسوم کی تعداد والدین خلیے کے برابر ہوتی ہے۔"
+    ],
+    cellInfo:[
+      ["خلوی جھلی","ایک منتخب طور پر نفوذ پذیر حد جو مادّوں کی خلیے میں آمد و رفت کو کنٹرول کرتی ہے۔"],
+      ["مرکزہ","خلیے کا زیادہ تر DNA رکھتا ہے اور جینز خلیے کی سرگرمیوں کو منظم کرتے ہیں۔"],
+      ["مائٹوکانڈریا","یوکیریوٹک خلیوں میں زیادہ تر ہوائی تنفس اور ATP کی پیداوار کا مقام ہے۔"],
+      ["کلوروپلاسٹ","کلوروفل رکھتا ہے اور سبز پودوں کے خلیوں میں ضیائی تالیف کا بنیادی مقام ہے۔"],
+      ["بڑی مرکزی ویکیول","خلوی رس ذخیرہ کرتی ہے اور پودوں کے خلیوں میں تناؤ کا دباؤ برقرار رکھنے میں مدد دیتی ہے۔"],
+      ["خلوی دیوار","سیلولوز سے بنی بیرونی تہہ جو خلیے کو سہارا اور تحفظ دیتی ہے۔"]
+    ]
+  },
+  sd: {
+    language:"ٻولي", nav:["سکيا جا رستا","وڊيو سبق","انٽرايڪٽو ليب","اسٽڊي ڊيسڪ","شاگرد لاگ اِن","ايپ انسٽال ڪريو"],
+    heroEyebrow:"توهان جي سکيا جو سفر هتان شروع ٿئي ٿو", heroIntro:"اسڪولي تعليم، مقابلي وارن امتحانن ۽ عملي ڊجيٽل سکيا لاءِ هڪ پليٽفارم.",
+    labTitle:"بصري سکيا ليب", labIntro:"انٽرايڪٽو سائنس ماڊلز ۾ تبديلي آڻيو، نتيجو ڏسو ۽ ان کي سبق سان ڳنڍيو.",
+    projectile:"پروجیکٽائل حرڪت", projectileIntro:"شروعاتي رفتار ۽ زاويه بدلايو ۽ مستقل ڪششِ ثقل ۾ جسم جو رستو ڏسو.",
+    launch:"شروعاتي رفتار", angle:"پرواز جو زاويه", flight:"پرواز جو وقت", height:"وڌ ۾ وڌ اوچائي", range:"افقي فاصلو", reset:"تجربو ري سيٽ ڪريو",
+    mitosis:"مائٽوسس ڏسو", mitosisIntro:"خلوي ورهاست جا اهم مرحلا ڏسو ۽ ڪروموسوم جي جدا ٿيڻ جو مشاهدو ڪريو.",
+    previous:"← پويون مرحلو", next:"اڳيون مرحلو →", restart:"ٻيهر شروع ڪريو", cell:"خاني جو مطالعو",
+    cellIntro:"ٻوٽي ۽ جانور جي خاني ۾ مٽايو، پوءِ عضوي کي چونڊي ان جو ڪم ڄاڻو.",
+    plant:"ٻوٽي جو خانو", animal:"جانور جو خانو", fluid:"سيال: دٻاءُ ۽ وهڪرو",
+    depth:"اونهائي", ratio:"ايراضي جو تناسب A₁/A₂", pressure:"گيج دٻاءُ", wideSpeed:"ويڪري پائپ جي رفتار", narrowSpeed:"سوڙهي پائپ جي رفتار",
+    surface:"مٿاڇرو", depthH:"اونهائي h", wide:"ويڪرو حصو", narrow:"سوڙهو حصو", all:"سڀ تجربا ڏسو", fewer:"گهٽ تجربا ڏيکاريو",
+    organelles:["خلوي جھلي","نيوڪليس","مائٽوڪانڊريون","ڪلوروپلاسٽ","ويڪيول","خلوي ڀت"],
+    stages:["شروعاتي مرحلو","وچون مرحلو","الڳ ٿيڻ وارو مرحلو","آخري مرحلو","خلوي ورهاست"],
+    stageNotes:[
+      "ڪروموسوم گهاٽا ٿي نظر اچڻ لڳن ٿا. نيوڪليئر جھلي ٽٽڻ شروع ٿئي ٿي ۽ اسپنڊل ٺهڻ لڳي ٿو.",
+      "ڪروموسوم خاني جي وچ ۾ قطار ۾ بيهن ٿا. اسپنڊل جا ڌاڳا ڪائنيٽوڪور سان ڳنڍجن ٿا.",
+      "سسٽر ڪروميٽڊ جدا ٿي خاني جي ابتڙ پاسن ڏانهن وڃن ٿا.",
+      "ڪروموسوم ڪنارن تي پهچن ٿا ۽ هر مجموعي جي چوڌاري نئين نيوڪليئر جھلي ٺهي ٿي.",
+      "سائٽوپلازم ورهائجي ٻه نوان خانا ٺاهي ٿو، جن ۾ ڪروموسوم جو تعداد والدين خاني جيترو رهي ٿو."
+    ],
+    cellInfo:[
+      ["خلوي جھلي","هڪ چونڊيل نفوذ پذير حد، جيڪا مادن جي خاني اندر ۽ ٻاهر اچ وڃ کي ضابطي ۾ رکي ٿي."],
+      ["نيوڪليس","خاني جو گهڻو DNA رکي ٿو ۽ جين خاني جي سرگرمين کي منظم ڪن ٿا."],
+      ["مائٽوڪانڊريون","يوڪريوٽڪ خانن ۾ گهڻو ڪري هوائي تنفس ۽ ATP جي پيداوار جو هنڌ آهي."],
+      ["ڪلوروپلاسٽ","ڪلوروفل رکي ٿو ۽ سائي ٻوٽن جي خانن ۾ ضيائي ترڪيب جو اهم هنڌ آهي."],
+      ["وڏي مرڪزي ويڪيول","خلوي رس محفوظ ڪري ٿي ۽ ڪيترن ٻوٽن جي خانن ۾ ٽرگر دٻاءُ برقرار رکڻ ۾ مدد ڪري ٿي."],
+      ["خلوي ڀت","سيلولوز واري ٻاهرين تهه جيڪا خاني کي سهارو ۽ حفاظت ڏئي ٿي."]
+    ]
+  }
+};
+
+function mountHomeModels(language) {
+  const mounts = [
+    ["liquidHomeDemo", mountLiquidModel],
+    ["solidHomeDemo", mountSolidStructureModel],
+    ["equilibriumHomeDemo", mountChemicalEquilibriumModel],
+    ["circulationHomeDemo", mountCirculationModel]
+  ];
+  for (const [id, mount] of mounts) {
+    const host = $(id);
+    if (host) { host.replaceChildren(); mount(host, { language }); }
+  }
+}
+function applyLanguage(language) {
+  const lang = copy[language] ? language : "en";
+  const t = copy[lang];
+  try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+  const select = $("homeLanguage");
+  if (select) select.value = lang;
+  const nav = [...document.querySelectorAll("#primaryNav a")];
+  t.nav.forEach((value, index) => { if (nav[index]) nav[index].textContent = value; });
+  const languageLabel = document.querySelector(".home-language span");
+  if (languageLabel) languageLabel.textContent = t.language;
+  const set = (id, value) => { const el = $(id); if (el) el.textContent = value; };
+  const setSelector = (selector, value) => { const el = document.querySelector(selector); if (el) el.textContent = value; };
+  setSelector(".hero .eyebrow", t.heroEyebrow);
+  setSelector(".hero p", t.heroIntro);
+  set("visualLabTitle", t.labTitle);
+  setSelector("#visual-learning-lab .section-head p", t.labIntro);
+  set("projectileTitle", t.projectile);
+  setSelector("#projectileTitle + p", t.projectileIntro);
+  set("projectileLaunchText", lang === "ur" ? "آغاز" : lang === "sd" ? "شروعات" : "Launch");
+  set("projectileLandText", lang === "ur" ? "اختتام" : lang === "sd" ? "لهڻ" : "Land");
+  set("projectileHeightText", lang === "ur" ? "بلندی" : lang === "sd" ? "اوچائي" : "Height");
+  set("projectileRangeText", t.range + " →");
+  const controlLabels = [
+    ["launchSpeed", t.launch], ["launchAngle", t.angle]
+  ];
+  for (const [id, label] of controlLabels) {
+    const input = $(id), node = input?.closest(".visual-control")?.querySelector("label");
+    if (node) node.firstChild.textContent = label + " ";
+  }
+  const readoutLabels = [["flightTime",t.flight],["maxHeight",t.height],["rangeValue",t.range]];
+  for (const [id,label] of readoutLabels) {
+    const node = $(id)?.closest(".visual-readout")?.querySelector("small");
+    if (node) node.textContent = label;
+  }
+  set("resetProjectile", t.reset);
+  set("mitosisTitle", t.mitosis);
+  setSelector("#mitosisTitle + p", t.mitosisIntro);
+  set("mitosisPrev", t.previous); set("mitosisNext", t.next); set("mitosisReset", t.restart);
+  set("cellExplorerTitle", t.cell);
+  setSelector("#cellExplorerTitle + p", t.cellIntro);
+  set("plantCellButton", t.plant); set("animalCellButton", t.animal);
+  document.querySelectorAll("[data-organelle]").forEach((button,index) => {
+    if (t.organelles[index]) button.textContent = t.organelles[index];
+  });
+  const selected = document.querySelector("[data-organelle][aria-pressed='true']");
+  const selectedIndex = selected ? [...document.querySelectorAll("[data-organelle]")].indexOf(selected) : 0;
+  const info = t.cellInfo[selectedIndex] || t.cellInfo[0];
+  set("cellOrganelleName", info[0]); set("cellOrganelleDescription", info[1]);
+  set("fluidLabTitle", t.fluid);
+  const fluidDepthLabel = $("fluidDepth")?.closest(".visual-control")?.querySelector("label");
+  if (fluidDepthLabel) fluidDepthLabel.firstChild.textContent = t.depth + " ";
+  const fluidRatioLabel = $("fluidRatio")?.closest(".visual-control")?.querySelector("label");
+  if (fluidRatioLabel) fluidRatioLabel.firstChild.textContent = t.ratio + " ";
+  const fluidIds = ["fluidSurfaceText","fluidDepthText","fluidWideText","fluidNarrowText"];
+  [t.surface,t.depthH,t.wide,t.narrow].forEach((value,index) => set(fluidIds[index],value));
+  const fluidStats = [...document.querySelectorAll("#fluidLabCard .visual-readout small")];
+  [t.pressure,t.wideSpeed,t.narrowSpeed].forEach((value,index) => { if(fluidStats[index]) fluidStats[index].textContent=value; });
+  const toggle = $("visualLabToggle");
+  if (toggle) {
+    const expanded = toggle.getAttribute("aria-expanded") === "true";
+    toggle.innerHTML = (expanded ? t.fewer : t.all) + ' <span aria-hidden="true">' + (expanded ? "−" : "＋") + "</span>";
+  }
+  const mitosisStage = $("mitosisStage");
+  if (mitosisStage) {
+    const match = mitosisStage.textContent.match(/(?:Stage|مرحلہ|مرحلو)\s*(\d+)/);
+    const index = match ? Math.max(0,Math.min(4,Number(match[1])-1)) : 0;
+    mitosisStage.textContent = (lang==="ur"?"مرحلہ ":lang==="sd"?"مرحلو ":"Stage ") + (index+1) + " / 5 · " + t.stages[index];
+    set("mitosisDescription",t.stageNotes[index]);
+    set("mitosisSvgDesc",t.stages[index] + ": " + t.stageNotes[index]);
+  }
+  mountHomeModels(lang);
+}
+const selector = $("homeLanguage");
+let current = "en";
+try { current = localStorage.getItem(STORAGE_KEY) || "en"; } catch (_) {}
+if (selector) selector.addEventListener("change", () => applyLanguage(selector.value));
+applyLanguage(current);

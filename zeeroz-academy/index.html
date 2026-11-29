@@ -315,9 +315,10 @@ section{scroll-margin-top:78px}
 })();
 </script>
 
+<style id="home-language-style">.home-language{display:inline-flex;align-items:center;gap:6px;color:#65718a;font-size:11px;font-weight:850;white-space:nowrap}.home-language select{border:1px solid #d8e2f2;border-radius:9px;background:#fff;color:#17213b;padding:7px 8px;font:inherit;font-weight:800;max-width:104px}.home-language:focus-within select{outline:3px solid #ffd12f;outline-offset:2px}@media(max-width:760px){.home-language{width:100%;justify-content:flex-end;padding:7px 0}.home-language select{min-height:38px}}</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home"><span class="mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a><button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button><nav class="links" id="primaryNav"><a href="#pathways">Explore Learning</a><a href="video-library.html">Video Lessons</a><a href="#visual-learning-lab">Interactive Lab</a><a href="#study-desk">Study Desk</a><a href="./student-login.html">Student Login</a><a href="#install-app" class="install-nav" id="zeerozInstallNav">Install App</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home"><span class="mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a><button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button><nav class="links" id="primaryNav"><a href="#pathways">Explore Learning</a><a href="video-library.html">Video Lessons</a><a href="#visual-learning-lab">Interactive Lab</a><a href="#study-desk">Study Desk</a><a href="./student-login.html">Student Login</a><label class="home-language" for="homeLanguage"><span>Language</span><select id="homeLanguage" aria-label="Choose site language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label><a href="#install-app" class="install-nav" id="zeerozInstallNav">Install App</a></nav></div></header>
 <main id="home">
 <section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Your learning journey starts here</span><h1>Learn Today.<br><span>Lead Tomorrow.</span></h1><p>One growing platform for school education, competitive exam preparation and practical digital learning resources.</p><div class="actions"><a class="btn primary" href="#pathways">Explore learning pathways <span aria-hidden="true">→</span></a><a class="btn secondary" href="./student-login.html">Student Login</a></div><div class="hero-trust"><span>School Classes IX–XII</span><i></i><span>Job & Test Prep</span><i></i><span>Science Simulations</span></div></div><div class="hero-art brand-stage" aria-label="Interactive Zeeroz Academy 3D logo">
   <div class="brand-halo"></div>
@@ -465,14 +466,14 @@ section{scroll-margin-top:78px}
      <rect id="fluidWater" x="20" y="48" width="90" height="132" rx="5" fill="#a8dcfa"/>
      <path d="M20 48H110" stroke="#1684c6" stroke-width="3"/>
      <path d="M34 49V164M29 49h10M29 164h10" stroke="#356b98" stroke-width="1.5"/>
-     <text x="43" y="38" fill="#345b7b" font-size="10">Surface</text>
-     <text x="43" y="178" fill="#345b7b" font-size="10">Depth h</text>
+     <text id="fluidSurfaceText" x="43" y="38" fill="#345b7b" font-size="10">Surface</text>
+     <text id="fluidDepthText" x="43" y="178" fill="#345b7b" font-size="10">Depth h</text>
      <path id="fluidUpperWall" class="fluid-pipe-wall" d="M126 76H195L235 93H342V107H235L195 124H126Z"/>
      <path id="fluidLowerWall" d="" fill="#d9edff" stroke="#4d83b8" stroke-width="3" opacity="0"/>
      <path id="fluidStreamlineOne" class="fluid-flow-line" d="M130 100H340" fill="none"/>
      <path id="fluidStreamlineTwo" class="fluid-flow-line" d="M130 88H340" fill="none" opacity=".5"/>
      <path d="M165 96l8 4-8 4M274 96l8 4-8 4" fill="none" stroke="#0878c9" stroke-width="2"/>
-     <text x="158" y="66" fill="#345b7b" font-size="10">Wide section</text><text x="270" y="82" fill="#345b7b" font-size="10">Narrow</text>
+     <text id="fluidWideText" x="158" y="66" fill="#345b7b" font-size="10">Wide section</text><text id="fluidNarrowText" x="270" y="82" fill="#345b7b" font-size="10">Narrow</text>
      <text id="fluidSpeedLabel" x="280" y="135" fill="#0757e8" font-size="11" font-weight="bold">v₂ = 2.0 m/s</text>
     </svg>
     <div class="visual-controls">
@@ -819,4 +820,5 @@ if(equilibriumTarget){let language="en";try{language=localStorage.getItem("zeero
 const circulationTarget=document.getElementById("circulationHomeDemo");
 if(circulationTarget){let language="en";try{language=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}mountCirculationModel(circulationTarget,{language});}
 </script>
+<script type="module" src="./home-language.js?v=2026-11-29"></script>
 </body></html>
