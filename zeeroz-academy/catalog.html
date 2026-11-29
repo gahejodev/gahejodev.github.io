@@ -119,8 +119,6 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
  const t=key=>words[language][key]||words.en[key]||key;
  const select=$('catalogLanguage');if(select){select.value=language;select.addEventListener('change',()=>{language=select.value;try{localStorage.setItem(langKey,language)}catch(_){}applyLanguage();if(level!=='JOBS')draw();});}
  function applyLanguage(){document.documentElement.lang=language;document.documentElement.dir=language==='ur'?'rtl':'ltr';document.querySelector('.navlinks a[href="./index.html"]').textContent=t('home');document.querySelector('.navlinks a[href="./student-login.html"]').textContent=t('login');document.querySelector('.global-language span').textContent=t('language');$('catalogBack').textContent=t('back');search.placeholder=t('searchSubjects');search.setAttribute('aria-label',search.placeholder);$('pageIntro').textContent=level==='JOBS'?t('jobTitle'):'Browse published courses and choose a class, subject, then chapter.';}
-(()=>{
-
  const titleMap={IX:'Class IX courses',X:'Class X courses',XI:'Class XI courses',XII:'Class XII courses',JOBS:'Job preparation',ALL:'Published school courses'};
  if(level==='JOBS'){
   $('pageTitle').textContent='Zeeroz Career & Test Preparation';$('pageIntro').textContent='Jobs, competitive examinations and university admission preparation in one place.';$('schoolCatalogue').hidden=true;$('jobPrograms').hidden=false;$('publicNotice').hidden=true;
