@@ -485,3 +485,67 @@ export function mountCirculationModel(container,{language="en"}={}) {
  reset.addEventListener("click",()=>{active=0;update();});
  update();container.append(panel);return panel;
 }
+
+const nephronCopy = {
+ en:{title:"Nephron explorer",intro:"Follow filtrate through a nephron and see where water, useful solutes and wastes move.",previous:"Previous step",next:"Next step",reset:"Start again",step:"Step",of:"of",blood:"Blood",filtrate:"Filtrate",reabsorbed:"Reabsorbed to blood",glomerulus:"Glomerulus",capsule:"Bowman's capsule",pct:"PCT",loop:"Loop of Henle",dct:"DCT",collecting:"Collecting duct",pelvis:"Renal pelvis",urine:"Urine",assumptions:"Simplified pathway, not to scale. Nephron segments have different permeability and transport properties; actual rates vary with hydration, hormones and physiological state.",stages:[
+{label:"Glomerular filtration",detail:"Blood pressure filters water and small solutes from glomerular capillaries into Bowman's capsule. Blood cells and most large plasma proteins remain in the blood."},
+{label:"Selective reabsorption in the PCT",detail:"The proximal convoluted tubule returns nearly all filtered glucose and amino acids, plus much of the filtered water and useful ions, to surrounding capillaries."},
+{label:"Loop of Henle and the medullary gradient",detail:"The descending limb allows water to leave the filtrate. The ascending limb reabsorbs sodium chloride but is relatively impermeable to water, helping establish the medullary osmotic gradient."},
+{label:"Distal adjustment and ADH",detail:"The distal tubule fine-tunes ion and acid-base balance. ADH can increase water permeability in the collecting duct, allowing more water to return to blood."},
+{label:"Urine drainage",detail:"The remaining fluid becomes urine. It passes through collecting ducts to the renal pelvis, ureter, bladder and urethra."}]},
+ ur:{title:"نیفرون کا تعاملی ماڈل",intro:"نیفرون میں فلٹریٹ کا راستہ دیکھیں اور سمجھیں کہ پانی، مفید مادے اور فضلات کہاں منتقل ہوتے ہیں۔",previous:"پچھلا مرحلہ",next:"اگلا مرحلہ",reset:"دوبارہ شروع کریں",step:"مرحلہ",of:"از",blood:"خون",filtrate:"فلٹریٹ",reabsorbed:"خون میں واپس جذب",glomerulus:"گلومیرولس",capsule:"بومینز کیپسول",pct:"PCT",loop:"لوپ آف ہینلے",dct:"DCT",collecting:"کلیکٹنگ ڈکٹ",pelvis:"رینل پیلوس",urine:"پیشاب",assumptions:"یہ سادہ خاکہ پیمانے کے مطابق نہیں۔ نیفرون کے مختلف حصوں کی نفوذ پذیری اور نقل و حمل مختلف ہوتی ہے؛ اصل رفتار جسم میں پانی، ہارمونز اور جسمانی حالت کے مطابق بدلتی ہے۔",stages:[
+{label:"گلومیرولر فلٹریشن",detail:"خون کا دباؤ پانی اور چھوٹے حل شدہ مادوں کو گلومیرولر کیپلریز سے بومینز کیپسول میں منتقل کرتا ہے۔ خون کے خلیات اور زیادہ تر بڑے پلازما پروٹین خون میں رہتے ہیں۔"},
+{label:"PCT میں منتخب دوبارہ جذب",detail:"قریب کی پیچ دار نالی تقریباً تمام فلٹر شدہ گلوکوز اور امینو ایسڈز، نیز زیادہ پانی اور ضروری آئن، اردگرد کی کیپلریز میں واپس پہنچاتی ہے۔"},
+{label:"لوپ آف ہینلے اور میڈولا کی اسماتی ڈھلوان",detail:"نزولی حصہ پانی کو فلٹریٹ سے باہر جانے دیتا ہے۔ صعودی حصہ سوڈیم کلورائیڈ دوبارہ جذب کرتا ہے مگر پانی کے لیے نسبتاً غیر نفوذ پذیر ہوتا ہے، جس سے میڈولا کی اسماتی ڈھلوان قائم کرنے میں مدد ملتی ہے۔"},
+{label:"DCT میں تبدیلی اور ADH",detail:"دور کی نالی آئنوں اور تیزاب و اساس کے توازن کو باریک طور پر منظم کرتی ہے۔ ADH کلیکٹنگ ڈکٹ میں پانی کی نفوذ پذیری بڑھا سکتا ہے، جس سے زیادہ پانی خون میں واپس جاتا ہے۔"},
+{label:"پیشاب کا اخراج",detail:"باقی مائع پیشاب بن جاتا ہے۔ یہ کلیکٹنگ ڈکٹس سے رینل پیلوس، یوریٹر، مثانے اور یوریتھرا تک جاتا ہے۔"}]},
+ sd:{title:"نيڦرون جو تعاملي ماڊل",intro:"نيڦرون مان فلٽريٽ جو رستو ڏسو ۽ سمجهو ته پاڻي، فائديمند مادا ۽ فضلا ڪٿي منتقل ٿين ٿا۔",previous:"پويون مرحلو",next:"اڳيون مرحلو",reset:"ٻيهر شروع ڪريو",step:"مرحلو",of:"مان",blood:"رت",filtrate:"فلٽريٽ",reabsorbed:"رت ۾ واپس جذب",glomerulus:"گلوميرولس",capsule:"Bowman's capsule",pct:"PCT",loop:"Loop of Henle",dct:"DCT",collecting:"Collecting duct",pelvis:"Renal pelvis",urine:"پيشاب",assumptions:"هي سادو خاڪو ماپ مطابق ناهي۔ نيڦرون جي حصن ۾ نفوذ پذيري ۽ مادو منتقل ڪرڻ جون خاصيتون مختلف آهن؛ اصل رفتار پاڻي، هارمونن ۽ جسماني حالت مطابق بدلجي ٿي۔",stages:[
+{label:"Glomerular filtration",detail:"رت جو دٻاءُ پاڻي ۽ ننڍن حل ٿيل مادن کي glomerular capillaries مان Bowman's capsule ۾ منتقل ڪري ٿو۔ رت جا خليا ۽ گهڻا وڏا plasma proteins رت ۾ رهن ٿا۔"},
+{label:"PCT ۾ چونڊيل ٻيهر جذب",detail:"Proximal convoluted tubule لڳ ڀڳ سمورو فلٽر ٿيل گلوڪوز ۽ amino acids، گڏوگڏ گهڻو پاڻي ۽ ضروري آئن، ڀرپاسي جي capillaries ڏانهن واپس موڪلي ٿي۔"},
+{label:"Loop of Henle ۽ medullary gradient",detail:"لهندڙ حصو پاڻي کي فلٽريٽ مان ٻاهر وڃڻ ڏئي ٿو۔ چڙهندڙ حصو sodium chloride واپس جذب ڪري ٿو پر پاڻيءَ لاءِ نسبتاً غير نفوذ پذير آهي، جنهن سان medullary osmotic gradient ٺهي ٿي۔"},
+{label:"DCT جي ترتيب ۽ ADH",detail:"Distal tubule آئنن ۽ acid-base توازن کي وڌيڪ ترتيب ڏئي ٿي۔ ADH، collecting duct ۾ پاڻيءَ جي نفوذ پذيري وڌائي سگهي ٿو، جنهن سان وڌيڪ پاڻي رت ۾ واپس وڃي ٿو۔"},
+{label:"پيشاب جي نيڪال",detail:"باقي مائع پيشاب بڻجي ٿو۔ اهو collecting ducts مان renal pelvis، ureter، bladder ۽ urethra ڏانهن وڃي ٿو۔"}]}
+};
+let nephronModelSequence=0;
+export function mountNephronModel(container,{language="en"}={}){
+ if(!container||container.querySelector('[data-visualization="nephron"]'))return null;
+ const lang=["en","ur","sd"].includes(language)?language:"en",t=nephronCopy[lang],uid=++nephronModelSequence;
+ const panel=makeNode("section","lesson-visualization nephron-visualization");panel.dataset.visualization="nephron";panel.setAttribute("role","region");panel.dir=lang==="en"?"ltr":"rtl";
+ const heading=makeNode("h4","nephron-heading",t.title);heading.id="nephronHeading"+uid;panel.setAttribute("aria-labelledby",heading.id);panel.append(heading,makeNode("p","nephron-intro",t.intro));
+ const titleId="nephronSvgTitle"+uid,descId="nephronSvgDesc"+uid;
+ const svg=makeSvg("svg",{viewBox:"0 0 360 300",class:"nephron-plot",role:"img","aria-labelledby":titleId+" "+descId});
+ const svgTitle=makeSvg("title",{id:titleId});svgTitle.textContent=t.title;const svgDesc=makeSvg("desc",{id:descId});svgDesc.textContent=t.stages[0].detail;
+ const defs=makeSvg("defs");
+ const marker=makeSvg("marker",{id:"nephronArrow"+uid,viewBox:"0 0 10 10",refX:"8",refY:"5",markerWidth:"6",markerHeight:"6",orient:"auto"});marker.append(makeSvg("path",{d:"M0 0 L10 5 L0 10 z",fill:"#2876c7"}));defs.append(marker);
+ const greenMarker=makeSvg("marker",{id:"nephronGreenArrow"+uid,viewBox:"0 0 10 10",refX:"8",refY:"5",markerWidth:"5",markerHeight:"5",orient:"auto"});greenMarker.append(makeSvg("path",{d:"M0 0 L10 5 L0 10 z",fill:"#16875a"}));defs.append(greenMarker);
+ svg.append(defs,makeSvg("rect",{x:4,y:4,width:352,height:292,rx:14,fill:"#fbfdff",stroke:"#e2eaf5"}));
+ const label=(x,y,value,size=9,fill="#314767",anchor="middle")=>{const el=makeSvg("text",{x,y,"font-size":size,"font-weight":"750",fill,"text-anchor":anchor});el.textContent=value;return el;};
+ svg.append(label(10,22,t.blood,9,"#a33e45","start"));
+ const bloodPath=makeSvg("path",{d:"M12 54 C28 54 34 64 46 64 M108 64 C126 44 143 46 157 62 C174 80 186 94 202 98",fill:"none",stroke:"#c84d48","stroke-width":"4","stroke-linecap":"round"});svg.append(bloodPath);
+ const capsule=makeSvg("ellipse",{cx:78,cy:70,rx:42,ry:34,fill:"#f1ebff",stroke:"#8a6bc0","stroke-width":"2"});
+ const glomerulus=makeSvg("path",{d:"M48 72 C52 48 66 49 70 69 C74 90 88 88 91 66 C95 48 108 55 107 73",fill:"none",stroke:"#c84d48","stroke-width":"4","stroke-linecap":"round"});
+ svg.append(capsule,glomerulus,label(78,32,t.glomerulus,8,"#67469c"),label(78,112,t.capsule,8,"#67469c"));
+ const pct=makeSvg("path",{d:"M118 78 C144 78 160 88 160 109 C160 130 139 136 136 154",fill:"none",stroke:"#2876c7","stroke-width":"7","stroke-linecap":"round","marker-end":"url(#nephronArrow"+uid+")"});
+ const loop=makeSvg("path",{d:"M136 154 C119 184 121 228 155 237 C190 247 207 224 207 194 C207 174 204 159 207 145",fill:"none",stroke:"#2876c7","stroke-width":"7","stroke-linecap":"round","marker-end":"url(#nephronArrow"+uid+")"});
+ const dct=makeSvg("path",{d:"M207 145 C214 122 231 119 248 127 C265 135 267 149 280 150",fill:"none",stroke:"#2876c7","stroke-width":"7","stroke-linecap":"round","marker-end":"url(#nephronArrow"+uid+")"});
+ const collecting=makeSvg("path",{d:"M280 150 C282 182 282 222 282 253",fill:"none",stroke:"#2876c7","stroke-width":"7","stroke-linecap":"round","marker-end":"url(#nephronArrow"+uid+")"});
+ const pelvis=makeSvg("path",{d:"M282 253 L322 274",fill:"none",stroke:"#2876c7","stroke-width":"7","stroke-linecap":"round","marker-end":"url(#nephronArrow"+uid+")"});
+ const reabsorption1=makeSvg("path",{d:"M151 112 L177 91",fill:"none",stroke:"#16875a","stroke-width":"2.5","stroke-dasharray":"4 3","marker-end":"url(#nephronGreenArrow"+uid+")"});
+ const reabsorption2=makeSvg("path",{d:"M151 178 L178 163",fill:"none",stroke:"#16875a","stroke-width":"2.5","stroke-dasharray":"4 3","marker-end":"url(#nephronGreenArrow"+uid+")"});
+ svg.append(pct,loop,dct,collecting,pelvis,reabsorption1,reabsorption2);
+ svg.append(label(146,69,t.pct,9,"#1b5790"),label(161,218,t.loop,9,"#1b5790"),label(246,108,t.dct,9,"#1b5790"),label(300,197,t.collecting,8,"#1b5790"),label(323,291,t.pelvis,8,"#1b5790"));
+ const legend=makeNode("div","nephron-legend");legend.setAttribute("aria-label",t.blood+"; "+t.filtrate+"; "+t.reabsorbed);
+ legend.append(makeNode("span","nephron-blood",t.blood),makeNode("span","nephron-filtrate",t.filtrate),makeNode("span","nephron-reabsorbed",t.reabsorbed));panel.append(svg,legend);
+ const readout=makeNode("div","nephron-readout");readout.setAttribute("aria-live","polite");readout.setAttribute("aria-atomic","true");
+ const stepLabel=makeNode("strong","nephron-step-label",""),detail=makeNode("p","nephron-step-detail","");readout.append(stepLabel,detail);panel.append(readout);
+ const controls=makeNode("div","nephron-controls");controls.setAttribute("role","group");controls.setAttribute("aria-label",t.title);
+ const previous=makeNode("button","nephron-button",t.previous),next=makeNode("button","nephron-button",t.next),reset=makeNode("button","nephron-button nephron-reset",t.reset);
+ for(const button of [previous,next,reset]){button.type="button";button.setAttribute("aria-controls",titleId);}
+ controls.append(previous,next,reset);panel.append(controls,makeNode("p","nephron-assumptions",t.assumptions));
+ const stagePaths=[{path:capsule,stages:[0]},{path:glomerulus,stages:[0]},{path:pct,stages:[1]},{path:loop,stages:[2]},{path:dct,stages:[3]},{path:collecting,stages:[3,4]},{path:pelvis,stages:[4]}];
+ let active=0;
+ const update=()=>{stagePaths.forEach(item=>{const selected=item.stages.includes(active);item.path.setAttribute("stroke",selected?(item.path===capsule?"#7c55b8":item.path===glomerulus?"#a94343":"#0757c9"):"#9aadc6");item.path.setAttribute("opacity",selected?"1":"0.48");item.path.setAttribute("stroke-width",selected?"8":item.path===capsule?"2":"6");});
+  const stage=t.stages[active];stepLabel.textContent=t.step+" "+(active+1)+" "+t.of+" "+t.stages.length+": "+stage.label;detail.textContent=stage.detail;previous.disabled=active===0;next.disabled=active===t.stages.length-1;svgDesc.textContent=t.title+". "+stage.label+". "+stage.detail;};
+ previous.addEventListener("click",()=>{active=Math.max(0,active-1);update()});next.addEventListener("click",()=>{active=Math.min(t.stages.length-1,active+1);update()});reset.addEventListener("click",()=>{active=0;update()});
+ update();container.append(panel);return panel;
+}

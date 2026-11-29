@@ -87,3 +87,12 @@ Urdu voice synthesis and video recording run in the browser. Firebase browser co
 - Tests: static regression checks and Node module syntax are added to the source validation workflow. A real Android/browser GPU and battery test remains outstanding.
 
 - The 9:16 export loop now requests an immediate current 3D frame after updating the storyboard progress and before compositing that frame. This keeps the idle-preview 30 fps cap from making the exported science canvas one frame behind; the export remains user-initiated and browser-local.
+
+
+## Mobile-friendly 9:16 export quality — 2026-11-29
+- The 3D teacher Reel export keeps Full HD 1080 × 1920 at 30 fps as the default.
+- A new optional Mobile-friendly HD preset records at 720 × 1280 and 24 fps with a target video bitrate of 1.8 Mbps instead of 3.5 Mbps. It uses about 55.6% fewer canvas pixels per frame; audio remains at 128 kbps.
+- The drawing layout uses the same 1080 × 1920 logical coordinate system and scales to the selected output canvas. The selected quality is locked while recording to avoid mismatched labels and output dimensions.
+- Lower resolution/bitrate may reduce encoder and memory pressure on constrained phones, but browser/device encoders can ignore target bitrates or still fail on long recordings. It is a lower-detail option, not a guarantee.
+- Free resources: native Canvas 2D setTransform(), HTMLCanvasElement.captureStream() and MediaRecorder only; no third-party library, API key, subscription, card, cloud storage or billing activation. Canvas captureStream is widely available on modern browsers; the browser still determines actual codecs and encoding behavior.
+- References: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/setTransform ; https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/captureStream ; https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder

@@ -1,8 +1,8 @@
 {
   "id": "biology-x-chapter-14-excretory-system",
   "title": "Biology X — Chapter 14: Excretory System",
-  "description": "Class X Biology aligned to the Sindh DCAR Biology Curriculum 2024. Five original lessons, Urdu and Sindhi explanations, 15 fully translated explained MCQs, 3 CRQs, 2 ERQs, marking rubrics and kidney-health case study.",
-  "version": "1",
+  "description": "Class X Biology aligned to the Sindh DCAR Biology Curriculum 2024. Five original trilingual lessons, 20 explained MCQs, 4 CRQs, 2 ERQs with model answers and marking rubrics, a kidney-health case study and an interactive nephron explorer.",
+  "version": "2",
   "curriculumAlignment": {
     "authority": "Directorate of Curriculum, Assessment and Research (DCAR), Government of Sindh",
     "document": "Curriculum of Biology for Sindh Grades IX–XII (2024), aligned with National Curriculum of Pakistan 2022–23",
@@ -23,13 +23,14 @@
     ],
     "primarySource": "https://www.dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf",
     "primarySourceEvidence": "Printed curriculum page 122; Chapter 14; 10 periods (Human Urinary System 4; Kidney Failure 6) and stated learning outcomes.",
-    "sourceChecked": "2026-11-14",
-    "authorshipNote": "Original educational explanations, examples, questions and model answers; no full textbook passages reproduced."
+    "sourceChecked": "2026-11-29",
+    "authorshipNote": "Original educational explanations, examples, questions and model answers; no full textbook passages reproduced.",
+    "textbookReference": "The official STBB eBooks portal lists English Biology X (2021–22), checked 2026-11-29. This package follows the DCAR 2024 learning outcomes and does not claim a new textbook chapter-number crosswalk."
   },
   "chapters": [
     {
       "title": "Chapter 14: Excretory System",
-      "description": "Ten-period chapter covering excretion, urinary organs, kidney and nephron structure, urine formation, osmoregulation, kidney failure, dialysis and transplantation.",
+      "description": "Ten-period chapter covering excretion, urinary organs, kidney and nephron structure, urine formation, osmoregulation, kidney failure, dialysis and transplantation, with an interactive nephron pathway model.",
       "lessons": [
         {
           "title": "14.1 Excretion and the Human Urinary System",
@@ -43,10 +44,10 @@
         {
           "title": "14.2 Kidney Structure and the Nephron",
           "type": "text",
-          "content": "Each kidney is bean-shaped and lies on the back wall of the abdomen. Its medial hilum is the entry and exit region for renal vessels and the ureter. The outer renal cortex contains renal corpuscles; the inner renal medulla is arranged into pyramids; the renal pelvis collects urine and drains into the ureter. The nephron is the functional unit. It consists of a renal corpuscle (glomerulus within Bowman's capsule), proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct. Blood enters the glomerulus through an afferent arteriole and leaves through an efferent arteriole. Tubules are surrounded by capillaries that support exchange and reabsorption.",
+          "content": "Each kidney is bean-shaped and lies on the back wall of the abdomen. Its medial hilum is the entry and exit region for renal vessels and the ureter. The outer renal cortex contains renal corpuscles; the inner renal medulla is arranged into pyramids; the renal pelvis collects urine and drains into the ureter. The nephron is the functional unit. It consists of a renal corpuscle (glomerulus within Bowman's capsule), proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct. Blood enters the glomerulus through an afferent arteriole and leaves through an efferent arteriole. Tubules are surrounded by capillaries that support exchange and reabsorption.\n\nInteractive model: Use the Nephron Explorer below to follow filtration, selective reabsorption, the loop of Henle, distal adjustment and final urine drainage. The diagram is simplified and not to scale.",
           "explanations": {
-            "ur": "ہر گردہ لوبیا نما ہوتا ہے اور پیٹ کی پچھلی دیوار پر واقع ہوتا ہے۔ اندرونی دھنسے ہوئے حصے کو Hilum کہتے ہیں جہاں سے خون کی نالیاں اور یوریٹر گزرتے ہیں۔ بیرونی cortex میں renal corpuscles ہوتے ہیں؛ اندرونی medulla اہرامی حصوں میں ہوتی ہے؛ renal pelvis پیشاب جمع کر کے یوریٹر میں بھیجتا ہے۔ نیفرون گردے کی فعلی اکائی ہے۔ اس میں renal corpuscle (glomerulus اور Bowman's capsule)، PCT، loop of Henle، DCT اور collecting duct شامل ہیں۔",
-            "sd": "هر گردو لوبيا جي شڪل جو هوندو آهي ۽ پيٽ جي پٺئين ڀت تي هوندو آهي. اندرئين کڏ واري حصي کي Hilum چئبو آهي، جتان رت جون نليون ۽ يوريٽر گذرن ٿا. ٻاهريون cortex renal corpuscles رکي ٿو؛ اندريون medulla pyramids ۾ ورهايل آهي؛ renal pelvis پيشاب گڏ ڪري يوريٽر ڏانهن موڪلي ٿو. نيڦرون گردي جي فعلي اڪائي آهي. ان ۾ renal corpuscle، PCT، loop of Henle، DCT ۽ collecting duct شامل آهن."
+            "ur": "ہر گردہ لوبیا نما ہوتا ہے اور پیٹ کی پچھلی دیوار پر واقع ہوتا ہے۔ اندرونی دھنسے ہوئے حصے کو Hilum کہتے ہیں جہاں سے خون کی نالیاں اور یوریٹر گزرتے ہیں۔ بیرونی cortex میں renal corpuscles ہوتے ہیں؛ اندرونی medulla اہرامی حصوں میں ہوتی ہے؛ renal pelvis پیشاب جمع کر کے یوریٹر میں بھیجتا ہے۔ نیفرون گردے کی فعلی اکائی ہے۔ اس میں renal corpuscle (glomerulus اور Bowman's capsule)، PCT، loop of Henle، DCT اور collecting duct شامل ہیں۔\n\nتفاعلی ماڈل: نیچے Nephron Explorer میں فلٹریشن، منتخب دوبارہ جذب، لوپ آف ہینلے، آخری نالی میں تبدیلی اور پیشاب کے اخراج کے مراحل دیکھیں۔ خاکہ سادہ ہے اور پیمانے کے مطابق نہیں۔",
+            "sd": "هر گردو لوبيا جي شڪل جو هوندو آهي ۽ پيٽ جي پٺئين ڀت تي هوندو آهي. اندرئين کڏ واري حصي کي Hilum چئبو آهي، جتان رت جون نليون ۽ يوريٽر گذرن ٿا. ٻاهريون cortex renal corpuscles رکي ٿو؛ اندريون medulla pyramids ۾ ورهايل آهي؛ renal pelvis پيشاب گڏ ڪري يوريٽر ڏانهن موڪلي ٿو. نيڦرون گردي جي فعلي اڪائي آهي. ان ۾ renal corpuscle، PCT، loop of Henle، DCT ۽ collecting duct شامل آهن.\n\nتعاملي ماڊل: هيٺ Nephron Explorer ۾ فلٽريشن، چونڊيل ٻيهر جذب، Loop of Henle، آخري نلي ۾ تبديليون ۽ پيشاب جي نيڪال جا مرحلا ڏسو۔ خاڪو سادو آهي ۽ ماپ مطابق ناهي۔"
           }
         },
         {
@@ -114,19 +115,19 @@
         {
           "question": "Which process removes undigested food?",
           "options": {
-            "A": "Egestion",
-            "B": "Excretion",
+            "A": "Excretion",
+            "B": "Egestion",
             "C": "Filtration",
             "D": "Reabsorption"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "Egestion removes undigested food; excretion removes metabolic wastes.",
           "translations": {
             "ur": {
               "question": "غیر ہضم شدہ غذا کس عمل سے خارج ہوتی ہے؟",
               "options": {
-                "A": "Egestion",
-                "B": "Excretion",
+                "A": "Excretion",
+                "B": "Egestion",
                 "C": "Filtration",
                 "D": "Reabsorption"
               },
@@ -135,8 +136,8 @@
             "sd": {
               "question": "اڻ هضم خوراڪ ڪهڙي عمل سان خارج ٿئي ٿي؟",
               "options": {
-                "A": "Egestion",
-                "B": "Excretion",
+                "A": "Excretion",
+                "B": "Egestion",
                 "C": "Filtration",
                 "D": "Reabsorption"
               },
@@ -147,20 +148,20 @@
         {
           "question": "In humans, ammonia is mainly converted into:",
           "options": {
-            "A": "Urea",
-            "B": "Glucose",
-            "C": "Glycogen",
+            "A": "Glucose",
+            "B": "Glycogen",
+            "C": "Urea",
             "D": "Oxygen"
           },
-          "correctOption": "A",
+          "correctOption": "C",
           "explanation": "The liver converts toxic ammonia into less toxic urea.",
           "translations": {
             "ur": {
               "question": "انسان میں امونیا زیادہ تر کس میں بدلتا ہے؟",
               "options": {
-                "A": "یوریا",
-                "B": "گلوکوز",
-                "C": "گلائیکوجن",
+                "A": "گلوکوز",
+                "B": "گلائیکوجن",
+                "C": "یوریا",
                 "D": "آکسیجن"
               },
               "explanation": "جگر زہریلے امونیا کو کم زہریلے یوریا میں بدلتا ہے۔"
@@ -168,9 +169,9 @@
             "sd": {
               "question": "انسان ۾ امونيا گهڻو ڪري ڪنهن ۾ بدلجي ٿو؟",
               "options": {
-                "A": "يوريا",
-                "B": "گلوڪوز",
-                "C": "گلائڪوجن",
+                "A": "گلوڪوز",
+                "B": "گلائڪوجن",
+                "C": "يوريا",
                 "D": "آڪسيجن"
               },
               "explanation": "جيرو زهريلي امونيا کي گهٽ زهريلي يوريا ۾ بدلائي ٿو۔"
@@ -180,31 +181,31 @@
         {
           "question": "Which sequence lists urinary organs correctly?",
           "options": {
-            "A": "Kidneys, ureters, bladder, urethra",
-            "B": "Bladder, kidneys, urethra, ureters",
-            "C": "Kidneys, urethra, ureters, bladder",
-            "D": "Ureters, bladder, kidneys, urethra"
+            "A": "Bladder, kidneys, urethra, ureters",
+            "B": "Kidneys, urethra, ureters, bladder",
+            "C": "Ureters, bladder, kidneys, urethra",
+            "D": "Kidneys, ureters, bladder, urethra"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "Kidneys form urine; ureters carry it to the bladder; urethra carries it out.",
           "translations": {
             "ur": {
               "question": "پیشابی اعضا کی درست ترتیب کون سی ہے؟",
               "options": {
-                "A": "گردے، یوریٹر، مثانہ، یوریتھرا",
-                "B": "مثانہ، گردے، یوریتھرا، یوریٹر",
-                "C": "گردے، یوریتھرا، یوریٹر، مثانہ",
-                "D": "یوریٹر، مثانہ، گردے، یوریتھرا"
+                "A": "مثانہ، گردے، یوریتھرا، یوریٹر",
+                "B": "گردے، یوریتھرا، یوریٹر، مثانہ",
+                "C": "یوریٹر، مثانہ، گردے، یوریتھرا",
+                "D": "گردے، یوریٹر، مثانہ، یوریتھرا"
               },
               "explanation": "گردے پیشاب بناتے، یوریٹر مثانے تک لاتے اور یوریتھرا باہر نکالتی ہے۔"
             },
             "sd": {
               "question": "پيشاب وارن عضون جي صحيح ترتيب ڪهڙي آهي؟",
               "options": {
-                "A": "گردا، يوريٽر، مثانو، يورٿرا",
-                "B": "مثانو، گردا، يورٿرا، يوريٽر",
-                "C": "گردا، يورٿرا، يوريٽر، مثانو",
-                "D": "يوريٽر، مثانو، گردا، يورٿرا"
+                "A": "مثانو، گردا، يورٿرا، يوريٽر",
+                "B": "گردا، يورٿرا، يوريٽر، مثانو",
+                "C": "يوريٽر، مثانو، گردا، يورٿرا",
+                "D": "گردا، يوريٽر، مثانو، يورٿرا"
               },
               "explanation": "گردا پيشاب ٺاهين، يوريٽر مثاني تائين آڻين ۽ يورٿرا ٻاهر ڪڍي ٿي۔"
             }
@@ -213,19 +214,19 @@
         {
           "question": "The functional unit of kidney is:",
           "options": {
-            "A": "Nephron",
-            "B": "Neuron",
+            "A": "Neuron",
+            "B": "Nephron",
             "C": "Alveolus",
             "D": "Villus"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "A nephron performs filtration, reabsorption and secretion.",
           "translations": {
             "ur": {
               "question": "گردے کی فعلی اکائی کیا ہے؟",
               "options": {
-                "A": "نیفرون",
-                "B": "نیورون",
+                "A": "نیورون",
+                "B": "نیفرون",
                 "C": "الویولس",
                 "D": "ولس"
               },
@@ -234,8 +235,8 @@
             "sd": {
               "question": "گردي جي فعلي اڪائي ڪهڙي آهي؟",
               "options": {
-                "A": "نيڦرون",
-                "B": "نيورون",
+                "A": "نيورون",
+                "B": "نيڦرون",
                 "C": "الويولس",
                 "D": "ولس"
               },
@@ -246,20 +247,20 @@
         {
           "question": "The glomerulus is enclosed by:",
           "options": {
-            "A": "Bowman's capsule",
-            "B": "Collecting duct",
-            "C": "Ureter",
+            "A": "Collecting duct",
+            "B": "Ureter",
+            "C": "Bowman's capsule",
             "D": "Renal pelvis"
           },
-          "correctOption": "A",
+          "correctOption": "C",
           "explanation": "Bowman's capsule surrounds the glomerulus and collects filtrate.",
           "translations": {
             "ur": {
               "question": "گلومیرولس کو کون گھیرتا ہے؟",
               "options": {
-                "A": "بومینز کیپسول",
-                "B": "کلیکٹنگ ڈکٹ",
-                "C": "یوریٹر",
+                "A": "کلیکٹنگ ڈکٹ",
+                "B": "یوریٹر",
+                "C": "بومینز کیپسول",
                 "D": "رینل پیلوس"
               },
               "explanation": "بومینز کیپسول فلٹریٹ جمع کرتا ہے۔"
@@ -267,9 +268,9 @@
             "sd": {
               "question": "گلوميرولس کي ڪير ڍڪي ٿو؟",
               "options": {
-                "A": "Bowman's capsule",
-                "B": "Collecting duct",
-                "C": "Ureter",
+                "A": "Collecting duct",
+                "B": "Ureter",
+                "C": "Bowman's capsule",
                 "D": "Renal pelvis"
               },
               "explanation": "Bowman's capsule فلٽريٽ گڏ ڪري ٿو۔"
@@ -279,31 +280,31 @@
         {
           "question": "Which region is the outer part of kidney?",
           "options": {
-            "A": "Renal cortex",
-            "B": "Renal pelvis",
-            "C": "Ureter",
-            "D": "Renal vein"
+            "A": "Renal pelvis",
+            "B": "Ureter",
+            "C": "Renal vein",
+            "D": "Renal cortex"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "The cortex is the outer kidney region and contains renal corpuscles.",
           "translations": {
             "ur": {
               "question": "گردے کا بیرونی حصہ کون سا ہے؟",
               "options": {
-                "A": "رینل کارٹیکس",
-                "B": "رینل پیلوس",
-                "C": "یوریٹر",
-                "D": "رینل ورید"
+                "A": "رینل پیلوس",
+                "B": "یوریٹر",
+                "C": "رینل ورید",
+                "D": "رینل کارٹیکس"
               },
               "explanation": "کارٹیکس گردے کا بیرونی حصہ ہے۔"
             },
             "sd": {
               "question": "گردي جو ٻاهريون حصو ڪهڙو آهي؟",
               "options": {
-                "A": "Renal cortex",
-                "B": "Renal pelvis",
-                "C": "Ureter",
-                "D": "Renal vein"
+                "A": "Renal pelvis",
+                "B": "Ureter",
+                "C": "Renal vein",
+                "D": "Renal cortex"
               },
               "explanation": "Cortex گردي جو ٻاهريون حصو آهي۔"
             }
@@ -345,20 +346,20 @@
         {
           "question": "Filtration moves water and small solutes into:",
           "options": {
-            "A": "Bowman's capsule",
-            "B": "Urinary bladder",
-            "C": "Ureter",
+            "A": "Urinary bladder",
+            "B": "Ureter",
+            "C": "Bowman's capsule",
             "D": "Renal vein"
           },
-          "correctOption": "A",
+          "correctOption": "C",
           "explanation": "Blood pressure drives small substances into Bowman's capsule.",
           "translations": {
             "ur": {
               "question": "فلٹریشن میں پانی اور چھوٹے مادے کہاں جاتے ہیں؟",
               "options": {
-                "A": "بومینز کیپسول",
-                "B": "مثانہ",
-                "C": "یوریٹر",
+                "A": "مثانہ",
+                "B": "یوریٹر",
+                "C": "بومینز کیپسول",
                 "D": "رینل ورید"
               },
               "explanation": "خون کا دباؤ چھوٹے مادوں کو بومینز کیپسول میں پہنچاتا ہے۔"
@@ -366,9 +367,9 @@
             "sd": {
               "question": "فلٽريشن ۾ پاڻي ۽ ننڍا مادا ڪٿي وڃن ٿا؟",
               "options": {
-                "A": "Bowman's capsule",
-                "B": "Urinary bladder",
-                "C": "Ureter",
+                "A": "Urinary bladder",
+                "B": "Ureter",
+                "C": "Bowman's capsule",
                 "D": "Renal vein"
               },
               "explanation": "رت جو دٻاءُ ننڍن مادن کي Bowman's capsule ۾ آڻي ٿو۔"
@@ -378,31 +379,31 @@
         {
           "question": "Which normally remains in blood during filtration?",
           "options": {
-            "A": "Blood cells and most large proteins",
-            "B": "Water and urea",
-            "C": "Glucose and amino acids",
-            "D": "Small ions"
+            "A": "Water and urea",
+            "B": "Glucose and amino acids",
+            "C": "Small ions",
+            "D": "Blood cells and most large proteins"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "Cells and large proteins cannot normally cross the filtration barrier.",
           "translations": {
             "ur": {
               "question": "فلٹریشن کے دوران کون خون میں رہتا ہے؟",
               "options": {
-                "A": "خون کے خلیات اور بڑے پروٹین",
-                "B": "پانی اور یوریا",
-                "C": "گلوکوز اور امینو ایسڈز",
-                "D": "چھوٹے آئنز"
+                "A": "پانی اور یوریا",
+                "B": "گلوکوز اور امینو ایسڈز",
+                "C": "چھوٹے آئنز",
+                "D": "خون کے خلیات اور بڑے پروٹین"
               },
               "explanation": "خلیات اور بڑے پروٹین فلٹریشن رکاوٹ سے نہیں گزرتے۔"
             },
             "sd": {
               "question": "فلٽريشن دوران ڪهڙا مادا رت ۾ رهن ٿا؟",
               "options": {
-                "A": "رت جا خليا ۽ وڏا پروٽين",
-                "B": "پاڻي ۽ يوريا",
-                "C": "گلوڪوز ۽ امينو ايسڊ",
-                "D": "ننڍا آئن"
+                "A": "پاڻي ۽ يوريا",
+                "B": "گلوڪوز ۽ امينو ايسڊ",
+                "C": "ننڍا آئن",
+                "D": "رت جا خليا ۽ وڏا پروٽين"
               },
               "explanation": "خليا ۽ وڏا پروٽين فلٽريشن واري رڪاوٽ مان نٿا گذرن۔"
             }
@@ -444,19 +445,19 @@
         {
           "question": "Tubular secretion moves substances:",
           "options": {
-            "A": "From blood into tubule",
-            "B": "From bladder to kidney",
+            "A": "From bladder to kidney",
+            "B": "From blood into tubule",
             "C": "From urine into lungs",
             "D": "From ureter to bladder"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "Secretion transfers selected ions from blood into tubular fluid.",
           "translations": {
             "ur": {
               "question": "Tubular secretion میں مادے کس سمت جاتے ہیں؟",
               "options": {
-                "A": "خون سے نالی میں",
-                "B": "مثانے سے گردے میں",
+                "A": "مثانے سے گردے میں",
+                "B": "خون سے نالی میں",
                 "C": "پیشاب سے پھیپھڑوں میں",
                 "D": "یوریٹر سے مثانے میں"
               },
@@ -465,8 +466,8 @@
             "sd": {
               "question": "Tubular secretion ۾ مادا ڪهڙي رخ وڃن ٿا؟",
               "options": {
-                "A": "رت مان نلي ۾",
-                "B": "مثاني مان گردي ۾",
+                "A": "مثاني مان گردي ۾",
+                "B": "رت مان نلي ۾",
                 "C": "پيشاب مان ڦڦڙن ۾",
                 "D": "يوريٽر مان مثاني ۾"
               },
@@ -477,31 +478,31 @@
         {
           "question": "Which hormone increases water reabsorption in collecting ducts?",
           "options": {
-            "A": "ADH",
-            "B": "Insulin",
-            "C": "Adrenaline",
-            "D": "Thyroxine"
+            "A": "Insulin",
+            "B": "Adrenaline",
+            "C": "Thyroxine",
+            "D": "ADH"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "ADH increases collecting-duct water permeability.",
           "translations": {
             "ur": {
               "question": "کون سا ہارمون پانی کا دوبارہ جذب بڑھاتا ہے؟",
               "options": {
-                "A": "ADH",
-                "B": "انسولین",
-                "C": "ایڈرینالین",
-                "D": "تھائروکسین"
+                "A": "انسولین",
+                "B": "ایڈرینالین",
+                "C": "تھائروکسین",
+                "D": "ADH"
               },
               "explanation": "ADH کلیکٹنگ ڈکٹس میں پانی کا جذب بڑھاتا ہے۔"
             },
             "sd": {
               "question": "ڪهڙو هارمون پاڻيءَ جو ٻيهر جذب وڌائي ٿو؟",
               "options": {
-                "A": "ADH",
-                "B": "Insulin",
-                "C": "Adrenaline",
-                "D": "Thyroxine"
+                "A": "Insulin",
+                "B": "Adrenaline",
+                "C": "Thyroxine",
+                "D": "ADH"
               },
               "explanation": "ADH collecting ducts ۾ پاڻيءَ جو جذب وڌائي ٿو۔"
             }
@@ -543,19 +544,19 @@
         {
           "question": "Haemodialysis uses:",
           "options": {
-            "A": "A dialyser membrane to remove wastes from blood",
-            "B": "Lungs to filter urine",
+            "A": "Lungs to filter urine",
+            "B": "A dialyser membrane to remove wastes from blood",
             "C": "Bladder to pump blood",
             "D": "Liver to make urine"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "Wastes diffuse across a selectively permeable membrane into dialysis fluid.",
           "translations": {
             "ur": {
               "question": "Haemodialysis میں فضلات کیسے نکالے جاتے ہیں؟",
               "options": {
-                "A": "ڈائیلائزر کی جھلی سے خون کے فضلات نکالے جاتے ہیں",
-                "B": "پھیپھڑے پیشاب چھانتے ہیں",
+                "A": "پھیپھڑے پیشاب چھانتے ہیں",
+                "B": "ڈائیلائزر کی جھلی سے خون کے فضلات نکالے جاتے ہیں",
                 "C": "مثانہ خون پمپ کرتا ہے",
                 "D": "جگر پیشاب بناتا ہے"
               },
@@ -564,8 +565,8 @@
             "sd": {
               "question": "Haemodialysis ۾ فضلا ڪيئن ڪڍجن ٿا؟",
               "options": {
-                "A": "Dialyser جي جھلي وسيلي رت مان فضلا ڪڍجن ٿا",
-                "B": "ڦڦڙ پيشاب ڇاڻين ٿا",
+                "A": "ڦڦڙ پيشاب ڇاڻين ٿا",
+                "B": "Dialyser جي جھلي وسيلي رت مان فضلا ڪڍجن ٿا",
                 "C": "مثانو رت پمپ ڪري ٿو",
                 "D": "جيرو پيشاب ٺاهي ٿو"
               },
@@ -576,20 +577,20 @@
         {
           "question": "A major risk of transplant immunosuppressants is:",
           "options": {
-            "A": "Increased infection risk",
-            "B": "Permanent immunity to infection",
-            "C": "Immediate kidney stones",
+            "A": "Permanent immunity to infection",
+            "B": "Immediate kidney stones",
+            "C": "Increased infection risk",
             "D": "No need for monitoring"
           },
-          "correctOption": "A",
+          "correctOption": "C",
           "explanation": "Immunosuppressants reduce rejection but can increase infection risk.",
           "translations": {
             "ur": {
               "question": "پیوندکاری کے بعد مدافعت دبانے والی ادویات کا خطرہ کیا ہے؟",
               "options": {
-                "A": "انفیکشن کا بڑھا ہوا خطرہ",
-                "B": "انفیکشن سے مستقل تحفظ",
-                "C": "فوراً پتھری بننا",
+                "A": "انفیکشن سے مستقل تحفظ",
+                "B": "فوراً پتھری بننا",
+                "C": "انفیکشن کا بڑھا ہوا خطرہ",
                 "D": "نگرانی کی ضرورت نہیں"
               },
               "explanation": "یہ ادویات ردِ پیوند کم کرتی ہیں مگر انفیکشن بڑھا سکتی ہیں۔"
@@ -597,12 +598,144 @@
             "sd": {
               "question": "Transplant کان پوءِ immunosuppressants جو خطرو ڇا آهي؟",
               "options": {
-                "A": "انفيڪشن جو وڌيل خطرو",
-                "B": "انفيڪشن کان مستقل بچاءُ",
-                "C": "فوراً پٿري ٺهڻ",
+                "A": "انفيڪشن کان مستقل بچاءُ",
+                "B": "فوراً پٿري ٺهڻ",
+                "C": "انفيڪشن جو وڌيل خطرو",
                 "D": "نگراني جي ضرورت ناهي"
               },
               "explanation": "اهي دوائون رد ٿيڻ گهٽائين ٿيون پر انفيڪشن وڌائي سگهن ٿيون۔"
+            }
+          }
+        },
+        {
+          "question": "After a large water intake, which short-term response is most likely in a healthy person?",
+          "options": {
+            "A": "ADH release falls, so collecting ducts reabsorb less water and urine volume rises.",
+            "B": "ADH release rises, so collecting ducts reabsorb more water.",
+            "C": "Glomerular filtration stops completely.",
+            "D": "The kidneys begin secreting glucose into urine."
+          },
+          "correctOption": "A",
+          "explanation": "When body water is plentiful, ADH secretion generally falls. Collecting ducts become less permeable to water, so more dilute urine is produced.",
+          "translations": {
+            "ur": {
+              "question": "زیادہ پانی پینے کے بعد صحت مند شخص میں قلیل مدت میں کون سا ردِعمل زیادہ متوقع ہے؟",
+              "options": {
+                "A": "ADH کا اخراج کم ہوتا ہے، اس لیے collecting ducts کم پانی واپس جذب کرتی ہیں اور پیشاب کی مقدار بڑھتی ہے۔",
+                "B": "ADH کا اخراج بڑھتا ہے، اس لیے collecting ducts زیادہ پانی واپس جذب کرتی ہیں۔",
+                "C": "گلومیرولر فلٹریشن مکمل طور پر رک جاتی ہے۔",
+                "D": "گردے گلوکوز کو پیشاب میں خارج کرنا شروع کر دیتے ہیں۔"
+              },
+              "explanation": "جسم میں پانی زیادہ ہونے پر عموماً ADH کم خارج ہوتا ہے۔ collecting ducts میں پانی کی نفوذ پذیری کم ہوتی ہے، اس لیے زیادہ پتلا پیشاب بنتا ہے۔"
+            },
+            "sd": {
+              "question": "گهڻو پاڻي پيئڻ کان پوءِ صحتمند ماڻهوءَ ۾ ڪهڙو مختصر مدي وارو ردِعمل وڌيڪ امڪاني آهي؟",
+              "options": {
+                "A": "ADH جو اخراج گهٽجي ٿو، تنهنڪري collecting ducts گهٽ پاڻي واپس جذب ڪن ٿيون ۽ پيشاب جو مقدار وڌي ٿو۔",
+                "B": "ADH جو اخراج وڌي ٿو، تنهنڪري collecting ducts وڌيڪ پاڻي واپس جذب ڪن ٿيون۔",
+                "C": "Glomerular filtration مڪمل طور بند ٿي وڃي ٿي۔",
+                "D": "گردا گلوڪوز کي پيشاب ۾ خارج ڪرڻ شروع ڪن ٿا۔"
+              },
+              "explanation": "جسم ۾ پاڻي گهڻو هجي ته عام طور ADH گهٽ خارج ٿئي ٿو۔ collecting ducts ۾ پاڻيءَ جي نفوذ پذيري گهٽجي ٿي، تنهنڪري وڌيڪ هلڪو پيشاب ٺهي ٿو۔"
+            }
+          }
+        },
+        {
+          "question": "Which statement about the loop of Henle is correct?",
+          "options": {
+            "A": "Both limbs are equally permeable to water.",
+            "B": "The descending limb is water-permeable; the ascending limb reabsorbs salts and is relatively water-impermeable.",
+            "C": "The ascending limb reabsorbs glucose only.",
+            "D": "The descending limb pumps sodium into the filtrate."
+          },
+          "correctOption": "B",
+          "explanation": "The descending limb allows water to leave the filtrate, while the ascending limb reabsorbs sodium chloride and is relatively impermeable to water. This contributes to the medullary osmotic gradient.",
+          "translations": {
+            "ur": {
+              "question": "لوپ آف ہینلے کے بارے میں کون سا بیان درست ہے؟",
+              "options": {
+                "A": "دونوں حصے پانی کے لیے یکساں طور پر نفوذ پذیر ہیں۔",
+                "B": "نزولی حصہ پانی کے لیے نفوذ پذیر ہے؛ صعودی حصہ نمکیات واپس جذب کرتا اور پانی کے لیے نسبتاً غیر نفوذ پذیر ہوتا ہے۔",
+                "C": "صعودی حصہ صرف گلوکوز واپس جذب کرتا ہے۔",
+                "D": "نزولی حصہ سوڈیم کو نالی کے اندر پمپ کرتا ہے۔"
+              },
+              "explanation": "نزولی حصہ فلٹریٹ سے پانی نکلنے دیتا ہے، جبکہ صعودی حصہ سوڈیم کلورائیڈ واپس جذب کرتا اور پانی کے لیے نسبتاً غیر نفوذ پذیر ہوتا ہے۔ اس سے میڈولا میں اسماتی ڈھلوان قائم کرنے میں مدد ملتی ہے۔"
+            },
+            "sd": {
+              "question": "Loop of Henle بابت ڪهڙو بيان صحيح آهي؟",
+              "options": {
+                "A": "ٻئي حصا پاڻيءَ لاءِ هڪجهڙا نفوذ پذير آهن۔",
+                "B": "لهندڙ حصو پاڻيءَ لاءِ نفوذ پذير آهي؛ چڙهندڙ حصو لوڻ واپس جذب ڪري ٿو ۽ پاڻيءَ لاءِ نسبتاً غير نفوذ پذير آهي۔",
+                "C": "چڙهندڙ حصو صرف گلوڪوز واپس جذب ڪري ٿو۔",
+                "D": "لهندڙ حصو سوڊيم کي نلي ۾ پمپ ڪري ٿو۔"
+              },
+              "explanation": "لهندڙ حصو فلٽريٽ مان پاڻي ٻاهر وڃڻ ڏئي ٿو، جڏهن ته چڙهندڙ حصو سوڊيم ڪلورائيڊ واپس جذب ڪري ٿو ۽ پاڻيءَ لاءِ نسبتاً غير نفوذ پذير آهي۔ اهو medulla جي osmotic gradient ٺاهڻ ۾ مدد ڪري ٿو۔"
+            }
+          }
+        },
+        {
+          "question": "A urine test repeatedly shows red blood cells and significant albumin. Which nephron region is most directly implicated?",
+          "options": {
+            "A": "Ureter",
+            "B": "Collecting duct",
+            "C": "Glomerular filtration barrier",
+            "D": "Urinary bladder"
+          },
+          "correctOption": "C",
+          "explanation": "Red blood cells and substantial albumin are normally retained in blood. Their presence may suggest injury to the glomerular filtration barrier, but a clinician must interpret the results with other tests.",
+          "translations": {
+            "ur": {
+              "question": "پیشاب کے ٹیسٹ میں بار بار سرخ خون کے خلیات اور نمایاں البومن ملے۔ نیفرون کا کون سا حصہ براہِ راست متاثر ہونے کا شبہ پیدا کرتا ہے؟",
+              "options": {
+                "A": "یوریٹر",
+                "B": "کلیکٹنگ ڈکٹ",
+                "C": "گلومیرولر فلٹریشن بیریئر",
+                "D": "پیشاب کا مثانہ"
+              },
+              "explanation": "سرخ خون کے خلیات اور زیادہ البومن عام طور پر خون میں رہتے ہیں۔ ان کی موجودگی گلومیرولر فلٹریشن بیریئر کو نقصان پہنچنے کا شبہ پیدا کر سکتی ہے، مگر نتائج کی تشریح دوسرے ٹیسٹوں کے ساتھ معالج کرتا ہے۔"
+            },
+            "sd": {
+              "question": "پيشاب جي ٽيسٽ ۾ بار بار ڳاڙها رت جا خليا ۽ گهڻو albumin مليو۔ نيڦرون جو ڪهڙو حصو سڌي طرح متاثر هجڻ جو شڪ پيدا ڪري ٿو؟",
+              "options": {
+                "A": "Ureter",
+                "B": "Collecting duct",
+                "C": "Glomerular filtration barrier",
+                "D": "Urinary bladder"
+              },
+              "explanation": "ڳاڙها رت جا خليا ۽ گهڻو albumin عام طور رت ۾ رهن ٿا۔ انهن جي موجودگي glomerular filtration barrier کي نقصان جو شڪ پيدا ڪري سگهي ٿي، پر نتيجن جي تشريح ٻين ٽيسٽن سان ڊاڪٽر ڪري ٿو۔"
+            }
+          }
+        },
+        {
+          "question": "Why is dialysis fluid kept low in urea and continually renewed during haemodialysis?",
+          "options": {
+            "A": "To force blood cells through the membrane.",
+            "B": "To stop all movement of water.",
+            "C": "To add urea back to the blood.",
+            "D": "To maintain a concentration gradient so urea continues diffusing from blood into the fluid."
+          },
+          "correctOption": "D",
+          "explanation": "Fresh dialysis fluid with very little urea maintains a concentration gradient, allowing urea to diffuse from blood across the selectively permeable membrane into the fluid.",
+          "translations": {
+            "ur": {
+              "question": "ہیموڈائیلاسس کے دوران ڈائیلاسس سیال میں یوریا کم کیوں رکھا جاتا ہے اور اسے مسلسل تازہ کیوں کیا جاتا ہے؟",
+              "options": {
+                "A": "خون کے خلیات کو جھلی سے گزارنے کے لیے۔",
+                "B": "پانی کی تمام حرکت روکنے کے لیے۔",
+                "C": "خون میں یوریا واپس شامل کرنے کے لیے۔",
+                "D": "ارتکاز کا فرق برقرار رکھنے کے لیے تاکہ یوریا خون سے سیال میں مسلسل پھیل سکے۔"
+              },
+              "explanation": "تازہ ڈائیلاسس سیال میں یوریا بہت کم ہوتا ہے، اس لیے ارتکاز کا فرق برقرار رہتا ہے اور یوریا نیم نفوذ پذیر جھلی کے پار خون سے سیال میں منتقل ہوتا رہتا ہے۔"
+            },
+            "sd": {
+              "question": "Haemodialysis دوران dialysis fluid ۾ urea گهٽ ڇو رکيو وڃي ٿو ۽ ان کي مسلسل تازو ڇو ڪيو وڃي ٿو؟",
+              "options": {
+                "A": "رت جي خلين کي جھلي مان پار ڪرائڻ لاءِ۔",
+                "B": "پاڻيءَ جي سموري حرڪت روڪڻ لاءِ۔",
+                "C": "رت ۾ urea ٻيهر شامل ڪرڻ لاءِ۔",
+                "D": "ارتڪاز جو فرق برقرار رکڻ لاءِ ته جيئن urea رت مان سيال ۾ مسلسل پکڙجي۔"
+              },
+              "explanation": "تازي dialysis fluid ۾ urea تمام گهٽ هوندو آهي، تنهنڪري ارتڪاز جو فرق برقرار رهي ٿو ۽ urea نيم نفوذ پذير جھلي پار رت مان سيال ۾ منتقل ٿيندو رهي ٿو۔"
             }
           }
         }
@@ -696,6 +829,43 @@
           }
         },
         {
+          "type": "crq",
+          "marks": 5,
+          "question": "During a hot-day sports event, a student sweats heavily and later produces a small volume of dark urine. Explain the kidney response that helps conserve water.",
+          "modelAnswer": "Heavy sweating causes water loss and raises the osmolarity of body fluids. Osmoreceptors in the hypothalamus promote ADH release from the posterior pituitary. ADH increases water permeability of the collecting ducts, so more water is reabsorbed into the blood. Urine volume falls and urine becomes more concentrated, helping conserve body water. Urine colour alone is not a diagnosis.",
+          "rubric": [
+            "Links heavy sweating with water loss and increased body-fluid osmolarity (1 mark).",
+            "Identifies hypothalamic control and ADH release from the posterior pituitary (1 mark).",
+            "Explains that ADH increases collecting-duct water permeability (1 mark).",
+            "Explains increased water reabsorption into blood (1 mark).",
+            "States that urine volume falls and becomes more concentrated (1 mark)."
+          ],
+          "translations": {
+            "ur": {
+              "question": "گرم دن کے کھیلوں کے مقابلے میں ایک طالب علم کو بہت پسینہ آتا ہے اور بعد میں کم مقدار میں گہرا پیشاب آتا ہے۔ پانی محفوظ رکھنے کے لیے گردے کے ردِعمل کی وضاحت کریں۔",
+              "modelAnswer": "زیادہ پسینہ آنے سے جسم سے پانی خارج ہوتا ہے اور جسمانی سیالات کی osmolarity بڑھتی ہے۔ Hypothalamus کے osmoreceptors، posterior pituitary سے ADH کے اخراج کو بڑھاتے ہیں۔ ADH collecting ducts میں پانی کے لیے نفوذ پذیری بڑھاتا ہے، اس لیے زیادہ پانی خون میں واپس جذب ہوتا ہے۔ پیشاب کی مقدار کم اور وہ زیادہ گاڑھا ہو جاتا ہے، جس سے جسمانی پانی محفوظ رہتا ہے۔ صرف پیشاب کا رنگ کسی بیماری کی تشخیص نہیں کرتا۔",
+              "rubric": [
+                "زیادہ پسینے کو پانی کی کمی اور جسمانی سیالات کی بڑھی ہوئی osmolarity سے جوڑنا (1 نمبر)۔",
+                "Hypothalamus کے کنٹرول اور posterior pituitary سے ADH کے اخراج کی نشاندہی (1 نمبر)۔",
+                "ADH کے collecting ducts میں پانی کی نفوذ پذیری بڑھانے کی وضاحت (1 نمبر)۔",
+                "پانی کے خون میں زیادہ دوبارہ جذب ہونے کی وضاحت (1 نمبر)۔",
+                "پیشاب کی مقدار کم اور زیادہ گاڑھی ہونے کا بیان (1 نمبر)۔"
+              ]
+            },
+            "sd": {
+              "question": "گرم ڏينهن واري راندين جي مقابلي ۾ هڪ شاگرد کي گهڻو پگهر اچي ٿو ۽ پوءِ ٿوري مقدار ۾ گاڙهو پيشاب ٿئي ٿو۔ پاڻي بچائڻ لاءِ گردن جي ردِعمل جي وضاحت ڪريو۔",
+              "modelAnswer": "گهڻو پگهر اچڻ سان جسم مان پاڻي نڪري ٿو ۽ جسماني مايع جي osmolarity وڌي ٿي۔ Hypothalamus جا osmoreceptors، posterior pituitary مان ADH جي اخراج کي وڌائين ٿا۔ ADH، collecting ducts ۾ پاڻيءَ جي نفوذ پذيري وڌائي ٿو، تنهنڪري وڌيڪ پاڻي رت ۾ واپس جذب ٿئي ٿو۔ پيشاب جو مقدار گهٽجي ۽ اهو وڌيڪ گاڙهو ٿئي ٿو، جنهن سان جسم جو پاڻي بچي ٿو۔ رڳو پيشاب جو رنگ بيماريءَ جي تشخيص نٿو ڪري۔",
+              "rubric": [
+                "گهڻي پگهر کي پاڻيءَ جي کوٽ ۽ جسماني مايع جي وڌيل osmolarity سان ڳنڍڻ (1 نمبر)۔",
+                "Hypothalamus جي ڪنٽرول ۽ posterior pituitary مان ADH جي اخراج جي سڃاڻپ (1 نمبر)۔",
+                "ADH پاران collecting ducts ۾ پاڻيءَ جي نفوذ پذيري وڌائڻ جي وضاحت (1 نمبر)۔",
+                "پاڻيءَ جي رت ۾ وڌيڪ ٻيهر جذب ٿيڻ جي وضاحت (1 نمبر)۔",
+                "پيشاب جو مقدار گهٽجڻ ۽ وڌيڪ گاڙهو ٿيڻ جو بيان (1 نمبر)۔"
+              ]
+            }
+          }
+        },
+        {
           "type": "erq",
           "marks": 10,
           "question": "Describe nephron structure and explain how filtration, reabsorption and secretion form urine. Include the role of ADH.",
@@ -772,7 +942,22 @@
             }
           }
         }
-      ]
+      ],
+      "contentTier": "exam-ready"
     }
-  ]
+  ],
+  "contentTier": "exam-ready",
+  "visualLearning": {
+    "concept": "Nephron structure and urine formation",
+    "lessonTitle": "14.2 Kidney Structure and the Nephron",
+    "component": "mountNephronModel",
+    "type": "Browser-native interactive SVG pathway explorer",
+    "controls": [
+      "Previous step",
+      "Next step",
+      "Reset"
+    ],
+    "assumptions": "Simplified, not to scale; segment permeability and transport differ, and actual rates vary with physiological state and hormones.",
+    "scientificReference": "DCAR Curriculum of Biology for Sindh Grades IX–XII (2024), printed page 122, Chapter 14 learning outcomes."
+  }
 }

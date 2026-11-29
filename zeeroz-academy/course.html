@@ -94,6 +94,28 @@ h3.lesson-heading{font-size:18px}h4.lesson-heading{font-size:16px}
 @media(max-width:640px){.buffer-visualization{padding:12px}.buffer-readouts{grid-template-columns:1fr;gap:6px}.buffer-stat{padding:8px}.buffer-mode{flex:1 1 130px}}
 @media(prefers-reduced-motion:reduce){.buffer-visualization *{animation:none!important;transition:none!important}}
 
+
+.nephron-visualization{margin:16px 0;padding:16px;background:#f7faff;border:1px solid #dce6f5;border-radius:16px;min-width:0}
+.nephron-heading{margin:0 0 6px;color:#17336d;font-size:18px}
+.nephron-intro,.nephron-step-detail,.nephron-assumptions{font-size:13px;color:#5e6b82;line-height:1.55;margin:7px 0 12px}
+.nephron-plot{display:block;width:100%;height:auto;max-height:310px;background:#fff;border:1px solid #e6edf7;border-radius:12px;margin:12px 0}
+.nephron-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;font-weight:750;color:#42536e}
+.nephron-legend span{display:inline-flex;align-items:center;gap:7px}
+.nephron-legend span:before{content:"";display:inline-block;width:18px;height:4px;border-radius:3px}
+.nephron-blood:before{background:#c84d48}
+.nephron-filtrate:before{background:#2876c7}
+.nephron-reabsorbed:before{background:#16875a}
+.nephron-readout{margin:12px 0;padding:12px;background:#fff;border:1px solid #e2eaf5;border-radius:12px}
+.nephron-step-label{display:block;color:#17336d;font-size:13px;line-height:1.5}
+.nephron-step-detail{margin:5px 0 0}
+.nephron-controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.nephron-controls button{min-height:42px;border:1px solid #d6e1f2;border-radius:10px;padding:9px 13px;background:#edf3ff;color:#17336d;font-weight:800;cursor:pointer}
+.nephron-controls button:disabled{opacity:.45;cursor:not-allowed}
+.nephron-controls button:focus-visible{outline:3px solid #e6a700;outline-offset:3px}
+.nephron-controls .nephron-reset{background:#fff}
+@media(max-width:640px){.nephron-visualization{padding:12px}.nephron-controls button{flex:1 1 115px}.nephron-step-label{font-size:12px}.nephron-plot{max-height:270px}}
+@media(prefers-reduced-motion:reduce){.nephron-visualization *{animation:none!important;transition:none!important}}
+
 </style>
 <!-- Google Analytics 4: Zeeroz Academy -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4XY9QLGCM"></script>
@@ -151,5 +173,5 @@ h3.lesson-heading{font-size:18px}h4.lesson-heading{font-size:16px}
 <div class="learning-toolbar"><h2 class="section-title">Your learning journey</h2><label class="language-control" for="courseLanguage">Lesson language <select id="courseLanguage" aria-label="Choose lesson language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label></div>
 <section id="learningContent" class="empty">Preparing your lessons…</section>
 </main>
-<script type="module" src="./firebase-init.js"></script><script type="module" src="./course.js"></script>
+<script type="module" src="./firebase-init.js"></script><script type="module" src="./course.js?v=nephron-2026-11-29"></script>
 </body></html>

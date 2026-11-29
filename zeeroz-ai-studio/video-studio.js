@@ -523,6 +523,8 @@ async function exportReal3DTeacher(){
  if(!avatarCanvas){status3D.textContent="3D render canvas was not found. Refresh and try again.";return}
  if(!studioPreflight.full3DExport){status3D.textContent="This browser/device is missing a 3D export requirement. Check Device readiness above.";return}
  button.disabled=true;progress.style.width="0%";
+ const quality=$("reelQuality")?.value==="720"?{label:"720 × 1280",width:720,height:1280,fps:24,videoBitsPerSecond:1800000}:{label:"1080 × 1920",width:1080,height:1920,fps:30,videoBitsPerSecond:3500000};
+ const qualitySelect=$("reelQuality");if(qualitySelect)qualitySelect.disabled=true;
  const cancelButton=$("cancel3DExport");if(cancelButton){cancelButton.hidden=false;cancelButton.disabled=true;}
  let audioContext=null,source=null,recorder=null,raf=0,recordStream=null,recorderDone=null,playbackTimeout=null,cancelRequested=false,cancelReject=null;
  const cancelPromise=new Promise((_,reject)=>{cancelReject=reject});
@@ -537,14 +539,14 @@ async function exportReal3DTeacher(){
   const sourceStream=audioContext.createMediaStreamDestination();
   source=audioContext.createBufferSource();source.buffer=audioBuffer;source.connect(sourceStream);
   // Vertical 9:16 output for Reels and Shorts.
-  const out=document.createElement("canvas");out.width=1080;out.height=1920;
+  const out=document.createElement("canvas");out.width=quality.width;out.height=quality.height;
   const ctx=out.getContext("2d");
-  const videoStream=out.captureStream(30);recordStream=videoStream;
+  const videoStream=out.captureStream(quality.fps);recordStream=videoStream;
   sourceStream.stream.getAudioTracks().forEach(t=>videoStream.addTrack(t));
   const mime=["video/mp4;codecs=avc1.42E01E,mp4a.40.2","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"].find(x=>MediaRecorder.isTypeSupported(x));
   if(!mime)throw new Error("This browser does not support a compatible video recording format.");
   const chunks=[];
-  recorder=new MediaRecorder(videoStream,{mimeType:mime,videoBitsPerSecond:3500000,audioBitsPerSecond:128000});
+  recorder=new MediaRecorder(videoStream,{mimeType:mime,videoBitsPerSecond:quality.videoBitsPerSecond,audioBitsPerSecond:128000});
   recorder.ondataavailable=e=>{if(e.data?.size)chunks.push(e.data)};
   const finished=new Promise((resolve,reject)=>{recorder.onstop=resolve;recorder.onerror=()=>reject(new Error("Recording failed."))});recorderDone=finished;finished.catch(()=>{});
   const title=$("videoTitle").value||window.currentLesson?.lesson?.title||"Zeeroz Academy Lesson";
@@ -564,7 +566,7 @@ async function exportReal3DTeacher(){
    const sceneKey=sc.title+"|"+sc.narration;if(lesson3D&&sceneKey!==lastExport3DScene){lesson3D.setScene(sc);lastExport3DScene=sceneKey}
    lesson3D?.setProgress?.(position.progress);
    lesson3D?.renderNow?.();
-   const w=1080,h=1920,rtl=($("language")?.value||"en")==="ur";
+   const w=1080,h=1920,rtl=($("language")?.value||"en")==="ur";ctx.setTransform(out.width/w,0,0,out.height/h,0,0);
    const bg=ctx.createLinearGradient(0,0,w,h);bg.addColorStop(0,"#0b1530");bg.addColorStop(.48,"#172d59");bg.addColorStop(1,"#081226");
    ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);
    ctx.fillStyle="rgba(255,255,255,.045)";ctx.beginPath();ctx.roundRect(34,34,1012,1852,42);ctx.fill();
@@ -595,7 +597,7 @@ async function exportReal3DTeacher(){
   };
   recorder.start(500);
   lastExport3DScene="";lesson3D?.reset?.();
-  status3D.textContent="Starting synchronized 3D teacher, animated science scene and audio recording…";
+  status3D.textContent="Starting synchronized 3D teacher, animated science scene and audio recording at "+quality.label+" / "+quality.fps+" fps…";
   await studioAvatar.attachStream(sourceStream.stream);
   if($("useAiVisualClip")?.checked){if(!aiVisualClipElement||aiVisualClipElement.readyState<2)throw new Error("AI visual clip is not ready. Wait for its preview to load or uncheck Use AI clip.");aiVisualClipElement.currentTime=0;await aiVisualClipElement.play();}
   const startedAt=audioContext.currentTime;
@@ -612,14 +614,14 @@ async function exportReal3DTeacher(){
   const blob=new Blob(chunks,{type:mime});
   if(!blob.size)throw new Error("The recorded video is empty.");
   const actualMime=blob.type||mime,extension=actualMime.includes("mp4")?"mp4":"webm";
-  latestExportedVideo={blob,title,mimeType:actualMime,extension,createdAt:Date.now()};
+  latestExportedVideo={blob,title,mimeType:actualMime,extension,createdAt:Date.now(),resolution:quality.label,frameRate:quality.fps};
   const socialButton=$("saveToSocialQueue");if(socialButton)socialButton.disabled=false;
   const socialStatus=$("socialQueueStatus");if(socialStatus)socialStatus.textContent="Video ready ("+(blob.size/1048576).toFixed(1)+" MB). Ab ise Social Queue mein save kar sakte hain.";
   const url=URL.createObjectURL(blob),a=document.createElement("a");
   a.href=url;a.download=(title.replace(/[^a-z0-9-_]+/gi,"-").replace(/^-|-$/g,"")||"zeeroz-3d-lesson")+"-reel."+extension;a.click();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
   progress.style.width="100%";
-  status3D.textContent="Professional vertical 9:16 Reel exported ("+(blob.size/1048576).toFixed(1)+" MB) as "+extension.toUpperCase()+". "+(extension==="mp4"?"MP4 is ready for Facebook Reels.":"This browser does not expose native MP4 recording; WebM was created. Facebook compatibility may vary.");
+  status3D.textContent="Vertical 9:16 Reel exported at "+quality.label+" / "+quality.fps+" fps ("+(blob.size/1048576).toFixed(1)+" MB) as "+extension.toUpperCase()+". "+(extension==="mp4"?"MP4 is ready for Facebook Reels.":"This browser does not expose native MP4 recording; WebM was created. Facebook compatibility may vary.");
   return true;
  }catch(e){
   status3D.textContent=cancelRequested?"Export cancelled. No partial video was downloaded.":"3D export could not finish: "+e.message;
@@ -635,6 +637,7 @@ async function exportReal3DTeacher(){
   try{if(aiVisualClipElement){aiVisualClipElement.pause();aiVisualClipElement.currentTime=0}}catch(e){}
   recordStream?.getTracks().forEach(t=>t.stop());
   if(audioContext)await audioContext.close().catch(()=>{});
+  if(qualitySelect)qualitySelect.disabled=false;
   button.disabled=!studioPreflight.full3DExport||!studioAvatarReady||!$("voiceTrack").files?.[0];
  }
 }
