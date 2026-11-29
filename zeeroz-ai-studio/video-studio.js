@@ -137,7 +137,7 @@ async function removeStoredSocialVideo(key){
  });
 }
 
-function academySlug(value){return String(value||"").toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,72)||"untitled"}
+function academySlug(value){return String(value||"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,72)||"untitled"}
 function getAcademyVideoMetadata(){const x=window.currentLesson;if(!x?.courseId)return null;return {courseId:x.courseId,courseTitle:x.course,chapterOrder:x.chapterOrder,chapterTitle:x.chapter,lessonOrder:x.lessonOrder,lessonTitle:x.lesson?.title||"Lesson",title:$("videoTitle")?.value||x.lesson?.title||"Zeeroz Academy Lesson",language:$("language")?.value||"en",source:"ZEEROZ AI Studio",schemaVersion:1}}
 async function saveAcademyLessonVideo(blob,fileName){const metadata=getAcademyVideoMetadata();if(!metadata)return false;const key="academy-video:"+metadata.courseId+":"+metadata.chapterOrder+":"+metadata.lessonOrder;await storeSocialVideo(key,blob,fileName,{...metadata,academyVideo:true});return true}
 function downloadAcademyVideoSidecar(metadata,fileName,mimeType){if(!metadata)return false;const record={schemaVersion:1,id:metadata.courseId+"-"+metadata.chapterOrder+"-"+metadata.lessonOrder,fileName,mimeType,createdAt:new Date().toISOString(),...metadata};const blob=new Blob([JSON.stringify(record,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=fileName+".video.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);return true}
