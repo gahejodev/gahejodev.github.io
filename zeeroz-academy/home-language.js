@@ -4,6 +4,7 @@ import {
 
 const $ = id => document.getElementById(id);
 const STORAGE_KEY = "zeerozCourseLanguage";
+let activeLanguage = "en";
 const copy = {
   en: {
     language:"Language", nav:["Explore Learning","Video Lessons","Interactive Lab","Study Desk","Student Login","Install App"],
@@ -16,7 +17,7 @@ const copy = {
     cellIntro:"Switch between a typical plant and animal cell, then select an organelle to discover its role.",
     plant:"Plant cell", animal:"Animal cell", fluid:"Fluids: Pressure & Flow",
     depth:"Depth", ratio:"Area ratio A₁/A₂", pressure:"Gauge pressure", wideSpeed:"Wide-pipe speed", narrowSpeed:"Narrow-pipe speed",
-    surface:"Surface", depthH:"Depth h", wide:"Wide section", narrow:"Narrow", all:"Explore all interactive experiments", fewer:"Show fewer experiments",
+    surface:"Surface", depthH:"Depth h", wide:"Wide section", narrow:"Narrow", fluidCaption:"Assumptions: water density 1000 kg/m³, g = 9.81 m/s², steady incompressible flow and no leakage. Continuity gives A₁v₁ = A₂v₂; pressure is gauge pressure ρgh.", all:"Explore all interactive experiments", fewer:"Show fewer experiments",
     organelles:["Cell membrane","Nucleus","Mitochondrion","Chloroplast","Vacuole","Cell wall"],
     stages:["Prophase","Metaphase","Anaphase","Telophase","Cytokinesis"],
     stageNotes:[
@@ -46,7 +47,7 @@ const copy = {
     cellIntro:"پودے اور جانور کے خلیے میں تبدیلی کریں، پھر کسی عضیے کو منتخب کر کے اس کا کام جانیں۔",
     plant:"پودے کا خلیہ", animal:"جانور کا خلیہ", fluid:"سیال: دباؤ اور بہاؤ",
     depth:"گہرائی", ratio:"رقبے کا تناسب A₁/A₂", pressure:"گیج دباؤ", wideSpeed:"چوڑے پائپ کی رفتار", narrowSpeed:"تنگ پائپ کی رفتار",
-    surface:"سطح", depthH:"گہرائی h", wide:"چوڑا حصہ", narrow:"تنگ حصہ", all:"تمام تجربات دیکھیں", fewer:"کم تجربات دکھائیں",
+    surface:"سطح", depthH:"گہرائی h", wide:"چوڑا حصہ", narrow:"تنگ حصہ", fluidCaption:"مفروضے: پانی کی کثافت 1000 kg/m³، g = 9.81 m/s²، مستقل غیر قابلِ انضغاط بہاؤ اور کوئی رساؤ نہیں۔ تسلسل کا اصول A₁v₁ = A₂v₂ ہے؛ گیج دباؤ ρgh ہے۔", all:"تمام تجربات دیکھیں", fewer:"کم تجربات دکھائیں",
     organelles:["خلوی جھلی","مرکزہ","مائٹوکانڈریا","کلوروپلاسٹ","ویکیول","خلوی دیوار"],
     stages:["ابتدائی مرحلہ","وسطی مرحلہ","علیحدگی کا مرحلہ","اختتامی مرحلہ","خلوی تقسیم"],
     stageNotes:[
@@ -76,7 +77,7 @@ const copy = {
     cellIntro:"ٻوٽي ۽ جانور جي خاني ۾ مٽايو، پوءِ عضوي کي چونڊي ان جو ڪم ڄاڻو.",
     plant:"ٻوٽي جو خانو", animal:"جانور جو خانو", fluid:"سيال: دٻاءُ ۽ وهڪرو",
     depth:"اونهائي", ratio:"ايراضي جو تناسب A₁/A₂", pressure:"گيج دٻاءُ", wideSpeed:"ويڪري پائپ جي رفتار", narrowSpeed:"سوڙهي پائپ جي رفتار",
-    surface:"مٿاڇرو", depthH:"اونهائي h", wide:"ويڪرو حصو", narrow:"سوڙهو حصو", all:"سڀ تجربا ڏسو", fewer:"گهٽ تجربا ڏيکاريو",
+    surface:"مٿاڇرو", depthH:"اونهائي h", wide:"ويڪرو حصو", narrow:"سوڙهو حصو", fluidCaption:"مفروضا: پاڻي جي ڪثافت 1000 kg/m³، g = 9.81 m/s²، مستقل ناقابلِ دٻاءُ وهڪرو ۽ رساءُ ناهي. تسلسل A₁v₁ = A₂v₂؛ گيج دٻاءُ ρgh آهي.", all:"سڀ تجربا ڏسو", fewer:"گهٽ تجربا ڏيکاريو",
     organelles:["خلوي جھلي","نيوڪليس","مائٽوڪانڊريون","ڪلوروپلاسٽ","ويڪيول","خلوي ڀت"],
     stages:["شروعاتي مرحلو","وچون مرحلو","الڳ ٿيڻ وارو مرحلو","آخري مرحلو","خلوي ورهاست"],
     stageNotes:[
@@ -112,6 +113,7 @@ function mountHomeModels(language) {
 function applyLanguage(language) {
   const lang = copy[language] ? language : "en";
   const t = copy[lang];
+  activeLanguage = lang;
   try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
@@ -160,6 +162,7 @@ function applyLanguage(language) {
   const info = t.cellInfo[selectedIndex] || t.cellInfo[0];
   set("cellOrganelleName", info[0]); set("cellOrganelleDescription", info[1]);
   set("fluidLabTitle", t.fluid);
+  set("fluidCaption",t.fluidCaption);
   const fluidDepthLabel = $("fluidDepth")?.closest(".visual-control")?.querySelector("label");
   if (fluidDepthLabel) fluidDepthLabel.firstChild.textContent = t.depth + " ";
   const fluidRatioLabel = $("fluidRatio")?.closest(".visual-control")?.querySelector("label");
@@ -183,8 +186,33 @@ function applyLanguage(language) {
   }
   mountHomeModels(lang);
 }
+
+function refreshDynamicExperimentText() {
+  const t = copy[activeLanguage] || copy.en;
+  const stage = $("mitosisStage");
+  if (stage) {
+    const match = stage.textContent.match(/(\\d+)/);
+    const index = match ? Math.max(0,Math.min(4,Number(match[1])-1)) : 0;
+    stage.textContent = (activeLanguage==="ur"?"مرحلہ ":activeLanguage==="sd"?"مرحلو ":"Stage ") + (index+1) + " / 5 · " + t.stages[index];
+    const note=$("mitosisDescription");if(note)note.textContent=t.stageNotes[index];
+    setSvgDescription(t.stages[index]+": "+t.stageNotes[index]);
+  }
+  const active=document.querySelector("[data-organelle][aria-pressed='true']");
+  const index=active?[...document.querySelectorAll("[data-organelle]")].indexOf(active):0;
+  const info=t.cellInfo[index]||t.cellInfo[0];
+  const name=$("cellOrganelleName"),detail=$("cellOrganelleDescription");
+  if(name)name.textContent=info[0];if(detail)detail.textContent=info[1];
+  const fluidDesc=$("fluidSvgDesc");
+  if(fluidDesc)fluidDesc.textContent=activeLanguage==="ur"?"گہرائی کے ساتھ پانی کا دباؤ بڑھتا ہے۔ تنگ پائپ میں بہاؤ کی رفتار بڑھتی ہے۔":activeLanguage==="sd"?"پاڻي جو دٻاءُ اونهائي سان وڌي ٿو. سوڙهي پائپ ۾ وهڪري جي رفتار وڌي ٿي.":"Water pressure increases with depth. Flow speed increases in the narrower pipe.";
+}
+function setSvgDescription(value){const el=$("mitosisSvgDesc");if(el)el.textContent=value;}
+["mitosisPrev","mitosisNext","mitosisReset","plantCellButton","animalCellButton"].forEach(id=>$(id)?.addEventListener("click",()=>queueMicrotask(refreshDynamicExperimentText)));
+$("cellOrganelleControls")?.addEventListener("click",()=>queueMicrotask(refreshDynamicExperimentText));
+["fluidDepth","fluidRatio"].forEach(id=>$(id)?.addEventListener("input",()=>queueMicrotask(refreshDynamicExperimentText)));
+
 const selector = $("homeLanguage");
 let current = "en";
 try { current = localStorage.getItem(STORAGE_KEY) || "en"; } catch (_) {}
 if (selector) selector.addEventListener("change", () => applyLanguage(selector.value));
 applyLanguage(current);
+refreshDynamicExperimentText();
