@@ -20,9 +20,14 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 const storage = getStorage(app);
 
-setPersistence(auth, browserLocalPersistence).catch((error) => {
-  console.error("Firebase Auth persistence setup failed:", error);
-});
+// Expose a readiness promise so sign-in and redirect handling do not race
+// the asynchronous persistence setup (especially on mobile browsers).
+const persistenceReady = setPersistence(auth, browserLocalPersistence)
+  .then(() => true)
+  .catch((error) => {
+    console.warn("Firebase Auth persistence could not be enabled; continuing with the browser default:", error);
+    return false;
+  });
 
 onAuthStateChanged(auth, (user) => {
   window.dispatchEvent(new CustomEvent("zeeroz-auth-state", {
@@ -35,6 +40,6 @@ onAuthStateChanged(auth, (user) => {
   }));
 });
 
-window.ZeerozFirebase = Object.freeze({ app, auth, db, storage });
+window.ZeerozFirebase = Object.freeze({ app, auth, db, storage, ready: persistenceReady });
 window.dispatchEvent(new CustomEvent("zeeroz-firebase-ready"));
 console.info("Zeeroz Academy Firebase initialized.");
