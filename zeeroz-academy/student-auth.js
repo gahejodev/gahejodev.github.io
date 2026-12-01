@@ -13,6 +13,18 @@ function setMode(next){
   submit.textContent=mode==="login"?"Sign in securely":"Create student account";$("password").autocomplete=mode==="login"?"current-password":"new-password";message.style.display="none";
 }
 $("loginTab").addEventListener("click",()=>setMode("login"));$("registerTab").addEventListener("click",()=>setMode("register"));
+async function getFirebase(){
+ if(window.ZeerozFirebase){
+  const fb=window.ZeerozFirebase;
+  if(fb.ready)await fb.ready;
+  return fb;
+ }
+ const fb=await new Promise(resolve=>{
+  window.addEventListener("zeeroz-firebase-ready",()=>resolve(window.ZeerozFirebase),{once:true});
+ });
+ if(fb?.ready)await fb.ready;
+ return fb;
+}
 function friendly(error){
  const code=error?.code||"";
  if(code.includes("email-already-in-use"))return "This email already has an account. Please sign in.";
@@ -34,7 +46,7 @@ async function finishGoogleUser(user){
 }
 (async()=>{
  try{
-  const fb=window.ZeerozFirebase;
+  const fb=await getFirebase();
   if(!fb)return;
   const result=await getRedirectResult(fb.auth);
   if(result?.user)await finishGoogleUser(result.user);
@@ -49,7 +61,7 @@ $("googleSignIn").addEventListener("click",async()=>{
  const button=$("googleSignIn");
  button.disabled=true;message.style.display="none";
  try{
-  const fb=window.ZeerozFirebase;if(!fb)throw new Error("Firebase is still loading. Please try again.");
+  const fb=await getFirebase();if(!fb)throw new Error("Firebase could not initialise. Refresh the page and try again.");
   const provider=new GoogleAuthProvider();
   provider.setCustomParameters({prompt:"select_account"});
   try{
@@ -79,7 +91,7 @@ $("googleSignIn").addEventListener("click",async()=>{
 form.addEventListener("submit",async(e)=>{
  e.preventDefault();submit.disabled=true;message.style.display="none";
  try{
-  const fb=window.ZeerozFirebase;if(!fb)throw new Error("Firebase is still loading. Please try again.");
+  const fb=await getFirebase();if(!fb)throw new Error("Firebase could not initialise. Refresh the page and try again.");
   const email=$("email").value.trim().toLowerCase(),password=$("password").value;
   if(mode==="register"){
    const name=$("fullName").value.trim();if(!name)throw new Error("Please enter your full name.");
