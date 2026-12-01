@@ -1,4 +1,4 @@
-import { createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, updateProfile, GoogleAuthProvider, signInWithRedirect, getRedirectResult } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, updateProfile, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import { doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const $ = (id) => document.getElementById(id);
@@ -52,11 +52,25 @@ $("googleSignIn").addEventListener("click",async()=>{
   const fb=window.ZeerozFirebase;if(!fb)throw new Error("Firebase is still loading. Please try again.");
   const provider=new GoogleAuthProvider();
   provider.setCustomParameters({prompt:"select_account"});
-  await signInWithRedirect(fb.auth,provider);
+  try{
+   // Popup is more reliable on GitHub Pages because it avoids redirect-storage
+   // partitioning in browsers that restrict third-party Firebase auth storage.
+   const credential=await signInWithPopup(fb.auth,provider);
+   await finishGoogleUser(credential.user);
+  }catch(popupError){
+   const code=popupError?.code||"";
+   if(code.includes("popup-blocked")||code.includes("operation-not-supported-in-this-environment")){
+    await signInWithRedirect(fb.auth,provider);
+    return;
+   }
+   throw popupError;
+  }
  }catch(error){
   const code=error?.code||"";
-  if(code.includes("unauthorized-domain"))show("This website domain is not authorised in Firebase Authentication. Add gahejodev.github.io in Authorized domains.",true);
-  else if(code.includes("operation-not-allowed"))show("Google sign-in is not enabled in Firebase Authentication → Sign-in method.",true);
+  if(code.includes("unauthorized-domain"))show("Google sign-in domain is not authorised. In Firebase Console → Authentication → Settings → Authorized domains, add gahejodev.github.io.",true);
+  else if(code.includes("operation-not-allowed"))show("Google provider is disabled. In Firebase Console → Authentication → Sign-in method, enable Google and save.",true);
+  else if(code.includes("network-request-failed"))show("Internet connection issue. Check your connection and try Google sign-in again.",true);
+  else if(code.includes("popup-closed-by-user"))show("Google sign-in was closed before completion. Please try again.",true);
   else show(friendly(error),true);
   button.disabled=false;
  }
