@@ -1,148 +1,948 @@
 {
   "id": "mathematics-ix-xii-dcar-2024",
   "title": "Mathematics IX–XII (DCAR 2024)",
-  "description": "Four grade-level Mathematics learning pathways for IX–XII with expanded explanations, worked methods, practice MCQs, CRQs and ERQs. Use alongside the current board textbook and official syllabus.",
+  "description": "Four grade-level Mathematics learning pathways aligned to the Sindh DCAR 2024 curriculum. Grade IX has been expanded to six outcome-led lessons, 20 explained bilingual MCQs and six modelled written assessments; Grades X–XII remain foundation pathways under development. Use alongside the current board textbook and official syllabus.",
   "version": "3",
   "curriculumAlignment": "Sindh Curriculum for Mathematics Grade IX–XII 2024, based on National Curriculum of Pakistan 2023 minimum standards. Organized by grade and domain; not claiming exact STBB chapter order.",
   "sourceReferences": [
     {
-      "title": "Sindh Curriculum for Mathematics Grade IX–XII 2024",
+      "title": "Sindh Curriculum for Mathematics Grade IX to XII 2024",
+      "publisher": "Directorate of Curriculum, Assessment & Research Sindh",
       "url": "https://dcar.gos.pk/Sindh-Curriculum/Maths%20Curriculum%202024%20Grade%20IX-XII-15%20JULY%202024.pdf",
-      "note": "Official DCAR Sindh curriculum."
+      "alignment": "Grade IX SLOs M-09-A-01 to M-09-A-21, M-09-B-06 to M-09-B-20 and M-09-C-01 to M-09-C-08",
+      "accessed": "2026-12-01"
+    },
+    {
+      "title": "Math IX — official English-medium textbook listing",
+      "publisher": "Sindh Textbook Board",
+      "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=180",
+      "note": "Edition listing checked; lesson headings remain conceptual learning clusters and are not represented as STBB chapter numbers.",
+      "accessed": "2026-12-01"
     }
   ],
   "chapters": [
     {
       "title": "Grade IX: Mathematics",
-      "description": "Grade-level sequence organized around the official DCAR curriculum domains: Numbers & Algebra, Geometry, and Information & Handling. Topics are a learning map, not a substitute for a verified textbook contents list.",
+      "description": "Expanded Grade IX pathway aligned to the Grade IX DCAR 2024 SLOs across Numbers & Algebra, Geometry and Information Handling. These conceptual units are learning clusters, not invented STBB textbook chapter numbers.",
       "lessons": [
         {
-          "title": "Unit 1: Numbers, sets and algebra",
-          "content": "Use real numbers, rational and irrational numbers, indices and algebraic expressions. Simplify expressions by applying laws of operations and explain each transformation. Show every algebraic step, state assumptions, check results and interpret answers in context.",
+          "title": "Unit 1: Real numbers, indices, scientific notation and logarithms",
+          "type": "text",
+          "content": "## Learning outcomes\nBy the end of this lesson you should be able to classify real numbers, use equality and inequality properties, simplify indices and radicals, write numbers in scientific notation, and evaluate logarithms.\n\n## Real number system\nEvery real number is either rational or irrational. A rational number can be written as p/q, where p and q are integers and q is not zero. Its decimal expansion terminates or repeats, for example 0.375 = 3/8 and 0.2727… = 3/11. An irrational number cannot be written as such a fraction; its decimal expansion neither terminates nor repeats, for example √2 and π. Both types are represented on the real number line.\n\n## Indices and radicals\nFor a non-zero base a, aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, and (aᵐ)ⁿ = aᵐⁿ. Also a⁰ = 1 and a⁻ⁿ = 1/aⁿ. A radical is simplified by removing perfect-square factors: √72 = √(36 × 2) = 6√2. Do not add unlike surds: 2√3 + √3 = 3√3, but √2 + √3 cannot be combined.\n\n## Scientific notation\nWrite a number as A × 10ⁿ, where 1 ≤ |A| < 10 and n is an integer. For example, 0.000056 = 5.6 × 10⁻⁵ and 4,800,000 = 4.8 × 10⁶. Check that the first factor has exactly one non-zero digit before the decimal point.\n\n## Logarithms\nA logarithm is the exponent needed to obtain a number from a given base: log_b(a) = c means bᶜ = a. The base must be positive and not equal to 1, and a must be positive. For example, log₂(32) = 5 because 2⁵ = 32. Product and quotient laws are log_b(xy) = log_b(x) + log_b(y) and log_b(x/y) = log_b(x) − log_b(y), for positive x and y. Logarithmic scales help compare very large ranges, including sound intensity and growth or decay.\n\n## Worked examples\n- Simplify √98: √(49 × 2) = 7√2.\n- Write 0.00072 in scientific notation: 7.2 × 10⁻⁴.\n- Evaluate log₃(81): since 3⁴ = 81, the answer is 4.\n\n## Key terms\nRational number, irrational number, real number, index, radical, scientific notation, logarithm, base.\n\n## Revision summary\nRational decimals terminate or repeat; irrational decimals do neither. Apply index laws only when their conditions are satisfied. Scientific notation uses one leading digit. A logarithm answers the question “to what power?”\n\n## Practice\nExplain why √49 is rational but √50 is irrational. Then simplify √200 and evaluate log₅(125).\n\n**DCAR alignment:** M-09-A-01 to M-09-A-08.",
           "explanations": {
-            "ur": "ریاضی میں ہر مرحلہ واضح لکھیں، مفروضے بیان کریں، جواب کی جانچ کریں اور نتیجے کو سوال کے تناظر میں سمجھیں۔",
-            "sd": "رياضيءَ ۾ هر قدم واضح لکو، مفروضا بيان ڪريو، جواب جي جاچ ڪريو ۽ نتيجي کي سوال جي حوالي سان سمجهو۔"
+            "ur": "## سیکھنے کے مقاصد\nاس سبق کے بعد آپ حقیقی اعداد کو ناطق اور غیر ناطق میں تقسیم، مساوات اور عدم مساوات کی خصوصیات کا استعمال، قوتوں اور جذر کو سادہ، سائنسی طرزِ تحریر اور لوگارتھم کی قدر معلوم کر سکیں گے۔\n\n## حقیقی اعداد\nہر حقیقی عدد ناطق یا غیر ناطق ہوتا ہے۔ ناطق عدد کو p/q کی صورت میں لکھا جا سکتا ہے، جہاں p اور q صحیح اعداد اور q صفر نہ ہو۔ اس کی اعشاری شکل ختم ہو جاتی ہے یا دہرائی جاتی ہے، مثلاً 0.375 = 3/8 اور 0.2727… = 3/11۔ غیر ناطق عدد کو ایسی کسر کی صورت میں نہیں لکھا جا سکتا؛ اس کی اعشاری شکل نہ ختم ہوتی ہے نہ دہرائی جاتی ہے، مثلاً √2 اور π۔ دونوں اقسام کو حقیقی عددی خط پر دکھایا جا سکتا ہے۔\n\n## قوتیں اور جذر\nصفر کے علاوہ بنیاد a کے لیے aᵐ × aⁿ = aᵐ⁺ⁿ، aᵐ ÷ aⁿ = aᵐ⁻ⁿ اور (aᵐ)ⁿ = aᵐⁿ۔ مزید یہ کہ a⁰ = 1 اور a⁻ⁿ = 1/aⁿ۔ جذر کو کامل مربع عامل نکال کر سادہ کیا جاتا ہے: √72 = √(36 × 2) = 6√2۔ مختلف جذر کو بلاوجہ جمع نہیں کیا جا سکتا۔\n\n## سائنسی طرزِ تحریر\nعدد کو A × 10ⁿ کی صورت میں لکھیں، جہاں 1 ≤ |A| < 10 ہو۔ مثال: 0.000056 = 5.6 × 10⁻⁵ اور 4,800,000 = 4.8 × 10⁶۔\n\n## لوگارتھم\nلوگارتھم وہ قوت بتاتا ہے جس پر بنیاد کو اٹھانے سے مطلوبہ عدد حاصل ہو: log_b(a) = c کا مطلب bᶜ = a ہے۔ بنیاد مثبت ہو اور 1 کے برابر نہ ہو، جبکہ a بھی مثبت ہو۔ مثال کے طور پر log₂(32) = 5 کیونکہ 2⁵ = 32۔ لوگارتھم آواز کی شدت اور بڑھوتری یا کمی جیسے وسیع پیمانے والے مسائل میں مدد دیتا ہے۔\n\n## حل شدہ مثالیں\n- √98 = √(49 × 2) = 7√2۔\n- 0.00072 = 7.2 × 10⁻⁴۔\n- log₃(81) = 4 کیونکہ 3⁴ = 81۔\n\n## اہم اصطلاحات\nناطق عدد، غیر ناطق عدد، حقیقی عدد، قوت، جذر، سائنسی طرزِ تحریر، لوگارتھم، بنیاد۔\n\n## خلاصہ\nناطق اعداد کی اعشاری شکل ختم یا دہرائی جاتی ہے، جبکہ غیر ناطق اعداد کی نہیں۔ قوتوں کے قوانین درست شرائط کے ساتھ لگائیں۔ لوگارتھم یہ بتاتا ہے کہ بنیاد کو کس قوت تک اٹھانا ہے۔\n\n## مشق\nوضاحت کریں کہ √49 ناطق لیکن √50 غیر ناطق کیوں ہے۔ پھر √200 کو سادہ کریں اور log₅(125) معلوم کریں۔",
+            "sd": "## سکيا جا مقصد\nهن سبق کان پوءِ اوهان حقيقي انگن کي ناطق ۽ غير ناطق ۾ ورهائي، برابري ۽ اڻبرابري جا اصول استعمال ڪري، قوتن ۽ جذر کي سادو ڪري، سائنسي صورت ۽ لوگارٿم معلوم ڪري سگهندا.\n\n## حقيقي انگ\nهر حقيقي انگ ناطق يا غير ناطق هوندو آهي. ناطق انگ کي p/q جي صورت ۾ لکي سگهجي ٿو، جتي p ۽ q صحيح انگ هجن ۽ q صفر نه هجي. ان جي اعشاري صورت ختم ٿئي ٿي يا ورجائجي ٿي، مثال طور 0.375 = 3/8 ۽ 0.2727… = 3/11. غير ناطق انگ کي اهڙي ڪسر ۾ نٿو لکي سگهجي؛ ان جي اعشاري صورت نه ختم ٿئي ٿي ۽ نه ورجائجي ٿي، مثال طور √2 ۽ π. ٻنهي قسمن کي حقيقي انگن جي ليڪ تي ڏيکاري سگهجي ٿو.\n\n## قوتون ۽ جذر\nصفر کان سواءِ بنياد a لاءِ aᵐ × aⁿ = aᵐ⁺ⁿ، aᵐ ÷ aⁿ = aᵐ⁻ⁿ ۽ (aᵐ)ⁿ = aᵐⁿ. ان کان علاوه a⁰ = 1 ۽ a⁻ⁿ = 1/aⁿ. جذر کي مڪمل چورس عامل ٻاهر ڪڍي سادو ڪيو ويندو آهي: √72 = √(36 × 2) = 6√2.\n\n## سائنسي صورت\nانگ کي A × 10ⁿ جي صورت ۾ لکو، جتي 1 ≤ |A| < 10 هجي. مثال: 0.000056 = 5.6 × 10⁻⁵ ۽ 4,800,000 = 4.8 × 10⁶.\n\n## لوگارٿم\nلوگارٿم اها قوت ٻڌائي ٿو جنهن تي بنياد کي کڻڻ سان گهربل انگ ملي ٿو: log_b(a) = c جو مطلب bᶜ = a آهي. بنياد مثبت ۽ 1 کان مختلف هجي، ۽ a به مثبت هجي. مثال طور log₂(32) = 5، ڇاڪاڻ⁠تہ 2⁵ = 32. لوگارٿم آواز جي شدت ۽ واڌ يا گهٽتائي جهڙن وسيع پيمانن وارن مسئلن ۾ ڪم اچي ٿو.\n\n## حل ٿيل مثال\n- √98 = √(49 × 2) = 7√2۔\n- 0.00072 = 7.2 × 10⁻⁴۔\n- log₃(81) = 4، ڇاڪاڻ⁠تہ 3⁴ = 81۔\n\n## اهم اصطلاح\nناطق انگ، غير ناطق انگ، حقيقي انگ، قوت، جذر، سائنسي صورت، لوگارٿم، بنياد.\n\n## ورجاءُ\nناطق انگن جي اعشاري صورت ختم يا ورجائجي ٿي؛ غير ناطق انگن جي نه. قوتن جا قانون صحيح شرطن سان استعمال ڪريو. لوگارٿم ٻڌائي ٿو ته بنياد کي ڪهڙي قوت تائين کڻڻو آهي.\n\n## مشق\nوضاحت ڪريو ته √49 ناطق پر √50 غير ناطق ڇو آهي. پوءِ √200 سادو ڪريو ۽ log₅(125) معلوم ڪريو."
           }
         },
         {
-          "title": "Unit 2: Equations, inequalities and functions",
-          "content": "Solve linear equations and inequalities, represent solutions on number lines and interpret simple functions as rules mapping inputs to outputs. Show every algebraic step, state assumptions, check results and interpret answers in context.",
+          "title": "Unit 2: Sets, relations and functions",
+          "type": "text",
+          "content": "## Learning outcomes\nRepresent sets, use union and intersection for three sets, interpret Cartesian products and relations, and identify a function.\n\n## Sets and operations\nA set is a well-defined collection of distinct objects. A = {1, 2, 3} is written with braces. If every member of B is also in A, then B is a subset of A. The union A ∪ B contains elements in A or B or both; the intersection A ∩ B contains only common elements. A Venn diagram helps show overlapping and disjoint sets. For three sets, place the common central region first, then the pairwise-only overlaps, and finally the parts belonging to just one set.\n\n## Cartesian products and relations\nThe Cartesian product A × B is the set of ordered pairs (a, b), where a belongs to A and b belongs to B. If A = {1, 2} and B = {x, y}, then A × B = {(1,x), (1,y), (2,x), (2,y)}. A relation is any selected set of ordered pairs. Its domain is the set of first coordinates; its range is the set of second coordinates that actually occur. A relation can be shown as ordered pairs, a table or a graph.\n\n## Functions\nA function is a relation in which every allowed input has exactly one output. Different inputs may share the same output. For f(x) = 2x + 1, f(3) = 7. Always state the domain being used when a rule is not defined for every real number.\n\n## Worked example\nLet A = {1,2,3} and B = {3,4}. Then A ∩ B = {3} and A ∪ B = {1,2,3,4}. For R = {(1,2),(2,4),(3,6)}, domain = {1,2,3} and range = {2,4,6}.\n\n## Key terms\nSet, subset, universal set, union, intersection, disjoint sets, Cartesian product, ordered pair, relation, domain, range, function.\n\n## Revision summary\nUnion means “in either set”; intersection means “in both”. The domain contains inputs and the range contains outputs. A function gives one output for each permitted input.\n\n## Practice\nDraw a Venn diagram for three sets. Then write the Cartesian product of {a,b} and {1,2}, and decide whether {(1,2),(1,3)} is a function from the domain {1}.\n\n**DCAR alignment:** M-09-A-09 to M-09-A-14.",
           "explanations": {
-            "ur": "ریاضی میں ہر مرحلہ واضح لکھیں، مفروضے بیان کریں، جواب کی جانچ کریں اور نتیجے کو سوال کے تناظر میں سمجھیں۔",
-            "sd": "رياضيءَ ۾ هر قدم واضح لکو، مفروضا بيان ڪريو، جواب جي جاچ ڪريو ۽ نتيجي کي سوال جي حوالي سان سمجهو۔"
+            "ur": "## سیکھنے کے مقاصد\nاس سبق کے بعد آپ سیٹ بنانا، تین سیٹوں کے اتحاد اور اشتراک کا استعمال، کارتیسی حاصلِ ضرب اور تعلقات کو سمجھنا اور فنکشن کی شناخت کر سکیں گے۔\n\n## سیٹ اور عملیات\nسیٹ متعین اشیا کا مجموعہ ہے۔ A = {1, 2, 3} کو قوسینِ مجموعہ میں لکھتے ہیں۔ اگر B کا ہر رکن A میں بھی ہو تو B، A کا ذیلی سیٹ ہے۔ اتحاد A ∪ B میں دونوں سیٹوں کے تمام ارکان شامل ہوتے ہیں، جبکہ اشتراک A ∩ B میں صرف مشترک ارکان ہوتے ہیں۔ وین ڈایاگرام سے مشترک اور الگ حصے دکھائے جاتے ہیں۔ تین سیٹوں کے ڈایاگرام میں پہلے مرکزی مشترک حصہ، پھر دو دو سیٹوں کے مخصوص مشترک حصے اور آخر میں ہر سیٹ کے الگ حصے بھریں۔\n\n## کارتیسی حاصلِ ضرب اور تعلق\nA × B مرتب جوڑوں (a, b) کا مجموعہ ہے، جہاں a، A اور b، B کا رکن ہو۔ اگر A = {1, 2} اور B = {x, y} ہوں تو حاصلِ ضرب میں چار مرتب جوڑے ہوں گے۔ تعلق مرتب جوڑوں کا کوئی بھی منتخب مجموعہ ہے۔ دائرۂ کار پہلے اجزا کا مجموعہ اور دائرۂ قدر وہ دوسرے اجزا ہیں جو حقیقتاً موجود ہوں۔ تعلق کو مرتب جوڑوں، جدول یا گراف سے ظاہر کیا جا سکتا ہے۔\n\n## فنکشن\nفنکشن ایسا تعلق ہے جس میں ہر مجاز اِن پٹ کا بالکل ایک آؤٹ پٹ ہو۔ مختلف اِن پٹس کا آؤٹ پٹ ایک جیسا ہو سکتا ہے۔ اگر f(x) = 2x + 1 ہو تو f(3) = 7۔ جب قاعدہ تمام حقیقی اعداد کے لیے درست نہ ہو تو دائرۂ کار واضح لکھیں۔\n\n## حل شدہ مثال\nA = {1,2,3} اور B = {3,4} کے لیے A ∩ B = {3} اور A ∪ B = {1,2,3,4}۔ R = {(1,2),(2,4),(3,6)} کا دائرۂ کار {1,2,3} اور دائرۂ قدر {2,4,6} ہے۔\n\n## اہم اصطلاحات\nسیٹ، ذیلی سیٹ، کُل سیٹ، اتحاد، اشتراک، الگ سیٹ، کارتیسی حاصلِ ضرب، مرتب جوڑا، تعلق، دائرۂ کار، دائرۂ قدر، فنکشن۔\n\n## خلاصہ\nاتحاد کا مطلب دونوں میں سے کسی ایک یا دونوں میں ہونا ہے؛ اشتراک کا مطلب دونوں میں ہونا ہے۔ دائرۂ کار اِن پٹس اور دائرۂ قدر آؤٹ پٹس پر مشتمل ہے۔ فنکشن ہر مجاز اِن پٹ کے لیے ایک آؤٹ پٹ دیتا ہے۔\n\n## مشق\nتین سیٹوں کا وین ڈایاگرام بنائیں۔ پھر {a,b} اور {1,2} کا کارتیسی حاصلِ ضرب لکھیں اور فیصلہ کریں کہ {(1,2),(1,3)}، دائرۂ کار {1} سے فنکشن ہے یا نہیں۔",
+            "sd": "## سکيا جا مقصد\nهن سبق کان پوءِ اوهان سيٽ ٺاهي، ٽن سيٽن جو اتحاد ۽ اشتراڪ استعمال ڪري، ڪارٽيسي حاصلِ ضرب ۽ لاڳاپا سمجهي ۽ فنڪشن سڃاڻي سگهندا.\n\n## سيٽ ۽ عمل\nسيٽ چڱيءَ طرح مقرر ڪيل شين جو مجموعو آهي. A = {1, 2, 3} کي ڏنگين قوسين ۾ لکبو آهي. جيڪڏهن B جو هر رڪن A ۾ به هجي ته B، A جو ذيلي سيٽ آهي. اتحاد A ∪ B ۾ ٻنهي سيٽن جا سڀ رڪن اچن ٿا، جڏهن⁠تہ اشتراڪ A ∩ B ۾ رڳو گڏيل رڪن اچن ٿا. وين ڊاگرام سان گڏيل ۽ الڳ حصا ڏيکاريا وڃن ٿا. ٽن سيٽن جي ڊاگرام ۾ پهرين وچ وارو گڏيل حصو، پوءِ ٻن ٻن سيٽن جا خاص گڏيل حصا ۽ آخر ۾ هر سيٽ جا الڳ حصا ڀريو.\n\n## ڪارٽيسي حاصلِ ضرب ۽ لاڳاپو\nA × B مرتب جوڙن (a, b) جو مجموعو آهي، جتي a، A ۽ b، B جو رڪن هجي. جيڪڏهن A = {1, 2} ۽ B = {x, y} هجن ته چار مرتب جوڙا ملندا. لاڳاپو مرتب جوڙن جو چونڊيل مجموعو آهي. ڊومين پهرين جزن جو مجموعو ۽ رينج اهي ٻيا جزا آهن جيڪي حقيقت ۾ موجود هجن. لاڳاپي کي مرتب جوڙن، جدول يا گراف سان ڏيکاري سگهجي ٿو.\n\n## فنڪشن\nفنڪشن اهڙو لاڳاپو آهي جنهن ۾ هر جائز اِن پٽ جو بلڪل هڪ آئوٽ پٽ هجي. مختلف اِن پٽن جو آئوٽ پٽ ساڳيو ٿي سگهي ٿو. جيڪڏهن f(x) = 2x + 1 هجي ته f(3) = 7. جڏهن قاعدو سڀني حقيقي انگن لاءِ صحيح نه هجي ته ڊومين واضح لکو.\n\n## حل ٿيل مثال\nA = {1,2,3} ۽ B = {3,4} لاءِ A ∩ B = {3} ۽ A ∪ B = {1,2,3,4}. R = {(1,2),(2,4),(3,6)} جو ڊومين {1,2,3} ۽ رينج {2,4,6} آهي.\n\n## اهم اصطلاح\nسيٽ، ذيلي سيٽ، عالمگير سيٽ، اتحاد، اشتراڪ، الڳ سيٽ، ڪارٽيسي حاصلِ ضرب، مرتب جوڙو، لاڳاپو، ڊومين، رينج، فنڪشن.\n\n## ورجاءُ\nاتحاد جو مطلب ڪنهن هڪ يا ٻنهي سيٽن ۾ هجڻ آهي؛ اشتراڪ جو مطلب ٻنهي ۾ هجڻ آهي. ڊومين اِن پٽن ۽ رينج آئوٽ پٽن تي مشتمل آهي. فنڪشن هر جائز اِن پٽ لاءِ هڪ آئوٽ پٽ ڏئي ٿو.\n\n## مشق\nٽن سيٽن جو وين ڊاگرام ٺاهيو. پوءِ {a,b} ۽ {1,2} جو ڪارٽيسي حاصلِ ضرب لکو ۽ فيصلو ڪريو ته {(1,2),(1,3)}، ڊومين {1} مان فنڪشن آهي يا نه."
           }
         },
         {
-          "title": "Unit 3: Geometry and data handling",
-          "content": "Use angle properties, triangle and circle reasoning, measurement and geometric constructions. Collect, organize and interpret data using suitable tables and graphs. Show every algebraic step, state assumptions, check results and interpret answers in context.",
+          "title": "Unit 3: Algebraic factorisation, equations and inequalities",
+          "type": "text",
+          "content": "## Learning outcomes\nFactorise common factors and simple trinomials, find algebraic HCF and LCM, solve linear equations with rational coefficients, and represent inequalities on a number line or coordinate plane.\n\n## Factorisation\nFactorisation writes an expression as a product. First take out the greatest common factor: 6x² + 9x = 3x(2x + 3). For a monic quadratic trinomial, find two numbers whose product is the constant term and whose sum is the coefficient of x: x² + 7x + 12 = (x + 3)(x + 4). Expand the result to check it. For algebraic HCF, take the HCF of numerical coefficients and the smallest power of each common variable. For LCM, take the numerical LCM and the greatest power of every variable present.\n\n## Linear equations\nAn equation remains equivalent when the same valid operation is applied to both sides. Solve 3x − 4 = 11 by adding 4 to both sides, then dividing by 3: x = 5. Check by substitution: 3(5) − 4 = 11. Keep fractions exact until the final answer.\n\n## Inequalities\nThe rules are similar to equations, except that multiplying or dividing both sides by a negative number reverses the inequality sign. For example, −2x < 6 becomes x > −3 after division by −2. Use an open circle for a strict endpoint (< or >) and a filled circle for an inclusive endpoint (≤ or ≥).\n\n## Two-variable constraints\nA linear inequality such as x + y ≤ 8 describes a half-plane. Its boundary is the line x + y = 8; test a point such as (0,0) to decide which side satisfies the inequality. The common solution of simultaneous inequalities is the intersection of their solution regions.\n\n## Worked examples\n- x² + 5x + 6 = (x + 2)(x + 3).\n- 2x + 1 ≤ 9 gives x ≤ 4.\n- HCF(12x²y, 18xy²) = 6xy.\n\n## Key terms\nFactor, common factor, trinomial, HCF, LCM, equation, inequality, solution set, boundary line, half-plane.\n\n## Revision summary\nExpand to check a factorisation. Apply the same operation to both sides of an equation. Reverse an inequality only when multiplying or dividing by a negative number. A system of inequalities is solved by taking the common region.\n\n## Practice\nFactorise x² + 9x + 20, solve 5x − 7 = 18, and solve −3x ≥ 12. Check each result.\n\n**DCAR alignment:** M-09-A-15 to M-09-A-21.",
           "explanations": {
-            "ur": "ریاضی میں ہر مرحلہ واضح لکھیں، مفروضے بیان کریں، جواب کی جانچ کریں اور نتیجے کو سوال کے تناظر میں سمجھیں۔",
-            "sd": "رياضيءَ ۾ هر قدم واضح لکو، مفروضا بيان ڪريو، جواب جي جاچ ڪريو ۽ نتيجي کي سوال جي حوالي سان سمجهو۔"
+            "ur": "## سیکھنے کے مقاصد\nاس سبق کے بعد آپ مشترک عامل اور سادہ ثلاثی حد کو عوامل میں تقسیم، الجبری HCF اور LCM معلوم، ناطق عددی سر والے خطی مساوات حل اور عدم مساوات کو عددی خط یا محددی سطح پر ظاہر کر سکیں گے۔\n\n## عوامل میں تقسیم\nعوامل میں تقسیم کسی عبارت کو ضرب کی صورت میں لکھنا ہے۔ پہلے بڑا مشترک عامل باہر نکالیں: 6x² + 9x = 3x(2x + 3)۔ سادہ مربعی ثلاثی حد کے لیے دو ایسے اعداد تلاش کریں جن کا حاصلِ ضرب مستقل حد اور مجموعہ x کے عددی سر کے برابر ہو: x² + 7x + 12 = (x + 3)(x + 4)۔ جواب کو کھول کر جانچیں۔ الجبری HCF میں عددی سر کا HCF اور مشترک متغیروں کی سب سے چھوٹی قوت لی جاتی ہے۔ LCM میں عددی سر کا LCM اور موجود متغیروں کی سب سے بڑی قوت لی جاتی ہے۔\n\n## خطی مساوات\nمساوات کے دونوں طرف ایک ہی درست عمل کرنے سے مساوات برقرار رہتی ہے۔ 3x − 4 = 11 میں دونوں طرف 4 جمع کریں اور پھر 3 سے تقسیم کریں: x = 5۔ جانچ کے لیے x کی جگہ 5 رکھیں: 3(5) − 4 = 11۔\n\n## عدم مساوات\nقواعد مساوات جیسے ہیں، لیکن دونوں طرف منفی عدد سے ضرب یا تقسیم کرنے پر عدم مساوات کا نشان الٹ جاتا ہے۔ مثال: −2x < 6 کو −2 سے تقسیم کرنے پر x > −3 ملتا ہے۔ سخت حد (< یا >) کے لیے خالی دائرہ اور شامل حد (≤ یا ≥) کے لیے بھرا ہوا دائرہ بنائیں۔\n\n## دو متغیروں کی پابندیاں\nx + y ≤ 8 جیسی خطی عدم مساوات محددی سطح کے آدھے حصے کو ظاہر کرتی ہے۔ حدی خط x + y = 8 ہے۔ (0,0) جیسے نقطے کو رکھ کر معلوم کریں کہ کون سا حصہ عدم مساوات پوری کرتا ہے۔ بیک وقت عدم مساوات کا مشترک حل ان کے حل والے حصوں کا اشتراک ہے۔\n\n## حل شدہ مثالیں\n- x² + 5x + 6 = (x + 2)(x + 3)۔\n- 2x + 1 ≤ 9 سے x ≤ 4۔\n- HCF(12x²y, 18xy²) = 6xy۔\n\n## اہم اصطلاحات\nعامل، مشترک عامل، ثلاثی حد، HCF، LCM، مساوات، عدم مساوات، مجموعۂ حل، حدی خط، نصف سطح۔\n\n## خلاصہ\nعوامل میں تقسیم کو کھول کر جانچیں۔ مساوات کے دونوں طرف ایک ہی عمل کریں۔ منفی عدد سے ضرب یا تقسیم کرنے پر عدم مساوات کا نشان الٹ دیں۔ بیک وقت عدم مساوات کا مشترک حصہ حل ہے۔\n\n## مشق\nx² + 9x + 20 کو عوامل میں تقسیم کریں، 5x − 7 = 18 حل کریں اور −3x ≥ 12 حل کریں۔ ہر جواب کی جانچ کریں۔",
+            "sd": "## سکيا جا مقصد\nهن سبق کان پوءِ اوهان گڏيل عامل ۽ سادي ٽن حدن واري عبارت کي عاملن ۾ ورهائي، الجبرائي HCF ۽ LCM معلوم ڪري، ناطق عددن وارا خطي مساوات حل ڪري ۽ اڻبرابريون انگن جي ليڪ يا محددي سطح تي ڏيکاري سگهندا.\n\n## عاملن ۾ ورهائڻ\nعاملن ۾ ورهائڻ جو مطلب عبارت کي ضرب جي صورت ۾ لکڻ آهي. پهرين وڏو گڏيل عامل ٻاهر ڪڍو: 6x² + 9x = 3x(2x + 3). سادي مربعي ٽن حدن لاءِ اهڙا ٻه انگ ڳوليو جن جو حاصلِ ضرب مستقل حد ۽ مجموعو x جي عدد سان برابر هجي: x² + 7x + 12 = (x + 3)(x + 4). جواب کي کولي جانچيو. الجبرائي HCF ۾ عددي عددن جو HCF ۽ گڏيل متغيرن جي ننڍي ۾ ننڍي قوت ورتي وڃي ٿي. LCM ۾ عددي عددن جو LCM ۽ موجود متغيرن جي وڏي ۾ وڏي قوت ورتي وڃي ٿي.\n\n## خطي مساوات\nمساوات جي ٻنهي پاسن تي ساڳيو صحيح عمل ڪرڻ سان مساوات برقرار رهي ٿي. 3x − 4 = 11 ۾ ٻنهي پاسن تي 4 جمع ڪريو ۽ پوءِ 3 سان ورهايو: x = 5. جانچ لاءِ x جي جاءِ تي 5 رکو: 3(5) − 4 = 11.\n\n## اڻبرابري\nقاعدا مساوات جهڙا آهن، پر ٻنهي پاسن کي منفي انگ سان ضرب يا ورهائڻ تي اڻبرابريءَ جو نشان ابتو ٿي وڃي ٿو. مثال: −2x < 6 کي −2 سان ورهائڻ تي x > −3 ملي ٿو. سخت حد (< يا >) لاءِ خالي دائرو ۽ شامل حد (≤ يا ≥) لاءِ ڀريل دائرو ٺاهيو.\n\n## ٻن متغيرن جون پابنديون\nx + y ≤ 8 جهڙي خطي اڻبرابري محددي سطح جو اڌ حصو ڏيکاري ٿي. حد وارو ليڪ x + y = 8 آهي. (0,0) جهڙو نقطو رکي ڏسو ته ڪهڙو پاسو اڻبرابري پوري ڪري ٿو. گڏيل اڻبرابرين جو حل انهن جي حل وارن علائقن جو گڏيل حصو آهي.\n\n## حل ٿيل مثال\n- x² + 5x + 6 = (x + 2)(x + 3)۔\n- 2x + 1 ≤ 9 مان x ≤ 4۔\n- HCF(12x²y, 18xy²) = 6xy۔\n\n## اهم اصطلاح\nعامل، گڏيل عامل، ٽن حدن واري عبارت، HCF، LCM، مساوات، اڻبرابري، حلن جو مجموعو، حد وارو ليڪ، اڌ سطح.\n\n## ورجاءُ\nعاملن ۾ ورهايل عبارت کي کولي جانچيو. مساوات جي ٻنهي پاسن تي ساڳيو عمل ڪريو. منفي انگ سان ضرب يا ورهائڻ تي اڻبرابريءَ جو نشان ابتو ڪريو. گڏيل اڻبرابرين جو گڏيل علائقو حل آهي.\n\n## مشق\nx² + 9x + 20 کي عاملن ۾ ورهايو، 5x − 7 = 18 حل ڪريو ۽ −3x ≥ 12 حل ڪريو. هر جواب جي جانچ ڪريو."
           }
         },
         {
-          "title": "Unit 4: Indices, standard form and surds",
-          "content": "For non-zero a, aᵐ×aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ and (aᵐ)ⁿ=aᵐⁿ. A negative index means reciprocal: a⁻ⁿ=1/aⁿ. Standard form writes a number as A×10ⁿ where 1≤|A|<10. A surd is an irrational root such as √2; simplify by taking out perfect-square factors, for example √72=6√2.\n\nCheck restrictions before cancelling algebraic factors, and keep exact surd values until the final step."
+          "title": "Unit 4: Similarity, polygons and loci",
+          "type": "text",
+          "content": "## Learning outcomes\nRecognise similar figures, use scale factors for lengths and areas, solve practical polygon problems, and describe or construct common loci.\n\n## Similar figures\nTwo polygons are similar when corresponding angles are equal and corresponding sides are in the same ratio. If the length scale factor from a small figure to a large figure is k, then the area scale factor is k². For similar three-dimensional solids, the volume scale factor is k³. Do not apply the length scale factor directly to an area or volume.\n\n## Polygons, triangles and parallelograms\nThe interior-angle sum of an n-sided polygon is (n − 2) × 180°. For a regular polygon, each interior angle is [(n − 2) × 180°]/n. A triangle's interior angles total 180°. In a parallelogram, opposite sides are parallel and equal, opposite angles are equal, and adjacent angles are supplementary. These properties help calculate fencing, tiling, floor covering and simple architectural dimensions.\n\n## Loci\nA locus is the set of all points satisfying a stated condition:\n- Points a fixed distance r from a fixed point form a circle of radius r.\n- Points a fixed distance from a straight line lie on two parallel lines, one on each side.\n- Points equidistant from two fixed points lie on the perpendicular bisector of the segment joining them.\n- Points equidistant from two intersecting lines lie on the angle bisectors.\n\n## Worked examples\nIf two similar shapes have a length ratio 2:3, their area ratio is 4:9. If the smaller area is 28 cm², the larger area is 63 cm². A regular hexagon has each interior angle [(6 − 2) × 180°]/6 = 120°.\n\n## Key terms\nSimilar figures, corresponding sides, scale factor, polygon, regular polygon, parallelogram, locus, perpendicular bisector, angle bisector.\n\n## Revision summary\nSimilarity preserves shape, not necessarily size. Lengths scale by k, areas by k² and volumes by k³. A locus is defined by a distance or equality condition.\n\n## Practice\nA model has scale factor 1:4 compared with the real object. State the area and volume scale factors. Then describe the locus of points equidistant from two given towns.\n\n**DCAR alignment:** M-09-B-06 to M-09-B-09.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nاس سبق کے بعد آپ متشابہ اشکال پہچان، لمبائی اور رقبے کے پیمانے کے عوامل استعمال، کثیرالاضلاع کے عملی سوال حل اور عام مقامِ نقاط بیان یا تعمیر کر سکیں گے۔\n\n## متشابہ اشکال\nدو کثیرالاضلاع اس وقت متشابہ ہوتے ہیں جب متعلقہ زاویے برابر اور متعلقہ اضلاع ایک ہی تناسب میں ہوں۔ اگر چھوٹی شکل سے بڑی شکل تک لمبائی کا پیمانہ k ہو تو رقبے کا پیمانہ k² ہوتا ہے۔ متشابہ سہ جہتی اجسام کے حجم کا پیمانہ k³ ہوتا ہے۔ رقبے یا حجم پر براہِ راست لمبائی کا عامل استعمال نہ کریں۔\n\n## کثیرالاضلاع، مثلث اور متوازی الاضلاع\nn اضلاع والے کثیرالاضلاع کے اندرونی زاویوں کا مجموعہ (n − 2) × 180° ہے۔ باقاعدہ کثیرالاضلاع کا ہر اندرونی زاویہ [(n − 2) × 180°]/n ہے۔ مثلث کے اندرونی زاویوں کا مجموعہ 180° ہوتا ہے۔ متوازی الاضلاع کے آمنے سامنے اضلاع متوازی اور برابر، آمنے سامنے زاویے برابر اور ساتھ والے زاویے مکمل زاویہ بناتے ہیں۔ ان خصوصیات سے باڑ، ٹائل، فرش اور عمارت کے سادہ پیمائشی سوال حل ہوتے ہیں۔\n\n## مقامِ نقاط\nمقامِ نقاط ان تمام نقاط کا مجموعہ ہے جو ایک شرط پوری کرتے ہیں:\n- ایک مقرر نقطے سے مقررہ فاصلہ r پر موجود نقاط دائرہ بناتے ہیں۔\n- ایک سیدھی لکیر سے مقررہ فاصلے پر نقاط دونوں طرف دو متوازی لکیروں پر ہوتے ہیں۔\n- دو مقرر نقاط سے برابر فاصلے پر نقاط ان کے درمیانی خط کے عمودی منصف پر ہوتے ہیں۔\n- دو متقاطع لکیروں سے برابر فاصلے پر نقاط زاویوں کے منصفوں پر ہوتے ہیں۔\n\n## حل شدہ مثالیں\nاگر دو متشابہ اشکال کی لمبائی کا تناسب 2:3 ہو تو رقبے کا تناسب 4:9 ہو گا۔ چھوٹی شکل کا رقبہ 28 cm² ہو تو بڑی شکل کا رقبہ 63 cm² ہے۔ باقاعدہ مسدس کا ہر اندرونی زاویہ 120° ہے۔\n\n## اہم اصطلاحات\nمتشابہ اشکال، متعلقہ اضلاع، پیمانے کا عامل، کثیرالاضلاع، باقاعدہ کثیرالاضلاع، متوازی الاضلاع، مقامِ نقاط، عمودی منصف، زاویہ منصف۔\n\n## خلاصہ\nمشابہت شکل کو برقرار رکھتی ہے، ضروری نہیں کہ سائز بھی برابر ہو۔ لمبائیاں k، رقبے k² اور حجم k³ کے تناسب سے بدلتے ہیں۔ مقامِ نقاط کسی فاصلے یا برابری کی شرط سے متعین ہوتا ہے۔\n\n## مشق\nایک ماڈل کا حقیقی شے کے مقابلے میں پیمانہ 1:4 ہے۔ رقبے اور حجم کے پیمانے بتائیں۔ پھر دو شہروں سے برابر فاصلے پر موجود نقاط کا مقام بیان کریں۔",
+            "sd": "## سکيا جا مقصد\nهن سبق کان پوءِ اوهان مشابه شڪليون سڃاڻي، ڊيگهه ۽ ايراضيءَ جا پيماني وارا عامل استعمال ڪري، ڪثيرالاضلاع جا عملي سوال حل ڪري ۽ نقطن جي جاءِ جا عام قاعدا بيان يا ٺاهي سگهندا.\n\n## مشابه شڪليون\nٻه ڪثيرالاضلاع تڏهن مشابه ٿين ٿا جڏهن لاڳاپيل ڪنڊون برابر ۽ لاڳاپيل پاسا ساڳئي تناسب ۾ هجن. ننڍي شڪل کان وڏي شڪل تائين ڊيگهه جو پيماني وارو عامل k هجي ته ايراضيءَ جو عامل k² ٿيندو. مشابه ٽن پاسن وارن جسمن جي حجم جو عامل k³ ٿيندو. ايراضي يا حجم لاءِ سڌو ڊيگهه وارو عامل استعمال نه ڪريو.\n\n## ڪثيرالاضلاع، ٽڪنڊو ۽ متوازي الاضلاع\nn پاسن واري ڪثيرالاضلاع جي اندروني ڪنڊن جو مجموعو (n − 2) × 180° آهي. باقاعده ڪثيرالاضلاع جي هر اندروني ڪنڊ [(n − 2) × 180°]/n آهي. ٽڪنڊي جي اندروني ڪنڊن جو مجموعو 180° آهي. متوازي الاضلاع جا سامهون وارا پاسا متوازي ۽ برابر، سامهون واريون ڪنڊون برابر ۽ ڀر واريون ڪنڊون مڪمل زاويه ٺاهين ٿيون. اهي خاصيتون باڙ، ٽائلس، فرش ۽ اڏاوت جي سادن ماپن وارن سوالن ۾ ڪم اچن ٿيون.\n\n## نقطن جي جاءِ\nنقطن جي جاءِ انهن سڀني نقطن جو مجموعو آهي جيڪي ڏنل شرط پوري ڪن:\n- هڪ مقرر نقطي کان مقرر فاصلي r تي نقطا دائرو ٺاهين ٿا.\n- هڪ سڌي ليڪ کان مقرر فاصلي تي نقطا ٻنهي پاسن تي ٻن متوازي ليڪن تي هوندا.\n- ٻن مقرر نقطن کان برابر فاصلي تي نقطا انهن کي ملائيندڙ ليڪ جي عمودي منصف تي هوندا.\n- ٻن هڪ ٻئي کي ڪٽيندڙ ليڪن کان برابر فاصلي تي نقطا زاويه منصفن تي هوندا.\n\n## حل ٿيل مثال\nجيڪڏهن ٻن مشابه شڪلين جي ڊيگهه جو تناسب 2:3 هجي ته ايراضيءَ جو تناسب 4:9 ٿيندو. ننڍي شڪل جي ايراضي 28 cm² هجي ته وڏي شڪل جي ايراضي 63 cm² ٿيندي. باقاعده ڇهه پاسن واري شڪل جو هر اندروني زاويه 120° آهي.\n\n## اهم اصطلاح\nمشابه شڪليون، لاڳاپيل پاسا، پيماني وارو عامل، ڪثيرالاضلاع، باقاعده ڪثيرالاضلاع، متوازي الاضلاع، نقطن جي جاءِ، عمودي منصف، زاويه منصف.\n\n## ورجاءُ\nمشابهت شڪل برقرار رکي ٿي، پر ضروري ناهي ته ماپ به ساڳي هجي. ڊيگهه k، ايراضي k² ۽ حجم k³ جي تناسب سان بدلجن ٿا. نقطن جي جاءِ فاصلي يا برابريءَ جي شرط سان طئي ٿئي ٿي.\n\n## مشق\nهڪ ماڊل جو حقيقي شيءِ سان پيمانو 1:4 آهي. ايراضي ۽ حجم جا پيمانا ٻڌايو. پوءِ ٻن شهرن کان برابر فاصلي تي نقطن جي جاءِ بيان ڪريو."
+          }
         },
         {
-          "title": "Unit 5: Statistics, probability and interpretation",
-          "content": "A population is the whole group being studied; a sample is a selected subset. Mean is total divided by number of observations, median is the middle ordered value, and mode is the most frequent value. Range is maximum minus minimum. Choose a graph that suits the data: bar charts compare categories, histograms show grouped continuous data, and line graphs show change over time.\n\nFor equally likely outcomes, P(A)=number of favourable outcomes/total outcomes. Probability lies between 0 and 1. Use a representative sample and avoid conclusions that the data cannot support."
+          "title": "Unit 5: Right-triangle trigonometry, bearings and constructions",
+          "type": "text",
+          "content": "## Learning outcomes\nUse Pythagoras' theorem and sine, cosine and tangent in right triangles; interpret angles and bearings; and describe accurate triangle constructions.\n\n## Pythagoras and trigonometric ratios\nFor a right triangle with perpendicular sides a and b and hypotenuse c, a² + b² = c². Relative to an acute angle θ: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, and tan θ = opposite/adjacent. Label the angle first; “opposite” and “adjacent” depend on the chosen angle.\n\n## Angles and applications\nAn angle in standard position starts from the positive horizontal axis and turns to its terminal arm. One full turn is 360° or 2π radians; 180° = π radians. An angle of elevation is measured upward from the horizontal, while an angle of depression is measured downward. Draw a labelled right-triangle diagram before choosing a ratio.\n\nExample: if the horizontal distance to a vertical tree is 12 m and the angle of elevation to its top is 30°, then height above the observer's eye level is 12 tan 30° = 12/√3 = 4√3 ≈ 6.93 m. Add the observer's eye height if total tree height is required.\n\n## Bearings\nA bearing is measured clockwise from north and written with three digits, from 000° to 360°. For example, 060° is 60° clockwise from north. Draw a north line at each point and measure the bearing clockwise. Do not confuse a bearing with an ordinary angle measured from the horizontal.\n\n## Constructions\nUse a ruler and compass for exact constructions. A triangle can be constructed from two sides and the included angle, or from one side and two angles, when the measurements are consistent. Angle bisectors meet at the in-centre; perpendicular bisectors meet at the circum-centre; medians meet at the centroid; and altitudes meet at the orthocentre. These concurrency points have different meanings.\n\n## Key terms\nHypotenuse, opposite, adjacent, sine, cosine, tangent, elevation, depression, bearing, angle bisector, perpendicular bisector, median, altitude.\n\n## Revision summary\nUse Pythagoras only for right triangles. Select sin, cos or tan from the sides known and required. Bearings start at north and turn clockwise. Keep construction lines visible until the final check.\n\n## Practice\nA right triangle has opposite side 5 cm and adjacent side 12 cm. Find tan θ and the hypotenuse. Then explain how a 045° bearing is measured.\n\n**DCAR alignment:** M-09-B-10 to M-09-B-20.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nاس سبق کے بعد آپ قائم الزاویہ مثلث میں فیثاغورث کے قضیے اور سائن، کوسائن اور ٹینجنٹ استعمال، زاویوں اور سمتوں کے زاویوں کو سمجھ اور مثلث کی درست تعمیر بیان کر سکیں گے۔\n\n## فیثاغورث اور مثلثاتی نسبتیں\nقائم الزاویہ مثلث میں اگر عمودی اضلاع a اور b اور وتر c ہو تو a² + b² = c²۔ حاد زاویہ θ کے لحاظ سے: sin θ = مقابل ضلع/وتر، cos θ = ملحق ضلع/وتر اور tan θ = مقابل ضلع/ملحق ضلع۔ پہلے زاویہ نشان زد کریں؛ مقابل اور ملحق ضلع منتخب زاویے کے مطابق بدلتے ہیں۔\n\n## زاویے اور عملی استعمال\nمعیاری حالت میں زاویہ مثبت افقی محور سے شروع ہو کر اپنی آخری شعاع کی طرف گھومتا ہے۔ مکمل چکر 360° یا 2π ریڈیئن ہے؛ 180° = π ریڈیئن۔ زاویۂ ارتفاع افق سے اوپر اور زاویۂ انحطاط افق سے نیچے ناپا جاتا ہے۔ نسبت منتخب کرنے سے پہلے ناموں والا قائم الزاویہ مثلث بنائیں۔\n\nمثال: اگر درخت سے افقی فاصلہ 12 m اور چوٹی کا زاویۂ ارتفاع 30° ہو تو آنکھ کی سطح سے اوپر اونچائی 12 tan 30° = 12/√3 = 4√3 ≈ 6.93 m ہے۔ کل اونچائی کے لیے دیکھنے والے کی آنکھ کی اونچائی بھی جمع کریں۔\n\n## سمت کا زاویہ\nسمت کا زاویہ شمال سے گھڑی کی سمت ناپا جاتا ہے اور تین ہندسوں میں لکھا جاتا ہے، 000° سے 360° تک۔ 060° شمال سے گھڑی کی سمت 60° ہے۔ ہر مقام پر شمال کی لکیر بنائیں اور زاویہ گھڑی کی سمت ناپیں۔ اسے افقی محور سے ناپے گئے عام زاویے سے خلط ملط نہ کریں۔\n\n## تعمیرات\nدرست تعمیر کے لیے پرکار اور خط کش استعمال کریں۔ دو اضلاع اور ان کے درمیان زاویہ، یا ایک ضلع اور دو زاویوں سے مثلث بنائی جا سکتی ہے، بشرطیکہ پیمائشیں باہم درست ہوں۔ زاویہ منصف اندر مرکز، عمودی منصف محیط مرکز، میڈین مرکز اور ارتفاعات قائمہ مرکز پر ملتے ہیں۔ یہ مراکز مختلف خصوصیات رکھتے ہیں۔\n\n## اہم اصطلاحات\nوتر، مقابل ضلع، ملحق ضلع، سائن، کوسائن، ٹینجنٹ، زاویۂ ارتفاع، زاویۂ انحطاط، سمت کا زاویہ، زاویہ منصف، عمودی منصف، میڈین، ارتفاع۔\n\n## خلاصہ\nفیثاغورث کا قضیہ صرف قائم الزاویہ مثلث میں استعمال کریں۔ معلوم اور مطلوب اضلاع کے مطابق سائن، کوسائن یا ٹینجنٹ منتخب کریں۔ سمت کا زاویہ شمال سے گھڑی کی سمت ناپا جاتا ہے۔ تعمیر کی جانچ تک معاون لکیریں برقرار رکھیں۔\n\n## مشق\nقائم الزاویہ مثلث میں مقابل ضلع 5 cm اور ملحق ضلع 12 cm ہے۔ tan θ اور وتر معلوم کریں۔ پھر بتائیں کہ 045° سمت کا زاویہ کیسے ناپا جاتا ہے۔",
+            "sd": "## سکيا جا مقصد\nهن سبق کان پوءِ اوهان قائم زاويه ٽڪنڊي ۾ فيثاغورث جو قاعدو ۽ سائن، ڪوسائن ۽ ٽينجنٽ استعمال ڪري، ڪنڊن ۽ رخن جي بيئرنگ سمجهي ۽ ٽڪنڊي جي صحيح تعمير بيان ڪري سگهندا.\n\n## فيثاغورث ۽ ٽرگنوميٽرڪ نسبتون\nقائم زاويه ٽڪنڊي ۾ جيڪڏهن عمودي پاسا a ۽ b ۽ وتر c هجي ته a² + b² = c². حاد ڪنڊ θ جي لحاظ کان: sin θ = سامهون پاسو/وتر، cos θ = ڀر وارو پاسو/وتر ۽ tan θ = سامهون پاسو/ڀر وارو پاسو. پهرين ڪنڊ نشان لڳايو؛ سامهون ۽ ڀر وارو پاسو چونڊيل ڪنڊ مطابق بدلجن ٿا.\n\n## ڪنڊون ۽ عملي استعمال\nمعياري حالت ۾ ڪنڊ مثبت افقي محور کان شروع ٿي پنهنجي آخري شعاع ڏانهن ڦري ٿي. مڪمل چڪر 360° يا 2π ريڊين آهي؛ 180° = π ريڊين. بلنديءَ جو ڪنڊ افقي ليڪ کان مٿي ۽ هيٺاهينءَ جو ڪنڊ افقي ليڪ کان هيٺ ماپبو آهي. نسبت چونڊڻ کان اڳ نالن وارو قائم زاويه ٽڪنڊو ٺاهيو.\n\nمثال: جيڪڏهن وڻ کان افقي فاصلو 12 m ۽ چوٽيءَ ڏانهن بلنديءَ جو ڪنڊ 30° هجي ته اکين جي سطح کان مٿي اوچائي 12 tan 30° = 12/√3 = 4√3 ≈ 6.93 m ٿيندي. وڻ جي ڪل اوچائي لاءِ ڏسندڙ جي اکين جي اوچائي به جمع ڪريو.\n\n## بيئرنگ\nبيئرنگ اتر کان گهڙيءَ جي رخ ۾ ماپي ويندي آهي ۽ ٽن انگن ۾ 000° کان 360° تائين لکبي آهي. 060° جو مطلب اتر کان گهڙيءَ جي رخ ۾ 60° آهي. هر هنڌ اتر جي ليڪ ٺاهيو ۽ ڪنڊ گهڙيءَ جي رخ ۾ ماپيو. ان کي افقي محور کان ماپيل عام ڪنڊ سان نه ملايو.\n\n## تعمير\nصحيح تعمير لاءِ پرڪار ۽ اسڪيل استعمال ڪريو. ٻن پاسن ۽ وچ واري ڪنڊ، يا هڪ پاسي ۽ ٻن ڪنڊن سان ٽڪنڊو ٺاهي سگهجي ٿو، جيڪڏهن ماپون پاڻ ۾ ٺهڪندڙ هجن. ڪنڊ جا منصف اندروني مرڪز، عمودي منصف گهيري جو مرڪز، ميڊين مرڪز ۽ اوچائيون قائم مرڪز تي ملن ٿيون. اهي مرڪز الڳ خاصيتون رکن ٿا.\n\n## اهم اصطلاح\nوتر، سامهون پاسو، ڀر وارو پاسو، سائن، ڪوسائن، ٽينجنٽ، بلنديءَ جو ڪنڊ، هيٺاهينءَ جو ڪنڊ، بيئرنگ، ڪنڊ جو منصف، عمودي منصف، ميڊين، اوچائي.\n\n## ورجاءُ\nفيثاغورث جو قاعدو رڳو قائم زاويه ٽڪنڊي لاءِ استعمال ڪريو. معلوم ۽ گهربل پاسن مطابق سائن، ڪوسائن يا ٽينجنٽ چونڊيو. بيئرنگ اتر کان گهڙيءَ جي رخ ۾ ماپيو. تعمير جي جاچ تائين مددگار ليڪون ظاهر رکو.\n\n## مشق\nقائم زاويه ٽڪنڊي ۾ سامهون پاسو 5 cm ۽ ڀر وارو پاسو 12 cm آهي. tan θ ۽ وتر معلوم ڪريو. پوءِ ٻڌايو ته 045° بيئرنگ ڪيئن ماپي ويندي آهي."
+          }
+        },
+        {
+          "title": "Unit 6: Grouped data, averages and probability",
+          "type": "text",
+          "content": "## Learning outcomes\nConstruct grouped frequency tables, read histograms and frequency polygons, calculate grouped averages, and use theoretical and experimental probability.\n\n## Frequency distributions\nA frequency table records how often each value or class occurs. For grouped continuous data, use non-overlapping class intervals. A histogram uses touching bars; when class widths are unequal, frequency density = frequency ÷ class width, and bar area represents frequency. A frequency polygon joins plotted points at class midpoints using frequencies or frequency densities consistently.\n\n## Measures of central tendency\nFor ungrouped data, mean = sum of values ÷ number of values. For grouped data, estimate the mean using class midpoints: estimated mean = Σ(f × midpoint) ÷ Σf. The median is the middle value after ordering; for grouped data it is estimated within the median class. The modal class is the class with the highest frequency. State that grouped-data answers are estimates because individual observations are not known.\n\n## Probability and frequency\nFor equally likely outcomes, P(A) = favourable outcomes ÷ total outcomes, and 0 ≤ P(A) ≤ 1. The probability that A does not occur is 1 − P(A). Relative frequency = number of observed occurrences ÷ number of trials; it estimates probability and may vary between samples. Expected frequency = probability × number of trials. An expected frequency is a long-run estimate, not a promise of the exact count in one experiment.\n\n## Worked examples\nA bag contains 3 red and 2 blue counters. P(blue) = 2/5 and P(not blue) = 3/5. If an event has probability 0.3 in 200 trials, its expected frequency is 0.3 × 200 = 60. For grouped classes 0–10, 10–20 and 20–30 with frequencies 2, 5 and 3, the estimated mean is (2×5 + 5×15 + 3×25)/10 = 16.\n\n## Key terms\nFrequency, class interval, histogram, frequency polygon, class midpoint, mean, median, modal class, probability, relative frequency, expected frequency.\n\n## Revision summary\nUse frequency density for unequal-width histogram bars. Grouped means and medians are estimates. Theoretical probability uses equally likely outcomes; relative frequency uses observed data.\n\n## Practice\nFor 40 trials, an event occurs 14 times. Find its relative frequency. If the estimated probability is used for 100 future trials, calculate the expected frequency.\n\n**DCAR alignment:** M-09-C-01 to M-09-C-08.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nاس سبق کے بعد آپ گروہی تعدد کی جدول بنانا، ہسٹوگرام اور تعددی کثیرالاضلاع پڑھنا، گروہی اوسطیں معلوم کرنا اور نظری و تجرباتی احتمال استعمال کر سکیں گے۔\n\n## تعددی تقسیم\nتعدد کی جدول بتاتی ہے کہ ہر قدر یا طبقہ کتنی بار آیا۔ مسلسل گروہی اعداد کے لیے ایسے طبقاتی وقفے بنائیں جو ایک دوسرے سے نہ ٹکرائیں۔ ہسٹوگرام میں ستون آپس میں ملتے ہیں؛ اگر طبقاتی چوڑائیاں مختلف ہوں تو تعددی کثافت = تعدد ÷ طبقاتی چوڑائی ہوتی ہے، اور ستون کا رقبہ تعدد ظاہر کرتا ہے۔ تعددی کثیرالاضلاع میں طبقاتی وسطی نقاط کو تعدد یا تعددی کثافت کے ساتھ جوڑتے ہیں۔\n\n## مرکزی رجحان کے پیمانے\nغیر گروہی اعداد میں اوسط = اعداد کا مجموعہ ÷ اعداد کی تعداد۔ گروہی اعداد کے لیے طبقاتی وسطی نقاط استعمال کر کے تخمینی اوسط معلوم کریں: Σ(تعدد × وسطی نقطہ) ÷ Σتعدد۔ میڈین ترتیب دینے کے بعد درمیانی قدر ہے؛ گروہی اعداد میں اسے میڈین طبقے کے اندر تخمینہ کیا جاتا ہے۔ سب سے زیادہ تعدد والا طبقہ موڈل کلاس ہے۔ واضح کریں کہ گروہی جواب تخمینہ ہے کیونکہ ہر انفرادی قدر معلوم نہیں۔\n\n## احتمال اور تعدد\nبرابر امکان والے نتائج کے لیے P(A) = موافق نتائج ÷ کل نتائج، اور 0 ≤ P(A) ≤ 1۔ A کے نہ ہونے کا احتمال 1 − P(A) ہے۔ نسبتی تعدد = مشاہدہ شدہ وقوعات ÷ تجربات کی تعداد؛ یہ احتمال کا تخمینہ ہے اور نمونوں کے درمیان بدل سکتا ہے۔ متوقع تعدد = احتمال × تجربات کی تعداد۔ متوقع تعدد طویل مدت کا تخمینہ ہے، ایک تجربے میں عین تعداد کی ضمانت نہیں۔\n\n## حل شدہ مثالیں\nتھیلی میں 3 سرخ اور 2 نیلے مہرے ہیں۔ P(نیلا) = 2/5 اور P(نیلا نہیں) = 3/5۔ اگر کسی واقعے کا احتمال 0.3 ہو اور 200 تجربے کیے جائیں تو متوقع تعدد 0.3 × 200 = 60 ہے۔ 0–10، 10–20 اور 20–30 کے طبقوں کی تعدد 2، 5 اور 3 ہو تو تخمینی اوسط 16 ہے۔\n\n## اہم اصطلاحات\nتعدد، طبقاتی وقفہ، ہسٹوگرام، تعددی کثیرالاضلاع، طبقاتی وسطی نقطہ، اوسط، میڈین، موڈل کلاس، احتمال، نسبتی تعدد، متوقع تعدد۔\n\n## خلاصہ\nغیر مساوی چوڑائی والے ہسٹوگرام میں تعددی کثافت استعمال کریں۔ گروہی اوسط اور میڈین تخمینہ ہوتے ہیں۔ نظری احتمال برابر امکان والے نتائج اور نسبتی تعدد مشاہدہ شدہ اعداد پر مبنی ہے۔\n\n## مشق\n40 تجربات میں ایک واقعہ 14 مرتبہ پیش آیا۔ نسبتی تعدد معلوم کریں۔ اگر اسی تخمینے کو آئندہ 100 تجربات کے لیے استعمال کریں تو متوقع تعدد معلوم کریں۔",
+            "sd": "## سکيا جا مقصد\nهن سبق کان پوءِ اوهان گروهي فريڪوئنسي جدول ٺاهي، هسٽوگرام ۽ فريڪوئنسي پوليگون پڙهي، گروهي اوسطون معلوم ڪري ۽ نظري ۽ تجرباتي امڪان استعمال ڪري سگهندا.\n\n## فريڪوئنسي ورڇ\nفريڪوئنسي جدول ٻڌائي ٿي ته هر قدر يا ڪلاس ڪيترا ڀيرا آيو. لڳاتار گروهي ڊيٽا لاءِ اهڙا ڪلاس وقفا استعمال ڪريو جيڪي هڪ ٻئي سان نه ٽڪرن. هسٽوگرام جا بار هڪ ٻئي سان لڳل هوندا آهن؛ جيڪڏهن ڪلاس جي ويڪر مختلف هجي ته فريڪوئنسي ڊينسٽي = فريڪوئننسي ÷ ڪلاس جي ويڪر، ۽ بار جو ايراضي فريڪوئنسي ڏيکاري ٿي. فريڪوئنسي پوليگون ۾ ڪلاس جي وچين نقطن کي فريڪوئنسي يا فريڪوئنسي ڊينسٽي سان ملائبو آهي.\n\n## مرڪزي رجحان جا ماپا\nغير گروهي ڊيٽا لاءِ اوسط = قدرن جو مجموعو ÷ قدرن جو تعداد. گروهي ڊيٽا لاءِ ڪلاس جي وچين نقطن سان تخميني اوسط معلوم ڪريو: Σ(فريڪوئنسي × وچيون نقطو) ÷ Σفريڪوئنسي. ميڊين ترتيب ڏنل ڊيٽا جي وچ واري قدر آهي؛ گروهي ڊيٽا ۾ ميڊين ڪلاس اندر ان جو اندازو لڳائبو آهي. سڀ کان وڌيڪ فريڪوئنسي وارو ڪلاس موڊل ڪلاس آهي. ٻڌايو ته گروهي جواب اندازو آهي، ڇاڪاڻ⁠تہ هر اصل قدر معلوم نه آهي.\n\n## امڪان ۽ فريڪوئنسي\nبرابر امڪان وارن نتيجن لاءِ P(A) = موافق نتيجا ÷ ڪل نتيجا، ۽ 0 ≤ P(A) ≤ 1. A نه ٿيڻ جو امڪان 1 − P(A) آهي. لاڳاپيل فريڪوئنسي = ڏٺل واقعا ÷ تجربن جو تعداد؛ اها امڪان جو اندازو آهي ۽ نمونن سان بدلجي سگهي ٿي. متوقع فريڪوئنسي = امڪان × تجربن جو تعداد. متوقع فريڪوئنسي ڊگهي مدي جو اندازو آهي، هڪ تجربي ۾ صحيح ڳڻپ جي ضمانت نه آهي.\n\n## حل ٿيل مثال\nٿيله ۾ 3 ڳاڙها ۽ 2 نيرا ٽوڪن آهن. P(نيرو) = 2/5 ۽ P(نيرو نه) = 3/5. جيڪڏهن ڪنهن واقعي جو امڪان 0.3 ۽ تجربا 200 هجن ته متوقع فريڪوئنسي 60 آهي. 0–10، 10–20 ۽ 20–30 ڪلاسن جون فريڪوئنسيون 2، 5 ۽ 3 هجن ته تخميني اوسط 16 آهي.\n\n## اهم اصطلاح\nفريڪوئنسي، ڪلاس وقفو، هسٽوگرام، فريڪوئنسي پوليگون، ڪلاس جو وچيون نقطو، اوسط، ميڊين، موڊل ڪلاس، امڪان، لاڳاپيل فريڪوئنسي، متوقع فريڪوئنسي.\n\n## ورجاءُ\nغير برابر ويڪر وارن هسٽوگرام بارن لاءِ فريڪوئنسي ڊينسٽي استعمال ڪريو. گروهي اوسط ۽ ميڊين اندازا هوندا آهن. نظري امڪان برابر امڪان وارن نتيجن تي ۽ لاڳاپيل فريڪوئننسي ڏٺل ڊيٽا تي ٻڌل هوندي آهي.\n\n## مشق\n40 تجربن ۾ هڪ واقعو 14 ڀيرا ٿيو. لاڳاپيل فريڪوئنسي معلوم ڪريو. جيڪڏهن ساڳيو اندازو ايندڙ 100 تجربن لاءِ استعمال ڪيو وڃي ته متوقع فريڪوئنسي معلوم ڪريو."
+          }
         }
       ],
       "questions": [
         {
-          "question": "Simplify 2³×2⁴.",
+          "question": "Which of the following numbers is irrational?",
           "options": {
-            "A": "2⁷",
-            "B": "2¹²",
-            "C": "2¹",
-            "D": "4⁷"
+            "A": "0.125",
+            "B": "7/9",
+            "C": "√18",
+            "D": "√49"
+          },
+          "correctOption": "C",
+          "explanation": "√18 = 3√2 and √2 is irrational. The other choices are rational numbers.",
+          "translations": {
+            "ur": {
+              "question": "درج ذیل میں سے کون سا عدد غیر ناطق ہے؟",
+              "options": {
+                "A": "0.125",
+                "B": "7/9",
+                "C": "√18",
+                "D": "√49"
+              },
+              "explanation": "√18 = 3√2 ہے اور √2 غیر ناطق ہے۔ باقی تمام اختیارات ناطق اعداد ہیں۔"
+            },
+            "sd": {
+              "question": "هيٺين مان ڪهڙو انگ غير ناطق آهي؟",
+              "options": {
+                "A": "0.125",
+                "B": "7/9",
+                "C": "√18",
+                "D": "√49"
+              },
+              "explanation": "√18 = 3√2 آهي ۽ √2 غير ناطق آهي. باقي سڀ اختيار ناطق انگ آهن."
+            }
+          }
+        },
+        {
+          "question": "Write 0.000056 in scientific notation.",
+          "options": {
+            "A": "5.6 × 10⁻⁵",
+            "B": "5.6 × 10⁵",
+            "C": "56 × 10⁻⁵",
+            "D": "0.56 × 10⁻⁵"
           },
           "correctOption": "A",
-          "explanation": "When multiplying powers with the same base, add exponents."
+          "explanation": "Move the decimal point five places to the right to obtain 5.6, so the power is −5.",
+          "translations": {
+            "ur": {
+              "question": "0.000056 کو سائنسی طرزِ تحریر میں لکھیں۔",
+              "options": {
+                "A": "5.6 × 10⁻⁵",
+                "B": "5.6 × 10⁵",
+                "C": "56 × 10⁻⁵",
+                "D": "0.56 × 10⁻⁵"
+              },
+              "explanation": "اعشاری نقطہ پانچ جگہ دائیں منتقل کرنے سے 5.6 ملتا ہے، اس لیے قوت −5 ہے۔"
+            },
+            "sd": {
+              "question": "0.000056 کي سائنسي صورت ۾ لکو.",
+              "options": {
+                "A": "5.6 × 10⁻⁵",
+                "B": "5.6 × 10⁵",
+                "C": "56 × 10⁻⁵",
+                "D": "0.56 × 10⁻⁵"
+              },
+              "explanation": "اعشاري نقطو پنج جايون ساڄي کڻڻ سان 5.6 ملي ٿو، تنهنڪري قوت −5 آهي."
+            }
+          }
         },
         {
-          "question": "Which number is irrational?",
+          "question": "What is log₃(81)?",
           "options": {
-            "A": "0.25",
-            "B": "√2",
-            "C": "3/4",
-            "D": "0.5"
-          },
-          "correctOption": "B",
-          "explanation": "√2 cannot be expressed as a ratio of two integers."
-        },
-        {
-          "question": "The median of 2, 4, 7, 9, 12 is:",
-          "options": {
-            "A": "4",
-            "B": "7",
-            "C": "8",
+            "A": "2",
+            "B": "3",
+            "C": "4",
             "D": "9"
           },
-          "correctOption": "B",
-          "explanation": "The middle value in the ordered list is 7."
+          "correctOption": "C",
+          "explanation": "log₃(81) = 4 because 3⁴ = 81.",
+          "translations": {
+            "ur": {
+              "question": "log₃(81) کی قیمت کیا ہے؟",
+              "options": {
+                "A": "2",
+                "B": "3",
+                "C": "4",
+                "D": "9"
+              },
+              "explanation": "log₃(81) = 4 کیونکہ 3⁴ = 81۔"
+            },
+            "sd": {
+              "question": "log₃(81) جي قيمت ڪيتري آهي؟",
+              "options": {
+                "A": "2",
+                "B": "3",
+                "C": "4",
+                "D": "9"
+              },
+              "explanation": "log₃(81) = 4، ڇاڪاڻ⁠تہ 3⁴ = 81."
+            }
+          }
         },
         {
-          "question": "Solve 3x+5=20.",
+          "question": "If 2ᵐ × 2³ = 2⁹, what is m?",
           "options": {
             "A": "3",
-            "B": "5",
-            "C": "8",
-            "D": "15"
+            "B": "6",
+            "C": "9",
+            "D": "12"
           },
           "correctOption": "B",
-          "explanation": "3x=15, so x=5."
+          "explanation": "For equal bases, add exponents: m + 3 = 9, so m = 6.",
+          "translations": {
+            "ur": {
+              "question": "اگر 2ᵐ × 2³ = 2⁹ ہو تو m کیا ہے؟",
+              "options": {
+                "A": "3",
+                "B": "6",
+                "C": "9",
+                "D": "12"
+              },
+              "explanation": "ایک جیسی بنیادوں پر قوتیں جمع ہوتی ہیں: m + 3 = 9، اس لیے m = 6۔"
+            },
+            "sd": {
+              "question": "جيڪڏهن 2ᵐ × 2³ = 2⁹ هجي ته m ڪيترو آهي؟",
+              "options": {
+                "A": "3",
+                "B": "6",
+                "C": "9",
+                "D": "12"
+              },
+              "explanation": "ساڳئي بنياد جون قوتون جمع ٿين ٿيون: m + 3 = 9، تنهنڪري m = 6."
+            }
+          }
         },
         {
-          "question": "The sum of angles in a triangle is:",
+          "question": "If A = {1,2,3} and B = {3,4}, what is A ∩ B?",
           "options": {
-            "A": "90°",
-            "B": "180°",
-            "C": "270°",
-            "D": "360°"
+            "A": "{1,2,3,4}",
+            "B": "{1,2}",
+            "C": "{3}",
+            "D": "{4}"
+          },
+          "correctOption": "C",
+          "explanation": "The intersection contains only elements common to both sets; only 3 is common.",
+          "translations": {
+            "ur": {
+              "question": "اگر A = {1,2,3} اور B = {3,4} ہوں تو A ∩ B کیا ہے؟",
+              "options": {
+                "A": "{1,2,3,4}",
+                "B": "{1,2}",
+                "C": "{3}",
+                "D": "{4}"
+              },
+              "explanation": "اشتراک میں صرف وہ ارکان آتے ہیں جو دونوں سیٹوں میں مشترک ہوں؛ یہاں صرف 3 مشترک ہے۔"
+            },
+            "sd": {
+              "question": "جيڪڏهن A = {1,2,3} ۽ B = {3,4} هجن ته A ∩ B ڇا آهي؟",
+              "options": {
+                "A": "{1,2,3,4}",
+                "B": "{1,2}",
+                "C": "{3}",
+                "D": "{4}"
+              },
+              "explanation": "اشتراڪ ۾ رڳو اهي رڪن اچن ٿا جيڪي ٻنهي سيٽن ۾ گڏيل هجن؛ هتي رڳو 3 گڏيل آهي."
+            }
+          }
+        },
+        {
+          "question": "How many ordered pairs are in {a,b} × {1,2}?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "6"
+          },
+          "correctOption": "C",
+          "explanation": "Each of the two elements in the first set pairs with both elements in the second set: 2 × 2 = 4.",
+          "translations": {
+            "ur": {
+              "question": "{a,b} × {1,2} میں کتنے مرتب جوڑے ہوں گے؟",
+              "options": {
+                "A": "2",
+                "B": "3",
+                "C": "4",
+                "D": "6"
+              },
+              "explanation": "پہلے سیٹ کے دونوں ارکان دوسرے سیٹ کے دونوں ارکان کے ساتھ جوڑے بناتے ہیں: 2 × 2 = 4۔"
+            },
+            "sd": {
+              "question": "{a,b} × {1,2} ۾ ڪيترا مرتب جوڙا ٿيندا؟",
+              "options": {
+                "A": "2",
+                "B": "3",
+                "C": "4",
+                "D": "6"
+              },
+              "explanation": "پهرئين سيٽ جا ٻئي رڪن ٻئي سيٽ جي ٻنهي رڪنن سان جوڙا ٺاهين ٿا: 2 × 2 = 4."
+            }
+          }
+        },
+        {
+          "question": "For R = {(1,2),(2,4),(3,6)}, what is the range?",
+          "options": {
+            "A": "{1,2,3}",
+            "B": "{2,4,6}",
+            "C": "{1,3,6}",
+            "D": "{2,3,4}"
           },
           "correctOption": "B",
-          "explanation": "The interior angles of a Euclidean triangle sum to 180°."
+          "explanation": "The range is the set of second coordinates that occur: 2, 4 and 6.",
+          "translations": {
+            "ur": {
+              "question": "R = {(1,2),(2,4),(3,6)} کا دائرۂ قدر کیا ہے؟",
+              "options": {
+                "A": "{1,2,3}",
+                "B": "{2,4,6}",
+                "C": "{1,3,6}",
+                "D": "{2,3,4}"
+              },
+              "explanation": "دائرۂ قدر میں مرتب جوڑوں کے دوسرے اجزا آتے ہیں: 2، 4 اور 6۔"
+            },
+            "sd": {
+              "question": "R = {(1,2),(2,4),(3,6)} جي رينج ڇا آهي؟",
+              "options": {
+                "A": "{1,2,3}",
+                "B": "{2,4,6}",
+                "C": "{1,3,6}",
+                "D": "{2,3,4}"
+              },
+              "explanation": "رينج ۾ مرتب جوڙن جا ٻيا جزا اچن ٿا: 2، 4 ۽ 6."
+            }
+          }
         },
         {
-          "question": "For equally likely outcomes, probability is:",
+          "question": "Which statement defines a function?",
           "options": {
-            "A": "Favourable outcomes/total outcomes",
-            "B": "Total/favourable",
-            "C": "Always 1",
-            "D": "Always 0"
+            "A": "Every input has exactly one output",
+            "B": "Every output must have one input only",
+            "C": "One input must have two outputs",
+            "D": "Inputs cannot repeat"
           },
           "correctOption": "A",
-          "explanation": "Probability is the ratio of favourable outcomes to all possible outcomes."
+          "explanation": "A function assigns exactly one output to each allowed input; different inputs may share an output.",
+          "translations": {
+            "ur": {
+              "question": "کون سا بیان فنکشن کی تعریف کرتا ہے؟",
+              "options": {
+                "A": "ہر اِن پٹ کا بالکل ایک آؤٹ پٹ ہو",
+                "B": "ہر آؤٹ پٹ کا صرف ایک اِن پٹ ہو",
+                "C": "ایک اِن پٹ کے دو آؤٹ پٹ ہوں",
+                "D": "اِن پٹ دہرائے نہیں جا سکتے"
+              },
+              "explanation": "فنکشن ہر مجاز اِن پٹ کو بالکل ایک آؤٹ پٹ دیتا ہے؛ مختلف اِن پٹس کا آؤٹ پٹ ایک ہو سکتا ہے۔"
+            },
+            "sd": {
+              "question": "ڪهڙو بيان فنڪشن جي وصف آهي؟",
+              "options": {
+                "A": "هر اِن پٽ جو بلڪل هڪ آئوٽ پٽ هجي",
+                "B": "هر آئوٽ پٽ جو رڳو هڪ اِن پٽ هجي",
+                "C": "هڪ اِن پٽ جا ٻه آئوٽ پٽ هجن",
+                "D": "اِن پٽ ورجائجي نه سگهن"
+              },
+              "explanation": "فنڪشن هر جائز اِن پٽ کي بلڪل هڪ آئوٽ پٽ ڏئي ٿو؛ مختلف اِن پٽن جو آئوٽ پٽ ساڳيو ٿي سگهي ٿو."
+            }
+          }
+        },
+        {
+          "question": "Factorise x² + 7x + 12.",
+          "options": {
+            "A": "(x + 2)(x + 6)",
+            "B": "(x + 3)(x + 4)",
+            "C": "(x − 3)(x − 4)",
+            "D": "(x + 1)(x + 12)"
+          },
+          "correctOption": "B",
+          "explanation": "The numbers 3 and 4 multiply to 12 and add to 7.",
+          "translations": {
+            "ur": {
+              "question": "x² + 7x + 12 کو عوامل میں تقسیم کریں۔",
+              "options": {
+                "A": "(x + 2)(x + 6)",
+                "B": "(x + 3)(x + 4)",
+                "C": "(x − 3)(x − 4)",
+                "D": "(x + 1)(x + 12)"
+              },
+              "explanation": "3 اور 4 کا حاصلِ ضرب 12 اور مجموعہ 7 ہے۔"
+            },
+            "sd": {
+              "question": "x² + 7x + 12 کي عاملن ۾ ورهايو.",
+              "options": {
+                "A": "(x + 2)(x + 6)",
+                "B": "(x + 3)(x + 4)",
+                "C": "(x − 3)(x − 4)",
+                "D": "(x + 1)(x + 12)"
+              },
+              "explanation": "3 ۽ 4 جو حاصلِ ضرب 12 ۽ مجموعو 7 آهي."
+            }
+          }
+        },
+        {
+          "question": "What is the HCF of 12x²y and 18xy²?",
+          "options": {
+            "A": "3xy",
+            "B": "6xy",
+            "C": "6x²y²",
+            "D": "36xy"
+          },
+          "correctOption": "B",
+          "explanation": "The numerical HCF is 6; the smallest common powers are x¹ and y¹, giving 6xy.",
+          "translations": {
+            "ur": {
+              "question": "12x²y اور 18xy² کا HCF کیا ہے؟",
+              "options": {
+                "A": "3xy",
+                "B": "6xy",
+                "C": "6x²y²",
+                "D": "36xy"
+              },
+              "explanation": "عددی HCF، 6 ہے اور مشترک متغیروں کی چھوٹی قوتیں x اور y ہیں؛ اس لیے 6xy۔"
+            },
+            "sd": {
+              "question": "12x²y ۽ 18xy² جو HCF ڇا آهي؟",
+              "options": {
+                "A": "3xy",
+                "B": "6xy",
+                "C": "6x²y²",
+                "D": "36xy"
+              },
+              "explanation": "عددي HCF، 6 آهي ۽ گڏيل متغيرن جون ننڍيون قوتون x ۽ y آهن؛ تنهنڪري 6xy."
+            }
+          }
+        },
+        {
+          "question": "Solve 3x − 4 = 11.",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "7"
+          },
+          "correctOption": "C",
+          "explanation": "Add 4 to obtain 3x = 15, then divide by 3: x = 5.",
+          "translations": {
+            "ur": {
+              "question": "3x − 4 = 11 حل کریں۔",
+              "options": {
+                "A": "3",
+                "B": "4",
+                "C": "5",
+                "D": "7"
+              },
+              "explanation": "4 جمع کرنے سے 3x = 15، پھر 3 سے تقسیم کرنے پر x = 5 ملتا ہے۔"
+            },
+            "sd": {
+              "question": "3x − 4 = 11 حل ڪريو.",
+              "options": {
+                "A": "3",
+                "B": "4",
+                "C": "5",
+                "D": "7"
+              },
+              "explanation": "4 جمع ڪرڻ سان 3x = 15، پوءِ 3 سان ورهائڻ تي x = 5 ملي ٿو."
+            }
+          }
+        },
+        {
+          "question": "Solve −2x < 6.",
+          "options": {
+            "A": "x < −3",
+            "B": "x > −3",
+            "C": "x < 3",
+            "D": "x > 3"
+          },
+          "correctOption": "B",
+          "explanation": "Dividing both sides by −2 reverses the inequality sign, so x > −3.",
+          "translations": {
+            "ur": {
+              "question": "−2x < 6 حل کریں۔",
+              "options": {
+                "A": "x < −3",
+                "B": "x > −3",
+                "C": "x < 3",
+                "D": "x > 3"
+              },
+              "explanation": "دونوں طرف −2 سے تقسیم کرنے پر عدم مساوات کا نشان الٹ جاتا ہے، اس لیے x > −3۔"
+            },
+            "sd": {
+              "question": "−2x < 6 حل ڪريو.",
+              "options": {
+                "A": "x < −3",
+                "B": "x > −3",
+                "C": "x < 3",
+                "D": "x > 3"
+              },
+              "explanation": "ٻنهي پاسن کي −2 سان ورهائڻ تي اڻبرابريءَ جو نشان ابتو ٿئي ٿو، تنهنڪري x > −3."
+            }
+          }
+        },
+        {
+          "question": "Two similar figures have a length scale factor of 3. What is their area scale factor?",
+          "options": {
+            "A": "3",
+            "B": "6",
+            "C": "9",
+            "D": "27"
+          },
+          "correctOption": "C",
+          "explanation": "Areas scale by the square of the length factor: 3² = 9.",
+          "translations": {
+            "ur": {
+              "question": "دو متشابہ اشکال میں لمبائی کا پیمانہ 3 ہو تو رقبے کا پیمانہ کیا ہو گا؟",
+              "options": {
+                "A": "3",
+                "B": "6",
+                "C": "9",
+                "D": "27"
+              },
+              "explanation": "رقبے کا پیمانہ لمبائی کے پیمانے کے مربع کے برابر ہے: 3² = 9۔"
+            },
+            "sd": {
+              "question": "ٻن مشابه شڪلين ۾ ڊيگهه جو پيمانو 3 هجي ته ايراضيءَ جو پيمانو ڪيترو ٿيندو؟",
+              "options": {
+                "A": "3",
+                "B": "6",
+                "C": "9",
+                "D": "27"
+              },
+              "explanation": "ايراضيءَ جو پيمانو ڊيگهه جي پيماني جي چورس برابر آهي: 3² = 9."
+            }
+          }
+        },
+        {
+          "question": "The locus of points equidistant from two fixed points is the:",
+          "options": {
+            "A": "circle through both points",
+            "B": "perpendicular bisector of the joining segment",
+            "C": "parallel line through one point",
+            "D": "angle bisector"
+          },
+          "correctOption": "B",
+          "explanation": "Every point on the perpendicular bisector is equally distant from the two endpoints.",
+          "translations": {
+            "ur": {
+              "question": "دو مقرر نقاط سے برابر فاصلے پر موجود نقاط کا مقام کیا ہے؟",
+              "options": {
+                "A": "دونوں نقاط سے گزرنے والا دائرہ",
+                "B": "ان کو ملانے والے خط کا عمودی منصف",
+                "C": "ایک نقطے سے گزرنے والی متوازی لکیر",
+                "D": "زاویہ منصف"
+              },
+              "explanation": "عمودی منصف پر ہر نقطہ دونوں سروں سے برابر فاصلے پر ہوتا ہے۔"
+            },
+            "sd": {
+              "question": "ٻن مقرر نقطن کان برابر فاصلي تي نقطن جي جاءِ ڪهڙي آهي؟",
+              "options": {
+                "A": "ٻنهي نقطن مان گذرندڙ دائرو",
+                "B": "انهن کي ملائيندڙ ليڪ جو عمودي منصف",
+                "C": "هڪ نقطي مان گذرندڙ متوازي ليڪ",
+                "D": "زاويه منصف"
+              },
+              "explanation": "عمودي منصف تي هر نقطو ٻنهي آخري نقطن کان برابر فاصلي تي هوندو آهي."
+            }
+          }
+        },
+        {
+          "question": "A right triangle has opposite side 5 cm and adjacent side 12 cm. What is tan θ?",
+          "options": {
+            "A": "5/13",
+            "B": "12/5",
+            "C": "5/12",
+            "D": "13/12"
+          },
+          "correctOption": "C",
+          "explanation": "tan θ = opposite/adjacent = 5/12.",
+          "translations": {
+            "ur": {
+              "question": "قائم الزاویہ مثلث میں مقابل ضلع 5 cm اور ملحق ضلع 12 cm ہو تو tan θ کیا ہے؟",
+              "options": {
+                "A": "5/13",
+                "B": "12/5",
+                "C": "5/12",
+                "D": "13/12"
+              },
+              "explanation": "tan θ = مقابل ضلع/ملحق ضلع = 5/12۔"
+            },
+            "sd": {
+              "question": "قائم زاويه ٽڪنڊي ۾ سامهون پاسو 5 cm ۽ ڀر وارو پاسو 12 cm هجي ته tan θ ڇا آهي؟",
+              "options": {
+                "A": "5/13",
+                "B": "12/5",
+                "C": "5/12",
+                "D": "13/12"
+              },
+              "explanation": "tan θ = سامهون پاسو/ڀر وارو پاسو = 5/12."
+            }
+          }
+        },
+        {
+          "question": "A bearing of 060° is measured:",
+          "options": {
+            "A": "60° anticlockwise from east",
+            "B": "60° clockwise from north",
+            "C": "60° clockwise from south",
+            "D": "60° from west"
+          },
+          "correctOption": "B",
+          "explanation": "Bearings are measured clockwise from north and written with three digits.",
+          "translations": {
+            "ur": {
+              "question": "060° کی سمت کا زاویہ کس طرح ناپا جاتا ہے؟",
+              "options": {
+                "A": "مشرق سے گھڑی کی مخالف سمت 60°",
+                "B": "شمال سے گھڑی کی سمت 60°",
+                "C": "جنوب سے گھڑی کی سمت 60°",
+                "D": "مغرب سے 60°"
+              },
+              "explanation": "سمت کے زاویے شمال سے گھڑی کی سمت ناپے اور تین ہندسوں میں لکھے جاتے ہیں۔"
+            },
+            "sd": {
+              "question": "060° بيئرنگ ڪيئن ماپي ويندي آهي؟",
+              "options": {
+                "A": "اوڀر کان گهڙيءَ جي ابتڙ 60°",
+                "B": "اتر کان گهڙيءَ جي رخ ۾ 60°",
+                "C": "ڏکڻ کان گهڙيءَ جي رخ ۾ 60°",
+                "D": "اولهه کان 60°"
+              },
+              "explanation": "بيئرنگ اتر کان گهڙيءَ جي رخ ۾ ماپي ۽ ٽن انگن ۾ لکي ويندي آهي."
+            }
+          }
+        },
+        {
+          "question": "Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 5 and 3. What is the estimated mean?",
+          "options": {
+            "A": "14",
+            "B": "15",
+            "C": "16",
+            "D": "18"
+          },
+          "correctOption": "C",
+          "explanation": "Use midpoints 5, 15 and 25: (2×5 + 5×15 + 3×25)/(2+5+3) = 160/10 = 16.",
+          "translations": {
+            "ur": {
+              "question": "گروہی طبقات 0–10، 10–20 اور 20–30 کی تعدد 2، 5 اور 3 ہو تو تخمینی اوسط کیا ہے؟",
+              "options": {
+                "A": "14",
+                "B": "15",
+                "C": "16",
+                "D": "18"
+              },
+              "explanation": "وسطی نقاط 5، 15 اور 25 لیں: (2×5 + 5×15 + 3×25)/10 = 16۔"
+            },
+            "sd": {
+              "question": "گروهي ڪلاس 0–10، 10–20 ۽ 20–30 جون فريڪوئنسيون 2، 5 ۽ 3 هجن ته تخميني اوسط ڪيتري آهي؟",
+              "options": {
+                "A": "14",
+                "B": "15",
+                "C": "16",
+                "D": "18"
+              },
+              "explanation": "وچيان نقطا 5، 15 ۽ 25 وٺو: (2×5 + 5×15 + 3×25)/10 = 16."
+            }
+          }
+        },
+        {
+          "question": "A bag has 3 red and 2 blue counters. What is the probability of selecting a blue counter?",
+          "options": {
+            "A": "1/5",
+            "B": "2/5",
+            "C": "3/5",
+            "D": "1"
+          },
+          "correctOption": "B",
+          "explanation": "There are 2 blue counters among 5 equally likely counters, so P(blue) = 2/5.",
+          "translations": {
+            "ur": {
+              "question": "ایک تھیلی میں 3 سرخ اور 2 نیلے مہرے ہیں۔ نیلا مہرہ نکلنے کا احتمال کیا ہے؟",
+              "options": {
+                "A": "1/5",
+                "B": "2/5",
+                "C": "3/5",
+                "D": "1"
+              },
+              "explanation": "کل 5 مہروں میں 2 نیلے ہیں، اس لیے P(نیلا) = 2/5۔"
+            },
+            "sd": {
+              "question": "هڪ ٿيلهي ۾ 3 ڳاڙها ۽ 2 نيرا ٽوڪن آهن. نيرو ٽوڪن نڪرڻ جو امڪان ڪيترو آهي؟",
+              "options": {
+                "A": "1/5",
+                "B": "2/5",
+                "C": "3/5",
+                "D": "1"
+              },
+              "explanation": "ڪل 5 ٽوڪنن مان 2 نيرا آهن، تنهنڪري P(نيرو) = 2/5."
+            }
+          }
+        },
+        {
+          "question": "An event occurs 14 times in 40 trials. What is its relative frequency?",
+          "options": {
+            "A": "0.14",
+            "B": "0.25",
+            "C": "0.35",
+            "D": "2.8"
+          },
+          "correctOption": "C",
+          "explanation": "Relative frequency = 14/40 = 0.35.",
+          "translations": {
+            "ur": {
+              "question": "40 تجربات میں ایک واقعہ 14 مرتبہ پیش آیا۔ اس کی نسبتی تعدد کیا ہے؟",
+              "options": {
+                "A": "0.14",
+                "B": "0.25",
+                "C": "0.35",
+                "D": "2.8"
+              },
+              "explanation": "نسبتی تعدد = 14/40 = 0.35۔"
+            },
+            "sd": {
+              "question": "40 تجربن ۾ هڪ واقعو 14 ڀيرا ٿيو. ان جي لاڳاپيل فريڪوئنسي ڪيتري آهي؟",
+              "options": {
+                "A": "0.14",
+                "B": "0.25",
+                "C": "0.35",
+                "D": "2.8"
+              },
+              "explanation": "لاڳاپيل فريڪوئنسي = 14/40 = 0.35."
+            }
+          }
+        },
+        {
+          "question": "If an event has probability 0.3 in 200 trials, what is its expected frequency?",
+          "options": {
+            "A": "30",
+            "B": "40",
+            "C": "60",
+            "D": "90"
+          },
+          "correctOption": "C",
+          "explanation": "Expected frequency = probability × number of trials = 0.3 × 200 = 60.",
+          "translations": {
+            "ur": {
+              "question": "اگر کسی واقعے کا احتمال 0.3 اور تجربات کی تعداد 200 ہو تو متوقع تعدد کیا ہے؟",
+              "options": {
+                "A": "30",
+                "B": "40",
+                "C": "60",
+                "D": "90"
+              },
+              "explanation": "متوقع تعدد = احتمال × تجربات کی تعداد = 0.3 × 200 = 60۔"
+            },
+            "sd": {
+              "question": "جيڪڏهن ڪنهن واقعي جو امڪان 0.3 ۽ تجربن جو تعداد 200 هجي ته متوقع فريڪوئنسي ڪيتري آهي؟",
+              "options": {
+                "A": "30",
+                "B": "40",
+                "C": "60",
+                "D": "90"
+              },
+              "explanation": "متوقع فريڪوئنسي = امڪان × تجربن جو تعداد = 0.3 × 200 = 60."
+            }
+          }
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
           "marks": 5,
-          "question": "Grade IX: Solve a multi-step problem from the grade's mathematics topics. Show each step, state the rule or formula used and verify the result.",
-          "modelAnswer": "A valid solution identifies the known information, selects a relevant rule or formula, substitutes accurately, performs correct operations and checks whether the answer is reasonable.",
+          "question": "(a) Write 0.00072 in scientific notation. (2) (b) Simplify √72. (1) (c) Evaluate log₂(64). (2)",
+          "modelAnswer": "(a) 7.2 × 10⁻⁴. (b) √72 = √(36 × 2) = 6√2. (c) log₂(64) = 6 because 2⁶ = 64.",
           "rubric": [
-            "Identifies information (1)",
-            "Selects correct method (1)",
-            "Shows substitution/work (1)",
-            "Correct calculation (1)",
-            "Checks or interprets result (1)"
-          ]
+            "Scientific notation with correct coefficient and power (2)",
+            "Correct radical simplification (1)",
+            "Correct logarithm and reason (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "(الف) 0.00072 کو سائنسی طرزِ تحریر میں لکھیں۔ (2) (ب) √72 کو سادہ کریں۔ (1) (ج) log₂(64) معلوم کریں۔ (2)",
+              "modelAnswer": "(الف) 7.2 × 10⁻⁴۔ (ب) √72 = √(36 × 2) = 6√2۔ (ج) log₂(64) = 6 کیونکہ 2⁶ = 64۔",
+              "rubric": [
+                "درست عددی سر اور قوت کے ساتھ سائنسی طرزِ تحریر (2)",
+                "جذر کو درست سادہ کرنا (1)",
+                "درست لوگارتھم اور وجہ (2)"
+              ]
+            },
+            "sd": {
+              "question": "(الف) 0.00072 کي سائنسي صورت ۾ لکو. (2) (ب) √72 سادو ڪريو. (1) (ج) log₂(64) معلوم ڪريو. (2)",
+              "modelAnswer": "(الف) 7.2 × 10⁻⁴. (ب) √72 = √(36 × 2) = 6√2. (ج) log₂(64) = 6، ڇاڪاڻ⁠تہ 2⁶ = 64.",
+              "rubric": [
+                "صحيح عدد ۽ قوت سان سائنسي صورت (2)",
+                "جذر کي صحيح سادو ڪرڻ (1)",
+                "صحيح لوگارٿم ۽ سبب (2)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "Let A = {1,2,3,4}, B = {3,4,5} and C = {2,4,6}. Find (a) A ∩ B ∩ C, (2) (b) A ∪ B ∪ C, (2) and (c) n(A ∩ B). (1)",
+          "modelAnswer": "(a) A ∩ B ∩ C = {4}. (b) A ∪ B ∪ C = {1,2,3,4,5,6}. (c) A ∩ B = {3,4}, so n(A ∩ B) = 2.",
+          "rubric": [
+            "Correct three-set intersection (2)",
+            "Correct union with no missing or repeated elements (2)",
+            "Correct cardinality (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "فرض کریں A = {1,2,3,4}، B = {3,4,5} اور C = {2,4,6} ہیں۔ معلوم کریں: (الف) A ∩ B ∩ C، (2) (ب) A ∪ B ∪ C، (2) (ج) n(A ∩ B)۔ (1)",
+              "modelAnswer": "(الف) A ∩ B ∩ C = {4}۔ (ب) A ∪ B ∪ C = {1,2,3,4,5,6}۔ (ج) A ∩ B = {3,4}، اس لیے n(A ∩ B) = 2۔",
+              "rubric": [
+                "تین سیٹوں کا درست اشتراک (2)",
+                "درست اتحاد، بغیر کسی رکن کو چھوڑے یا دہرائے (2)",
+                "ارکان کی درست تعداد (1)"
+              ]
+            },
+            "sd": {
+              "question": "فرض ڪريو A = {1,2,3,4}، B = {3,4,5} ۽ C = {2,4,6} آهن. معلوم ڪريو: (الف) A ∩ B ∩ C، (2) (ب) A ∪ B ∪ C، (2) (ج) n(A ∩ B). (1)",
+              "modelAnswer": "(الف) A ∩ B ∩ C = {4}. (ب) A ∪ B ∪ C = {1,2,3,4,5,6}. (ج) A ∩ B = {3,4}، تنهنڪري n(A ∩ B) = 2.",
+              "rubric": [
+                "ٽن سيٽن جو صحيح اشتراڪ (2)",
+                "صحيح اتحاد، ڪنهن رڪن کي ڇڏڻ يا ورجائڻ کان سواءِ (2)",
+                "رڪنن جو صحيح تعداد (1)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "(a) Solve 3(2x − 1) = 15. (3) (b) Solve 2x + 1 ≤ 9 and show the solution on a number line. (2)",
+          "modelAnswer": "(a) 6x − 3 = 15, so 6x = 18 and x = 3. Check: 3(6 − 1) = 15. (b) 2x ≤ 8, so x ≤ 4. On a number line use a filled circle at 4 and shade to the left.",
+          "rubric": [
+            "Correct expansion and equation steps (2)",
+            "Correct solution and substitution check (1)",
+            "Correct inequality solution (1)",
+            "Correct inclusive endpoint and direction on number line (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "(الف) 3(2x − 1) = 15 حل کریں۔ (3) (ب) 2x + 1 ≤ 9 حل کر کے عددی خط پر دکھائیں۔ (2)",
+              "modelAnswer": "(الف) 6x − 3 = 15، لہٰذا 6x = 18 اور x = 3۔ جانچ: 3(6 − 1) = 15۔ (ب) 2x ≤ 8، لہٰذا x ≤ 4۔ عددی خط پر 4 کے مقام پر بھرا دائرہ بنائیں اور بائیں طرف سایہ کریں۔",
+              "rubric": [
+                "درست پھیلاؤ اور مساوات کے مراحل (2)",
+                "درست جواب اور رکھ کر جانچ (1)",
+                "عدم مساوات کا درست حل (1)",
+                "عدد خط پر شامل حد اور درست سمت (1)"
+              ]
+            },
+            "sd": {
+              "question": "(الف) 3(2x − 1) = 15 حل ڪريو. (3) (ب) 2x + 1 ≤ 9 حل ڪري انگن جي ليڪ تي ڏيکاريو. (2)",
+              "modelAnswer": "(الف) 6x − 3 = 15، تنهنڪري 6x = 18 ۽ x = 3. جانچ: 3(6 − 1) = 15. (ب) 2x ≤ 8، تنهنڪري x ≤ 4. انگن جي ليڪ تي 4 وٽ ڀريل دائرو ٺاهيو ۽ کاٻي پاسي ڇانو ڪريو.",
+              "rubric": [
+                "صحيح پکيڙ ۽ مساوات جا قدم (2)",
+                "صحيح حل ۽ رکي جانچ (1)",
+                "اڻبرابريءَ جو صحيح حل (1)",
+                "انگن جي ليڪ تي شامل حد ۽ صحيح رخ (1)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "Two similar shapes have corresponding side lengths in the ratio 2:3. If the smaller area is 28 cm², calculate the larger area. State the area scale factor.",
+          "modelAnswer": "The length scale factor is 3/2. The area scale factor is (3/2)² = 9/4. Larger area = 28 × 9/4 = 63 cm².",
+          "rubric": [
+            "Correct length scale factor (1)",
+            "Squares the factor for area (2)",
+            "Correct substitution and answer with units (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "دو متشابہ اشکال کے متعلقہ اضلاع کا تناسب 2:3 ہے۔ اگر چھوٹی شکل کا رقبہ 28 cm² ہو تو بڑی شکل کا رقبہ معلوم کریں۔ رقبے کا پیمانہ بھی لکھیں۔",
+              "modelAnswer": "لمبائی کا پیمانہ 3/2 ہے۔ رقبے کا پیمانہ (3/2)² = 9/4 ہے۔ بڑی شکل کا رقبہ = 28 × 9/4 = 63 cm²۔",
+              "rubric": [
+                "لمبائی کا درست پیمانہ (1)",
+                "رقبے کے لیے پیمانے کا مربع (2)",
+                "درست حساب اور اکائی کے ساتھ جواب (2)"
+              ]
+            },
+            "sd": {
+              "question": "ٻن مشابه شڪلين جي لاڳاپيل پاسن جو تناسب 2:3 آهي. جيڪڏهن ننڍي شڪل جي ايراضي 28 cm² هجي ته وڏي شڪل جي ايراضي معلوم ڪريو. ايراضيءَ جو پيمانو به لکو.",
+              "modelAnswer": "ڊيگهه جو پيمانو 3/2 آهي. ايراضيءَ جو پيمانو (3/2)² = 9/4 آهي. وڏي شڪل جي ايراضي = 28 × 9/4 = 63 cm².",
+              "rubric": [
+                "ڊيگهه جو صحيح پيمانو (1)",
+                "ايراضيءَ لاءِ پيماني جو چورس (2)",
+                "صحيح حساب ۽ ايڪي سان جواب (2)"
+              ]
+            }
+          }
         },
         {
           "type": "erq",
           "marks": 10,
-          "question": "Grade IX: Explain how mathematical reasoning and checking can be used to solve a real-world problem from the grade's curriculum.",
-          "modelAnswer": "Define the problem and variables, translate the situation into mathematical relationships, select suitable algebraic, geometric or statistical methods, solve systematically, check assumptions and interpret the result in the original context.",
+          "question": "A student stands 12 m horizontally from a vertical tree. The angle of elevation from the student's eye to the top is 30°. The student's eye is 1.5 m above level ground. Calculate the tree's height and explain the assumptions used. Use tan 30° = 1/√3.",
+          "modelAnswer": "Draw a right triangle with horizontal side 12 m and angle 30°. Let h be the height from eye level to the top. tan 30° = h/12, so h = 12/√3 = 4√3 ≈ 6.93 m. Add the eye height: tree height ≈ 6.93 + 1.5 = 8.43 m. Assumptions: the ground is level, the tree is vertical, the horizontal distance is measured to the tree's base, and the angle is measured accurately.",
           "rubric": [
-            "Defines variables and assumptions (2)",
-            "Builds mathematical model (2)",
-            "Uses suitable method (2)",
-            "Correct reasoning and calculations (2)",
-            "Interprets and checks result (2)"
-          ]
+            "Accurate labelled right-triangle diagram and identification of opposite/adjacent sides (2)",
+            "Selects tan ratio correctly (2)",
+            "Correct substitution and calculation of height above eye level (2)",
+            "Adds eye height to obtain total tree height with unit (2)",
+            "States at least two reasonable assumptions (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک طالب علم عمودی درخت سے افقی طور پر 12 m دور کھڑا ہے۔ طالب علم کی آنکھ سے درخت کی چوٹی کا زاویۂ ارتفاع 30° ہے۔ طالب علم کی آنکھ زمین سے 1.5 m بلند ہے۔ درخت کی کل اونچائی معلوم کریں اور اپنے مفروضے بیان کریں۔ tan 30° = 1/√3 استعمال کریں۔",
+              "modelAnswer": "قائم الزاویہ مثلث بنائیں جس کی افقی ضلع 12 m اور زاویہ 30° ہو۔ آنکھ کی سطح سے چوٹی تک اونچائی h ہو۔ tan 30° = h/12، اس لیے h = 12/√3 = 4√3 ≈ 6.93 m۔ آنکھ کی اونچائی جمع کریں: کل اونچائی ≈ 6.93 + 1.5 = 8.43 m۔ مفروضے: زمین ہموار ہے، درخت عمودی ہے، افقی فاصلہ درخت کی بنیاد تک ہے اور زاویہ درست ناپا گیا ہے۔",
+              "rubric": [
+                "ناموں کے ساتھ درست قائم الزاویہ مثلث اور مقابل/ملحق اضلاع کی شناخت (2)",
+                "tan کی درست نسبت منتخب کرنا (2)",
+                "آنکھ کی سطح سے اونچائی کا درست حساب (2)",
+                "آنکھ کی اونچائی جمع کر کے اکائی کے ساتھ کل اونچائی (2)",
+                "کم از کم دو مناسب مفروضے (2)"
+              ]
+            },
+            "sd": {
+              "question": "هڪ شاگرد سڌي وڻ کان افقي طور 12 m پري بيٺو آهي. شاگرد جي اک کان وڻ جي چوٽيءَ تائين بلنديءَ جو ڪنڊ 30° آهي. شاگرد جي اک زمين کان 1.5 m مٿي آهي. وڻ جي ڪل اوچائي معلوم ڪريو ۽ پنهنجا مفروضا بيان ڪريو. tan 30° = 1/√3 استعمال ڪريو.",
+              "modelAnswer": "12 m افقي پاسو ۽ 30° ڪنڊ وارو قائم زاويه ٽڪنڊو ٺاهيو. اکين جي سطح کان چوٽيءَ تائين اوچائي h هجي. tan 30° = h/12، تنهنڪري h = 12/√3 = 4√3 ≈ 6.93 m. اکين جي اوچائي جمع ڪريو: ڪل اوچائي ≈ 6.93 + 1.5 = 8.43 m. مفروضا: زمين هموار آهي، وڻ سڌو آهي، افقي فاصلو وڻ جي پاڙ تائين آهي ۽ ڪنڊ صحيح ماپيو ويو آهي.",
+              "rubric": [
+                "نالن سان صحيح قائم زاويه ٽڪنڊو ۽ سامهون/ڀر وارن پاسن جي سڃاڻپ (2)",
+                "tan جي صحيح نسبت چونڊڻ (2)",
+                "اکين جي سطح کان اوچائيءَ جو صحيح حساب (2)",
+                "اکين جي اوچائي جمع ڪري ايڪي سان ڪل اوچائي (2)",
+                "گهٽ ۾ گهٽ ٻه مناسب مفروضا (2)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "erq",
+          "marks": 10,
+          "question": "A school survey of 60 learners finds that 35 study Mathematics, 28 study Computer Science and 15 study both. (a) Use a Venn diagram or set calculation to find how many study neither subject. (4) (b) Find the probability that a randomly selected learner studies neither. (3) (c) Estimate the expected number studying neither in a similar group of 150 learners, and explain why this is an estimate. (3)",
+          "modelAnswer": "Number studying at least one = 35 + 28 − 15 = 48. Therefore neither = 60 − 48 = 12. Probability of neither = 12/60 = 1/5 = 0.2. Expected number in 150 = 0.2 × 150 = 30. This is an estimate because a new group may not have exactly the same proportions; random variation is expected.",
+          "rubric": [
+            "Correct inclusion–exclusion or Venn calculation (2)",
+            "Correct number studying neither (2)",
+            "Correct probability simplified or decimal (3)",
+            "Correct expected frequency calculation (2)",
+            "Explains sampling variation / estimate (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "60 طلبہ کے ایک سروے میں 35 ریاضی، 28 کمپیوٹر سائنس اور 15 دونوں مضامین پڑھتے ہیں۔ (الف) وین ڈایاگرام یا سیٹ کے حساب سے معلوم کریں کہ کتنے طلبہ کوئی بھی مضمون نہیں پڑھتے۔ (4) (ب) تصادفی طور پر منتخب طالب علم کے دونوں میں سے کوئی مضمون نہ پڑھنے کا احتمال معلوم کریں۔ (3) (ج) اسی تناسب والے 150 طلبہ کے گروپ میں متوقع تعداد معلوم کریں اور بتائیں کہ یہ تخمینہ کیوں ہے۔ (3)",
+              "modelAnswer": "کم از کم ایک مضمون پڑھنے والے = 35 + 28 − 15 = 48۔ لہٰذا کوئی بھی مضمون نہ پڑھنے والے = 60 − 48 = 12۔ احتمال = 12/60 = 1/5 = 0.2۔ 150 طلبہ میں متوقع تعداد = 0.2 × 150 = 30۔ یہ تخمینہ ہے کیونکہ نئے گروپ میں تناسب بالکل ایک جیسا ہونا ضروری نہیں؛ اتفاقی فرق ہو سکتا ہے۔",
+              "rubric": [
+                "شمول و اخراج یا وین ڈایاگرام کا درست حساب (2)",
+                "کوئی مضمون نہ پڑھنے والوں کی درست تعداد (2)",
+                "سادہ کسر یا اعشاری صورت میں درست احتمال (3)",
+                "متوقع تعدد کا درست حساب (2)",
+                "نمونے کے اتفاقی فرق یا تخمینے کی وضاحت (1)"
+              ]
+            },
+            "sd": {
+              "question": "60 شاگردن جي سروي ۾ 35 رياضي، 28 ڪمپيوٽر سائنس ۽ 15 ٻئي مضمون پڙهن ٿا. (الف) وين ڊاگرام يا سيٽ جي حساب سان معلوم ڪريو ته ڪيترا شاگرد ڪو به مضمون نٿا پڙهن. (4) (ب) بي ترتيب چونڊيل شاگرد جي ٻنهي مان ڪو به مضمون نه پڙهڻ جو امڪان معلوم ڪريو. (3) (ج) ساڳئي تناسب واري 150 شاگردن جي گروپ ۾ متوقع تعداد معلوم ڪريو ۽ ٻڌايو ته اهو اندازو ڇو آهي. (3)",
+              "modelAnswer": "گهٽ ۾ گهٽ هڪ مضمون پڙهندڙ = 35 + 28 − 15 = 48. تنهنڪري ڪو به مضمون نه پڙهندڙ = 60 − 48 = 12. امڪان = 12/60 = 1/5 = 0.2. 150 شاگردن ۾ متوقع تعداد = 0.2 × 150 = 30. اهو اندازو آهي، ڇاڪاڻ⁠تہ نئين گروپ ۾ تناسب بلڪل ساڳيو هجڻ ضروري ناهي؛ اتفاقي فرق ٿي سگهي ٿو.",
+              "rubric": [
+                "شمول ۽ اخراج يا وين ڊاگرام جو صحيح حساب (2)",
+                "ڪو به مضمون نه پڙهندڙن جو صحيح تعداد (2)",
+                "سادي ڪسر يا اعشاري صورت ۾ صحيح امڪان (3)",
+                "متوقع فريڪوئنسي جو صحيح حساب (2)",
+                "نموني جي اتفاقي فرق يا اندازي جي وضاحت (1)"
+              ]
+            }
+          }
         }
       ]
     },
