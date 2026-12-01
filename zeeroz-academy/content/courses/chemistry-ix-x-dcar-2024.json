@@ -2,81 +2,216 @@
   "id": "chemistry-ix-x-dcar-2024",
   "title": "Chemistry IX–X (DCAR 2024)",
   "description": "Grade IX and X learning maps for matter, mixtures, atomic structure, bonding, reactions, energetics, gas laws, stoichiometry, electrochemistry, organic chemistry and polymers. Lessons and practice assessments per grade.",
-  "version": "1",
-  "curriculumAlignment": "Sindh Curriculum for Chemistry Grade IX–XII 2024, official DCAR curriculum. This package is organized as grade-level conceptual units and does not assert textbook chapter numbers.",
+  "version": "3",
+  "curriculumAlignment": "Sindh Curriculum for Chemistry Grade IX–XII 2024, official DCAR curriculum. Grade-level unit labels are learning groupings, not claimed STBB textbook chapter numbers.",
   "sourceReferences": [
     {
       "title": "Sindh Curriculum for Chemistry Grade IX–XII 2024",
       "url": "https://dcar.gos.pk/Sindh-Curriculum/Chemistry%20Curriculum%20%20Grade%20IX-XII%2019%20August%202024%20with%20Notification.pdf",
-      "note": "Official DCAR Chemistry curriculum."
+      "note": "Official DCAR Chemistry curriculum. Grade IX SLO mapping includes C-09-B-20 to C-09-B-29; Grade X mapping includes C-10-B-01 to C-10-B-05, C-10-B-16 to C-10-B-27, C-10-C-03 to C-10-C-12, C-10-E-05 to C-10-E-14 and C-10-E-25 to C-10-E-35. Grade X industrial conditions are interpreted with unit conversion checked; 20,000 kPa is approximately 200 atm, not 20 atm."
+    },
+    {
+      "title": "Sindh Textbook Board eBooks — English Class IX catalogue",
+      "url": "https://ebooks.stbb.edu.pk/index.php/english/class-ix",
+      "note": "Official edition/catalogue check. Conceptual unit labels are not claimed as exact textbook chapter numbers."
+    },
+    {
+      "title": "Sindh Textbook Board eBooks — English Class X catalogue",
+      "url": "https://www.ebooks.stbb.edu.pk/index.php/english/class-x?medium=English",
+      "note": "Official Class X catalogue checked as an edition reference; this package does not assert a one-to-one STBB chapter-number crosswalk."
     }
   ],
   "chapters": [
     {
       "title": "Grade IX: Chemistry",
-      "description": "Grade-level conceptual map based on DCAR Chemistry 2024; chapter labels are curriculum units, not claimed STBB chapter numbers.",
+      "description": "Grade IX conceptual units aligned to Sindh DCAR Chemistry 2024 SLOs. Unit labels are learning groupings, not claimed STBB textbook chapter numbers.",
       "lessons": [
         {
           "title": "Unit 1: Fundamentals, mixtures and separation",
-          "content": "Chemistry studies the composition, structure and changes of matter. Distinguish elements, compounds and mixtures. Compare solutions, colloids and suspensions; explain solubility and saturated/unsaturated solutions. Select filtration, crystallization, distillation or chromatography according to mixture properties."
+          "content": "Chemistry studies the composition, structure and changes of matter. Distinguish elements, compounds and mixtures. Compare solutions, colloids and suspensions; explain solubility and saturated/unsaturated solutions. Select filtration, crystallization, distillation or chromatography according to mixture properties.\n\n## Learning outcomes\n- Define matter and compare solids, liquids and gases.\n- Distinguish elements, compounds and mixtures.\n- Classify solutions, colloids and suspensions.\n- Explain saturated/unsaturated solutions and temperature effects on solubility.\n- Select and justify separation methods.\n\n## Detailed explanation\n**Matter** has mass and occupies space. A solid usually keeps its own shape and volume; a liquid keeps a fixed volume but takes the shape of its container; a gas expands to fill its container and is readily compressed. The particle model explains these observations: particles in solids are closely packed and vibrate about positions, particles in liquids remain close but can move past one another, and gas particles are far apart and move randomly.\n\nAn **element** contains one type of atom. A **compound** contains two or more elements chemically combined in a fixed ratio. A **mixture** contains substances physically combined in variable proportions; its components retain many of their own properties and can often be separated physically.\n\n- A **solution** is homogeneous at the particle scale; salt water is an example.\n- A **colloid** contains dispersed particles that do not settle quickly; milk is a familiar example.\n- A **suspension** contains larger particles that may settle on standing; muddy water is an example.\n\nChoose a separation method by considering particle size, solubility and boiling point. **Filtration** separates an insoluble solid from a liquid. **Crystallization** recovers a dissolved solid by concentrating a solution and allowing crystals to form. **Simple distillation** separates a solvent from dissolved substances or liquids with sufficiently different boiling points. **Fractional distillation** is useful for miscible liquids with closer boiling points. **Chromatography** separates dissolved substances because they travel differently between a stationary phase and a moving solvent.\n\nSolubility describes how much solute can dissolve in a given amount of solvent under stated conditions. For many solid solutes in water, solubility increases as temperature rises, but this is not a universal rule. An **unsaturated** solution can dissolve more solute at that temperature. A **saturated** solution is at equilibrium with undissolved solute and cannot dissolve more under the same conditions.\n\n## Worked example\nA beaker contains sand, dissolved sodium chloride and water. Filter first: sand remains as the residue and salt solution passes through as the filtrate. Concentrate the filtrate gently, then cool it to encourage salt crystals to form. Collect and dry the crystals.\n\n## Key terms\n- **Solute:** substance dissolved\n- **Solvent:** substance that dissolves the solute\n- **Residue:** solid retained by a filter\n- **Filtrate:** liquid that passes through a filter\n- **Solubility:** maximum amount that dissolves under specified conditions\n- **Homogeneous:** uniform composition throughout\n\n## Revision summary\nMatter is classified by composition and state. Elements, compounds and mixtures are not interchangeable categories. Separation depends on physical properties; solubility must be described with temperature and solvent conditions.\n\n## Practice\nExplain why filtration alone cannot recover salt dissolved in water. Name the next suitable method and justify it."
         },
         {
-          "title": "Unit 2: Atomic structure and periodicity",
-          "content": "Describe protons, neutrons and electrons, atomic number and mass number, isotopes and ions. Relate electron arrangement to the periodic table and chemical behaviour. Explain basic periodic trends and the formation of cations and anions."
+          "title": "Unit 2: Atomic structure, isotopes and relative atomic mass",
+          "content": "Describe protons, neutrons and electrons, atomic number and mass number, isotopes and ions. Relate electron arrangement to the periodic table and chemical behaviour. Explain basic periodic trends and the formation of cations and anions.\n\n## Learning outcomes\n- Describe the nucleus and the relative charge and mass of protons, neutrons and electrons.\n- Use proton number and nucleon number to identify particle counts.\n- Explain isotopes, ions and isotope notation.\n- Calculate a weighted mean relative atomic mass from isotope abundances.\n- Explain why atomic models are useful but simplified representations.\n\n## Detailed explanation\nAn atom has a tiny, dense **nucleus** containing positively charged protons and neutral neutrons. Negatively charged electrons occupy the surrounding region. Relative charges are +1 for a proton, 0 for a neutron and −1 for an electron. Protons and neutrons each have relative mass close to 1; an electron has a much smaller relative mass (about 1/1836).\n\nThe **proton number** (atomic number, Z) is the number of protons and identifies the element. The **nucleon number** (mass number, A) is the total number of protons and neutrons. Therefore: protons = Z; neutrons = A − Z; electrons = Z in a neutral atom.\n\nAn isotope is an atom of the same element with the same proton number but a different number of neutrons. Chlorine-35 and chlorine-37 both have 17 protons, but their neutron counts are 18 and 20. Isotopes have very similar chemical behaviour because they have the same electron arrangement, although their masses and some physical properties differ. Some isotopes are radioactive; applications include carefully controlled medical imaging and radiometric dating.\n\nAn ion forms when an atom gains or loses electrons. Losing electrons produces a positive **cation**; gaining electrons produces a negative **anion**. The nucleus does not change during ordinary ion formation. Sodium forms Na⁺ by losing one electron; chlorine forms Cl⁻ by gaining one electron.\n\nThe **relative atomic mass** of an element is a weighted mean of the masses of its naturally occurring isotopes relative to one-twelfth of the mass of a carbon-12 atom. In a simplified classroom calculation using mass numbers, multiply each isotope mass by its fractional abundance and add the contributions. If mass-35 isotopes are 75% and mass-37 isotopes are 25%, the illustrative mean is (35 × 0.75) + (37 × 0.25) = 35.50. Real calculations should use the isotope masses and abundances supplied in the question; actual isotope masses are not exactly whole-number mass numbers.\n\nElectrons are quantum particles. Their exact paths cannot be mapped like the orbit of a planet; atomic models are explanatory tools that represent evidence at an appropriate level. A shell diagram is useful for introductory electron arrangements, but it is not a literal picture of fixed circular electron tracks.\n\n## Worked example\nAn atom has Z = 17 and A = 35. It has 17 protons and 35 − 17 = 18 neutrons. A neutral atom has 17 electrons. A chloride ion, Cl⁻, has 18 electrons but still has 17 protons.\n\n## Key terms\n- **Proton number (Z):** number of protons\n- **Nucleon number (A):** protons plus neutrons\n- **Isotope:** same element, different neutron number\n- **Cation:** positively charged ion\n- **Anion:** negatively charged ion\n- **Relative atomic mass:** abundance-weighted mean relative isotope mass\n\n## Revision summary\nElement identity is fixed by proton number. Isotopes differ in neutrons, while ions differ in electrons. Relative atomic mass is a weighted mean, not usually the mass of one individual atom.\n\n## Practice\nCalculate the protons, neutrons and electrons in a neutral atom with Z = 12 and A = 24. Then state how many electrons are present in Mg²⁺.\n\n## Interactive visual learning\nUse the Isotope Abundance Explorer below to change the percentage of the two illustrative isotopes and watch the weighted mean update. The model uses mass numbers 35 and 37 for a classroom example; it is not a measurement of a particular natural sample.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nاس یونٹ کے بعد آپ پروٹون، نیوٹران اور الیکٹران کی ساخت اور خصوصیات بیان کر سکیں گے، پروٹون اور نیوکلیون نمبر استعمال کر سکیں گے، آئسوٹوپس اور آئنز میں فرق کر سکیں گے اور آئسوٹوپ کی کثرت سے نسبتی ایٹمی کمیت کا وزنی اوسط نکال سکیں گے۔\n\n## ایٹم کی ساخت\nایٹم کے مرکز میں ایک چھوٹا اور گھنا نیوکلیئس ہوتا ہے جس میں مثبت چارج والے پروٹون اور غیر جانبدار نیوٹران موجود ہوتے ہیں۔ منفی چارج والے الیکٹران اس کے گرد موجود ہوتے ہیں۔ پروٹون کا نسبتی چارج +1، نیوٹران کا 0 اور الیکٹران کا −1 ہے۔ پروٹون اور نیوٹران کی نسبتی کمیت تقریباً 1 جبکہ الیکٹران کی کمیت بہت کم، تقریباً 1/1836، ہوتی ہے۔\n\n**پروٹون نمبر (Z)** نیوکلیئس میں پروٹونوں کی تعداد ہے اور اسی سے عنصر کی شناخت ہوتی ہے۔ **نیوکلیون نمبر (A)** پروٹون اور نیوٹران کی کل تعداد ہے۔ اس لیے پروٹون = Z، نیوٹران = A − Z، اور غیر چارج شدہ ایٹم میں الیکٹران = Z۔\n\n## آئسوٹوپس اور آئنز\nایک ہی عنصر کے وہ ایٹم جن میں پروٹونوں کی تعداد یکساں مگر نیوٹرانوں کی تعداد مختلف ہو، آئسوٹوپس کہلاتے ہیں۔ مثال کے طور پر کلورین-35 اور کلورین-37 دونوں میں 17 پروٹون ہیں، مگر نیوٹران بالترتیب 18 اور 20 ہیں۔ آئسوٹوپس کا کیمیائی رویہ ملتا جلتا ہوتا ہے کیونکہ ان کی الیکٹران ترتیب ایک جیسی ہوتی ہے، لیکن ان کی کمیت مختلف ہوتی ہے۔ کچھ آئسوٹوپس تابکار ہوتے ہیں؛ ان کے استعمال میں طبی امیجنگ اور ریڈیومیٹرک ڈیٹنگ شامل ہیں۔\n\nایٹم الیکٹران کھو کر مثبت **کیشن** اور الیکٹران حاصل کر کے منفی **اینیون** بناتا ہے۔ عام آئن سازی میں نیوکلیئس تبدیل نہیں ہوتا۔ سوڈیم Na⁺ ایک الیکٹران کھو کر جبکہ کلورین Cl⁻ ایک الیکٹران حاصل کر کے بنتا ہے۔\n\n## نسبتی ایٹمی کمیت\nکسی عنصر کی نسبتی ایٹمی کمیت اس کے قدرتی آئسوٹوپس کی کمیتوں کا کثرت کے مطابق وزنی اوسط ہے، جس کا تقابل کاربن-12 کے ایٹم کی کمیت کے بارہویں حصے سے کیا جاتا ہے۔ آسان تدریسی مثال میں اگر کمیت 35 والا آئسوٹوپ 75% اور کمیت 37 والا 25% ہو تو اوسط (35 × 0.75) + (37 × 0.25) = 35.50 ہوگا۔ حقیقی حساب میں سوال میں دی گئی آئسوٹوپی کمیت اور کثرت استعمال کریں؛ اصل آئسوٹوپی کمیتیں لازماً مکمل عدد نہیں ہوتیں۔\n\nالیکٹران کو سیارے کی طرح مقررہ دائرے میں گھومتا ہوا نہیں سمجھنا چاہیے۔ جدید ماڈل الیکٹران کے ممکنہ مقام کو احتمالی انداز میں بیان کرتے ہیں۔ شیل ڈایاگرام ابتدائی سمجھ کے لیے مفید ہے، مگر یہ الیکٹران کے حقیقی مقررہ راستے کی تصویر نہیں۔\n\n## اہم اصطلاحات\n- **پروٹون نمبر:** پروٹونوں کی تعداد\n- **نیوکلیون نمبر:** پروٹون اور نیوٹران کا مجموعہ\n- **آئسوٹوپ:** ایک ہی عنصر، مختلف نیوٹران\n- **کیشن:** مثبت آئن\n- **اینیون:** منفی آئن\n- **نسبتی ایٹمی کمیت:** آئسوٹوپی کثرت کے مطابق وزنی اوسط\n\n## دہرائی کا خلاصہ\nعنصر کی شناخت پروٹون نمبر سے ہوتی ہے۔ آئسوٹوپس میں نیوٹران مختلف ہوتے ہیں، جبکہ آئنز میں الیکٹرانوں کی تعداد بدلتی ہے۔ نسبتی ایٹمی کمیت کسی ایک ایٹم کی کمیت نہیں بلکہ وزنی اوسط ہے۔\n\n## مشق\nZ = 12 اور A = 24 والے غیر چارج شدہ ایٹم میں پروٹون، نیوٹران اور الیکٹران کی تعداد نکالیں۔ پھر Mg²⁺ میں الیکٹرانوں کی تعداد بتائیں۔\n\n## تعاملی بصری سبق\nنیچے Isotope Abundance Explorer میں دونوں فرضی آئسوٹوپس کی کثرت تبدیل کریں اور دیکھیں کہ وزنی اوسط کیسے بدلتی ہے۔ یہ صرف تدریسی مثال ہے، کسی قدرتی نمونے کی پیمائش نہیں۔",
+            "sd": "## سکيا جا مقصد\nهن يونٽ کان پوءِ اوهان پروٽان، نيوٽران ۽ اليڪٽران جي بناوت ۽ خاصيتون بيان ڪري سگهندا، پروٽان ۽ نيوڪليون نمبر استعمال ڪري سگهندا، آئسوٽوپس ۽ آئنن ۾ فرق ڪري سگهندا ۽ آئسوٽوپ جي ڪثرت مان نسبتي ايٽمي ماس جو وزني سراسري ڪڍي سگهندا.\n\n## ايٽم جي بناوت\nايٽم جي وچ ۾ هڪ ننڍڙو ۽ گهاٽو نيوڪليس هوندو آهي، جنهن ۾ مثبت چارج وارا پروٽان ۽ بنا چارج نيوٽران هوندا آهن. منفي چارج وارا اليڪٽران ان جي چوڌاري موجود هوندا آهن. پروٽان جو نسبتي چارج +1، نيوٽران جو 0 ۽ اليڪٽران جو −1 آهي. پروٽان ۽ نيوٽران جي نسبتي ماس لڳ ڀڳ 1، جڏهن ته اليڪٽران جي ماس تمام گهٽ، لڳ ڀڳ 1/1836، هوندي آهي.\n\n**پروٽان نمبر (Z)** نيوڪليس ۾ پروٽانن جو انگ آهي ۽ ان سان عنصر جي سڃاڻپ ٿئي ٿي. **نيوڪليون نمبر (A)** پروٽانن ۽ نيوٽرانن جو ڪل انگ آهي. تنهنڪري پروٽان = Z، نيوٽران = A − Z، ۽ غير چارج ٿيل ايٽم ۾ اليڪٽران = Z.\n\n## آئسوٽوپس ۽ آئن\nساڳئي عنصر جا اهي ايٽم جن ۾ پروٽانن جو انگ ساڳيو پر نيوٽرانن جو انگ مختلف هجي، آئسوٽوپس سڏجن ٿا. مثال طور ڪلورين-35 ۽ ڪلورين-37 ٻنهي ۾ 17 پروٽان آهن، پر نيوٽران ترتيبوار 18 ۽ 20 آهن. انهن جو ڪيميائي رويو گهڻو ڪري ساڳيو هوندو آهي، ڇاڪاڻ ته اليڪٽران ترتيب ساڳي هوندي آهي، پر ماس مختلف هوندي آهي. ڪجهه آئسوٽوپس تابڪار هوندا آهن؛ انهن جا استعمال طبي تصويرڪشي ۽ ريڊيوميٽرڪ تاريخ معلوم ڪرڻ ۾ ٿين ٿا.\n\nايٽم اليڪٽران وڃائي مثبت **ڪيشن** ۽ اليڪٽران حاصل ڪري منفي **اينيئن** بڻجي ٿو. عام آئن ٺهڻ دوران نيوڪليس تبديل نٿو ٿئي. سوڊيم Na⁺ هڪ اليڪٽران وڃائي ۽ ڪلورين Cl⁻ هڪ اليڪٽران حاصل ڪري ٺهي ٿو.\n\n## نسبتي ايٽمي ماس\nڪنهن عنصر جو نسبتي ايٽمي ماس ان جي قدرتي آئسوٽوپس جي ماس جو ڪثرت مطابق وزني سراسري آهي، جنهن جو مقابلو ڪاربان-12 جي ايٽم جي ماس جي ٻارهين حصي سان ڪيو ويندو آهي. سادي تدريسي مثال ۾ جيڪڏهن ماس 35 وارو آئسوٽوپ 75% ۽ ماس 37 وارو 25% هجي ته سراسري (35 × 0.75) + (37 × 0.25) = 35.50 ٿيندي. صحيح حساب لاءِ سوال ۾ ڏنل آئسوٽوپي ماس ۽ ڪثرت استعمال ڪريو؛ اصل آئسوٽوپي ماس مڪمل عدد نه هوندي آهي.\n\nاليڪٽران کي سياري وانگر مقرر دائري ۾ گهمندڙ نه سمجهڻ گهرجي. جديد ماڊل اليڪٽران جي ممڪن هنڌ کي احتمالي نموني سان بيان ڪن ٿا. شيل ڊاگرام شروعاتي سمجھ لاءِ فائديمند آهي، پر اهو اليڪٽران جي حقيقي مقرر رستي جي تصوير ناهي.\n\n## اهم اصطلاح\n- **پروٽان نمبر:** پروٽانن جو انگ\n- **نيوڪليون نمبر:** پروٽان ۽ نيوٽرانن جو مجموعو\n- **آئسوٽوپ:** ساڳيو عنصر، نيوٽران مختلف\n- **ڪيشن:** مثبت آئن\n- **اينيئن:** منفي آئن\n- **نسبتي ايٽمي ماس:** آئسوٽوپي ڪثرت مطابق وزني سراسري\n\n## ورجاءُ جو خلاصو\nعنصر جي سڃاڻپ پروٽان نمبر سان ٿئي ٿي. آئسوٽوپس ۾ نيوٽران مختلف هوندا آهن، جڏهن ته آئنن ۾ اليڪٽرانن جو انگ بدلجي ٿو. نسبتي ايٽمي ماس ڪنهن هڪ ايٽم جي ماس نه، پر وزني سراسري آهي.\n\n## مشق\nZ = 12 ۽ A = 24 واري غير چارج ٿيل ايٽم ۾ پروٽان، نيوٽران ۽ اليڪٽرانن جو انگ ڪڍو. پوءِ Mg²⁺ ۾ اليڪٽرانن جو انگ ٻڌايو.\n\n## تعاملي بصري سبق\nهيٺ Isotope Abundance Explorer ۾ ٻن فرضي آئسوٽوپس جي ڪثرت بدلايو ۽ ڏسو ته وزني سراسري ڪيئن بدلجي ٿي. هي رڳو تدريسي مثال آهي، ڪنهن قدرتي نموني جي ماپ نه آهي۔"
+          }
         },
         {
-          "title": "Unit 3: Chemical bonding and formulae",
-          "content": "Explain ionic, covalent and metallic bonding and relate bonding to conductivity, melting point and strength. Write formulae for common compounds, draw simple dot-and-cross structures and balance straightforward chemical equations."
+          "title": "Unit 3: Periodicity, chemical bonding and formulae",
+          "content": "Explain ionic, covalent and metallic bonding and relate bonding to conductivity, melting point and strength. Write formulae for common compounds, draw simple dot-and-cross structures and balance straightforward chemical equations.\n\n## Learning outcomes\n- Describe periods and groups in the periodic table.\n- Relate an element's position to its outer-shell electron arrangement.\n- Compare broad properties of Group I, Group VII and Group 18.\n- Distinguish ionic, covalent and metallic bonding.\n- Deduce simple ionic and molecular formulae from relevant information.\n\n## Detailed explanation\nThe modern periodic table arranges elements in order of increasing **proton number**. Horizontal rows are **periods** and vertical columns are **groups**. In the introductory shell model, the period indicates the number of occupied electron shells. Elements in the same main group have similar outer-shell electron arrangements, helping explain similarities in chemical behaviour.\n\nGroup I elements are alkali metals. They are relatively soft and their reactivity generally increases down the group because the outer electron is farther from the nucleus and is more easily removed. Group VII elements are halogens: diatomic non-metals. Their reactivity generally decreases down the group because gaining an electron becomes less favourable as atomic size and shielding increase. Group 18 noble gases are monatomic and comparatively unreactive because their outer electron shells are complete.\n\nMetals are generally good conductors of heat and electricity, malleable and ductile. Many non-metals are poor conductors and, when solid, are brittle. These are broad trends, not rules without exceptions.\n\n**Ionic bonding** is the electrostatic attraction between oppositely charged ions formed after electron transfer. **Covalent bonding** involves shared pairs of electrons between atoms. **Metallic bonding** is the attraction between positive metal ions and delocalised electrons. Bonding models help explain properties such as conductivity, melting point and brittleness.\n\nTo write a simple ionic formula, balance the total positive and negative charge so that the compound is electrically neutral. Al³⁺ and O²⁻ combine in a 2:3 ratio, giving Al₂O₃. For molecular substances, use the given structure or bonding information rather than assuming that every compound is ionic.\n\n## Worked example\nMagnesium forms Mg²⁺ and chlorine forms Cl⁻. Two chloride ions are needed to balance one magnesium ion, so the formula is MgCl₂. The formula shows the simplest whole-number ratio of ions, not a separate MgCl₂ molecule in an ionic lattice.\n\n## Key terms\n- **Period:** horizontal row in the periodic table\n- **Group:** vertical column in the periodic table\n- **Valence electrons:** electrons in the outer occupied shell\n- **Ionic bond:** attraction between oppositely charged ions\n- **Covalent bond:** shared pair of electrons\n- **Metallic bond:** attraction involving metal ions and delocalised electrons\n\n## Revision summary\nPeriodic position is linked to electron arrangement and chemical behaviour. Group trends are patterns, not isolated facts. Bonding models explain how particles are held together and help predict properties.\n\n## Practice\nExplain why magnesium chloride has the formula MgCl₂ rather than MgCl or Mg₂Cl."
         },
         {
-          "title": "Unit 4: Energetics, reactions and laboratory chemistry",
-          "content": "Distinguish exothermic and endothermic changes, activation energy and catalysts. Describe acids, bases and salts, simple reaction types and safe laboratory practice. Identify selected gases and cations using appropriate tests."
+          "title": "Unit 4: Chemical equations, redox, energetics and laboratory chemistry",
+          "content": "Distinguish exothermic and endothermic changes, activation energy and catalysts. Describe acids, bases and salts, simple reaction types and safe laboratory practice. Identify selected gases and cations using appropriate tests.\n\n## Learning outcomes\n- Represent a chemical reaction with a balanced symbol equation and state symbols.\n- Apply simple oxidation-number rules to identify oxidation and reduction.\n- Distinguish exothermic and endothermic changes using energy transfer.\n- Explain why bond breaking requires energy and bond making releases energy.\n- Select safe apparatus and suitable qualitative tests for common substances.\n\n## Detailed explanation\nA chemical equation represents reactants changing into products. A balanced equation has the same number of atoms of each element on both sides because atoms are rearranged rather than created or destroyed in an ordinary chemical reaction. State symbols are (s) solid, (l) liquid, (g) gas and (aq) aqueous solution.\n\nMagnesium reacts with oxygen to form magnesium oxide:\n2Mg(s) + O₂(g) → 2MgO(s)\n\n**Oxidation** and **reduction** can be described in terms of electron transfer or changes in oxidation number. Oxidation is loss of electrons or an increase in oxidation number; reduction is gain of electrons or a decrease in oxidation number. In a free element, the oxidation number is zero. For a monoatomic ion, it equals the ion's charge. The sum of oxidation numbers is zero in a neutral compound and equals the overall charge in a polyatomic ion.\n\nEnergy changes accompany reactions. An **exothermic** process transfers energy to the surroundings; an **endothermic** process takes in energy. Breaking a chemical bond requires energy, while forming a bond releases energy. The overall energy change depends on the balance between energy absorbed in breaking bonds and energy released when new bonds form. A catalyst, where introduced, provides an alternative pathway with lower activation energy; it is not a reactant that is used up in the overall equation.\n\nLaboratory observations must be recorded carefully and interpreted using known tests. Under teacher supervision, selected gas tests include hydrogen giving a squeaky pop with a lighted splint, oxygen relighting a glowing splint, carbon dioxide turning limewater milky, and ammonia turning damp red litmus paper blue. Flame tests can help identify some metal ions from characteristic colours. Use small quantities, eye protection and the teacher's safety instructions; never smell gases directly or carry out an unsupervised test.\n\n## Worked example\nIn Mg + O₂ → MgO, there are two oxygen atoms on the left but only one on the right. Put a coefficient 2 before MgO, then balance magnesium with a coefficient 2: 2Mg + O₂ → 2MgO. Do not change the small numbers inside a chemical formula when balancing.\n\n## Key terms\n- **Reactant:** starting substance in a reaction\n- **Product:** substance formed\n- **State symbol:** label showing physical state\n- **Oxidation:** loss of electrons / increase in oxidation number\n- **Reduction:** gain of electrons / decrease in oxidation number\n- **Activation energy:** minimum energy needed for a reaction pathway\n- **Exothermic:** transfers energy to surroundings\n- **Endothermic:** takes in energy\n\n## Revision summary\nBalance equations by changing coefficients, not formula subscripts. Use oxidation-number rules consistently. Bond breaking absorbs energy; bond formation releases energy. Practical tests require safe procedures and careful observations.\n\n## Practice\nWrite and balance the symbol equation for magnesium reacting with oxygen, including state symbols. State one observation that supports the product identification."
         }
       ],
       "questions": [
         {
-          "question": "The atomic number of an element is the number of:",
+          "question": "Which statement defines matter most accurately?",
           "options": {
-            "A": "protons",
-            "B": "neutrons",
-            "C": "shells",
-            "D": "molecules"
+            "A": "Anything that has mass and occupies space",
+            "B": "Only a substance that can be seen",
+            "C": "Only solids and liquids",
+            "D": "Energy with no physical substance"
           },
           "correctOption": "A",
-          "explanation": "Atomic number equals the number of protons."
+          "explanation": "Matter has mass and occupies space; it can exist as solids, liquids, gases and other states."
         },
         {
-          "question": "A saturated solution at a given temperature:",
+          "question": "Which sample is a mixture with variable composition?",
           "options": {
-            "A": "contains no solute",
-            "B": "cannot dissolve more solute at equilibrium",
-            "C": "is always a suspension",
-            "D": "contains only solvent"
+            "A": "Pure copper",
+            "B": "Air",
+            "C": "Distilled water",
+            "D": "Sodium chloride crystal"
           },
           "correctOption": "B",
-          "explanation": "A saturated solution holds the maximum dissolved solute under those conditions."
+          "explanation": "Air is a mixture of gases whose proportions can vary; the other examples are pure substances."
         },
         {
-          "question": "A catalyst increases reaction rate by:",
+          "question": "Which description best fits a colloid?",
           "options": {
-            "A": "raising product mass",
-            "B": "providing an alternative lower activation-energy pathway",
-            "C": "being consumed completely",
-            "D": "changing the equilibrium constant"
+            "A": "A pure element with one type of atom",
+            "B": "A homogeneous molecular solution only",
+            "C": "Dispersed particles that do not settle quickly",
+            "D": "Large particles that rapidly settle at the bottom"
           },
-          "correctOption": "B",
-          "explanation": "Catalysts provide an alternative pathway with lower activation energy."
+          "correctOption": "C",
+          "explanation": "Colloidal particles remain dispersed for long periods and are larger than particles in a true solution."
         },
         {
-          "question": "In electrolysis, reduction occurs at the:",
+          "question": "Which technique is most suitable for separating an insoluble solid from a liquid?",
           "options": {
-            "A": "anode",
-            "B": "cathode",
-            "C": "salt bridge",
-            "D": "power switch"
+            "A": "Fractional distillation",
+            "B": "Chromatography",
+            "C": "Crystallization",
+            "D": "Filtration"
+          },
+          "correctOption": "D",
+          "explanation": "A filter retains the insoluble solid while the liquid passes through as the filtrate."
+        },
+        {
+          "question": "What makes two atoms isotopes of the same element?",
+          "options": {
+            "A": "They have different proton numbers",
+            "B": "They have the same proton number but different neutron numbers",
+            "C": "They have different chemical symbols",
+            "D": "They contain different numbers of electron shells"
           },
           "correctOption": "B",
-          "explanation": "Reduction is gain of electrons and occurs at the cathode."
+          "explanation": "Isotopes share the same atomic number but have different nucleon numbers because their neutron counts differ."
+        },
+        {
+          "question": "An atom contains 17 protons and 18 neutrons. What is its nucleon number?",
+          "options": {
+            "A": "35",
+            "B": "17",
+            "C": "18",
+            "D": "1"
+          },
+          "correctOption": "A",
+          "explanation": "Nucleon number is the total of protons and neutrons: 17 + 18 = 35."
+        },
+        {
+          "question": "A neutral sodium atom forms Na⁺ when it:",
+          "options": {
+            "A": "gains one proton",
+            "B": "gains one neutron",
+            "C": "loses one electron",
+            "D": "gains one electron"
+          },
+          "correctOption": "C",
+          "explanation": "A positive ion forms when an atom loses negatively charged electrons; the nucleus remains unchanged."
+        },
+        {
+          "question": "An element has isotopes of mass 35 at 75% abundance and mass 37 at 25%. What is the illustrative relative atomic mass?",
+          "options": {
+            "A": "35.0",
+            "B": "37.0",
+            "C": "36.5",
+            "D": "35.5"
+          },
+          "correctOption": "D",
+          "explanation": "The weighted mean is (35 × 0.75) + (37 × 0.25) = 26.25 + 9.25 = 35.50."
+        },
+        {
+          "question": "An atom with the electron arrangement 2,8,2 is in which period of the periodic table?",
+          "options": {
+            "A": "Period 3",
+            "B": "Period 2",
+            "C": "Period 8",
+            "D": "Period 12"
+          },
+          "correctOption": "A",
+          "explanation": "The arrangement has three occupied shells, so the atom is in Period 3."
+        },
+        {
+          "question": "Which trend is generally observed for Group I metals down the group?",
+          "options": {
+            "A": "Their atoms become smaller",
+            "B": "Their reactivity increases",
+            "C": "Their outer electron becomes harder to remove",
+            "D": "They become noble gases"
+          },
+          "correctOption": "B",
+          "explanation": "The outer electron is farther from the nucleus and more shielded down the group, so it is generally lost more readily."
+        },
+        {
+          "question": "Which trend describes the reactivity of Group VII halogens down the group?",
+          "options": {
+            "A": "It always remains identical",
+            "B": "It increases because atoms become smaller",
+            "C": "It generally decreases",
+            "D": "It changes into metallic conductivity"
+          },
+          "correctOption": "C",
+          "explanation": "Down Group VII, increased atomic size and shielding make an incoming electron less strongly attracted."
+        },
+        {
+          "question": "Noble gases are generally unreactive because their outer electron shells are:",
+          "options": {
+            "A": "empty",
+            "B": "made only of protons",
+            "C": "always positively charged",
+            "D": "complete"
+          },
+          "correctOption": "D",
+          "explanation": "A complete outer shell is relatively stable, so noble gases have little tendency to gain, lose or share electrons."
+        },
+        {
+          "question": "What is the simplest formula of a compound formed by Al³⁺ and O²⁻ ions?",
+          "options": {
+            "A": "Al₂O₃",
+            "B": "AlO",
+            "C": "Al₃O₂",
+            "D": "AlO₂"
+          },
+          "correctOption": "A",
+          "explanation": "Two Al³⁺ ions give +6 and three O²⁻ ions give −6, producing the neutral formula Al₂O₃."
+        },
+        {
+          "question": "Which balanced equation represents magnesium reacting with oxygen to form magnesium oxide?",
+          "options": {
+            "A": "Mg + O₂ → MgO",
+            "B": "2Mg + O₂ → 2MgO",
+            "C": "Mg + 2O₂ → MgO",
+            "D": "2Mg + 2O₂ → MgO"
+          },
+          "correctOption": "B",
+          "explanation": "Two magnesium atoms react with one oxygen molecule to form two formula units of magnesium oxide."
+        },
+        {
+          "question": "Which statement about breaking a chemical bond is correct?",
+          "options": {
+            "A": "It always releases energy",
+            "B": "It creates new atoms",
+            "C": "It requires energy input",
+            "D": "It changes the proton number"
+          },
+          "correctOption": "C",
+          "explanation": "Energy must be supplied to overcome the attraction that holds bonded atoms together."
         }
       ],
       "writtenQuestions": [
@@ -104,103 +239,376 @@
             "Controlled method and repeats (2)",
             "Safety and conclusion (2)"
           ]
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "Chlorine has two illustrative isotopes: chlorine-35 at 75% abundance and chlorine-37 at 25% abundance. Calculate the weighted mean using the mass numbers and explain why the result is not a whole number.",
+          "modelAnswer": "Relative mean = (35 × 75 + 37 × 25) ÷ 100 = (2625 + 925) ÷ 100 = 35.50. The result is not a whole number because it is an average across atoms of two different isotopes. The percentages are illustrative classroom data; precise calculations use measured isotope masses and abundances.",
+          "rubric": [
+            "Correct weighted-mean method (2 marks)",
+            "Correct substitution and arithmetic (2 marks)",
+            "Explains why the mean can be non-integer (1 mark)"
+          ]
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "An element has electron arrangement 2,8,1. State its period and group in the introductory main-group shell model, predict the ion it commonly forms, and give the formula of its compound with chloride ions.",
+          "modelAnswer": "It has three occupied shells, so it is in Period 3. It has one outer-shell electron and belongs to Group I (Group 1). It commonly loses one electron to form a +1 ion. With Cl⁻, the simplest neutral formula is MCl (for sodium, NaCl).",
+          "rubric": [
+            "Period 3 from three occupied shells (1 mark)",
+            "Group I / one valence electron (1 mark)",
+            "Forms a +1 cation by losing one electron (1 mark)",
+            "Correct charge balance with chloride (1 mark)",
+            "Correct formula MCl or NaCl example (1 mark)"
+          ]
+        },
+        {
+          "type": "erq",
+          "marks": 10,
+          "question": "Explain how the arrangement of electrons helps account for periodic patterns and the formation of ionic compounds. Use Group I and Group VII as examples.",
+          "modelAnswer": "The periodic table is arranged by increasing proton number. In the introductory shell model, elements in the same main group have similar numbers of outer-shell electrons, which helps explain similar chemical behaviour. Group I atoms have one outer electron and commonly lose it to form +1 cations; their reactivity generally increases down the group as the outer electron becomes easier to remove. Group VII atoms have seven outer electrons and commonly gain one to form −1 anions; their reactivity generally decreases down the group as attraction for an incoming electron becomes weaker. Ionic compounds form through electrostatic attraction between oppositely charged ions. Their formulae are written in the simplest ratio that makes the total charge zero, for example Na⁺ and Cl⁻ form NaCl, while Mg²⁺ and Cl⁻ form MgCl₂. The shell model is an introductory representation; actual electron behaviour is quantum-mechanical.",
+          "rubric": [
+            "Links group position to outer-shell electrons (2 marks)",
+            "Explains Group I ion formation and trend (2 marks)",
+            "Explains Group VII ion formation and trend (2 marks)",
+            "Describes ionic attraction and charge balance (2 marks)",
+            "Uses accurate examples and recognises model limitations (2 marks)"
+          ]
         }
-      ]
+      ],
+      "contentTier": "developing"
     },
     {
       "title": "Grade X: Chemistry",
-      "description": "Grade-level conceptual map based on DCAR Chemistry 2024; chapter labels are curriculum units, not claimed STBB chapter numbers.",
+      "description": "Grade X conceptual units aligned to Sindh DCAR Chemistry 2024 SLOs. Unit labels are learning groupings, not claimed STBB textbook chapter numbers.",
+      "contentTier": "developing",
+      "sourceSLOs": [
+        "C-10-B-01",
+        "C-10-B-02",
+        "C-10-B-03",
+        "C-10-B-04",
+        "C-10-B-05",
+        "C-10-B-16",
+        "C-10-B-17",
+        "C-10-B-18",
+        "C-10-B-19",
+        "C-10-B-20",
+        "C-10-B-21",
+        "C-10-B-22",
+        "C-10-B-23",
+        "C-10-B-24",
+        "C-10-B-25",
+        "C-10-B-26",
+        "C-10-B-27",
+        "C-10-C-03",
+        "C-10-C-04",
+        "C-10-C-05",
+        "C-10-C-06",
+        "C-10-C-07",
+        "C-10-C-08",
+        "C-10-C-09",
+        "C-10-C-10",
+        "C-10-C-11",
+        "C-10-C-12",
+        "C-10-E-05",
+        "C-10-E-06",
+        "C-10-E-07",
+        "C-10-E-08",
+        "C-10-E-09",
+        "C-10-E-10",
+        "C-10-E-11",
+        "C-10-E-12",
+        "C-10-E-13",
+        "C-10-E-25",
+        "C-10-E-26",
+        "C-10-E-27",
+        "C-10-E-28",
+        "C-10-E-29",
+        "C-10-E-30",
+        "C-10-E-31",
+        "C-10-E-32",
+        "C-10-E-33",
+        "C-10-E-34",
+        "C-10-E-35"
+      ],
       "lessons": [
         {
-          "title": "Unit 1: States of matter and gas laws",
-          "content": "Use kinetic particle theory to explain melting, boiling, evaporation, condensation, sublimation and diffusion. Interpret heating/cooling curves and apply Boyle's, Charles's and Avogadro's laws in suitable conditions."
+          "title": "Unit 1: States of matter, phase changes and gas laws",
+          "type": "text",
+          "content": "## Learning outcomes\n- Use kinetic particle theory to explain the properties of solids, liquids and gases.\n- Explain melting, freezing, boiling, evaporation, condensation, sublimation and deposition.\n- Interpret heating and cooling curves, including constant-temperature plateaus.\n- Distinguish evaporation from boiling and explain the effect of external pressure.\n- Apply Boyle's, Charles's and Avogadro's laws using consistent units and temperature in kelvin.\n\n## Detailed explanation\nThe kinetic particle theory explains matter in terms of particles that are in continuous motion. In a solid, particles are close together and vibrate about fixed positions. In a liquid, particles remain close but can move past one another. In a gas, particles are far apart and move rapidly and randomly. The average kinetic energy of particles increases with absolute temperature.\n\nA change of state occurs when energy is transferred. During **melting**, a solid becomes a liquid; during **freezing**, a liquid becomes a solid. **Boiling** changes liquid to gas throughout the liquid at its boiling point. **Evaporation** occurs at the surface and can happen below the boiling point. **Condensation** changes gas to liquid. **Sublimation** changes a solid directly to gas, while **deposition** changes gas directly to solid.\n\nOn a heating curve, a sloping section means the temperature and average kinetic energy are increasing. At a melting or boiling plateau, the temperature remains constant while energy is used to overcome attractions between particles and increase their separation. During cooling, the reverse changes occur and energy is released. A pure substance has characteristic melting and boiling points at a stated pressure.\n\nEvaporation is faster when temperature, exposed surface area or airflow increases. Lower external pressure generally lowers the boiling point; higher external pressure raises it. This is why water boils at a lower temperature at high altitude and in a vacuum, while a pressure cooker raises the boiling temperature.\n\n## Gas laws\nFor a fixed amount of gas at constant temperature, **Boyle's law** states that pressure is inversely proportional to volume: P₁V₁ = P₂V₂. At constant pressure, **Charles's law** states that volume is directly proportional to absolute temperature: V₁/T₁ = V₂/T₂. At constant temperature and pressure, **Avogadro's law** states that volume is directly proportional to the amount of gas in moles. Always convert Celsius to kelvin using K = °C + 273 (more precisely, +273.15) before using a gas law.\n\n## Worked examples\n1. A gas occupies 2.0 L at 100 kPa. If its volume is reduced to 1.0 L at constant temperature, then P₂ = (100 × 2.0) / 1.0 = **200 kPa**.\n2. A gas occupies 2.0 L at 300 K. At constant pressure, heating it to 450 K gives V₂ = 2.0 × 450 / 300 = **3.0 L**.\n\n## Key terms\n- **Internal energy:** total microscopic kinetic and potential energy of a system.\n- **Boiling point:** temperature at which a liquid's vapour pressure equals the external pressure.\n- **Evaporation:** escape of higher-energy surface particles from a liquid.\n- **Diffusion:** net spreading of particles from higher to lower concentration.\n- **Absolute temperature:** temperature measured in kelvin.\n\n## Revision summary\nParticle motion and separation explain the states of matter. Temperature changes affect average kinetic energy; a phase-change plateau involves a change in particle arrangement rather than a temperature rise. Boyle's law applies at constant temperature, Charles's law at constant pressure, and gas-law temperatures must be in kelvin.\n\n## Practice\nA balloon has a volume of 1.5 L at 300 K. Estimate its volume at 360 K if pressure and amount of gas stay constant. State the law used and explain why kelvin is required.\n\n## Syllabus alignment\nDCAR Chemistry Grade X SLOs C-10-B-01 to C-10-B-05 (states, phase changes, heating/cooling curves, gas laws and pressure effects).",
+          "explanations": {}
         },
         {
-          "title": "Unit 2: Stoichiometry and electrochemistry",
-          "content": "Use balanced equations and the mole concept to calculate reacting quantities. Identify limiting reactants in simple cases. Explain electrolysis, electrode reactions, electroplating and the operation of a simple voltaic cell."
+          "title": "Unit 2: Electrolysis, electrodes and electrochemical cells",
+          "type": "text",
+          "content": "## Learning outcomes\n- Define electrolysis and identify an electrolyte, anode, cathode and external circuit.\n- Explain how mobile ions carry charge through an electrolyte.\n- Predict products and write half-equations for selected electrolysis examples.\n- Explain electroplating and the purpose of a sacrificial metal.\n- Compare an electrolytic cell with a simple galvanic (voltaic) cell and describe a hydrogen–oxygen fuel cell.\n\n## Detailed explanation\n**Electrolysis** uses electrical energy from an external direct-current supply to drive a chemical change that would not occur spontaneously under the stated conditions. The electrolyte must contain mobile ions: an ionic compound may be molten or dissolved in water. Positive ions (cations) move towards the cathode and gain electrons (**reduction**). Negative ions (anions) move towards the anode and lose electrons (**oxidation**).\n\nIn an electrolytic cell, the anode is connected to the positive terminal of the power supply and the cathode to the negative terminal. Electrons travel through the external wires; ions move through the electrolyte. Do not confuse this with a galvanic cell: in a galvanic cell the anode is negative and the cathode is positive, but oxidation still occurs at the anode and reduction at the cathode.\n\n### Selected electrolysis examples\n- **Molten lead(II) chloride:** Pb²⁺ + 2e⁻ → Pb at the cathode; 2Cl⁻ → Cl₂ + 2e⁻ at the anode. Lead forms as a metal and chlorine gas is released.\n- **Concentrated aqueous sodium chloride (brine), with inert electrodes:** hydrogen forms at the cathode, chlorine at the anode, and sodium hydroxide remains in solution. Simplified half-equations are 2H₂O + 2e⁻ → H₂ + 2OH⁻ and 2Cl⁻ → Cl₂ + 2e⁻.\n- **Dilute sulfuric acid, with inert electrodes:** hydrogen forms at the cathode and oxygen at the anode. The acid mainly provides mobile ions; water is decomposed overall.\n- **Copper(II) sulfate with inert electrodes:** copper is deposited at the cathode (Cu²⁺ + 2e⁻ → Cu), while oxygen is formed at the anode from water. The blue colour gradually becomes paler as Cu²⁺ ions are removed.\n- **Copper(II) sulfate with copper electrodes:** copper dissolves at the anode (Cu → Cu²⁺ + 2e⁻) and is deposited at the cathode. The anode loses mass and the cathode gains mass; the solution's blue colour stays approximately constant if current and time are controlled.\n\n### Electroplating and cells\nIn **electroplating**, the object to be coated is the cathode. The coating metal is commonly used as the anode, and a solution containing its ions is the electrolyte. Electroplating can improve appearance, wear resistance or corrosion protection.\n\nA simple zinc–copper galvanic cell converts chemical energy into electrical energy. Zinc is oxidised at the anode (Zn → Zn²⁺ + 2e⁻); copper ions are reduced at the cathode (Cu²⁺ + 2e⁻ → Cu). Electrons flow through the external wire from zinc to copper. A salt bridge or porous separator allows ions to move and prevents charge build-up.\n\nA hydrogen–oxygen fuel cell uses hydrogen and oxygen to produce electrical energy; water is the chemical product in the ideal overall reaction. Its practical performance depends on hydrogen production, storage, catalyst materials, cost and safety.\n\n## Safety\nElectrolysis may produce hot materials, corrosive solutions and hazardous gases. Chlorine is toxic. These are demonstrations for a properly equipped, supervised laboratory only; learners should not attempt them at home or smell gases directly.\n\n## Key terms\n- **Electrolyte:** molten or aqueous substance containing mobile ions.\n- **Anode:** electrode where oxidation occurs.\n- **Cathode:** electrode where reduction occurs.\n- **Electroplating:** depositing a thin metal layer by electrolysis.\n- **Sacrificial protection:** attaching a more reactive metal so it oxidises preferentially.\n\n## Revision summary\nOxidation always occurs at the anode and reduction at the cathode. Electrode signs differ between electrolytic and galvanic cells. Product prediction depends on the ions present, concentration, electrode material and whether the electrolyte is molten or aqueous.\n\n## Practice\nFor molten PbCl₂, write the two electrode half-equations and identify which electrode gains mass. Then explain why copper electrodes behave differently from inert electrodes in CuSO₄ solution.\n\n## Syllabus alignment\nDCAR Chemistry Grade X SLOs C-10-B-16 to C-10-B-27 (electrolysis, electrode products, fuel cells, voltaic cells, half-equations, electroplating and voltage comparisons).",
+          "explanations": {}
         },
         {
-          "title": "Unit 3: Organic chemistry and fuels",
-          "content": "Recognize hydrocarbons and common functional groups. Describe fossil fuels, crude oil fractions and basic reactions of alkanes and alkenes. Relate structure to properties and discuss responsible fuel use."
+          "title": "Unit 3: Industrial processes, equilibrium and reaction rates",
+          "type": "text",
+          "content": "## Learning outcomes\n- Write the balanced equations for the Haber and Contact processes.\n- Identify feedstocks, catalysts and typical operating conditions.\n- Use equilibrium ideas to explain why industrial conditions are compromises between yield, rate, cost and safety.\n- Explain reaction-rate changes using collision theory.\n\n## The Haber process\nThe Haber process manufactures ammonia: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The reaction is exothermic. Nitrogen is obtained from air and hydrogen is commonly obtained from natural gas (methane) by industrial processing. A finely divided iron catalyst is used. A high pressure favours ammonia because four moles of gas on the left form two moles on the right. A lower temperature favours the exothermic forward reaction, but makes the rate too slow. Industry therefore uses a compromise temperature of about 450 °C and a high pressure of about 20 MPa (20,000 kPa, approximately 200 atm); ammonia is removed and unreacted gases are recycled.\n\n**Unit check:** the DCAR PDF prints 20,000 kPa alongside “20 atm” in one line. Those pressure units are not equivalent: 20,000 kPa is about 200 atm. Use the pressure unit explicitly stated in a question and check conversions rather than copying the inconsistent pair.\n\n## The Contact process\nThe Contact process manufactures sulfuric acid. A key equilibrium step is: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). The reaction is exothermic. Sulfur dioxide can be made by burning sulfur or roasting sulfide ores; oxygen comes from air. Vanadium(V) oxide (V₂O₅) is the catalyst. A typical converter uses about 450 °C and around 200 kPa. Sulfur trioxide is absorbed in concentrated sulfuric acid to form oleum, which is then carefully diluted. Directly adding SO₃ to water is highly exothermic and produces an acid mist, so industrial absorption is controlled.\n\n## Collision theory and rate\nA reaction occurs when particles collide with sufficient energy and suitable orientation. Increasing concentration or gas pressure increases collision frequency. Increasing the surface area of a solid exposes more particles. Raising temperature increases average kinetic energy and the fraction of collisions with energy at least equal to the activation energy. A catalyst provides an alternative pathway with lower activation energy; it is not consumed overall and does not change the equilibrium constant or the final equilibrium position at a fixed temperature.\n\n## Worked example\nIn the Haber equilibrium, increasing pressure at constant temperature shifts the equilibrium towards ammonia because the product side contains fewer gas molecules. Adding a catalyst makes equilibrium establish faster but does not change the equilibrium composition.\n\n## Key terms\n- **Equilibrium:** forward and reverse reactions continue at equal rates in a closed system.\n- **Catalyst:** substance that increases reaction rate by providing a lower-activation-energy pathway.\n- **Activation energy:** minimum energy needed for a successful reaction event.\n- **Feedstock:** raw material supplied to an industrial process.\n\n## Revision summary\nIndustrial chemistry balances equilibrium yield, reaction rate, energy use, equipment cost and safety. Catalysts improve rate, while temperature and pressure can affect both rate and equilibrium position.\n\n## Practice\nExplain why a catalyst does not increase the equilibrium yield of ammonia at a fixed temperature. Then state why the Haber process uses a compromise temperature rather than the lowest possible temperature.\n\n## Syllabus alignment\nDCAR Chemistry Grade X SLOs C-10-C-03 to C-10-C-08 and C-10-B-32 to C-10-B-33 (Haber and Contact processes, catalysts and collision theory).",
+          "explanations": {}
         },
         {
-          "title": "Unit 4: Polymers, environment and practical analysis",
-          "content": "Distinguish addition and condensation polymers at an introductory level. Discuss materials, recycling and environmental effects. Use observations, gas tests and simple experimental data to identify substances."
+          "title": "Unit 4: Metals, oxides, reactivity and corrosion",
+          "type": "text",
+          "content": "## Learning outcomes\n- Compare common physical properties of metals and non-metals.\n- Relate metal reactions with oxygen, water, steam and dilute acids to relative reactivity.\n- Use displacement reactions to compare two metals.\n- Classify acidic, basic and amphoteric oxides.\n- Explain corrosion and compare common prevention methods.\n\n## Metals and non-metals\nMetals are generally good conductors of heat and electricity, malleable and ductile, and often have relatively high melting points. Non-metals are often poorer conductors and may be brittle when solid. These are useful general patterns, not absolute rules: graphite conducts electricity, mercury is liquid at room temperature, and some metals are soft.\n\nMetals lose electrons to form positive ions. More reactive metals react more readily with oxygen, water or dilute acids. Some react with cold water to produce a metal hydroxide and hydrogen; less reactive metals may react only with steam, while very unreactive metals do not displace hydrogen from dilute acids. A more reactive metal can displace a less reactive metal from a solution of its salt. For example: Zn + CuSO₄ → ZnSO₄ + Cu. Zinc is oxidised to Zn²⁺ and Cu²⁺ is reduced to copper metal.\n\n## Oxides\nAn **acidic oxide** such as carbon dioxide or sulfur dioxide forms an acidic solution or reacts with bases. A **basic oxide** such as calcium oxide or copper(II) oxide reacts with acids to form salt and water. An **amphoteric oxide** reacts with both acids and bases; aluminium oxide and zinc oxide are common examples. The classification is linked to chemical behaviour, not merely the element's position in the periodic table.\n\n## Corrosion and protection\nRusting of iron requires both oxygen and water. Salt and acidic conditions can speed corrosion. Protection methods include painting, oiling, plastic coating, galvanising with zinc, electroplating and using a more reactive sacrificial metal such as magnesium or zinc. In sacrificial protection the attached metal oxidises preferentially, protecting the iron while electrical contact and suitable conditions are maintained.\n\n## Worked example\nWhen zinc is placed in copper(II) sulfate solution, the blue colour may fade as Cu²⁺ ions are removed and a reddish-brown copper deposit forms. This evidence supports the conclusion that zinc is more reactive than copper.\n\n## Key terms\n- **Reactivity series:** arrangement of metals by their tendency to undergo oxidation.\n- **Displacement reaction:** a more reactive element replaces a less reactive element in a compound.\n- **Amphoteric:** able to react with both acids and bases.\n- **Corrosion:** gradual deterioration of a material through chemical or electrochemical reactions.\n\n## Revision summary\nReactivity can be compared using controlled reactions and displacement evidence. Oxides are classified by their reactions with acids and bases. Corrosion prevention works by creating a barrier or by making a more reactive metal oxidise first.\n\n## Practice\nPredict whether zinc will displace copper from copper(II) sulfate. Write the equation and explain the electron transfer. Give one barrier method and one sacrificial method of protecting iron.\n\n## Syllabus alignment\nDCAR Chemistry Grade X SLOs C-10-C-09 to C-10-C-12 and related metal-property, oxide and reactivity outcomes.",
+          "explanations": {}
+        },
+        {
+          "title": "Unit 5: Hydrocarbons, petroleum and fuels",
+          "type": "text",
+          "content": "## Learning outcomes\n- Distinguish alkanes, alkenes and alkynes by bonding and general formula.\n- Explain cracking and why large hydrocarbons are cracked.\n- Use bromine water to distinguish a typical alkene from an alkane.\n- Describe fractional distillation of crude oil and compare the properties of fractions.\n- Discuss the use and environmental impact of fuels.\n\n## Hydrocarbon families\nHydrocarbons contain carbon and hydrogen only. Open-chain **alkanes** have only carbon–carbon single bonds and the general formula CₙH₂ₙ₊₂. **Alkenes** contain at least one carbon–carbon double bond; a simple open-chain alkene with one double bond has formula CₙH₂ₙ. **Alkynes** contain a carbon–carbon triple bond; a simple open-chain alkyne with one triple bond has formula CₙH₂ₙ₋₂. Alkanes are saturated; alkenes and alkynes are unsaturated.\n\nAn alkene reacts with bromine and decolourises orange/brown bromine water because bromine adds across the carbon–carbon double bond. Under the same conditions an alkane does not rapidly decolourise bromine water in the absence of ultraviolet light. This is a chemical test, not proof that every colourless sample is an alkene.\n\n## Cracking\nCracking breaks large hydrocarbon molecules into smaller, more useful molecules, including alkanes and alkenes. It uses high temperature and may use a catalyst. It helps meet demand for shorter-chain fuels and supplies alkenes for polymer manufacture. A simplified example is: C₁₀H₂₂ → C₈H₁₈ + C₂H₄. The equation is balanced for atoms; actual cracking produces a mixture of products.\n\n## Petroleum fractions\nCrude oil is a mixture of hydrocarbons. In fractional distillation it is heated and the vapours enter a column with a temperature gradient. Fractions condense at different heights according to their boiling ranges. Moving from the bottom towards the top, fractions generally have shorter average chain lengths, higher volatility, lower boiling points and lower viscosity. Fractions are mixtures, not pure single compounds.\n\nEthyne (acetylene) burns in oxygen at a high temperature and is used in oxy-acetylene welding. It must be handled with appropriate equipment because fuel gases and cylinders present fire and pressure hazards.\n\n## Key terms\n- **Saturated hydrocarbon:** contains only carbon–carbon single bonds.\n- **Unsaturated hydrocarbon:** contains a carbon–carbon double or triple bond.\n- **Cracking:** thermal/catalytic breakdown of larger hydrocarbons.\n- **Fraction:** mixture of hydrocarbons collected over a boiling range.\n- **Volatility:** tendency of a substance to vaporise.\n\n## Revision summary\nBond type helps classify hydrocarbons and predict reactions. Cracking converts some long-chain molecules into shorter products. Fractional distillation separates crude oil by boiling range; fractions higher in the column are generally more volatile and less viscous.\n\n## Practice\nExplain why bromine water is useful for distinguishing an alkene from an alkane. Then compare the trend in boiling point and viscosity between a heavy bottom fraction and a light top fraction.\n\n## Syllabus alignment\nDCAR Chemistry Grade X SLOs C-10-E-05 to C-10-E-14 (cracking, alkene reactions, alkynes and petroleum fractions).",
+          "explanations": {}
+        },
+        {
+          "title": "Unit 6: Polymers, materials and environmental responsibility",
+          "type": "text",
+          "content": "## Learning outcomes\n- Define a polymer and identify monomers and repeating units.\n- Distinguish addition polymerisation from condensation polymerisation.\n- Deduce a simple addition-polymer repeat unit from an alkene monomer.\n- Recognise nylon as a polyamide and PET as a polyester.\n- Explain why plastic disposal, recycling and burning create environmental challenges.\n\n## Polymer basics\nA **polymer** is a large molecule made from many repeating structural units. A small molecule that joins with others to form a polymer is a **monomer**. In **addition polymerisation**, many unsaturated monomers (often alkenes) join as the carbon–carbon double bonds open. No small molecule is eliminated in the ideal addition step. For example, ethene forms poly(ethene), whose repeat unit is –CH₂–CH₂–.\n\nIn **condensation polymerisation**, monomers with two reactive functional groups join while a small molecule (commonly water) is eliminated at each linkage step. A polyamide such as nylon contains amide links (–CONH–). A polyester such as polyethylene terephthalate (PET) contains ester links (–COO–). The exact repeat unit depends on the monomers; identify the functional groups before drawing the polymer structure.\n\n## Properties and uses\nPolymers are useful because their properties can be tailored. Poly(ethene) is lightweight and chemically resistant and is used in packaging. Nylon fibres are strong and useful in textiles. PET is used in beverage bottles and fibres. Properties depend on chain length, branching, cross-linking, crystallinity and additives.\n\n## Environmental effects and responsible use\nMany plastics persist in the environment and can fragment into microplastics. Litter can harm wildlife and block drainage. Burning some plastics can release hazardous gases and particles, especially when combustion is incomplete or waste contains additives. Landfill, incineration and recycling each have costs and limitations.\n\nMechanical recycling requires sorting, cleaning and reprocessing; repeated heating can degrade some polymers. PET can also be chemically depolymerised to recover monomers under suitable industrial conditions and then repolymerised. Reuse, reducing unnecessary packaging, good collection systems and choosing materials for a clear purpose can reduce waste. Recycling is not unlimited and does not remove the need to reduce consumption.\n\n## Practical identification and safety\nGas tests should be performed only in a supervised laboratory using small quantities and proper eye protection. Hydrogen gives a squeaky pop with a lighted splint; oxygen relights a glowing splint; carbon dioxide turns limewater milky. Never test an unknown gas by smelling it or by bringing a flame close to a large sample.\n\n## Key terms\n- **Monomer:** small molecule that can join to form a polymer.\n- **Repeat unit:** structural unit repeated along a polymer chain.\n- **Addition polymerisation:** joining unsaturated monomers without eliminating a small molecule.\n- **Condensation polymerisation:** joining bifunctional monomers with elimination of a small molecule.\n- **Polyamide / polyester:** polymers containing amide / ester linkages.\n\n## Revision summary\nPolymer structure determines properties and uses. Addition and condensation polymerisation differ in the monomers and whether a small molecule is eliminated. Plastic waste needs prevention, reuse, careful collection and appropriate recycling; burning unknown plastics is unsafe.\n\n## Practice\nDraw the repeat unit of poly(ethene) from ethene. Then state one structural difference between nylon and PET and give one advantage and one environmental limitation of recycling plastics.\n\n## Syllabus alignment\nDCAR Chemistry Grade X SLOs C-10-E-25 to C-10-E-35 (polymer definitions, repeat units, addition/condensation polymerisation, plastics and environmental effects).",
+          "explanations": {}
         }
       ],
       "questions": [
         {
-          "question": "The atomic number of an element is the number of:",
+          "question": "A gas is compressed to half its original volume at constant temperature. What happens to its pressure?",
           "options": {
-            "A": "protons",
-            "B": "neutrons",
-            "C": "shells",
-            "D": "molecules"
+            "A": "It halves",
+            "B": "It doubles",
+            "C": "It stays constant",
+            "D": "It becomes zero"
+          },
+          "correctOption": "B",
+          "explanation": "Boyle's law states that pressure is inversely proportional to volume at constant temperature. Halving the volume doubles the pressure."
+        },
+        {
+          "question": "During the flat section of a pure substance's heating curve at its boiling point, the supplied energy mainly:",
+          "options": {
+            "A": "raises the average kinetic energy",
+            "B": "breaks attractions and separates particles",
+            "C": "changes the chemical identity",
+            "D": "reduces the amount of substance"
+          },
+          "correctOption": "B",
+          "explanation": "Temperature stays constant during the phase change; energy increases the particles' separation by overcoming attractions."
+        },
+        {
+          "question": "Which temperature must be used in Charles's law calculations?",
+          "options": {
+            "A": "Celsius",
+            "B": "Fahrenheit",
+            "C": "Kelvin",
+            "D": "Any scale gives the same ratio"
+          },
+          "correctOption": "C",
+          "explanation": "Charles's law uses absolute temperature, so convert Celsius to kelvin before calculating."
+        },
+        {
+          "question": "In molten lead(II) chloride electrolysis, which product forms at the cathode?",
+          "options": {
+            "A": "Chlorine gas",
+            "B": "Oxygen gas",
+            "C": "Lead metal",
+            "D": "Hydrogen gas"
+          },
+          "correctOption": "C",
+          "explanation": "Pb²⁺ ions gain two electrons at the cathode: Pb²⁺ + 2e⁻ → Pb."
+        },
+        {
+          "question": "During electrolysis of concentrated aqueous sodium chloride with inert electrodes, the anode product is usually:",
+          "options": {
+            "A": "Chlorine",
+            "B": "Sodium metal",
+            "C": "Hydrogen",
+            "D": "Copper"
           },
           "correctOption": "A",
-          "explanation": "Atomic number equals the number of protons."
+          "explanation": "Concentrated chloride ions are oxidised at the anode: 2Cl⁻ → Cl₂ + 2e⁻."
         },
         {
-          "question": "A saturated solution at a given temperature:",
+          "question": "In copper(II) sulfate solution using copper electrodes, why does the blue colour remain approximately constant?",
           "options": {
-            "A": "contains no solute",
-            "B": "cannot dissolve more solute at equilibrium",
-            "C": "is always a suspension",
-            "D": "contains only solvent"
+            "A": "No ions move",
+            "B": "Copper ions are removed at the cathode and replenished at the anode",
+            "C": "Water turns blue",
+            "D": "The power supply makes new copper atoms"
           },
           "correctOption": "B",
-          "explanation": "A saturated solution holds the maximum dissolved solute under those conditions."
+          "explanation": "Cu²⁺ ions are reduced and deposited at the cathode while copper from the anode dissolves to form new Cu²⁺ ions."
         },
         {
-          "question": "A catalyst increases reaction rate by:",
+          "question": "In a simple zinc–copper galvanic cell, electrons flow through the external wire:",
           "options": {
-            "A": "raising product mass",
-            "B": "providing an alternative lower activation-energy pathway",
-            "C": "being consumed completely",
-            "D": "changing the equilibrium constant"
+            "A": "from copper to zinc",
+            "B": "from zinc to copper",
+            "C": "from the salt bridge to zinc",
+            "D": "only through the electrolyte"
           },
           "correctOption": "B",
-          "explanation": "Catalysts provide an alternative pathway with lower activation energy."
+          "explanation": "Zinc is oxidised at the anode and releases electrons; they travel through the external circuit to the copper cathode."
         },
         {
-          "question": "In electrolysis, reduction occurs at the:",
+          "question": "For the Haber equilibrium N₂ + 3H₂ ⇌ 2NH₃, increasing pressure at constant temperature favours:",
           "options": {
-            "A": "anode",
-            "B": "cathode",
-            "C": "salt bridge",
-            "D": "power switch"
+            "A": "the reactant side",
+            "B": "the product side",
+            "C": "neither side because pressure never affects gases",
+            "D": "only the catalyst"
           },
           "correctOption": "B",
-          "explanation": "Reduction is gain of electrons and occurs at the cathode."
+          "explanation": "The product side has fewer gas molecules (2 versus 4), so higher pressure favours ammonia formation."
+        },
+        {
+          "question": "What is the effect of adding a catalyst to a reversible reaction at fixed temperature?",
+          "options": {
+            "A": "It changes the equilibrium constant",
+            "B": "It shifts equilibrium to products",
+            "C": "It speeds up forward and reverse reactions without changing equilibrium position",
+            "D": "It increases the mass of products at equilibrium"
+          },
+          "correctOption": "C",
+          "explanation": "A catalyst lowers activation energy for both directions, allowing equilibrium to be reached faster without changing its position or K."
+        },
+        {
+          "question": "Which oxide is amphoteric?",
+          "options": {
+            "A": "CO₂",
+            "B": "SO₂",
+            "C": "Al₂O₃",
+            "D": "CaO"
+          },
+          "correctOption": "C",
+          "explanation": "Aluminium oxide reacts with both acids and bases, so it is amphoteric."
+        },
+        {
+          "question": "A magnesium block attached electrically to an iron ship hull protects the iron because magnesium:",
+          "options": {
+            "A": "is less reactive and stays unchanged",
+            "B": "oxidises preferentially as a sacrificial metal",
+            "C": "removes oxygen from seawater permanently",
+            "D": "turns iron into a polymer"
+          },
+          "correctOption": "B",
+          "explanation": "Magnesium is more reactive than iron and oxidises first, providing sacrificial protection while electrical contact is maintained."
+        },
+        {
+          "question": "Which observation is expected when bromine water is added to a typical alkene?",
+          "options": {
+            "A": "It turns blue",
+            "B": "It is decolourised",
+            "C": "A metal coating forms",
+            "D": "It produces a white precipitate in every case"
+          },
+          "correctOption": "B",
+          "explanation": "Bromine adds across the carbon–carbon double bond, so the orange/brown bromine colour disappears."
+        },
+        {
+          "question": "Moving from the bottom to the top of a crude-oil fractionating column, fractions generally have:",
+          "options": {
+            "A": "longer chains and higher boiling points",
+            "B": "shorter chains and lower boiling points",
+            "C": "higher viscosity and lower volatility",
+            "D": "identical boiling ranges"
+          },
+          "correctOption": "B",
+          "explanation": "Lighter fractions with shorter average chains rise higher, are more volatile and have lower boiling ranges and viscosity."
+        },
+        {
+          "question": "Which statement best describes addition polymerisation of ethene?",
+          "options": {
+            "A": "Ethene molecules join as C=C bonds open, with no small molecule eliminated",
+            "B": "Ethene reacts with water to form nylon",
+            "C": "Only one ethene molecule is used",
+            "D": "Carbon atoms are removed as carbon dioxide"
+          },
+          "correctOption": "A",
+          "explanation": "The double bond opens and many ethene molecules form the repeating –CH₂–CH₂– chain."
+        },
+        {
+          "question": "Which linkage is characteristic of a polyester such as PET?",
+          "options": {
+            "A": "Peptide only",
+            "B": "Ester",
+            "C": "Ionic",
+            "D": "Metallic"
+          },
+          "correctOption": "B",
+          "explanation": "PET is a polyester; its polymer chain contains ester linkages (–COO–)."
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
           "marks": 5,
-          "question": "Grade X: Explain how you would separate a mixture containing an insoluble solid and a dissolved salt.",
-          "modelAnswer": "Filter the mixture to remove the insoluble solid. The filtrate contains the dissolved salt. Evaporate some solvent and cool to crystallize the salt, then collect and dry the crystals.",
+          "question": "A gas occupies 1.5 L at 300 K. It is heated to 360 K at constant pressure. Calculate its new volume and name the gas law used.",
+          "modelAnswer": "Use Charles's law: V₁/T₁ = V₂/T₂. V₂ = 1.5 × 360 / 300 = 1.8 L. The volume increases because, at constant pressure and fixed amount of gas, volume is directly proportional to absolute temperature.",
           "rubric": [
-            "Correct filtration (2)",
-            "Identifies filtrate (1)",
-            "Crystallization/evaporation (1)",
-            "Collection/drying (1)"
+            "Selects Charles's law and correct relationship (2)",
+            "Substitutes values with kelvin temperatures (1)",
+            "Calculates 1.8 L correctly (1)",
+            "States the proportional relationship or reason (1)"
+          ]
+        },
+        {
+          "type": "crq",
+          "marks": 6,
+          "question": "For molten PbCl₂, write the cathode and anode half-equations and identify the products. Explain why the electrolyte must be molten or aqueous.",
+          "modelAnswer": "Cathode: Pb²⁺ + 2e⁻ → Pb (lead metal). Anode: 2Cl⁻ → Cl₂ + 2e⁻ (chlorine gas). The electrolyte must be molten or dissolved so its ions are mobile and can carry charge to the electrodes.",
+          "rubric": [
+            "Correct cathode half-equation (2)",
+            "Correct anode half-equation (2)",
+            "Identifies lead and chlorine products (1)",
+            "Explains mobile ions carry charge (1)"
+          ]
+        },
+        {
+          "type": "crq",
+          "marks": 6,
+          "question": "A sample decolourises bromine water. Explain what this suggests about the sample, describe the relevant bond change, and give one limitation of the test.",
+          "modelAnswer": "If the sample is a hydrocarbon and the test is carried out under suitable conditions, decolourisation suggests an unsaturated compound such as an alkene. Bromine adds across the C=C double bond, converting it to a C–C single bond and forming a dibromo addition product. The test is not unique to one alkene and other reactive substances may also decolourise bromine; an unknown sample needs further identification.",
+          "rubric": [
+            "Identifies likely unsaturation/alkene with qualification (2)",
+            "Explains addition across C=C (2)",
+            "Gives a valid limitation or need for further tests (2)"
           ]
         },
         {
           "type": "erq",
           "marks": 10,
-          "question": "Grade X: Explain how particle theory helps account for a chemical or physical change and how evidence can test the explanation.",
-          "modelAnswer": "Describe particle arrangement, motion and interactions before and after the change. Explain how energy transfer or rearrangement accounts for observations. Identify measurable evidence such as temperature, mass, gas production or rate, and describe a controlled experiment with repeats and safe procedures.",
+          "question": "Compare the Haber and Contact processes. For each, give the balanced equilibrium equation, feedstocks, catalyst and typical conditions. Explain how equilibrium, rate, cost and safety influence industrial choices.",
+          "modelAnswer": "Haber: N₂ + 3H₂ ⇌ 2NH₃, exothermic; nitrogen comes from air and hydrogen commonly from natural-gas processing; an iron catalyst is used. High pressure favours the side with fewer gas molecules. A compromise temperature near 450 °C provides a practical rate while retaining useful yield; around 20 MPa (20,000 kPa, approximately 200 atm) is a commonly stated high pressure. Ammonia is removed and unreacted gases are recycled. Contact: 2SO₂ + O₂ ⇌ 2SO₃, exothermic; SO₂ is made by burning sulfur or roasting sulfide ores and oxygen comes from air; V₂O₅ is used near 450 °C and about 200 kPa. SO₃ is absorbed in concentrated sulfuric acid to form oleum, then diluted under controlled conditions. Both processes use compromises between equilibrium yield, reaction rate, energy, equipment cost and safe handling of hot, pressurised or corrosive substances. The DCAR text pairs 20,000 kPa with 20 atm in one Haber condition line; these are not equivalent, since 20,000 kPa is about 200 atm.",
           "rubric": [
-            "Particle model before/after (2)",
-            "Energy or interaction explanation (2)",
-            "Observable evidence (2)",
-            "Controlled method and repeats (2)",
-            "Safety and conclusion (2)"
+            "Correct Haber equation and exothermic/equilibrium description (2)",
+            "Haber feedstocks, iron catalyst and pressure/temperature reasoning (2)",
+            "Correct Contact equation, feedstocks and V₂O₅ catalyst (2)",
+            "Contact conditions and controlled absorption/dilution (2)",
+            "Explains yield-rate-cost-safety compromise and pressure-unit check (2)"
+          ]
+        },
+        {
+          "type": "erq",
+          "marks": 10,
+          "question": "Evaluate the usefulness and environmental challenges of polymers. Distinguish addition and condensation polymerisation, refer to poly(ethene), nylon and PET, and recommend responsible actions for plastic waste.",
+          "modelAnswer": "Polymers are useful because properties such as strength, flexibility, chemical resistance and low mass can be tailored. In addition polymerisation, unsaturated monomers such as ethene join as double bonds open; poly(ethene) has repeating –CH₂–CH₂– units and no small molecule is eliminated. In condensation polymerisation, bifunctional monomers join while a small molecule such as water is eliminated; nylon is a polyamide and PET is a polyester. These materials are used in packaging, fibres and textiles. Their persistence can cause litter, wildlife harm and microplastic pollution; burning some plastics can release hazardous gases and particles. Responsible actions include reducing unnecessary single-use plastics, reusing durable items, sorting and collecting waste, and using suitable mechanical or chemical recycling. PET can be depolymerised to monomers and repolymerised under controlled industrial conditions, but recycling has energy, contamination and quality limits. Prevention and reuse should complement recycling.",
+          "rubric": [
+            "Defines polymer/monomer and explains addition polymerisation (2)",
+            "Explains condensation polymerisation and identifies nylon/PET linkages (2)",
+            "Gives valid uses and structure–property links (2)",
+            "Explains environmental risks including persistence/burning (2)",
+            "Recommends realistic prevention, reuse and recycling actions with limitations (2)"
           ]
         }
       ]
     }
-  ]
+  ],
+  "contentTier": "mixed",
+  "visualLearning": {
+    "component": "mountIsotopeAbundanceModel",
+    "concept": "Weighted mean relative atomic mass from two isotope masses and their percentage abundances",
+    "lessonTitle": "Unit 2: Atomic structure, isotopes and relative atomic mass",
+    "curriculumSource": "DCAR Sindh Chemistry Curriculum 2024, printed pages 27–30; SLOs C-09-B-20 to C-09-B-29",
+    "modelAssumptions": "Illustrative two-isotope example using mass numbers 35 and 37. Actual isotope masses and natural abundances are supplied by the question and may differ; the visual is a weighted-mean teaching model, not a mass-spectrometer measurement."
+  }
 }

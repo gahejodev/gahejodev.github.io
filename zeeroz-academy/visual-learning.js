@@ -549,3 +549,35 @@ export function mountNephronModel(container,{language="en"}={}){
  previous.addEventListener("click",()=>{active=Math.max(0,active-1);update()});next.addEventListener("click",()=>{active=Math.min(t.stages.length-1,active+1);update()});reset.addEventListener("click",()=>{active=0;update()});
  update();container.append(panel);return panel;
 }
+
+
+const isotopeCopy = {
+ en:{title:"Isotope abundance explorer",intro:"Change the percentage of two illustrative isotopes and see how their weighted mean changes.",abundance:"Isotope A abundance",isotopeA:"Isotope A · mass 35",isotopeB:"Isotope B · mass 37",result:"Illustrative relative atomic mass",formula:"Weighted-mean calculation",note:"Teaching model only: mass numbers 35 and 37 are used with a complementary pair of percentages. Real isotope masses are not exact whole numbers and actual abundances depend on the element and sample.",reset:"Reset to 75% / 25%",description:"Two isotope bars show their relative abundances. The weighted mean is calculated from mass numbers 35 and 37."},
+ ur:{title:"آئسوٹوپ کی کثرت کا ماڈل",intro:"دو فرضی آئسوٹوپس کی فیصد تبدیل کریں اور دیکھیں کہ وزنی اوسط کیسے بدلتی ہے۔",abundance:"آئسوٹوپ A کی کثرت",isotopeA:"آئسوٹوپ A · کمیت 35",isotopeB:"آئسوٹوپ B · کمیت 37",result:"مثالی نسبتی ایٹمی کمیت",formula:"وزنی اوسط کا حساب",note:"یہ صرف تدریسی ماڈل ہے: کمیت 35 اور 37 کے ساتھ دو تکمیلی فیصد استعمال کیے گئے ہیں۔ حقیقی آئسوٹوپی کمیتیں مکمل عدد نہیں ہوتیں اور اصل کثرت عنصر اور نمونے کے مطابق بدل سکتی ہے۔",reset:"75% / 25% پر واپس جائیں",description:"دو بار آئسوٹوپس کی نسبتی کثرت دکھاتے ہیں۔ وزنی اوسط کمیت 35 اور 37 سے نکالی جاتی ہے۔"},
+ sd:{title:"آئسوٽوپ ڪثرت جو ماڊل",intro:"ٻن فرضي آئسوٽوپس جو سيڪڙو بدلايو ۽ ڏسو ته وزني سراسري ڪيئن بدلجي ٿي۔",abundance:"آئسوٽوپ A جي ڪثرت",isotopeA:"آئسوٽوپ A · ماس 35",isotopeB:"آئسوٽوپ B · ماس 37",result:"مثالي نسبتي ايٽمي ماس",formula:"وزني سراسري جو حساب",note:"هي رڳو تدريسي ماڊل آهي: ماس 35 ۽ 37 سان ٻه مڪمل ڪندڙ سيڪڙو استعمال ڪيا ويا آهن۔ حقيقي آئسوٽوپي ماس مڪمل عدد نه هوندي آهي ۽ اصل ڪثرت عنصر ۽ نموني مطابق بدلجي سگهي ٿي۔",reset:"75% / 25% تي واپس وڃو",description:"ٻه بار آئسوٽوپس جي نسبتي ڪثرت ڏيکارين ٿا۔ وزني سراسري ماس 35 ۽ 37 مان ڪڍي وڃي ٿي۔"}
+};
+let isotopeModelSequence=0;
+export function calculateRelativeAtomicMass(massA=35,massB=37,abundanceA=75){const a=Math.max(0,Math.min(100,Number(abundanceA)||0))/100;return Number(massA)*a+Number(massB)*(1-a);}
+export function mountIsotopeAbundanceModel(container,{language="en"}={}){
+ if(!container||container.querySelector('[data-visualization="isotope-abundance"]'))return null;
+ const lang=["en","ur","sd"].includes(language)?language:"en",t=isotopeCopy[lang],uid=++isotopeModelSequence;
+ const panel=makeNode("section","lesson-visualization isotope-visualization");panel.dataset.visualization="isotope-abundance";panel.setAttribute("role","region");panel.dir=lang==="en"?"ltr":"rtl";
+ const heading=makeNode("h4","isotope-heading",t.title);heading.id="isotopeHeading"+uid;panel.setAttribute("aria-labelledby",heading.id);panel.append(heading,makeNode("p","isotope-intro",t.intro));
+ const controls=makeNode("div","isotope-controls"),sliderId="isotopeAbundance"+uid,label=makeNode("label","isotope-control-label",t.abundance),output=makeNode("output","isotope-value","75%");
+ label.htmlFor=sliderId;output.htmlFor=sliderId;label.append(output);
+ const slider=makeNode("input","isotope-range");slider.type="range";slider.id=sliderId;slider.min="0";slider.max="100";slider.step="1";slider.value="75";slider.setAttribute("aria-describedby","isotopeModelNote"+uid);controls.append(label,slider);panel.append(controls);
+ const titleId="isotopeSvgTitle"+uid,descId="isotopeSvgDesc"+uid,plot=makeSvg("svg",{viewBox:"0 0 360 132",class:"isotope-plot",role:"img","aria-labelledby":titleId+" "+descId});
+ const svgTitle=makeSvg("title",{id:titleId});svgTitle.textContent=t.title;const svgDesc=makeSvg("desc",{id:descId});svgDesc.textContent=t.description;
+ const text=(x,y,value,anchor="start")=>{const el=makeSvg("text",{x,y,fill:"#40516c","font-size":"10","font-weight":"700","text-anchor":anchor});el.textContent=value;return el;};
+ const bgA=makeSvg("rect",{x:126,y:28,width:190,height:18,rx:8,fill:"#e5ebf4"}),bgB=makeSvg("rect",{x:126,y:82,width:190,height:18,rx:8,fill:"#e5ebf4"});
+ const barA=makeSvg("rect",{x:126,y:28,width:142.5,height:18,rx:8,fill:"#3157d5"}),barB=makeSvg("rect",{x:126,y:82,width:47.5,height:18,rx:8,fill:"#15966b"});
+ const labelA=text(8,41,t.isotopeA),labelB=text(8,95,t.isotopeB),percentA=text(350,41,"75%","end"),percentB=text(350,95,"25%","end");
+ plot.append(svgTitle,svgDesc,bgA,bgB,barA,barB,labelA,labelB,percentA,percentB);panel.append(plot);
+ const readouts=makeNode("div","isotope-readouts");readouts.setAttribute("aria-live","polite");readouts.setAttribute("aria-atomic","true");
+ const result=makeNode("strong","isotope-result","35.50"),resultLabel=makeNode("span","isotope-result-label",t.result);readouts.append(resultLabel,result);panel.append(readouts);
+ const formula=makeNode("p","isotope-formula","");panel.append(makeNode("p","isotope-formula-label",t.formula),formula);
+ const note=makeNode("p","isotope-note",t.note);note.id="isotopeModelNote"+uid;panel.append(note);
+ const reset=makeNode("button","isotope-reset",t.reset);reset.type="button";reset.setAttribute("aria-controls",sliderId);panel.append(reset);
+ const update=()=>{const a=Number(slider.value),b=100-a,mean=calculateRelativeAtomicMass(35,37,a);output.textContent=a+"%";barA.setAttribute("width",String(190*a/100));barB.setAttribute("width",String(190*b/100));percentA.textContent=a+"%";percentB.textContent=b+"%";result.textContent=mean.toFixed(2);formula.textContent="Ar = (35 × "+a+" + 37 × "+b+") ÷ 100 = "+mean.toFixed(2);svgDesc.textContent=t.description+" "+t.isotopeA+": "+a+"%. "+t.isotopeB+": "+b+"%.";};
+ slider.addEventListener("input",update);reset.addEventListener("click",()=>{slider.value="75";update();slider.focus()});update();container.append(panel);return panel;
+}

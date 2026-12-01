@@ -1,6 +1,6 @@
 # ZEEROZ AI STUDIO
 
-Standalone source repository for the Zeeroz lesson video creator.
+Standalone app source folder inside the private gahejodev/zeeroz-academy-source repository. The existing root deployment workflow publishes this folder to the public Pages app; no duplicate Studio repository is used.
 
 ## Live application
 https://gahejodev.github.io/zeeroz-ai-studio/
@@ -103,3 +103,11 @@ Urdu voice synthesis and video recording run in the browser. Firebase browser co
 - To make the video available to all students (not only the Studio browser/device), add both the exported MP4/WebM and its matching `.video.json` sidecar to `zeeroz-academy/videos/` in the private source repository, then deploy. The existing Pages workflow builds `video-library.json` automatically from valid sidecars and publishes the video with the site. No token is embedded in the browser and no paid storage is introduced.
 - For a phone-friendly GitHub browser upload, keep each MP4/WebM below 25 MiB; the manifest builder rejects larger files. GitHub itself warns above 50 MiB and blocks regular Git files above 100 MiB. GitHub Pages also caps a published site at 1 GB and has a soft 100 GB/month bandwidth limit. Keep exports short (prefer 720p) and prune old public videos deliberately; this is static hosting, not unlimited media hosting. Sources: https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github and https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits.
 - Local IndexedDB videos are device/browser-specific and can be cleared by browser storage cleanup; keep the downloaded export as the durable original. Publicly published videos are served as static website files.
+
+
+## Guided first-run workflow — 2026-11-30
+- The Studio page now presents one recommended four-step path before the advanced controls: select an Academy lesson, choose English/Urdu narration, generate and review the complete video, then save it to the Social Queue for approval.
+- The guide separates optional voice-only tools, external audio and optional AI B-roll from the default one-click path. It also states that Sindhi storyboard text is supported but verified Sindhi neural narration is not yet available.
+- This is an instructional UI improvement only. It adds no JavaScript package, network request, account, API key, storage provider or billing requirement. The existing browser-local renderer, local voice models, MediaRecorder export and approval-first queue are unchanged.
+- Free browser capabilities remain browser/device dependent: HTMLCanvasElement.captureStream() and MediaRecorder are widely available, but a reported MIME type does not guarantee that a long encode will finish on a low-memory phone. IndexedDB is asynchronous same-origin storage; browser quota and eviction policies vary, so downloaded exports remain the durable copy.
+- References: https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/captureStream ; https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder ; https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
