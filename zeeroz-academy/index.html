@@ -318,7 +318,7 @@ section{scroll-margin-top:78px}
 <style id="home-language-style">.home-language{display:inline-flex;align-items:center;gap:6px;color:#65718a;font-size:11px;font-weight:850;white-space:nowrap}.home-language select{border:1px solid #d8e2f2;border-radius:9px;background:#fff;color:#17213b;padding:7px 8px;font:inherit;font-weight:800;max-width:104px}.home-language:focus-within select{outline:3px solid #ffd12f;outline-offset:2px}@media(max-width:760px){.home-language{width:100%;justify-content:flex-end;padding:7px 0}.home-language select{min-height:38px}}</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home"><span class="mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a><button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button><nav class="links" id="primaryNav"><a href="#pathways">Explore Learning</a><a href="video-library.html">Video Lessons</a><a href="#visual-learning-lab">Interactive Lab</a><a href="#study-desk">Study Desk</a><a href="./student-login.html">Student Login</a><label class="home-language" for="homeLanguage"><span>Language</span><select id="homeLanguage" aria-label="Choose site language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label><a href="#install-app" class="install-nav" id="zeerozInstallNav">Install App</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home"><span class="mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a><button class="menu" id="primaryNavToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">☰</button><nav class="links" id="primaryNav"><a href="#pathways">Explore Learning</a><a href="video-library.html">Video Lessons</a><a href="#visual-learning-lab">Interactive Lab</a><a href="#study-desk">Study Desk</a><a href="./student-login.html">Student Login</a><label class="home-language" for="homeLanguage"><span>Language</span><select id="homeLanguage" aria-label="Choose site language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label><a href="#install-app" class="install-nav" id="zeerozInstallNav">Install App</a></nav></div></header>
 <main id="home">
 <section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Your learning journey starts here</span><h1>Learn Today.<br><span>Lead Tomorrow.</span></h1><p>One growing platform for school education, competitive exam preparation and practical digital learning resources.</p><div class="actions"><a class="btn primary" href="#pathways">Explore learning pathways <span aria-hidden="true">→</span></a><a class="btn secondary" href="./student-login.html">Student Login</a></div><div class="hero-trust"><span>School Classes IX–XII</span><i></i><span>Job & Test Prep</span><i></i><span>Science Simulations</span></div></div><div class="hero-art brand-stage" aria-label="Interactive Zeeroz Academy 3D logo">
   <div class="brand-halo"></div>
@@ -819,6 +819,28 @@ const equilibriumTarget=document.getElementById("equilibriumHomeDemo");
 if(equilibriumTarget){let language="en";try{language=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}mountChemicalEquilibriumModel(equilibriumTarget,{language});}
 const circulationTarget=document.getElementById("circulationHomeDemo");
 if(circulationTarget){let language="en";try{language=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}mountCirculationModel(circulationTarget,{language});}
+</script>
+<script>
+(() => {
+  const button = document.getElementById("primaryNavToggle");
+  const nav = document.getElementById("primaryNav");
+  if (!button || !nav) return;
+  const setOpen = (open) => {
+    nav.classList.toggle("open", open);
+    button.setAttribute("aria-expanded", String(open));
+    button.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  };
+  button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
+  nav.addEventListener("click", (event) => { if (event.target.closest("a")) setOpen(false); });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("open")) { setOpen(false); button.focus(); }
+  });
+  document.addEventListener("click", (event) => {
+    if (!nav.contains(event.target) && !button.contains(event.target)) setOpen(false);
+  });
+  const desktop = window.matchMedia("(min-width: 761px)");
+  desktop.addEventListener?.("change", (event) => { if (event.matches) setOpen(false); });
+})();
 </script>
 <script type="module" src="./home-language.js?v=2026-11-29"></script>
 </body></html>
