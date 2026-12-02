@@ -316,6 +316,25 @@ section{scroll-margin-top:78px}
 </script>
 
 <style id="home-language-style">.home-language{display:inline-flex;align-items:center;gap:6px;color:#65718a;font-size:11px;font-weight:850;white-space:nowrap}.home-language select{border:1px solid #d8e2f2;border-radius:9px;background:#fff;color:#17213b;padding:7px 8px;font:inherit;font-weight:800;max-width:104px}.home-language:focus-within select{outline:3px solid #ffd12f;outline-offset:2px}@media(max-width:760px){.home-language{width:100%;justify-content:flex-end;padding:7px 0}.home-language select{min-height:38px}}</style>
+<style id="discovery-preview-style">
+.discovery-preview{padding:34px 0 20px;background:linear-gradient(180deg,#f3f7ff 0%,#fff 100%)}
+.discovery-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(220px,.85fr);gap:24px;align-items:center;padding:26px;border:1px solid #dce7fa;border-radius:24px;background:linear-gradient(120deg,#fff 0%,#f4f8ff 65%,#e9f8fb 100%);box-shadow:0 14px 36px #102b6410}
+.discovery-kicker{display:inline-flex;padding:6px 10px;border-radius:30px;background:#e8f0ff;color:#2452b8;font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+.discovery-card h2{margin:12px 0 8px;color:#101b3d;font-size:clamp(22px,3vw,32px);letter-spacing:-.7px}
+.discovery-card p{max-width:650px;color:#596782;line-height:1.65;margin:0 0 15px;font-size:14px}
+.discovery-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.discovery-tags span{padding:6px 10px;border-radius:30px;background:#fff;border:1px solid #dfe8f6;color:#33476f;font-size:11px;font-weight:750}
+.discovery-action{border:0;border-radius:11px;background:#0757e8;color:white;padding:12px 16px;font:inherit;font-size:13px;font-weight:850;cursor:pointer;min-height:44px}
+.discovery-action:focus-visible{outline:3px solid #ffd12f;outline-offset:3px}
+.discovery-reveal{margin-top:14px;padding:13px 15px;border-left:3px solid #13a6a6;background:#eef9f8;border-radius:0 12px 12px 0;color:#264b58;font-size:13px;line-height:1.65}
+.discovery-reveal[hidden]{display:none}
+.discovery-art{min-height:180px;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:18px;background:radial-gradient(circle at 50% 28%,#fff7c8 0 8%,transparent 9%),linear-gradient(145deg,#dff4ff,#e8edff)}
+.discovery-sun{position:absolute;top:22px;right:22%;width:42px;height:42px;border-radius:50%;background:#ffd34f;box-shadow:0 0 0 12px #ffd34f2c,0 0 42px #ffd34f80}
+.discovery-panel{position:relative;width:160px;height:92px;margin-top:42px;transform:skewY(-12deg) rotate(-3deg);border:5px solid #244a8d;border-radius:8px;background:repeating-linear-gradient(90deg,transparent 0 37px,#9edcf4 38px 40px),repeating-linear-gradient(0deg,#1550a1 0 26px,#9edcf4 27px 29px);box-shadow:0 16px 24px #17376b35}
+.discovery-panel:after{content:"";position:absolute;left:50%;top:100%;width:5px;height:26px;background:#526b91;transform:translateX(-50%)}
+.discovery-caption{position:absolute;bottom:12px;left:14px;color:#38527a;font-size:10px;font-weight:850;letter-spacing:.08em}
+@media(max-width:700px){.discovery-preview{padding:20px 0 10px}.discovery-card{grid-template-columns:1fr;gap:15px;padding:19px;border-radius:19px}.discovery-art{min-height:145px;grid-row:1}.discovery-panel{transform:scale(.85) skewY(-12deg) rotate(-3deg);margin-top:32px}.discovery-card h2{font-size:24px}.discovery-card p{font-size:13px}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#home"><span class="mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a><button class="menu" id="primaryNavToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">☰</button><nav class="links" id="primaryNav"><a href="#pathways">Explore Learning</a><a href="video-library.html">Video Lessons</a><a href="#visual-learning-lab">Interactive Lab</a><a href="#study-desk">Study Desk</a><a href="./student-login.html">Student Login</a><label class="home-language" for="homeLanguage"><span>Language</span><select id="homeLanguage" aria-label="Choose site language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label><a href="#install-app" class="install-nav" id="zeerozInstallNav">Install App</a></nav></div></header>
@@ -347,6 +366,21 @@ section{scroll-margin-top:78px}
   <span class="float f1">School Learning</span><span class="float f2">Exam Preparation</span><span class="float f3">Digital Skills</span>
 </div></div></section>
 
+<section class="discovery-preview" id="discovery-preview" aria-labelledby="discoveryTitle">
+ <div class="wrap">
+  <article class="discovery-card">
+   <div>
+    <span class="discovery-kicker" id="discoveryEyebrow">A real-world question</span>
+    <h2 id="discoveryTitle">How does sunlight become electricity?</h2>
+    <p id="discoveryIntro">Explore the science inside a solar panel. Start with a simple question, then uncover the idea behind the technology.</p>
+    <div class="discovery-tags" aria-label="What you can explore"><span id="discoveryTag1">Light energy</span><span id="discoveryTag2">Silicon cells</span><span id="discoveryTag3">Electric current</span></div>
+    <button class="discovery-action" id="discoveryRevealButton" type="button" aria-expanded="false" aria-controls="discoveryReveal">Reveal the science <span aria-hidden="true">→</span></button>
+    <div class="discovery-reveal" id="discoveryReveal" hidden>Sunlight carries energy in photons. In a solar cell, light can free charge carriers in a semiconductor such as silicon; the cell's internal electric field helps drive charge through an external circuit. This is a simplified introduction, not a full engineering design.</div>
+   </div>
+   <div class="discovery-art" role="img" aria-label="Illustration of sunlight shining on a solar panel"><span class="discovery-sun"></span><span class="discovery-panel"></span><span class="discovery-caption">SUNLIGHT → ELECTRICITY</span></div>
+  </article>
+ </div>
+</section>
 
 <section class="visual-lab" id="visual-learning-lab" aria-labelledby="visualLabTitle">
  <div class="wrap">
