@@ -90,8 +90,8 @@ Urdu voice synthesis and video recording run in the browser. Firebase browser co
 
 
 ## Mobile-friendly 9:16 export quality — 2026-11-29
-- The 3D teacher Reel export keeps Full HD 1080 × 1920 at 30 fps as the default.
-- A new optional Mobile-friendly HD preset records at 720 × 1280 and 24 fps with a target video bitrate of 1.8 Mbps instead of 3.5 Mbps. It uses about 55.6% fewer canvas pixels per frame; audio remains at 128 kbps.
+- The Mobile-friendly HD preset at 720 × 1280 and 24 fps is the default.
+- Optional Full HD at 1080 × 1920 and 30 fps remains available, with a target video bitrate of 3.5 Mbps instead of 1.8 Mbps for the 720p preset. It uses about 55.6% fewer canvas pixels per frame; audio remains at 128 kbps.
 - The drawing layout uses the same 1080 × 1920 logical coordinate system and scales to the selected output canvas. The selected quality is locked while recording to avoid mismatched labels and output dimensions.
 - Lower resolution/bitrate may reduce encoder and memory pressure on constrained phones, but browser/device encoders can ignore target bitrates or still fail on long recordings. It is a lower-detail option, not a guarantee.
 - Free resources: native Canvas 2D setTransform(), HTMLCanvasElement.captureStream() and MediaRecorder only; no third-party library, API key, subscription, card, cloud storage or billing activation. Canvas captureStream is widely available on modern browsers; the browser still determines actual codecs and encoding behavior.

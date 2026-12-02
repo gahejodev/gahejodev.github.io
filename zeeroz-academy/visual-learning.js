@@ -581,3 +581,186 @@ export function mountIsotopeAbundanceModel(container,{language="en"}={}){
  const update=()=>{const a=Number(slider.value),b=100-a,mean=calculateRelativeAtomicMass(35,37,a);output.textContent=a+"%";barA.setAttribute("width",String(190*a/100));barB.setAttribute("width",String(190*b/100));percentA.textContent=a+"%";percentB.textContent=b+"%";result.textContent=mean.toFixed(2);formula.textContent="Ar = (35 × "+a+" + 37 × "+b+") ÷ 100 = "+mean.toFixed(2);svgDesc.textContent=t.description+" "+t.isotopeA+": "+a+"%. "+t.isotopeB+": "+b+"%.";};
  slider.addEventListener("input",update);reset.addEventListener("click",()=>{slider.value="75";update();slider.focus()});update();container.append(panel);return panel;
 }
+
+
+const cellStructureCopy = {
+ en: {
+  title:"Explore eukaryotic cell structures",
+  intro:"Switch between a typical plant cell and an animal cell, then select a structure to connect its position with its function.",
+  cellType:"Cell type",plant:"Plant cell",animal:"Animal cell",select:"Select a structure",selected:"Selected structure",
+  note:"Simplified schematic, not to scale. Specialised cells may differ in shape and organelle content.",
+  svgTitle:"Simplified plant and animal cell diagrams",
+  svgDescription:"A selectable schematic of a typical plant cell and animal cell. Choose a structure in the list to read its main function.",
+  structures:{
+   cellWall:{name:"Cell wall",detail:"A strong, cellulose-rich outer layer that supports the plant cell, helps it keep its shape and resists excess water uptake."},
+   cellMembrane:{name:"Cell membrane",detail:"A selectively permeable phospholipid bilayer with proteins. It regulates exchange and helps cells receive signals."},
+   nucleus:{name:"Nucleus",detail:"The nucleus contains most of the cell's DNA and helps regulate gene expression and cell activities."},
+   nucleolus:{name:"Nucleolus",detail:"The nucleolus makes ribosomal RNA and assembles ribosomal subunits before they leave the nucleus."},
+   mitochondria:{name:"Mitochondria",detail:"Mitochondria carry out key stages of aerobic respiration and produce much of the ATP used by the cell."},
+   ribosomes:{name:"Ribosomes",detail:"Ribosomes translate messenger RNA and assemble amino acids into proteins."},
+   roughER:{name:"Rough endoplasmic reticulum (RER)",detail:"Ribosome-studded rough ER helps make and fold proteins destined for membranes, organelles or secretion."},
+   smoothER:{name:"Smooth endoplasmic reticulum (SER)",detail:"Smooth ER synthesises lipids, participates in detoxification and can store calcium ions."},
+   golgi:{name:"Golgi apparatus",detail:"The Golgi modifies, sorts and packages proteins and lipids into vesicles for delivery."},
+   lysosome:{name:"Lysosome",detail:"Lysosomes contain digestive enzymes that break down material and recycle worn-out cell components."},
+   peroxisome:{name:"Peroxisome",detail:"Peroxisomes carry out oxidation reactions and use catalase to break down harmful hydrogen peroxide."},
+   chloroplast:{name:"Chloroplast",detail:"Chloroplasts contain chlorophyll and convert light energy into chemical energy during photosynthesis."},
+   vacuole:{name:"Central vacuole",detail:"The large plant-cell vacuole stores water and dissolved substances; its contents help maintain turgor pressure."},
+   centriole:{name:"Centrioles",detail:"Centrioles help organise microtubules in many animal cells, including the organisation of the centrosome."},
+   cytoskeleton:{name:"Cytoskeleton",detail:"A network of protein filaments that supports cell shape and helps movement and intracellular transport."},
+   glyoxysome:{name:"Glyoxysome",detail:"In germinating oil-rich seeds, glyoxysomes help convert stored lipids into compounds that can support seedling growth."}
+  }
+ },
+ ur: {
+  title:"یوکاریوٹک خلیے کی ساختیں دریافت کریں",
+  intro:"عام پودے اور جانور کے خلیے میں تبدیلی کریں، پھر کسی ساخت کو منتخب کر کے اس کا مقام اور کام سمجھیں۔",
+  cellType:"خلیے کی قسم",plant:"پودے کا خلیہ",animal:"جانور کا خلیہ",select:"ایک ساخت منتخب کریں",selected:"منتخب ساخت",
+  note:"یہ سادہ خاکہ ہے، پیمانے کے مطابق نہیں۔ مخصوص خلیوں کی شکل اور عضیوں کی موجودگی مختلف ہو سکتی ہے۔",
+  svgTitle:"پودے اور جانور کے خلیے کے سادہ خاکے",
+  svgDescription:"پودے اور جانور کے خلیے کا قابلِ انتخاب خاکہ۔ فہرست سے ساخت منتخب کریں اور اس کا بنیادی کام پڑھیں۔",
+  structures:{
+   cellWall:{name:"خلوی دیوار",detail:"سیلولوز سے بنی مضبوط بیرونی تہہ پودے کے خلیے کو سہارا دیتی، شکل برقرار رکھتی اور زیادہ پانی کے دباؤ کا مقابلہ کرتی ہے۔"},
+   cellMembrane:{name:"خلوی جھلی",detail:"فاسفولیپڈ کی دوہری تہہ اور پروٹینز پر مشتمل منتخب نفوذ پذیر جھلی مادّوں کے تبادلے اور سگنلز کو منظم کرتی ہے۔"},
+   nucleus:{name:"مرکزہ",detail:"مرکزے میں خلیے کا زیادہ تر DNA ہوتا ہے اور یہ جین کے اظہار اور خلیے کی سرگرمیوں کو منظم کرنے میں مدد دیتا ہے۔"},
+   nucleolus:{name:"نیوکلیولس",detail:"نیوکلیولس رائبوسومل RNA بناتا اور رائبوسوم کی ذیلی اکائیاں تیار کرتا ہے۔"},
+   mitochondria:{name:"مائٹوکانڈریا",detail:"مائٹوکانڈریا ہوائی تنفس کے اہم مراحل انجام دیتے اور خلیے کے استعمال کے لیے ATP بناتے ہیں۔"},
+   ribosomes:{name:"رائبوسوم",detail:"رائبوسوم میسنجر RNA کی ہدایات کے مطابق امائنو ایسڈز جوڑ کر پروٹین بناتے ہیں۔"},
+   roughER:{name:"رف اینڈوپلازمک ریٹیکولم (RER)",detail:"رائبوسوم والے رف ER جھلیوں، عضیوں یا اخراج کے لیے پروٹین بنانے اور درست تہہ بندی میں مدد دیتا ہے۔"},
+   smoothER:{name:"اسموتھ اینڈوپلازمک ریٹیکولم (SER)",detail:"اسموتھ ER چکنائیاں بناتا، بعض کیمیائی مادّوں کے اخراج میں مدد دیتا اور کیلشیم ذخیرہ کر سکتا ہے۔"},
+   golgi:{name:"گالجی اپریٹس",detail:"گالجی پروٹین اور چکنائی میں تبدیلی کرتا، انہیں چھانٹتا اور ویسیکلز میں پیک کر کے منزل تک بھیجتا ہے۔"},
+   lysosome:{name:"لائسوسوم",detail:"لائسوسوم کے خامرے مادّوں کو توڑتے اور پرانے یا خراب خلیاتی اجزا کو دوبارہ قابلِ استعمال بناتے ہیں۔"},
+   peroxisome:{name:"پیروکسی سوم",detail:"پیروکسی سوم آکسیڈیشن کے عمل انجام دیتا ہے؛ اس کا کیٹالیز خامرہ نقصان دہ ہائیڈروجن پرآکسائیڈ توڑتا ہے۔"},
+   chloroplast:{name:"کلوروپلاسٹ",detail:"کلوروپلاسٹ میں کلوروفل ہوتا ہے اور ضیائی تالیف کے دوران روشنی کی توانائی کو کیمیائی توانائی میں بدلتا ہے۔"},
+   vacuole:{name:"مرکزی ویکیول",detail:"پودے کے خلیے کا بڑا ویکیول پانی اور حل شدہ مادّے ذخیرہ کرتا ہے اور خلیے کا تناؤ برقرار رکھنے میں مدد دیتا ہے۔"},
+   centriole:{name:"سینٹریولز",detail:"بہت سے جانوروں کے خلیوں میں سینٹریولز مائیکروٹیوبیولز کی تنظیم میں مدد دیتے ہیں۔"},
+   cytoskeleton:{name:"سائٹو اسکیلیٹن",detail:"پروٹین ریشوں کا جال خلیے کی شکل کو سہارا دیتا اور حرکت و اندرونی نقل و حمل میں مدد کرتا ہے۔"},
+   glyoxysome:{name:"گلائی آکسی سوم",detail:"تیل والے بیج کے اگنے کے دوران گلائی آکسی سوم ذخیرہ شدہ چکنائی کو ایسے مرکبات میں بدلنے میں مدد دیتا ہے جو پودے کی ابتدائی نشوونما میں کام آتے ہیں۔"}
+  }
+ },
+ sd: {
+  title:"يوڪاريوٽڪ خليي جون بناوتون ڳوليو",
+  intro:"ٻوٽي ۽ جانور جي عام خليي ۾ مٽايو، پوءِ ڪا بناوت چونڊي ان جي جاءِ ۽ ڪم سمجهو۔",
+  cellType:"خليي جو قسم",plant:"ٻوٽي جو خليو",animal:"جانور جو خليو",select:"ڪا بناوت چونڊيو",selected:"چونڊيل بناوت",
+  note:"هي سادو خاڪو آهي، حقيقي ماپ مطابق ناهي۔ خاص خلين جي شڪل ۽ عضين جي موجودگي مختلف ٿي سگهي ٿي۔",
+  svgTitle:"ٻوٽي ۽ جانور جي خليي جا سادا خاڪا",
+  svgDescription:"ٻوٽي ۽ جانور جي خليي جو چونڊ لائق خاڪو۔ فهرست مان بناوت چونڊيو ۽ ان جو بنيادي ڪم پڙهو۔",
+  structures:{
+   cellWall:{name:"خلوي ڀت",detail:"سيلولوز واري مضبوط ٻاهرين تهه ٻوٽي جي خليي کي سهارو ڏئي ٿي، شڪل قائم رکي ٿي ۽ وڌيڪ پاڻيءَ جي دٻاءَ کي روڪي ٿي۔"},
+   cellMembrane:{name:"خلوي جھلي",detail:"فاسفوليپڊ جي ٻٽي تهه ۽ پروٽينن واري چونڊ نفوذ پذير جھلي مادن جي اچ وڃ ۽ سگنلن کي منظم ڪري ٿي۔"},
+   nucleus:{name:"مرڪز",detail:"مرڪز ۾ خليي جو گهڻو DNA هوندو آهي ۽ اهو جين جي اظهار ۽ خليي جي سرگرمين کي منظم ڪرڻ ۾ مدد ڪري ٿو۔"},
+   nucleolus:{name:"نيوڪليولس",detail:"نيوڪليولس رائبوسومل RNA ٺاهي ٿو ۽ رائبوسوم جون ننڍيون اڪايون تيار ڪري ٿو۔"},
+   mitochondria:{name:"مائٽوڪانڊريا",detail:"مائٽوڪانڊريا هوا واري تنفس جا اهم مرحلا هلائي خليي لاءِ ATP ٺاهين ٿا۔"},
+   ribosomes:{name:"رائبوسوم",detail:"رائبوسوم ميسينجر RNA جي هدايتن موجب امائنو ايسڊ ملائي پروٽين ٺاهين ٿا۔"},
+   roughER:{name:"رف اينڊوپلازمڪ ريٽيڪيولم (RER)",detail:"رائبوسومن وارو رف ER جھلين، عضين يا خارج ٿيڻ لاءِ پروٽين ٺاهڻ ۽ صحيح نموني ويڙهڻ ۾ مدد ڪري ٿو۔"},
+   smoothER:{name:"اسموتھ اينڊوپلازمڪ ريٽيڪيولم (SER)",detail:"اسموتھ ER چرٻيون ٺاهي ٿو، ڪجهه ڪيميائي مادن کي بي اثر ڪرڻ ۾ مدد ڪري ٿو ۽ ڪيلشيم ذخيرو ڪري سگهي ٿو۔"},
+   golgi:{name:"گالجِي اپريٽس",detail:"گالجِي پروٽين ۽ چرٻين ۾ تبديلي ڪري، انهن کي ڇنڊي ويزيڪلز ۾ پيڪ ڪري منزل ڏانهن موڪلي ٿو۔"},
+   lysosome:{name:"لائيسوسوم",detail:"لائيسوسوم جا انزائم مادا ٽوڙين ٿا ۽ پراڻن يا خراب خلوي حصن کي ٻيهر ڪم لائق بڻائين ٿا۔"},
+   peroxisome:{name:"پيروڪسيسوم",detail:"پيروڪسيسوم آڪسيڊيشن جا عمل هلائي ٿو؛ ڪيٽاليز انزائم نقصانڪار هائيڊروجن پرآڪسائيڊ ٽوڙي ٿو۔"},
+   chloroplast:{name:"ڪلوروپلاسٽ",detail:"ڪلوروپلاسٽ ۾ ڪلوروفل هوندو آهي ۽ ضيائي ترڪيب ۾ روشنيءَ جي توانائي کي ڪيميائي توانائي ۾ بدلائي ٿو۔"},
+   vacuole:{name:"مرڪزي ويڪيول",detail:"ٻوٽي جي خليي جو وڏو ويڪيول پاڻي ۽ حل ٿيل مادا رکي ٿو ۽ خليي جو ٽرگر دٻاءُ قائم رکڻ ۾ مدد ڪري ٿو۔"},
+   centriole:{name:"سينٽريولز",detail:"ڪيترن ئي جانورن جي خلين ۾ سينٽريولز مائڪروٽيوبولز جي ترتيب ۾ مدد ڏين ٿا۔"},
+   cytoskeleton:{name:"سائٽو اسڪيليٽن",detail:"پروٽين تندن جو ڄار خليي جي شڪل کي سهارو ڏئي ٿو ۽ حرڪت توڙي اندروني آمدرفت ۾ مدد ڪري ٿو۔"},
+   glyoxysome:{name:"گلائي آڪسي سوم",detail:"تيل وارن ٻجن جي اڀرڻ دوران گلائي آڪسي سوم ذخيرو ٿيل چرٻي کي اهڙن مرڪبن ۾ بدلائڻ ۾ مدد ڪري ٿو جيڪي ٻوٽي جي شروعاتي واڌ لاءِ ڪم اچن ٿا۔"}
+  }
+ }
+};
+const cellStructureItems = [
+ {id:"cellWall",plantOnly:true},{id:"cellMembrane"},{id:"nucleus"},{id:"nucleolus"},
+ {id:"mitochondria"},{id:"ribosomes"},{id:"roughER"},{id:"smoothER"},{id:"golgi"},
+ {id:"lysosome"},{id:"peroxisome"},{id:"chloroplast",plantOnly:true},{id:"vacuole",plantOnly:true},
+ {id:"centriole",animalOnly:true},{id:"cytoskeleton"},{id:"glyoxysome",plantOnly:true}
+];
+let cellStructureSequence=0;
+export function mountCellStructureModel(container,{language="en"}={}){
+ if(!container||container.querySelector('[data-visualization="cell-structure"]'))return null;
+ const t=cellStructureCopy[language]||cellStructureCopy.en,uid=++cellStructureSequence;
+ const panel=makeNode("section","lesson-visualization cell-structure-visualization");
+ panel.dataset.visualization="cell-structure";panel.setAttribute("role","region");
+ const heading=makeNode("h4","cell-structure-heading",t.title);heading.id="cellStructureHeading"+uid;
+ panel.setAttribute("aria-labelledby",heading.id);
+ panel.append(heading,makeNode("p","cell-structure-intro",t.intro));
+ const controls=makeNode("div","cell-structure-controls");
+ const typeGroup=makeNode("div","cell-structure-type-controls");
+ const typeLabel=makeNode("span","cell-structure-control-label",t.cellType);typeLabel.id="cellStructureTypeLabel"+uid;
+ typeGroup.setAttribute("role","group");typeGroup.setAttribute("aria-labelledby",typeLabel.id);typeGroup.append(typeLabel);
+ const plotId="cellStructurePlot"+uid;
+ const plantButton=makeNode("button","",t.plant),animalButton=makeNode("button","",t.animal);
+ for(const button of [plantButton,animalButton]){button.type="button";button.setAttribute("aria-controls",plotId);}
+ plantButton.setAttribute("aria-pressed","true");animalButton.setAttribute("aria-pressed","false");
+ typeGroup.append(plantButton,animalButton);
+ const selectWrap=makeNode("div","cell-structure-select-wrap");
+ const selectLabel=makeNode("label","cell-structure-control-label",t.select);
+ const select=makeNode("select","cell-structure-select");select.id="cellStructureSelect"+uid;selectLabel.htmlFor=select.id;
+ for(const item of cellStructureItems){const option=makeNode("option","",t.structures[item.id].name);option.value=item.id;select.append(option);}
+ select.value="nucleus";selectWrap.append(selectLabel,select);controls.append(typeGroup,selectWrap);panel.append(controls);
+ const titleId="cellStructureSvgTitle"+uid,descId="cellStructureSvgDesc"+uid;
+ const plot=makeSvg("svg",{viewBox:"0 0 360 240",class:"cell-structure-plot",role:"img",id:plotId,"aria-labelledby":titleId+" "+descId});
+ const svgTitle=makeSvg("title",{id:titleId});svgTitle.textContent=t.svgTitle;
+ const svgDesc=makeSvg("desc",{id:descId});svgDesc.textContent=t.svgDescription;
+ plot.append(svgTitle,svgDesc);
+ const addShape=(tag,attrs,organelle)=>{
+  const shape=makeSvg(tag,{...attrs,"data-organelle":organelle,"data-base-stroke":attrs.stroke||"none","data-base-width":attrs["stroke-width"]||"1"});
+  plot.append(shape);return shape;
+ };
+ const addLabel=(id,x,y,plantOnly=false,animalOnly=false)=>{
+  const label=makeSvg("text",{x,y,fill:"#41516c","font-size":"8","font-weight":"700","text-anchor":"middle"});
+  label.textContent=t.structures[id].name;
+  if(plantOnly)label.setAttribute("data-plant-only","true");
+  if(animalOnly)label.setAttribute("data-animal-only","true");
+  plot.append(label);
+ };
+ addShape("rect",{x:14,y:14,width:332,height:206,rx:25,fill:"#e8f2dc",stroke:"#4f8a56","stroke-width":"7","data-plant-only":"true"},"cellWall");
+ addShape("rect",{x:25,y:25,width:310,height:184,rx:19,fill:"#f4f8e9",stroke:"#4c9290","stroke-width":"2","data-plant-only":"true"},"cellMembrane");
+ addShape("ellipse",{cx:180,cy:118,rx:151,ry:96,fill:"#f0f7ff",stroke:"#4c9290","stroke-width":"3","data-animal-only":"true"},"cellMembrane");
+ addShape("ellipse",{cx:178,cy:106,rx:45,ry:36,fill:"#d9d8f6",stroke:"#6661a8","stroke-width":"2"},"nucleus");
+ addShape("circle",{cx:190,cy:105,r:11,fill:"#8d82c8",stroke:"#5d539c","stroke-width":"2"},"nucleolus");
+ addShape("ellipse",{cx:68,cy:106,rx:25,ry:14,fill:"#f5b68f",stroke:"#b56c43","stroke-width":"2"},"mitochondria");
+ addShape("path",{d:"M48 106 C56 93 63 119 72 104 S86 94 89 108",fill:"none",stroke:"#a55e3d","stroke-width":"2"},"mitochondria");
+ addShape("path",{d:"M124 66 C138 52 151 57 164 69 M120 78 C137 64 151 70 163 82 M122 90 C137 78 151 84 161 96",fill:"none",stroke:"#8a62a8","stroke-width":"3","stroke-linecap":"round"},"roughER");
+ addShape("path",{d:"M222 70 C241 56 259 67 250 82 S233 94 250 105 M226 94 C245 82 263 92 255 108",fill:"none",stroke:"#39938d","stroke-width":"3","stroke-linecap":"round"},"smoothER");
+ const ribosomePoints=[[126,62],[139,55],[153,61],[161,73],[123,78],[139,72],[154,81],[126,91],[143,86],[157,94],[235,62],[249,68],[261,82]];
+ for(const point of ribosomePoints)addShape("circle",{cx:point[0],cy:point[1],r:2.4,fill:"#314d86",stroke:"#314d86","stroke-width":"1"},"ribosomes");
+ addShape("path",{d:"M264 145 C278 135 295 137 305 146 M260 155 C278 145 296 148 308 157 M262 165 C279 157 295 160 306 168",fill:"none",stroke:"#d18a3b","stroke-width":"4","stroke-linecap":"round"},"golgi");
+ addShape("circle",{cx:290,cy:69,r:10,fill:"#e9a2a2",stroke:"#a94f58","stroke-width":"2"},"lysosome");
+ addShape("circle",{cx:102,cy:64,r:8,fill:"#d7b7e7",stroke:"#805a9a","stroke-width":"2"},"peroxisome");
+ addShape("ellipse",{cx:68,cy:171,rx:25,ry:13,fill:"#b6df9e",stroke:"#538b48","stroke-width":"2","data-plant-only":"true"},"chloroplast");
+ addShape("path",{d:"M50 169 H86 M54 174 H82 M58 178 H78",fill:"none",stroke:"#4d7f43","stroke-width":"2","data-plant-only":"true"},"chloroplast");
+ addShape("rect",{x:235,y:92,width:75,height:68,rx:12,fill:"#d8eef7",stroke:"#5b9fb2","stroke-width":"2","data-plant-only":"true"},"vacuole");
+ addShape("rect",{x:105,y:173,width:27,height:7,rx:3,fill:"#e7bb76",stroke:"#9b7440","stroke-width":"2","data-animal-only":"true"},"centriole");
+ addShape("rect",{x:116,y:164,width:7,height:25,rx:3,fill:"#e7bb76",stroke:"#9b7440","stroke-width":"2","data-animal-only":"true"},"centriole");
+ addShape("path",{d:"M43 137 C85 122 112 132 145 151 M92 38 C110 52 122 112 145 144 M214 38 C201 69 222 121 250 135 M145 196 C166 174 198 177 220 197",fill:"none",stroke:"#9aa8b9","stroke-width":"1.5","stroke-dasharray":"4 4"},"cytoskeleton");
+ addShape("circle",{cx:105,cy:147,r:7,fill:"#d8c18b",stroke:"#9a7c43","stroke-width":"2","data-plant-only":"true"},"glyoxysome");
+ addLabel("nucleus",178,111);addLabel("mitochondria",68,127);addLabel("golgi",284,184);
+ addLabel("chloroplast",68,192,true);addLabel("vacuole",272,129,true);
+ panel.append(plot);
+ const readout=makeNode("div","cell-structure-readout");readout.setAttribute("aria-live","polite");readout.setAttribute("aria-atomic","true");
+ const selected=makeNode("strong","cell-structure-selected",t.selected);
+ const name=makeNode("strong","cell-structure-name",t.structures.nucleus.name);
+ const detail=makeNode("p","cell-structure-detail",t.structures.nucleus.detail);
+ readout.append(selected,name,detail);panel.append(readout);
+ panel.append(makeNode("p","cell-structure-note",t.note));
+ const update=()=>{
+  const chosen=select.value,record=t.structures[chosen]||t.structures.nucleus;
+  for(const shape of plot.querySelectorAll("[data-organelle]")){
+   const active=shape.getAttribute("data-organelle")===chosen;
+   shape.setAttribute("data-active",active?"true":"false");
+   shape.setAttribute("stroke",active?"#d18a00":shape.getAttribute("data-base-stroke")||"none");
+   shape.setAttribute("stroke-width",active?"4":shape.getAttribute("data-base-width")||"1");
+  }
+  name.textContent=record.name;detail.textContent=record.detail;
+  svgDesc.textContent=t.svgDescription+" "+record.name+": "+record.detail;
+ };
+ const setType=next=>{
+  plantButton.setAttribute("aria-pressed",next==="plant"?"true":"false");
+  animalButton.setAttribute("aria-pressed",next==="animal"?"true":"false");
+  for(const shape of plot.querySelectorAll("[data-plant-only]"))shape.setAttribute("display",next==="plant"?"inline":"none");
+  for(const shape of plot.querySelectorAll("[data-animal-only]"))shape.setAttribute("display",next==="animal"?"inline":"none");
+  for(const option of select.options){const item=cellStructureItems.find(entry=>entry.id===option.value);option.disabled=!!(next==="animal"&&item?.plantOnly||next==="plant"&&item?.animalOnly);}
+  const selectedItem=cellStructureItems.find(entry=>entry.id===select.value);
+  if(!selectedItem||selectedItem.plantOnly&&next==="animal"||selectedItem.animalOnly&&next==="plant")select.value="nucleus";
+  plot.setAttribute("data-cell-type",next);update();
+ };
+ plantButton.addEventListener("click",()=>setType("plant"));
+ animalButton.addEventListener("click",()=>setType("animal"));
+ select.addEventListener("change",update);
+ setType("plant");container.append(panel);return panel;
+}

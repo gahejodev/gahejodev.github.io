@@ -1,7 +1,7 @@
 import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import { collection, doc, getDoc, getDocs, query, where } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 import {sortSequence} from "./course-order.mjs";
-import { mountProjectileModel, mountVseprModel, mountGasParticleModel, mountLiquidModel, mountSolidStructureModel, mountChemicalEquilibriumModel, mountBufferModel, mountCirculationModel, mountNephronModel, mountIsotopeAbundanceModel } from "./visual-learning.js?v=isotope-2026-11-30";
+import { mountProjectileModel, mountVseprModel, mountGasParticleModel, mountLiquidModel, mountSolidStructureModel, mountChemicalEquilibriumModel, mountBufferModel, mountCirculationModel, mountNephronModel, mountIsotopeAbundanceModel, mountCellStructureModel } from "./visual-learning.js?v=cell-structure-2026-12-02";
 
 const $=id=>document.getElementById(id),db=()=>window.ZeerozFirebase.db;
 const selectedLanguage=localStorage.getItem("zeerozCourseLanguage")||"en";
@@ -122,6 +122,7 @@ onAuthStateChanged(window.ZeerozFirebase.auth,async user=>{
     if(lesson.type!=="video"&&lesson.type!=="pdf"&&/Blood Vessels and Circulatory Pathways/i.test(lesson.title||""))mountCirculationModel(item,{language:selectedLanguage});
     if(lesson.type!=="video"&&lesson.type!=="pdf"&&/Kidney Structure and the Nephron/i.test(lesson.title||""))mountNephronModel(item,{language:selectedLanguage});
     if(lesson.type!=="video"&&lesson.type!=="pdf"&&/Atomic structure, isotopes and relative atomic mass/i.test(lesson.title||""))mountIsotopeAbundanceModel(item,{language:selectedLanguage});
+    if(lesson.type!=="video"&&lesson.type!=="pdf"&&/Eukaryotic Organelles/i.test(lesson.title||""))mountCellStructureModel(item,{language:selectedLanguage});
     mountLessonVideos(item,id,chapter.order||i+1,lesson.order||j+1);
     card.append(item);
    });

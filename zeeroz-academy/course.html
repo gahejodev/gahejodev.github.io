@@ -176,6 +176,25 @@ h3.lesson-heading{font-size:18px}h4.lesson-heading{font-size:16px}
 @media(max-width:640px){.circulation-visualization{padding:12px}.circulation-controls button{flex:1 1 115px}.circulation-step-label{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.circulation-visualization *{animation:none!important;transition:none!important}}
 
+
+.cell-structure-visualization{margin:16px 0;padding:16px;background:#f7faff;border:1px solid #dce6f5;border-radius:16px;min-width:0}
+.cell-structure-heading{margin:0 0 6px;color:#17336d;font-size:18px}
+.cell-structure-intro,.cell-structure-note{font-size:13px;color:#5e6b82;line-height:1.55;margin:7px 0 12px}
+.cell-structure-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;margin:12px 0}
+.cell-structure-type-controls{display:flex;gap:8px;flex-wrap:wrap;align-content:start}
+.cell-structure-control-label{display:block;color:#253a65;font-size:12px;font-weight:800;margin-bottom:6px}
+.cell-structure-type-controls button{min-height:44px;border:1px solid #d6e1f2;border-radius:10px;padding:9px 13px;background:#edf3ff;color:#17336d;font-weight:800;cursor:pointer}
+.cell-structure-type-controls button[aria-pressed=true]{background:#173f87;color:#fff;border-color:#173f87}
+.cell-structure-select{width:100%;min-height:44px;border:1px solid #d6e1f2;border-radius:10px;padding:8px 10px;background:#fff;color:#17336d;font:inherit}
+.cell-structure-plot{display:block;width:100%;height:auto;max-height:330px;background:#fff;border:1px solid #e6edf7;border-radius:12px;margin:12px 0}
+.cell-structure-readout{margin:12px 0;padding:13px;background:#fff;border:1px solid #e2eaf5;border-radius:12px}
+.cell-structure-selected{display:block;color:#64728a;font-size:11px}
+.cell-structure-name{display:block;color:#17336d;font-size:16px;margin-top:3px}
+.cell-structure-detail{font-size:13px;color:#4d5d76;line-height:1.55;margin:6px 0 0}
+.cell-structure-note{font-size:11px;margin:8px 0 0}
+.cell-structure-visualization button:focus-visible,.cell-structure-visualization select:focus-visible{outline:3px solid #e6a700;outline-offset:3px}
+@media(max-width:640px){.cell-structure-visualization{padding:12px}.cell-structure-controls{grid-template-columns:1fr}.cell-structure-type-controls button{flex:1 1 120px}.cell-structure-plot{max-height:280px}}
+@media(prefers-reduced-motion:reduce){.cell-structure-visualization *{animation:none!important;transition:none!important}}
 </style></head>
 <body>
 <header class="top"><a class="brand" href="./student-dashboard.html" style="color:white;text-decoration:none">ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></a><a class="btn" href="./student-dashboard.html">My Learning</a></header>
@@ -184,5 +203,5 @@ h3.lesson-heading{font-size:18px}h4.lesson-heading{font-size:16px}
 <div class="learning-toolbar"><h2 class="section-title">Your learning journey</h2><label class="language-control" for="courseLanguage">Lesson language <select id="courseLanguage" aria-label="Choose lesson language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label></div>
 <section id="learningContent" class="empty">Preparing your lessons…</section>
 </main>
-<script type="module" src="./firebase-init.js"></script><script type="module" src="./course.js?v=nephron-2026-11-29"></script>
+<script type="module" src="./firebase-init.js"></script><script type="module" src="./course.js?v=cell-structure-2026-12-02"></script>
 </body></html>

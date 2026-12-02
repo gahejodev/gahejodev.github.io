@@ -2,7 +2,7 @@
   "id": "biology-xi-chapter-3-cell-structure-function",
   "title": "Biology XI — Chapter 3: Cell Structure and Function",
   "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 3 — Cell and Its Organelles (18 periods). Five lessons covering cell theory, microscopy, prokaryotic/eukaryotic cells, organelles, membrane transport, signalling and stem cells, with Urdu/Sindhi explanations and assessments.",
-  "version": "2",
+  "version": "3",
   "chapters": [
     {
       "title": "Chapter 3: Cell Structure and Function",
@@ -38,10 +38,10 @@
         {
           "title": "3.4 Eukaryotic Organelles",
           "type": "text",
-          "content": "## Learning outcomes\nDescribe the functions of major organelles.\n\nThe nucleus stores DNA; the nucleolus assembles ribosomal subunits. Ribosomes synthesise proteins. Rough ER makes proteins for membranes and secretion; smooth ER synthesises lipids, detoxifies chemicals and stores calcium. Golgi apparatus modifies, sorts and packages molecules. Lysosomes digest and recycle materials; peroxisomes carry out oxidation and catalase breaks down hydrogen peroxide. Mitochondria make ATP during aerobic respiration; chloroplasts carry out photosynthesis. The cytoskeleton supports shape, movement and intracellular transport.\n\n**Check your understanding:** Summarise the key idea in your own words.",
+          "content": "## Learning outcomes\nDescribe the functions of major organelles.\n\nThe nucleus stores DNA; the nucleolus assembles ribosomal subunits. Ribosomes synthesise proteins. Rough ER makes proteins for membranes and secretion; smooth ER synthesises lipids, detoxifies chemicals and stores calcium. Golgi apparatus modifies, sorts and packages molecules. Lysosomes digest and recycle materials; peroxisomes carry out oxidation and catalase breaks down hydrogen peroxide. Mitochondria make ATP during aerobic respiration; chloroplasts carry out photosynthesis. The cytoskeleton supports shape, movement and intracellular transport.\n\n**Check your understanding:** Summarise the key idea in your own words.\n\n**Interactive visual learning:** Open the Cell Structure Explorer below. Switch between a typical photosynthetic plant cell and an animal cell, then select each structure to connect its position with its function. The diagram is schematic and not to scale.",
           "explanations": {
-            "ur": "مرکزہ DNA محفوظ کرتا ہے اور نیوکلیولس رائبوسوم کے ذیلی حصے بناتا ہے۔ رائبوسوم پروٹین بناتے ہیں۔ کھردرا ER جھلی اور اخراج کے پروٹین بناتا ہے؛ ہموار ER لپڈ بناتا، زہریلے مادے ختم اور کیلشیم ذخیرہ کرتا ہے۔ گولجی اپریٹس مادوں میں تبدیلی، چھانٹی اور پیکنگ کرتا ہے۔ لائسوسوم ہضم اور ری سائیکلنگ جبکہ پیروکسیسوم آکسیڈیشن کرتے ہیں۔ مائٹوکانڈریا ATP بناتا ہے اور کلوروپلاسٹ ضیائی تالیف کرتے ہیں۔ سائٹواسکیلیٹن شکل، حرکت اور اندرونی نقل و حمل میں مدد دیتا ہے۔",
-            "sd": "مرڪز DNA محفوظ ڪري ٿو ۽ نيوڪليولس رائبوسوم جا حصا ٺاهي ٿو. رائبوسوم پروٽين ٺاهين ٿا. کُرندڙ ER جھلي ۽ خارج ٿيڻ وارا پروٽين ٺاهي ٿو؛ هموار ER لپڊ ٺاهي، زهريلا مادا ختم ۽ ڪيلشيم ذخيرو ڪري ٿو. گولجي اپريٽس مادن ۾ تبديلي، ڇنڊڇاڻ ۽ پيڪنگ ڪري ٿو. لائيسوسوم هضم ۽ ٻيهر استعمال ڪن ٿا؛ پيروڪسي سوم آڪسائيڊيشن ڪن ٿا. مائٽوڪانڊريا ATP ۽ ڪلوروپلاسٽ ضيائي ترڪيب ڪن ٿا. سائٽو اسڪيليٽن شڪل، حرڪت ۽ اندروني آمدرفت ۾ مدد ڪري ٿو."
+            "ur": "مرکزہ DNA محفوظ کرتا ہے اور نیوکلیولس رائبوسوم کے ذیلی حصے بناتا ہے۔ رائبوسوم پروٹین بناتے ہیں۔ کھردرا ER جھلی اور اخراج کے پروٹین بناتا ہے؛ ہموار ER لپڈ بناتا، زہریلے مادے ختم اور کیلشیم ذخیرہ کرتا ہے۔ گولجی اپریٹس مادوں میں تبدیلی، چھانٹی اور پیکنگ کرتا ہے۔ لائسوسوم ہضم اور ری سائیکلنگ جبکہ پیروکسیسوم آکسیڈیشن کرتے ہیں۔ مائٹوکانڈریا ATP بناتا ہے اور کلوروپلاسٹ ضیائی تالیف کرتے ہیں۔ سائٹواسکیلیٹن شکل، حرکت اور اندرونی نقل و حمل میں مدد دیتا ہے۔\n\n**انٹرایکٹو بصری مشق:** نیچے Cell Structure Explorer استعمال کریں۔ پودے اور جانور کے خلیے میں تبدیلی کریں، پھر ہر ساخت منتخب کر کے اس کا مقام اور کام سمجھیں۔ خاکہ وضاحتی ہے اور پیمانے کے مطابق نہیں۔",
+            "sd": "مرڪز DNA محفوظ ڪري ٿو ۽ نيوڪليولس رائبوسوم جا حصا ٺاهي ٿو. رائبوسوم پروٽين ٺاهين ٿا. کُرندڙ ER جھلي ۽ خارج ٿيڻ وارا پروٽين ٺاهي ٿو؛ هموار ER لپڊ ٺاهي، زهريلا مادا ختم ۽ ڪيلشيم ذخيرو ڪري ٿو. گولجي اپريٽس مادن ۾ تبديلي، ڇنڊڇاڻ ۽ پيڪنگ ڪري ٿو. لائيسوسوم هضم ۽ ٻيهر استعمال ڪن ٿا؛ پيروڪسي سوم آڪسائيڊيشن ڪن ٿا. مائٽوڪانڊريا ATP ۽ ڪلوروپلاسٽ ضيائي ترڪيب ڪن ٿا. سائٽو اسڪيليٽن شڪل، حرڪت ۽ اندروني آمدرفت ۾ مدد ڪري ٿو.\n\n**انٽرايڪٽو بصري مشق:** هيٺ Cell Structure Explorer استعمال ڪريو۔ ٻوٽي ۽ جانور جي خليي ۾ مٽايو، پوءِ هر بناوت چونڊي ان جي جاءِ ۽ ڪم سمجهو۔ خاڪو وضاحتي آهي ۽ حقيقي ماپ مطابق ناهي۔"
           }
         },
         {
@@ -708,6 +708,46 @@
           "modelAnswer": "The fluid-mosaic membrane is a selectively permeable phospholipid bilayer with embedded proteins. Passive transport moves substances down a gradient without cellular energy: simple diffusion, osmosis and facilitated diffusion. Active transport uses energy, often ATP, to move substances against an electrochemical gradient. In cell signalling, a ligand binds a specific receptor and initiates signal transduction, producing a cellular response. Stem cells can self-renew and differentiate; they may support tissue repair and disease research, although safety, tumour risk and ethical questions must be considered."
         }
       ]
+    }
+  ],
+  "visualLearning": {
+    "component": "mountCellStructureModel",
+    "lessonTitle": "3.4 Eukaryotic Organelles",
+    "type": "interactive-svg",
+    "controls": [
+      "plant-animal-cell-toggle",
+      "organelle-selector"
+    ],
+    "structures": [
+      "cell wall",
+      "cell membrane",
+      "nucleus",
+      "nucleolus",
+      "mitochondria",
+      "ribosomes",
+      "rough ER",
+      "smooth ER",
+      "Golgi apparatus",
+      "lysosome",
+      "peroxisome",
+      "chloroplast",
+      "central vacuole",
+      "centriole",
+      "cytoskeleton",
+      "glyoxysome"
+    ],
+    "assumptions": "Typical simplified plant and animal cell schematics; not to scale. Organelle presence varies among specialised cell types."
+  },
+  "sourceReferences": [
+    {
+      "title": "DCAR Sindh Biology Curriculum 2024 — Grade XI, Chapter 3: Cell and Its Organelles",
+      "url": "https://dcar.gos.pk/Sindh-Curriculum/Biology%20Curriculum%2019%20August%202024%20with%20Notification.pdf#page=133",
+      "scope": "Official Chapter 03 plan, 18 periods, including eukaryotic organelles and their structure/function outcomes."
+    },
+    {
+      "title": "DCAR Sindh Biology Curriculum 2024 — Grade XI Domain C learning outcomes",
+      "url": "https://dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf#page=29",
+      "scope": "Grade XI cell-domain benchmarks and SLOs for cell structure and organelle identification."
     }
   ]
 }
