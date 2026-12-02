@@ -2,7 +2,7 @@
   "id": "biology-xi-chapter-3-cell-structure-function",
   "title": "Biology XI — Chapter 3: Cell Structure and Function",
   "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 3 — Cell and Its Organelles (18 periods). Five lessons covering cell theory, microscopy, prokaryotic/eukaryotic cells, organelles, membrane transport, signalling and stem cells, with Urdu/Sindhi explanations and assessments.",
-  "version": "4",
+  "version": "5",
   "chapters": [
     {
       "title": "Chapter 3: Cell Structure and Function",
@@ -51,6 +51,33 @@
           "explanations": {
             "ur": "فلوئڈ موزیک جھلی فاسفولیپڈ کی دوہری تہہ ہے جس میں پروٹین ہوتے ہیں؛ پانی دوست سر باہر اور پانی سے دور دمیں اندر ہوتی ہیں۔ سادہ انتشار میں مادہ گریڈینٹ کے ساتھ بغیر ATP حرکت کرتا ہے۔ اوسموسس منتخب جھلی سے پانی کی خالص حرکت ہے۔ سہولت یافتہ انتشار میں چینل یا کیریئر پروٹین ہوتے ہیں مگر ATP نہیں لگتا۔ فعال نقل و حمل توانائی سے مادہ گریڈینٹ کے خلاف لے جاتی ہے؛ اینڈوسائٹوسس مادہ اندر اور ایکسوسائٹوسس باہر نکالتا ہے۔ سیل سگنلنگ میں لیگنڈ رسیپٹر سے جڑ کر پیغام چلاتا ہے۔ اسٹیم سیلز خود تجدید اور تخصص کرتے ہیں؛ ایمبریونک پلوری پوٹینٹ اور کئی بالغ اسٹیم سیلز ملٹی پوٹینٹ ہوتے ہیں۔ ان کے ممکنہ فوائد ٹشو مرمت اور تحقیق ہیں، مگر حفاظت، رسولی اور اخلاقی مسائل بھی ہیں۔",
             "sd": "فلوئڊ موزيڪ جھلي فاسفولپڊ جي ٻٽي تھه آهي، جنهن ۾ پروٽين هوندا آهن؛ پاڻي پسند مٿا ٻاهر ۽ پاڻي کان پاسو ڪندڙ پڇڙيون اندر هونديون آهن. سادي ڊفيوزن ۾ مادو گريڊينٽ سان گڏ ATP کان سواءِ هلي ٿو. اوسموسس چونڊيل جھلي وسيلي پاڻيءَ جي خالص حرڪت آهي. سهولت واري ڊفيوزن ۾ چينل يا ڪيريئر پروٽين هوندا آهن پر ATP نٿو لڳي. فعال آمدرفت توانائي سان مادي کي گريڊينٽ جي ابتڙ کڻي وڃي ٿي؛ اينڊوسائٽوسس مادو اندر ۽ ايڪسوسائٽوسس ٻاهر ڪڍي ٿو. سيل سگنلنگ ۾ ليگنڊ ري سيپٽر سان ڳنڍجي پيغام شروع ڪري ٿو. اسٽيم سيل پاڻ کي ٻيهر پيدا ۽ خاص خلين ۾ بدلجن ٿا؛ ايمبريونڪ پلوري پوٽينٽ ۽ ڪيترائي بالغ ملٽي پوٽينٽ هوندا آهن. فائدا ٽشو مرمت ۽ تحقيق آهن، پر حفاظت، ڳوڙهي ۽ اخلاقي مسئلا به آهن."
+          }
+        },
+        {
+          "title": "3.6 Cell Wall, Middle Lamella and Cell-Surface Specialisation",
+          "type": "text",
+          "content": "## Learning outcomes\nBy the end of this lesson, you should be able to distinguish the primary and secondary cell walls, explain the middle lamella, and relate wall structure to support and transport.\n\n### Why plant cells need a wall\nThe plant cell wall is an extracellular layer outside the plasma membrane. It resists excessive expansion when water enters, helps maintain cell shape and supports tissues. It is not a substitute for the selectively permeable plasma membrane: water and dissolved substances still cross membranes under cellular control.\n\n### Primary wall\nA primary wall forms while a cell is growing. It is relatively thin and flexible, allowing controlled enlargement. Its framework contains cellulose microfibrils embedded in a hydrated matrix of hemicelluloses and pectins, together with wall-associated proteins. Cellulose provides tensile strength; matrix polysaccharides connect and organise the framework. The wall is porous, so it is not an absolute barrier to all dissolved substances.\n\n### Secondary wall\nSome cells deposit a secondary wall on the inner side of the primary wall after cell expansion has largely stopped. It is often thicker and may contain additional cellulose and lignin. Lignification increases rigidity and resistance to compression and water movement. Secondary walls are prominent in many xylem elements and fibres. Not every plant cell develops a secondary wall.\n\n### Middle lamella\nThe middle lamella is a pectin-rich layer between the primary walls of neighbouring plant cells. It acts like a cementing layer that helps hold cells together. During tissue development and fruit softening, changes in pectin can alter cell adhesion.\n\n### Structure–function example\nXylem vessel elements have thick, lignified secondary walls. This helps them resist collapse as water is pulled upward under tension. Their mature conducting elements are dead and hollow, reducing resistance to water flow. By contrast, a young leaf mesophyll cell has a flexible primary wall that permits growth and supports the cell without preventing expansion.\n\n### Common misconception\nThe cell wall is not living cytoplasm, and it is not selectively permeable in the same way as the plasma membrane. The plasma membrane controls exchange; the wall mainly provides mechanical support, protection and shape.\n\n### Quick revision\n- Primary wall: flexible, formed during growth.\n- Secondary wall: deposited inside the primary wall in some cells, often thick and lignified.\n- Middle lamella: pectin-rich adhesive layer between neighbouring cells.\n- Cellulose: major load-bearing wall component; lignin adds rigidity in many secondary walls.\n\n**Check your understanding:** Explain why a xylem vessel benefits from a lignified secondary wall whereas a growing cell needs a flexible primary wall.",
+          "explanations": {
+            "ur": "پودوں کی خلوی دیوار پلازما جھلی کے باہر ہوتی ہے۔ بنیادی دیوار نشوونما کے دوران بنتی ہے اور نسبتاً لچک دار ہوتی ہے؛ اس میں سیلولوز، ہیمی سیلولوز اور پیکٹن شامل ہوتے ہیں۔ ثانوی دیوار بعض خلیوں میں بڑھوتری رکنے کے بعد بنیادی دیوار کے اندر بنتی ہے اور اکثر موٹی اور لگنن والی ہوتی ہے۔ درمیانی لیمیلا پیکٹن سے بھرپور تہہ ہے جو پڑوسی خلیوں کو جوڑتی ہے۔ زائلم کی لگنن والی دیواریں پانی کے کھنچاؤ میں نالیوں کو بیٹھنے سے بچاتی ہیں۔ دیوار بنیادی طور پر سہارا دیتی ہے، جبکہ منتخب طور پر مادوں کے داخلے اور اخراج کو پلازما جھلی کنٹرول کرتی ہے۔",
+            "sd": "ٻوٽن جي خلوي ڀت پلازما جھليءَ کان ٻاهر هوندي آهي. بنيادي ڀت واڌ دوران ٺهي ٿي ۽ نسبتاً لچڪدار هوندي آهي؛ ان ۾ سيلولوز، هيمي سيلولوز ۽ پيڪٽن هوندا آهن. ثانوي ڀت ڪجهه خلين ۾ واڌ بند ٿيڻ کان پوءِ بنيادي ڀت جي اندر ٺهي ٿي ۽ اڪثر ٿلهي ۽ لِگنن واري هوندي آهي. وچولي ليميلا پيڪٽن سان ڀرپور تهه آهي جيڪا پاڙيسري خلين کي ڳنڍي ٿي. زائلم جون لِگنن واريون ڀتيون پاڻيءَ جي ڇڪ سبب نالين کي ويهڻ کان بچائين ٿيون. ڀت سهارو ڏئي ٿي، جڏهن ته چونڊيل مادن جي اچ وڃ کي پلازما جھلي ڪنٽرول ڪري ٿي."
+          }
+        },
+        {
+          "title": "3.7 Plasma Membrane: Structure, Selective Permeability and Transport",
+          "type": "text",
+          "content": "## Learning outcomes\nDescribe the fluid-mosaic model, predict the direction of water movement in simple cases, and distinguish passive transport from energy-requiring transport.\n\n### Fluid-mosaic model\nThe plasma membrane is a dynamic phospholipid bilayer. Each phospholipid has a hydrophilic phosphate-containing head that interacts with water and hydrophobic fatty-acid tails that face inward, away from water. Membrane proteins are embedded in or attached to this bilayer. Some form channels or carriers; others act as receptors, enzymes or attachment points. Cholesterol helps regulate membrane fluidity in many animal-cell membranes, while carbohydrate chains attached to proteins or lipids contribute to cell recognition.\n\nThe membrane is selectively permeable: the ease with which a substance crosses depends on its size, charge, polarity and the presence of suitable transport proteins. Small non-polar molecules such as oxygen and carbon dioxide can diffuse through the lipid region more readily than ions or large polar molecules.\n\n### Passive transport\nPassive transport does not require the cell to supply metabolic energy for the transport step. In simple diffusion, particles move down their concentration gradient, producing net movement from higher to lower concentration until dynamic equilibrium is reached. Molecules still move randomly at equilibrium; there is simply no net movement.\n\nFacilitated diffusion also moves substances down their electrochemical gradient, but uses a specific channel or carrier protein. It does not directly use ATP. For example, many glucose molecules enter cells through carrier proteins by facilitated diffusion when the concentration gradient favours entry.\n\nOsmosis is the net movement of water across a selectively permeable membrane from a region of higher water potential to lower water potential. In introductory problems, this is often described as movement from a more dilute solution towards a more concentrated solution, provided the solute cannot freely cross the membrane. Tonicity predicts the effect on cells: animal cells may swell in a hypotonic solution and shrink in a hypertonic solution; plant cells become turgid in a hypotonic solution because the wall limits expansion, while a hypertonic solution can cause plasmolysis.\n\n### Active transport and bulk transport\nActive transport uses energy to move a substance against its electrochemical gradient through membrane transport proteins. The sodium–potassium pump is a classic animal-cell example: each cycle moves three Na⁺ ions out and two K⁺ ions in, using energy from ATP hydrolysis. This helps maintain ion gradients and membrane potential.\n\nLarge particles or volumes can be moved by vesicles. Endocytosis brings material into the cell by membrane infolding and vesicle formation; exocytosis releases vesicle contents when a vesicle fuses with the plasma membrane. These processes require cellular energy and membrane remodelling.\n\n### Worked example\nA red blood cell is placed in a solution with a lower solute concentration than its cytoplasm. If the solute cannot cross the membrane rapidly, water enters by osmosis. The cell swells and may haemolyse. A plant cell in the same hypotonic condition becomes turgid rather than normally bursting because its cell wall resists expansion.\n\n### Scientific caution\nReal cells contain many solutes and active regulatory systems. The simple hypotonic/isotonic/hypertonic model assumes the relevant solute does not rapidly cross the membrane and that the comparison is made over a stated time.\n\n### Quick revision\nDiffusion and facilitated diffusion move down a gradient; osmosis describes water movement; active transport moves against a gradient using energy; endocytosis and exocytosis move bulk material using vesicles.\n\n**Check your understanding:** Why does facilitated diffusion need a membrane protein but not ATP, whereas the sodium–potassium pump needs both a protein and energy?",
+          "explanations": {
+            "ur": "پلازما جھلی فاسفولیپڈ کی دوہری تہہ ہے۔ پانی دوست سر باہر پانی کی طرف اور پانی سے دور دمیں اندر ہوتی ہیں۔ اس میں چینل، کیریئر اور ریسیپٹر پروٹین بھی ہوتے ہیں۔ سادہ انتشار اور سہولت یافتہ انتشار میں مادہ اپنے ارتکازی یا برقی کیمیائی گریڈینٹ کے ساتھ حرکت کرتا ہے؛ سہولت یافتہ انتشار میں پروٹین مدد دیتا ہے مگر براہ راست ATP استعمال نہیں ہوتا۔ اوسموسس منتخب جھلی سے پانی کی خالص حرکت ہے۔ فعال نقل و حمل توانائی استعمال کر کے مادے کو گریڈینٹ کے خلاف لے جاتی ہے، جیسے سوڈیم پوٹاشیم پمپ۔ اینڈوسائٹوسس مادہ اندر اور ایکسوسائٹوسس باہر منتقل کرتا ہے۔",
+            "sd": "پلازما جھلي فاسفولپڊ جي ٻٽي تهه آهي. پاڻي پسند مٿا ٻاهر پاڻيءَ ڏانهن ۽ پاڻيءَ کان پاسو ڪندڙ پڇڙيون اندر هونديون آهن. ان ۾ چينل، ڪيريئر ۽ ري سيپٽر پروٽين به هوندا آهن. سادي ڊفيوزن ۽ سهولت واري ڊفيوزن ۾ مادو پنهنجي ارتڪازي يا برقي ڪيميائي گريڊينٽ سان گڏ هلندو آهي؛ سهولت واري ڊفيوزن ۾ پروٽين مدد ڪري ٿو پر سڌو ATP استعمال نٿو ٿئي. اوسموسس چونڊيل جھلي وسيلي پاڻيءَ جي خالص حرڪت آهي. فعال آمدرفت توانائي استعمال ڪري مادي کي گريڊينٽ جي ابتڙ کڻي وڃي ٿي، جيئن سوڊيم پوٽاشيم پمپ. اينڊوسائٽوسس مادو اندر ۽ ايڪسوسائٽوسس ٻاهر منتقل ڪري ٿو."
+          }
+        },
+        {
+          "title": "3.8 Cell Signalling, Stem Cells and Cell Division",
+          "type": "text",
+          "content": "## Learning outcomes\nOutline a basic cell-signalling pathway, distinguish major stem-cell potency categories, and explain the purpose and sequence of mitosis and meiosis.\n\n### Cell signalling\nCells coordinate their activities by sending and receiving chemical or physical signals. A signalling molecule (ligand) binds to a receptor that recognises it. Receptors may be on the plasma membrane or inside the cell, depending on the signal's properties. Receptor activation initiates signal transduction: a series of molecular events that may include phosphorylation, second messengers and changes in protein activity. The final response may alter enzyme activity, gene expression, secretion, movement or cell division.\n\nWater-soluble peptide signals commonly bind to cell-surface receptors because they do not pass easily through the hydrophobic membrane interior. Some lipid-soluble steroid hormones can cross the membrane and bind intracellular receptors; the resulting complex can influence gene transcription. A signal affects only cells with an appropriate receptor and functioning response pathway.\n\n### Stem cells\nStem cells can self-renew and can differentiate into specialised cell types. Potency describes the range of cell types a stem cell can produce. Totipotent cells can contribute to all embryonic and extra-embryonic tissues; pluripotent cells can form nearly all body cell types but not, by themselves, a complete organism; multipotent cells can form a more restricted family of related cell types. Adult tissue stem cells are commonly multipotent. Induced pluripotent stem cells (iPSCs) are mature cells reprogrammed to a pluripotent-like state.\n\nPotential applications include modelling disease, testing medicines and investigating tissue repair. Limitations include controlling differentiation, immune compatibility, genetic or epigenetic abnormalities, tumour formation and ethical concerns that vary with the source of cells. A possible application is not the same as an established routine treatment.\n\n### Mitosis\nBefore division, DNA is replicated during S phase of interphase. During mitosis, chromosomes condense; spindle fibres attach to kinetochores; chromosomes align at the cell equator; sister chromatids separate; and new nuclei form. Cytokinesis divides the cytoplasm. Mitosis usually produces two daughter cells with the same chromosome number and, barring mutation or unusual events, very similar genetic information. It supports growth, repair and asexual reproduction in some organisms.\n\n### Meiosis\nMeiosis involves one DNA replication followed by two nuclear divisions. In prophase I, homologous chromosomes pair and crossing over can exchange DNA segments. Homologous pairs separate in meiosis I, reducing chromosome number from diploid to haploid. Sister chromatids separate in meiosis II. The process usually produces four haploid cells that are genetically varied. Independent assortment and crossing over contribute to variation.\n\n### Compare the outcomes\nMitosis: one division, normally two genetically similar daughter cells, chromosome number maintained. Meiosis: two divisions after one replication, normally four genetically varied haploid products, chromosome number halved. In animals, meiosis forms gametes; in plants, meiosis forms spores in the life cycle.\n\n### Case study: a wound and a reproductive cell\nA skin wound is repaired mainly through cell growth and mitosis in suitable tissues. By contrast, the formation of haploid reproductive cells requires meiosis so that fertilisation can restore the diploid chromosome number. Confusing these purposes leads to the misconception that meiosis is simply a faster or more advanced form of mitosis.\n\n### Quick revision\nA signal requires a matching receptor; stem-cell potency describes developmental range; mitosis supports growth and repair; meiosis halves chromosome number and generates genetic variation.\n\n**Check your understanding:** Explain why meiosis is essential in a sexual life cycle and why mitosis is more suitable for replacing damaged skin cells.",
+          "explanations": {
+            "ur": "خلیے کی سگنلنگ میں ایک سگنل مالیکیول (لیگنڈ) مخصوص ریسیپٹر سے جڑتا ہے اور اندرونی پیغام رسانی کا سلسلہ شروع کرتا ہے، جس سے انزائم، جین یا خلیے کا رویہ بدل سکتا ہے۔ اسٹیم سیلز خود تجدید اور تخصص کر سکتے ہیں؛ ٹوٹی پوٹینٹ، پلوری پوٹینٹ اور ملٹی پوٹینٹ خلیوں کی صلاحیت مختلف ہوتی ہے۔ مائٹوسس میں ایک تقسیم کے بعد عموماً دو مشابہ خلیے بنتے ہیں اور کروموسوم کی تعداد برقرار رہتی ہے۔ میوسس میں ایک DNA نقل کے بعد دو تقسیمیں ہوتی ہیں، کروموسوم کی تعداد نصف ہوتی ہے اور عموماً چار جینیاتی طور پر مختلف ہیپلوئڈ خلیے بنتے ہیں۔ کراسنگ اوور اور آزادانہ تقسیم جینیاتی تنوع بڑھاتے ہیں۔",
+            "sd": "خلين جي سگنلنگ ۾ سگنل ماليڪيول (ليگنڊ) مخصوص ري سيپٽر سان ڳنڍجي اندروني پيغام رسائڻ جو سلسلو شروع ڪري ٿو، جنهن سان اينزائم، جين يا خليي جو رويو بدلجي سگهي ٿو. اسٽيم سيل پاڻ کي ٻيهر ٺاهي ۽ خاص خلين ۾ بدلجي سگهن ٿا؛ ٽوٽي پوٽنٽ، پلوري پوٽنٽ ۽ ملٽي پوٽنٽ خلين جون صلاحيتون مختلف آهن. مائٽوسس ۾ هڪ ورهاست کان پوءِ عام طور ٻه هڪجهڙا خليو ٺهن ٿا ۽ ڪروموسوم جو تعداد برقرار رهي ٿو. ميئوسس ۾ هڪ DNA نقل کان پوءِ ٻه ورهاستون ٿين ٿيون، ڪروموسوم جو تعداد اڌ ٿئي ٿو ۽ عام طور چار جينياتي طور مختلف هيپلوئڊ خليو ٺهن ٿا. ڪراسنگ اوور ۽ آزادانه ورهاست جينياتي تنوع وڌائين ٿا."
           }
         }
       ],
@@ -549,6 +576,116 @@
               "explanation": "جسم جا ڪيترائي قسم جا خليو ٺاهي سگهي ٿو."
             }
           }
+        },
+        {
+          "question": "Which statement best distinguishes the primary cell wall from a typical secondary cell wall?",
+          "options": {
+            "A": "The primary wall is formed only after cell death",
+            "B": "The primary wall is flexible during growth; a secondary wall is deposited later in some cells",
+            "C": "The secondary wall is outside the middle lamella",
+            "D": "Only animal cells have secondary walls"
+          },
+          "correctOption": "B",
+          "explanation": "The primary wall permits expansion. A secondary wall is added on its inner side in certain cells after most expansion has stopped."
+        },
+        {
+          "question": "The middle lamella is especially rich in:",
+          "options": {
+            "A": "Pectin",
+            "B": "Chitin",
+            "C": "Peptidoglycan",
+            "D": "Glycogen"
+          },
+          "correctOption": "A",
+          "explanation": "Pectin-rich material in the middle lamella helps cement adjacent plant cells together."
+        },
+        {
+          "question": "Which membrane component most directly provides a hydrophobic interior?",
+          "options": {
+            "A": "Carbohydrate chains",
+            "B": "Phospholipid fatty-acid tails",
+            "C": "Ribosomal RNA",
+            "D": "Cellulose microfibrils"
+          },
+          "correctOption": "B",
+          "explanation": "The non-polar fatty-acid tails face inward, away from the watery environments."
+        },
+        {
+          "question": "A molecule moves down its concentration gradient through a carrier protein without ATP. This is:",
+          "options": {
+            "A": "Primary active transport",
+            "B": "Facilitated diffusion",
+            "C": "Endocytosis",
+            "D": "Exocytosis"
+          },
+          "correctOption": "B",
+          "explanation": "Facilitated diffusion uses a channel or carrier but moves down the gradient without direct ATP use."
+        },
+        {
+          "question": "A red blood cell placed in a strongly hypertonic solution will usually:",
+          "options": {
+            "A": "Swell and burst",
+            "B": "Remain unchanged in all conditions",
+            "C": "Lose water and shrink",
+            "D": "Build a cell wall"
+          },
+          "correctOption": "C",
+          "explanation": "Water leaves the cell by osmosis when the surrounding solution has a higher effective solute concentration."
+        },
+        {
+          "question": "The sodium–potassium pump typically moves, per cycle:",
+          "options": {
+            "A": "2 Na+ out and 3 K+ in",
+            "B": "3 Na+ out and 2 K+ in",
+            "C": "3 Na+ in and 3 K+ out",
+            "D": "Equal numbers of Na+ and K+ in the same direction"
+          },
+          "correctOption": "B",
+          "explanation": "The Na+/K+-ATPase exports three sodium ions and imports two potassium ions per ATP-driven cycle."
+        },
+        {
+          "question": "A peptide hormone usually binds to a cell-surface receptor because it:",
+          "options": {
+            "A": "Is always non-polar",
+            "B": "Cannot readily cross the hydrophobic membrane core",
+            "C": "Contains cellulose",
+            "D": "Must enter the nucleus before binding"
+          },
+          "correctOption": "B",
+          "explanation": "Many peptide signals are water-soluble and act through receptors at the plasma membrane."
+        },
+        {
+          "question": "Which stem-cell potency category can form nearly all body cell types but not, by itself, a complete organism?",
+          "options": {
+            "A": "Unipotent",
+            "B": "Multipotent",
+            "C": "Pluripotent",
+            "D": "Differentiated"
+          },
+          "correctOption": "C",
+          "explanation": "Pluripotent cells can generate derivatives of the three embryonic germ layers but are not totipotent."
+        },
+        {
+          "question": "Crossing over normally occurs during:",
+          "options": {
+            "A": "Prophase I of meiosis",
+            "B": "Anaphase of mitosis",
+            "C": "Telophase II",
+            "D": "Cytokinesis"
+          },
+          "correctOption": "A",
+          "explanation": "Homologous chromosomes pair and exchange corresponding DNA segments during prophase I."
+        },
+        {
+          "question": "A diploid cell with 2n = 12 completes meiosis. Each normal haploid product has:",
+          "options": {
+            "A": "12 chromosomes",
+            "B": "24 chromosomes",
+            "C": "6 chromosomes",
+            "D": "3 chromosomes"
+          },
+          "correctOption": "C",
+          "explanation": "Meiosis reduces the chromosome number by half, so n = 6."
         }
       ],
       "writtenQuestions": [
@@ -706,6 +843,52 @@
             }
           },
           "modelAnswer": "The fluid-mosaic membrane is a selectively permeable phospholipid bilayer with embedded proteins. Passive transport moves substances down a gradient without cellular energy: simple diffusion, osmosis and facilitated diffusion. Active transport uses energy, often ATP, to move substances against an electrochemical gradient. In cell signalling, a ligand binds a specific receptor and initiates signal transduction, producing a cellular response. Stem cells can self-renew and differentiate; they may support tissue repair and disease research, although safety, tumour risk and ethical questions must be considered."
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "A plant cell is placed in a concentrated salt solution. Predict the water movement and describe the likely change to the protoplast. State the process involved.",
+          "modelAnswer": "The external solution has a lower water potential than the cell sap, assuming the salt does not rapidly cross the membrane. Water leaves the cell by osmosis. The vacuole and cytoplasm shrink and the plasma membrane may pull away from the cell wall; this is plasmolysis.",
+          "rubric": [
+            "Identifies outward net water movement by osmosis (2)",
+            "Explains shrinkage of vacuole/protoplast (2)",
+            "Names plasmolysis (1)"
+          ]
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "Explain why a secreted protein passes through the rough ER and Golgi apparatus before leaving the cell.",
+          "modelAnswer": "Ribosomes attached to rough ER synthesise many proteins destined for secretion. The polypeptide enters the ER, where it folds and may undergo initial modification. Transport vesicles carry it to the Golgi apparatus, where it is further modified, sorted and packaged. A secretory vesicle then fuses with the plasma membrane and releases the protein by exocytosis.",
+          "rubric": [
+            "Rough-ER ribosomes and entry/folding (2)",
+            "Golgi modification and sorting (1)",
+            "Vesicle transport and exocytosis (2)"
+          ]
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "Give two differences between mitosis and meiosis and explain why meiosis is needed before fertilisation in a sexual life cycle.",
+          "modelAnswer": "Mitosis has one nuclear division and usually produces two genetically similar daughter cells with the parental chromosome number. Meiosis has two divisions after one DNA replication and usually produces four genetically varied haploid products. Meiosis halves chromosome number so fertilisation restores the diploid number rather than doubling it in every generation.",
+          "rubric": [
+            "Two accurate differences (2)",
+            "Haploid products/chromosome reduction (2)",
+            "Links meiosis to stable chromosome number after fertilisation (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "marks": 10,
+          "question": "Describe the plasma-membrane fluid-mosaic model and compare simple diffusion, facilitated diffusion, osmosis and active transport. Use one example to show how membrane transport supports cell homeostasis.",
+          "modelAnswer": "The plasma membrane is a phospholipid bilayer with hydrophilic heads facing aqueous environments and hydrophobic tails facing inward. Embedded proteins act as channels, carriers, receptors and enzymes; cholesterol and carbohydrate-containing molecules also contribute to membrane properties and recognition. Simple diffusion moves particles down a concentration gradient without a transport protein or direct ATP use. Facilitated diffusion moves selected substances down an electrochemical gradient through channels or carriers, also without direct ATP use. Osmosis is net water movement across a selectively permeable membrane down a water-potential gradient. Active transport uses energy, directly or indirectly, to move substances against an electrochemical gradient. For example, the sodium–potassium pump maintains Na+ and K+ gradients that support cell volume, membrane potential and secondary transport. Selective permeability and regulated transport help cells keep internal conditions within functional limits.",
+          "rubric": [
+            "Accurate phospholipid bilayer orientation and membrane proteins (2)",
+            "Correct simple and facilitated diffusion comparison (2)",
+            "Accurate osmosis definition and gradient direction (2)",
+            "Accurate energy/gradient explanation for active transport (2)",
+            "Relevant homeostasis example and clear scientific organisation (2)"
+          ]
         }
       ]
     }
@@ -748,6 +931,12 @@
       "title": "DCAR Sindh Biology Curriculum 2024 — Grade XI SLO B-11-C-06: Organelle structure and function",
       "url": "https://dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf#page=30",
       "scope": "Official Grade XI SLO B-11-C-06 names SER/RER, ribosomes, Golgi apparatus, lysosomes, peroxisomes, glyoxysomes, vacuoles, mitochondria, plastids, centrioles, cytoskeleton and nucleus."
+    },
+    {
+      "title": "Curriculum of Biology for Sindh Grades IX–XII (2024), Domain C: Cell and its Organelles; Grade XI SLOs B-11-C-01 to B-11-C-09",
+      "url": "https://www.dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf",
+      "accessed": "2026-12-02",
+      "note": "Official DCAR Sindh curriculum; chapter lesson alignment should be checked against the detailed Grade XI sequence before final Exam Ready classification."
     }
   ]
 }
