@@ -2,7 +2,7 @@
   "id": "physics-ix-x-dcar-2024",
   "title": "Physics IX–X (DCAR 2024)",
   "description": "Expanded Grade IX and X learning sequence for Sindh DCAR Physics 2024. Grade-wise domain clusters, worked examples, revision guidance and substantial chapter-specific practice. Unit headings are conceptual clusters, not invented STBB chapter numbers.",
-  "version": "2",
+  "version": "3",
   "curriculumAlignment": "Sindh Curriculum for Physics Grade IX–XII 2024 (DCAR), aligned with national curriculum. Grade IX and X learning clusters are organized by official grade outcomes. STBB listings show English Physics IX and X editions dated 2026; chapter numbers are intentionally not inferred.",
   "sourceReferences": [
     {
@@ -36,11 +36,11 @@
         },
         {
           "title": "Unit 3: Properties of matter and fluids",
-          "content": "Relate density to mass and volume. Explain pressure as force per area and how pressure acts normal to a surface. Describe atmospheric pressure and its variation with altitude; apply pressure ideas to everyday examples.\n\nLearning focus: Apply Newton's laws, weight, momentum and work-energy ideas to familiar situations. Key terms: inertia, momentum, work, energy, power, equilibrium. Worked example: A 4 kg trolley accelerating at 2 m/s² has resultant force F = ma = 8 N.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
+          "content": "Relate density to mass and volume. Explain pressure as force per area and how pressure acts normal to a surface. Describe atmospheric pressure and its variation with altitude; apply pressure ideas to everyday examples.\n\nLearning focus: Calculate density from mass and volume; calculate pressure from force and area; explain why fluid pressure acts normal to a surface and changes with depth. Key terms: density, mass, volume, pressure, force, area, atmospheric pressure. Worked example: A 0.60 kg sample occupies 2.0 × 10⁻⁴ m³. Its density is ρ = m/V = 0.60/(2.0 × 10⁻⁴) = 3.0 × 10³ kg/m³. For a 20 N force on an area of 0.010 m², pressure is P = F/A = 2,000 Pa.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
         },
         {
           "title": "Unit 4: Heat, waves and practical investigation",
-          "content": "Explain temperature and thermal energy, heat transfer and expansion. Describe wave properties, reflection and sound. Plan fair tests, identify variables, record measurements and communicate results with tables and graphs.\n\nLearning focus: Calculate density and pressure and explain thermal transfer and wave behaviour. Key terms: density, pressure, conduction, convection, radiation, wavelength. Worked example: A 0.5 kg block of volume 0.00025 m³ has density 2,000 kg/m³.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
+          "content": "Explain temperature and thermal energy, heat transfer and expansion. Describe wave properties, reflection and sound. Plan fair tests, identify variables, record measurements and communicate results with tables and graphs.\n\nLearning focus: Distinguish temperature from thermal energy; compare conduction, convection and radiation; describe how wave amplitude, wavelength, frequency and speed relate; plan a fair investigation and interpret its graph. Key terms: temperature, internal energy, conduction, convection, radiation, amplitude, wavelength, frequency, period. Worked example: A wave has frequency 25 Hz and wavelength 0.80 m. Its speed is v = fλ = 25 × 0.80 = 20 m/s. In a fair test, change one independent variable, measure the dependent variable consistently and control other relevant factors.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
         }
       ],
       "questions": [
