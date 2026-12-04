@@ -2,7 +2,7 @@
   "id": "chemistry-xi-chapters-1-12",
   "title": "Chemistry XI — Chapters 1–12 Supplementary Course",
   "description": "Chemistry XI supplementary course for Chapters 1–12. Chapter 8 is exam-ready with five trilingual lessons, explained MCQs, model CRQs/ERQs and an interactive buffer model; other chapters retain their individual tiers.",
-  "version": "12",
+  "version": "14",
   "curriculumAlignment": "DCAR Sindh Chemistry Curriculum Grade IX–XII (2024), Grade XI Domain B: Chapter 1 Stoichiometry SLOs C-11-B-50 to C-11-B-59; Chapter 2 Atomic Structure C-11-B-01 to C-11-B-27; Chapter 3 Covalent Bonding C-11-B-32 to C-11-B-39 with polarity cross-link C-11-B-46; Chapter 4 Gases C-11-B-69; Chapter 5 Liquids C-11-B-61 to C-11-B-68. Chapters 1–5 are exam-ready; Chapters 6–12 remain outline-stage. Chapter 8: DCAR 2024 Grade XI SLOs C-11-B-130–142, printed pages 55–56.",
   "sourceReferences": [
     {
@@ -7523,77 +7523,886 @@
     },
     {
       "title": "Chapter 12: Electrochemistry",
-      "description": "Supplementary topic 12: Chapter 12: Electrochemistry.",
+      "description": "Five-lesson, bilingual Grade XI electrochemistry unit covering redox, oxidation numbers, acidic half-reaction balancing, electrode potentials, batteries, fuel cells and corrosion. The chapter title and 12-period allocation are documented in the older notified Sindh Chemistry XI–XII curriculum (2019); DCAR 2024 provides the current cross-grade Chemistry framework but does not reproduce this same Grade XI chapter numbering.",
       "lessons": [
         {
-          "title": "Chapter 12: Electrochemistry — concepts",
+          "title": "12.1 Redox reactions and oxidation numbers",
           "type": "text",
-          "content": "## Learning outcomes\nElectrochemistry links chemical reactions with electrical energy. Oxidation involves loss of electrons and reduction involves gain. Galvanic cells generate electrical energy from spontaneous redox reactions; electrolytic cells use electrical energy to drive non-spontaneous reactions.\n\n## Study task\nDefine the key terms, write the relevant relationship or principle, and solve a short example with units.",
+          "content": "A redox reaction couples oxidation and reduction: oxidation is electron loss and an increase in oxidation number; reduction is electron gain and a decrease. The oxidising agent accepts electrons and is itself reduced; the reducing agent donates electrons and is itself oxidised. Assign oxidation numbers using these rules: an element in its standard form is 0; a monatomic ion equals its charge; oxygen is usually −2; hydrogen is usually +1 with non-metals; the sum equals the overall species charge. Example: in Zn + Cu²⁺ → Zn²⁺ + Cu, Zn changes 0 to +2 (oxidised) and Cu changes +2 to 0 (reduced). Outcomes: identify redox changes, assign oxidation numbers and identify agents. Terms: oxidation, reduction, oxidation number, oxidising agent, reducing agent. Revision: track oxidation-number changes rather than relying only on oxygen/hydrogen rules.",
           "explanations": {
-            "ur": "برقی کیمیا کیمیائی تعاملات اور برقی توانائی کا تعلق بیان کرتی ہے۔ تکسید میں الیکٹران خارج اور اختزال میں الیکٹران حاصل ہوتے ہیں۔ گیلوانک سیل توانائی پیدا اور الیکٹرولائٹک سیل توانائی استعمال کرتا ہے۔",
-            "sd": "اليڪٽروڪيمسٽري ڪيميائي عملن ۽ برقي توانائي جو لاڳاپو ڏيکاري ٿي. آڪسائيڊيشن ۾ اليڪٽران وڃائجن ۽ ريڊڪشن ۾ حاصل ٿين. گيلوانڪ سيل توانائي پيدا ۽ اليڪٽرولائيٽڪ سيل توانائي استعمال ڪري ٿو."
+            "ur": "ریڈوکس تعامل میں تکسید اور اختزال بیک وقت ہوتے ہیں۔ تکسید میں الیکٹران خارج ہوتے اور عددِ تکسید بڑھتا ہے؛ اختزال میں الیکٹران حاصل ہوتے اور عددِ تکسید گھٹتا ہے۔ تکسیدی عامل الیکٹران قبول کر کے خود مختزل ہوتا ہے، جبکہ مختزلی عامل الیکٹران دے کر خود متکسد ہوتا ہے۔ آزاد عنصر کا عددِ تکسید صفر، یک ایٹمی آئن کا عدد اس کے چارج کے برابر ہوتا ہے۔ مثال: Zn + Cu²⁺ → Zn²⁺ + Cu میں زنک 0 سے +2 ہو کر متکسد اور تانبا +2 سے 0 ہو کر مختزل ہوتا ہے۔",
+            "sd": "ريڊوڪس عمل ۾ آڪسائيڊيشن ۽ ريڊڪشن گڏ ٿين ٿا. آڪسائيڊيشن ۾ اليڪٽران وڃائجن ۽ oxidation number وڌي؛ ريڊڪشن ۾ اليڪٽران حاصل ٿين ۽ اهو انگ گهٽجي. آڪسائيڊائيزنگ ايجنٽ اليڪٽران وٺي پاڻ reduce ٿئي ٿو؛ reducing agent اليڪٽران ڏئي پاڻ oxidize ٿئي ٿو. آزاد عنصر جو oxidation number صفر ۽ هڪ ايٽمي آئن جو انگ ان جي چارج برابر هوندو آهي. مثال: Zn + Cu²⁺ → Zn²⁺ + Cu ۾ زنڪ 0 کان +2 ٿي oxidize ۽ ٽامو +2 کان 0 ٿي reduce ٿئي ٿو."
           }
         },
         {
-          "title": "Chapter 12: Electrochemistry — applications and problem solving",
+          "title": "12.2 Half-reactions and balancing in acidic solution",
           "type": "text",
-          "content": "Apply the concepts in chapter 12: electrochemistry to a numerical or conceptual problem. State the known quantities, select the relevant equation or principle, show each step and check whether the answer is physically or chemically reasonable.",
+          "content": "Split a redox equation into oxidation and reduction half-reactions. Balance atoms other than O and H first; balance O with H₂O, H with H⁺, then balance charge with electrons. Multiply half-reactions so electrons cancel, add them and cancel common species. Example: Fe²⁺ → Fe³⁺ + e⁻ (oxidation); MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O (reduction). The combined equation is 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O. Check both atom count and total charge. Outcomes: write half-reactions and balance acidic redox equations. Terms: half-reaction, electron balance, acidic medium. Revision: mass and charge must both balance.",
           "explanations": {
-            "ur": "تصور کو عددی یا تصوری سوال پر لاگو کریں۔ معلوم مقداریں لکھیں، مناسب اصول منتخب کریں، مراحل دکھائیں اور جواب کی معقولیت جانچیں۔",
-            "sd": "تصورن کي عددي يا تصوري سوال تي لاڳو ڪريو. ڏنل مقدارون لکو، مناسب اصول چونڊيو، مرحلا ڏيکاريو ۽ جواب جي معقوليت پرکو."
+            "ur": "ریڈوکس مساوات کو تکسیدی اور اختزالی نصف تعاملات میں تقسیم کریں۔ پہلے آکسیجن اور ہائیڈروجن کے علاوہ دوسرے ایٹم برابر کریں؛ آکسیجن کے لیے H₂O، ہائیڈروجن کے لیے تیزابی محلول میں H⁺ اور چارج کے لیے الیکٹران شامل کریں۔ دونوں نصف تعاملات کو اس طرح ضرب دیں کہ الیکٹران منسوخ ہو جائیں۔ مثال میں Fe²⁺ کے ایک الیکٹران کے اخراج اور permanganate کے پانچ الیکٹران حاصل کرنے کے باعث آہن والے نصف تعامل کو پانچ سے ضرب دیا جاتا ہے۔ آخر میں ایٹم اور کل چارج دونوں جانچیں۔",
+            "sd": "ريڊوڪس مساوات کي آڪسائيڊيشن ۽ ريڊڪشن جي اڌ عملن ۾ ورهايو. پهرين O ۽ H کان سواءِ ٻيا ايٽم برابر ڪريو؛ آڪسيجن لاءِ H₂O، تيزابي محلول ۾ هائيڊروجن لاءِ H⁺ ۽ چارج لاءِ اليڪٽران شامل ڪريو. اڌ عملن کي اهڙي عدد سان ضرب ڏيو جو اليڪٽران ختم ٿي وڃن. مثال ۾ Fe²⁺ هڪ اليڪٽران ڏئي ٿو ۽ permanganate پنج وٺي ٿو، تنهنڪري لوهه واري اڌ عمل کي پنج سان ضرب ڏجي. آخر ۾ ايٽم ۽ ڪل چارج ٻئي چيڪ ڪريو."
+          }
+        },
+        {
+          "title": "12.3 Electrodes, electrode potential and the electrochemical series",
+          "type": "text",
+          "content": "An electrode is a conductor in contact with an electrolyte. Oxidation occurs at the anode and reduction at the cathode in both galvanic and electrolytic cells; electrode signs differ between cell types. Electrode potential describes the tendency of a half-cell to be reduced relative to a reference. Standard electrode potentials are measured under standard conditions relative to the standard hydrogen electrode (SHE), assigned 0.00 V. For a galvanic cell, E°cell = E°cathode − E°anode using reduction potentials. A positive E°cell indicates a spontaneous cell reaction under standard conditions. Outcomes: define anode, cathode, SHE and potential; calculate standard cell voltage. Terms: electrode, electrolyte, half-cell, potential, SHE. Revision: always use reduction potentials consistently.",
+          "explanations": {
+            "ur": "الیکٹروڈ برقی موصل ہے جو الیکٹرولائٹ سے رابطے میں ہوتا ہے۔ اینوڈ پر تکسید اور کیتھوڈ پر اختزال ہوتا ہے، خواہ سیل گیلوانک ہو یا الیکٹرولائٹک؛ دونوں سیلوں میں الیکٹروڈ کے نشانات مختلف ہو سکتے ہیں۔ الیکٹروڈ پوٹینشل نصف سیل کے اختزال کے رجحان کو ظاہر کرتا ہے۔ معیاری پوٹینشل، معیاری ہائیڈروجن الیکٹروڈ کے مقابل ناپا جاتا ہے جس کی قدر 0.00 V مقرر ہے۔ گیلوانک سیل کے لیے E°cell = E°cathode − E°anode ہے۔",
+            "sd": "اليڪٽروڊ اهو موصل آهي جيڪو اليڪٽرولائيٽ سان رابطي ۾ هجي. اينوڊ تي آڪسائيڊيشن ۽ ڪيٿوڊ تي ريڊڪشن ٿيندي آهي؛ گيلوانڪ ۽ اليڪٽرولائيٽڪ سيلن ۾ نشان مختلف ٿي سگهن ٿا. اليڪٽروڊ پوٽينشل اڌ سيل جي reduce ٿيڻ جي لاڙي کي ڏيکاري ٿو. معياري پوٽينشل Standard Hydrogen Electrode جي ڀيٽ ۾ ماپبو آهي، جنهن جي قدر 0.00 V مقرر آهي. گيلوانڪ سيل لاءِ E°cell = E°cathode − E°anode آهي."
+          }
+        },
+        {
+          "title": "12.4 Batteries and fuel cells",
+          "type": "text",
+          "content": "A galvanic cell converts chemical energy from a spontaneous redox reaction into electrical energy. A primary battery is designed for single use; a secondary battery can be recharged by driving the cell reaction in reverse. In a discharging lead–acid battery, Pb is oxidised at the negative electrode and PbO₂ is reduced at the positive electrode in sulfuric acid; charging reverses these reactions using an external power source. A hydrogen–oxygen fuel cell continuously converts supplied reactants into electrical energy; water is the overall product in the common cell. Outcomes: compare primary and secondary batteries, describe lead–acid discharge/recharge and explain a fuel cell. Terms: battery, primary cell, secondary cell, fuel cell. Revision: distinguish stored reactants in a battery from continuously supplied fuel.",
+          "explanations": {
+            "ur": "گیلوانک سیل خودبخود ریڈوکس تعامل کی کیمیائی توانائی کو برقی توانائی میں بدلتا ہے۔ پرائمری بیٹری عموماً ایک بار استعمال ہوتی ہے؛ سیکنڈری بیٹری بیرونی برقی توانائی سے تعامل الٹ کر دوبارہ چارج کی جا سکتی ہے۔ ڈسچارج ہوتی لیڈ ایسڈ بیٹری میں منفی الیکٹروڈ پر Pb متکسد اور مثبت الیکٹروڈ پر PbO₂ مختزل ہوتا ہے؛ چارجنگ میں بیرونی منبع ان تعاملات کو الٹ دیتا ہے۔ ہائیڈروجن آکسیجن فیول سیل مسلسل فراہم کردہ ایندھن سے بجلی بناتا ہے اور مجموعی پیداوار پانی ہے۔",
+            "sd": "گيلوانڪ سيل پاڻمرادو ريڊوڪس عمل جي ڪيميائي توانائي کي برقي توانائي ۾ بدلائي ٿو. پرائمري بيٽري عام طور هڪ ڀيرو استعمال ٿئي ٿي؛ سيڪنڊري بيٽري ٻاهرين بجلي سان عمل ابتو ڪري ٻيهر چارج ٿي سگهي ٿي. ڊسچارج ٿيندڙ lead-acid بيٽري ۾ منفي اليڪٽروڊ تي Pb oxidize ۽ مثبت تي PbO₂ reduce ٿئي ٿو؛ چارج ڪرڻ سان اهي عمل ابتا ٿين ٿا. هائيڊروجن-آڪسيجن fuel cell مسلسل ڏنل ايندھن مان بجلي پيدا ڪري ٿو ۽ مجموعي پيداوار پاڻي آهي."
+          }
+        },
+        {
+          "title": "12.5 Corrosion and its prevention",
+          "type": "text",
+          "content": "Corrosion is the gradual deterioration of a metal through chemical or electrochemical reaction with its environment. Rusting of iron requires oxygen and water; dissolved salts can accelerate it. Prevention methods include barrier coatings (paint, oil or polymer), galvanising with zinc, electroplating, alloying (for example stainless steel) and cathodic protection. Galvanising can protect exposed iron because zinc is more readily oxidised and acts sacrificially. In electroplating, the object to be coated is generally the cathode in a suitable electrolyte containing ions of the coating metal. Outcomes: explain corrosion conditions and compare prevention methods. Terms: corrosion, rust, galvanising, electroplating, sacrificial protection. Case: compare a painted gate with a zinc-coated gate where scratches expose steel. Revision: select a method based on metal, environment, cost and repair needs.",
+          "explanations": {
+            "ur": "زنگ لگنا دھات کا ماحول کے ساتھ کیمیائی یا برقی کیمیائی تعامل سے بتدریج خراب ہونا ہے۔ لوہے کو زنگ لگنے کے لیے آکسیجن اور پانی دونوں درکار ہیں؛ نمکیات عمل تیز کر سکتے ہیں۔ بچاؤ کے طریقوں میں رنگ یا تیل کی تہہ، زنک سے جست کاری، الیکٹروپلیٹنگ، دھاتوں کا آمیزہ اور کیتھوڈک تحفظ شامل ہیں۔ جست کاری میں زنک پہلے متکسد ہو کر لوہے کی قربانی دینے والی حفاظتی تہہ بنتا ہے۔ الیکٹروپلیٹنگ میں عموماً جس چیز پر تہہ چڑھانی ہو اسے مناسب دھاتی آئن والے محلول میں کیتھوڈ بنایا جاتا ہے۔",
+            "sd": "زنگ لڳڻ ڌاتوءَ جو ماحول سان ڪيميائي يا برقي ڪيميائي عمل سبب آهستي خراب ٿيڻ آهي. لوهه کي زنگ لاءِ آڪسيجن ۽ پاڻي ٻئي گهرجن؛ لوڻ عمل تيز ڪري سگهي ٿو. بچاءَ ۾ رنگ يا تيل جي تهه، زنڪ سان galvanising، electroplating، ڌاتن جو ملاوٽ ۽ cathodic protection شامل آهن. Galvanising ۾ زنڪ اڳ oxidize ٿي لوهه کي قرباني واري حفاظت ڏئي ٿو. Electroplating ۾ عام طور جنهن شيءِ تي تهه چاڙهڻي هجي، ان کي مناسب ڌاتي آئن واري محلول ۾ cathode بڻائجي."
           }
         }
       ],
       "questions": [
         {
-          "question": "Which statement best describes chapter 12: electrochemistry?",
+          "question": "In Zn + Cu²⁺ → Zn²⁺ + Cu, which species is oxidised?",
           "options": {
-            "A": "Electrochemistry links chemical reactions with electrical energy. Oxidation involves loss of electrons and reduction involves gain. Galvanic cells generate electrical energy from s",
-            "B": "The topic is unrelated to measurable evidence.",
-            "C": "Units and definitions are unnecessary.",
-            "D": "The concept cannot be applied to problems."
+            "A": "Zn",
+            "B": "Cu²⁺",
+            "C": "Zn²⁺",
+            "D": "Cu"
           },
           "correctOption": "A",
-          "explanation": "Electrochemistry links chemical reactions with electrical energy. Oxidation involves loss of electrons and reduction involves gain. Galvanic cells generate electrical energy from spontaneous redox reactions; electrolytic cells use electrical energy to drive non-spontaneous reactions."
+          "explanation": "Zinc loses two electrons and its oxidation number increases from 0 to +2.",
+          "translations": {
+            "ur": {
+              "question": "In Zn + Cu²⁺ → Zn²⁺ + Cu، زنک کس عمل سے گزرتا ہے؟",
+              "options": {
+                "A": "زنک",
+                "B": "تانبا آئن",
+                "C": "زنک آئن",
+                "D": "تانبا"
+              },
+              "explanation": "Zinc loses two electrons and its oxidation number increases from 0 to +2."
+            },
+            "sd": {
+              "question": "Zn + Cu²⁺ → Zn²⁺ + Cu ۾ زنڪ سان ڪهڙو عمل ٿئي ٿو؟",
+              "options": {
+                "A": "زنڪ",
+                "B": "ٽامو آئن",
+                "C": "زنڪ آئن",
+                "D": "ٽامو"
+              },
+              "explanation": "Zinc loses two electrons and its oxidation number increases from 0 to +2."
+            }
+          }
         },
         {
-          "question": "How should a student solve a problem in chapter 12: electrochemistry?",
+          "question": "The oxidation number of oxygen in most compounds is:",
           "options": {
-            "A": "Guess without identifying quantities.",
-            "B": "Apply the relevant principle, show steps and check units.",
-            "C": "Ignore the stated conditions.",
-            "D": "Use an unrelated equation."
+            "A": "+2",
+            "B": "−2",
+            "C": "0",
+            "D": "−1"
           },
           "correctOption": "B",
-          "explanation": "Electrochemistry links chemical reactions with electrical energy. Oxidation involves loss of electrons and reduction involves gain. Galvanic cells generate electrical energy from spontaneous redox reactions; electrolytic cells use electrical energy to drive non-spontaneous reactions."
+          "explanation": "Oxygen is usually −2, with recognised exceptions such as peroxides.",
+          "translations": {
+            "ur": {
+              "question": "زیادہ تر مرکبات میں آکسیجن کا عددِ تکسید کیا ہوتا ہے؟",
+              "options": {
+                "A": "+2",
+                "B": "−2",
+                "C": "0",
+                "D": "−1"
+              },
+              "explanation": "Oxygen is usually −2, with recognised exceptions such as peroxides."
+            },
+            "sd": {
+              "question": "گهڻن مرڪبن ۾ آڪسيجن جو عام oxidation number ڪيترو آهي؟",
+              "options": {
+                "A": "+2",
+                "B": "−2",
+                "C": "0",
+                "D": "−1"
+              },
+              "explanation": "Oxygen is usually −2, with recognised exceptions such as peroxides."
+            }
+          }
+        },
+        {
+          "question": "An oxidising agent is a substance that:",
+          "options": {
+            "A": "Donates electrons",
+            "B": "Accepts electrons",
+            "C": "Always releases oxygen",
+            "D": "Cannot change"
+          },
+          "correctOption": "B",
+          "explanation": "The oxidising agent accepts electrons and is reduced.",
+          "translations": {
+            "ur": {
+              "question": "تکسیدی عامل کیا کرتا ہے؟",
+              "options": {
+                "A": "الیکٹران دیتا ہے",
+                "B": "الیکٹران قبول کرتا ہے",
+                "C": "ہمیشہ آکسیجن خارج کرتا ہے",
+                "D": "تبدیل نہیں ہوتا"
+              },
+              "explanation": "The oxidising agent accepts electrons and is reduced."
+            },
+            "sd": {
+              "question": "آڪسائيڊائيزنگ ايجنٽ ڇا ڪندو آهي؟",
+              "options": {
+                "A": "اليڪٽران ڏئي ٿو",
+                "B": "اليڪٽران قبول ڪري ٿو",
+                "C": "هميشه آڪسيجن خارج ڪري ٿو",
+                "D": "تبديل نٿو ٿئي"
+              },
+              "explanation": "The oxidising agent accepts electrons and is reduced."
+            }
+          }
+        },
+        {
+          "question": "Reduction is best described as:",
+          "options": {
+            "A": "Loss of electrons",
+            "B": "Gain of electrons",
+            "C": "Increase in oxidation number",
+            "D": "Loss of neutrons"
+          },
+          "correctOption": "B",
+          "explanation": "Reduction is electron gain and a decrease in oxidation number.",
+          "translations": {
+            "ur": {
+              "question": "الیکٹران کی منتقلی کے لحاظ سے اختزال کیا ہے؟",
+              "options": {
+                "A": "الیکٹران کا اخراج",
+                "B": "الیکٹران کا حصول",
+                "C": "عددِ تکسید میں اضافہ",
+                "D": "نیوٹرون کا اخراج"
+              },
+              "explanation": "Reduction is electron gain and a decrease in oxidation number."
+            },
+            "sd": {
+              "question": "اليڪٽران جي منتقلي موجب ريڊڪشن ڇا آهي؟",
+              "options": {
+                "A": "اليڪٽران وڃائڻ",
+                "B": "اليڪٽران حاصل ڪرڻ",
+                "C": "oxidation number وڌڻ",
+                "D": "نيوٽران وڃائڻ"
+              },
+              "explanation": "Reduction is electron gain and a decrease in oxidation number."
+            }
+          }
+        },
+        {
+          "question": "The oxidation number of an element in its uncombined standard form is:",
+          "options": {
+            "A": "+1",
+            "B": "−1",
+            "C": "0",
+            "D": "Depends on mass"
+          },
+          "correctOption": "C",
+          "explanation": "An element in its standard form has oxidation number zero.",
+          "translations": {
+            "ur": {
+              "question": "آزاد عنصری حالت میں عنصر کا عددِ تکسید کیا ہوتا ہے؟",
+              "options": {
+                "A": "+1",
+                "B": "−1",
+                "C": "0",
+                "D": "کمیت پر منحصر"
+              },
+              "explanation": "An element in its standard form has oxidation number zero."
+            },
+            "sd": {
+              "question": "آزاد عنصري حالت ۾ عنصر جو oxidation number ڪيترو هوندو؟",
+              "options": {
+                "A": "+1",
+                "B": "−1",
+                "C": "0",
+                "D": "ڪتلي تي دارومدار"
+              },
+              "explanation": "An element in its standard form has oxidation number zero."
+            }
+          }
+        },
+        {
+          "question": "In an acidic half-reaction, oxygen atoms are balanced by adding:",
+          "options": {
+            "A": "H⁺",
+            "B": "OH⁻",
+            "C": "H₂O",
+            "D": "e⁻"
+          },
+          "correctOption": "C",
+          "explanation": "Add water molecules to balance oxygen atoms.",
+          "translations": {
+            "ur": {
+              "question": "تیزابی نصف تعامل میں آکسیجن کے ایٹم کس سے برابر کیے جاتے ہیں؟",
+              "options": {
+                "A": "H⁺",
+                "B": "OH⁻",
+                "C": "H₂O",
+                "D": "e⁻"
+              },
+              "explanation": "Add water molecules to balance oxygen atoms."
+            },
+            "sd": {
+              "question": "تيزابي اڌ عمل ۾ آڪسيجن جا ايٽم ڪنهن سان برابر ڪبا؟",
+              "options": {
+                "A": "H⁺",
+                "B": "OH⁻",
+                "C": "H₂O",
+                "D": "e⁻"
+              },
+              "explanation": "Add water molecules to balance oxygen atoms."
+            }
+          }
+        },
+        {
+          "question": "In acidic solution, hydrogen atoms are balanced using:",
+          "options": {
+            "A": "H₂O",
+            "B": "H⁺",
+            "C": "O₂",
+            "D": "e⁻"
+          },
+          "correctOption": "B",
+          "explanation": "Hydrogen ions balance hydrogen atoms in acidic solution.",
+          "translations": {
+            "ur": {
+              "question": "تیزابی محلول میں ہائیڈروجن کس سے برابر کی جاتی ہے؟",
+              "options": {
+                "A": "H₂O",
+                "B": "H⁺",
+                "C": "O₂",
+                "D": "e⁻"
+              },
+              "explanation": "Hydrogen ions balance hydrogen atoms in acidic solution."
+            },
+            "sd": {
+              "question": "تيزابي محلول ۾ هائيڊروجن ڪنهن سان برابر ڪبي؟",
+              "options": {
+                "A": "H₂O",
+                "B": "H⁺",
+                "C": "O₂",
+                "D": "e⁻"
+              },
+              "explanation": "Hydrogen ions balance hydrogen atoms in acidic solution."
+            }
+          }
+        },
+        {
+          "question": "The final step when combining balanced half-reactions is to:",
+          "options": {
+            "A": "Keep them on both sides",
+            "B": "Cancel equal electrons",
+            "C": "Change them into protons",
+            "D": "Ignore charge"
+          },
+          "correctOption": "B",
+          "explanation": "Multiply half-reactions to cancel equal numbers of electrons before adding.",
+          "translations": {
+            "ur": {
+              "question": "نصف تعاملات جمع کرتے وقت الیکٹرانوں کے ساتھ کیا کرنا ضروری ہے؟",
+              "options": {
+                "A": "دونوں طرف رکھیں",
+                "B": "برابر الیکٹران منسوخ کریں",
+                "C": "پروٹون بنا دیں",
+                "D": "چارج نظرانداز کریں"
+              },
+              "explanation": "Multiply half-reactions to cancel equal numbers of electrons before adding."
+            },
+            "sd": {
+              "question": "اڌ عمل گڏ ڪرڻ وقت اليڪٽرانن سان ڇا ڪرڻ ضروري آهي؟",
+              "options": {
+                "A": "ٻنهي پاسن تي رکو",
+                "B": "برابر اليڪٽران ختم ڪريو",
+                "C": "پروٽان ۾ بدلايو",
+                "D": "چارج نظرانداز ڪريو"
+              },
+              "explanation": "Multiply half-reactions to cancel equal numbers of electrons before adding."
+            }
+          }
+        },
+        {
+          "question": "Oxidation takes place at the:",
+          "options": {
+            "A": "Cathode",
+            "B": "Anode",
+            "C": "Salt bridge",
+            "D": "Voltmeter"
+          },
+          "correctOption": "B",
+          "explanation": "Oxidation occurs at the anode in both galvanic and electrolytic cells.",
+          "translations": {
+            "ur": {
+              "question": "تکسید کس الیکٹروڈ پر ہوتی ہے؟",
+              "options": {
+                "A": "کیتھوڈ",
+                "B": "اینوڈ",
+                "C": "سالٹ برج",
+                "D": "وولٹ میٹر"
+              },
+              "explanation": "Oxidation occurs at the anode in both galvanic and electrolytic cells."
+            },
+            "sd": {
+              "question": "آڪسائيڊيشن ڪهڙي اليڪٽروڊ تي ٿئي ٿي؟",
+              "options": {
+                "A": "ڪيٿوڊ",
+                "B": "اينوڊ",
+                "C": "سالٽ برج",
+                "D": "وولٽ ميٽر"
+              },
+              "explanation": "Oxidation occurs at the anode in both galvanic and electrolytic cells."
+            }
+          }
+        },
+        {
+          "question": "Reduction takes place at the:",
+          "options": {
+            "A": "Anode",
+            "B": "Cathode",
+            "C": "Wire",
+            "D": "Electrolyte surface only"
+          },
+          "correctOption": "B",
+          "explanation": "Reduction occurs at the cathode in both cell types.",
+          "translations": {
+            "ur": {
+              "question": "اختزال کس الیکٹروڈ پر ہوتا ہے؟",
+              "options": {
+                "A": "اینوڈ",
+                "B": "کیتھوڈ",
+                "C": "تار",
+                "D": "صرف محلول کی سطح"
+              },
+              "explanation": "Reduction occurs at the cathode in both cell types."
+            },
+            "sd": {
+              "question": "ريڊڪشن ڪهڙي اليڪٽروڊ تي ٿئي ٿي؟",
+              "options": {
+                "A": "اينوڊ",
+                "B": "ڪيٿوڊ",
+                "C": "تار",
+                "D": "صرف اليڪٽرو لائيٽ جي مٿاڇري"
+              },
+              "explanation": "Reduction occurs at the cathode in both cell types."
+            }
+          }
+        },
+        {
+          "question": "The standard hydrogen electrode is assigned a potential of:",
+          "options": {
+            "A": "+1.00 V",
+            "B": "0.00 V",
+            "C": "−1.00 V",
+            "D": "+0.76 V"
+          },
+          "correctOption": "B",
+          "explanation": "The SHE is the reference electrode assigned 0.00 V under standard conditions.",
+          "translations": {
+            "ur": {
+              "question": "معیاری ہائیڈروجن الیکٹروڈ کا مقررہ پوٹینشل کیا ہے؟",
+              "options": {
+                "A": "+1.00 V",
+                "B": "0.00 V",
+                "C": "−1.00 V",
+                "D": "+0.76 V"
+              },
+              "explanation": "The SHE is the reference electrode assigned 0.00 V under standard conditions."
+            },
+            "sd": {
+              "question": "معياري هائيڊروجن اليڪٽروڊ جو مقرر پوٽينشل ڪيترو آهي؟",
+              "options": {
+                "A": "+1.00 V",
+                "B": "0.00 V",
+                "C": "−1.00 V",
+                "D": "+0.76 V"
+              },
+              "explanation": "The SHE is the reference electrode assigned 0.00 V under standard conditions."
+            }
+          }
+        },
+        {
+          "question": "For a galvanic cell using reduction potentials, E°cell equals:",
+          "options": {
+            "A": "E°anode − E°cathode",
+            "B": "E°cathode − E°anode",
+            "C": "E°anode + E°cathode always",
+            "D": "E°cathode ÷ E°anode"
+          },
+          "correctOption": "B",
+          "explanation": "Cell potential is cathode reduction potential minus anode reduction potential.",
+          "translations": {
+            "ur": {
+              "question": "معیاری تخفیفی پوٹینشل استعمال کرتے ہوئے E°cell کا فارمولا کیا ہے؟",
+              "options": {
+                "A": "E°anode − E°cathode",
+                "B": "E°cathode − E°anode",
+                "C": "ہمیشہ E°anode + E°cathode",
+                "D": "E°cathode ÷ E°anode"
+              },
+              "explanation": "Cell potential is cathode reduction potential minus anode reduction potential."
+            },
+            "sd": {
+              "question": "معياري reduction potentials سان E°cell جو فارمولو ڪهڙو آهي؟",
+              "options": {
+                "A": "E°anode − E°cathode",
+                "B": "E°cathode − E°anode",
+                "C": "هميشه E°anode + E°cathode",
+                "D": "E°cathode ÷ E°anode"
+              },
+              "explanation": "Cell potential is cathode reduction potential minus anode reduction potential."
+            }
+          }
+        },
+        {
+          "question": "A positive standard cell potential indicates that the cell reaction is:",
+          "options": {
+            "A": "Spontaneous as written",
+            "B": "Impossible",
+            "C": "At equilibrium",
+            "D": "Always endothermic"
+          },
+          "correctOption": "A",
+          "explanation": "A positive E°cell corresponds to a spontaneous galvanic reaction under standard conditions.",
+          "translations": {
+            "ur": {
+              "question": "مثبت معیاری سیل پوٹینشل کیا ظاہر کرتا ہے؟",
+              "options": {
+                "A": "لکھی ہوئی سمت میں خودبخود",
+                "B": "ناممکن",
+                "C": "توازن پر",
+                "D": "ہمیشہ حرارت جذب کرنے والا"
+              },
+              "explanation": "A positive E°cell corresponds to a spontaneous galvanic reaction under standard conditions."
+            },
+            "sd": {
+              "question": "مثبت معياري سيل پوٽينشل ڇا ڏيکاري ٿو؟",
+              "options": {
+                "A": "لکيل رخ ۾ پاڻمرادو",
+                "B": "ناممڪن",
+                "C": "توازن تي",
+                "D": "هميشه گرمي جذب ڪندڙ"
+              },
+              "explanation": "A positive E°cell corresponds to a spontaneous galvanic reaction under standard conditions."
+            }
+          }
+        },
+        {
+          "question": "A primary battery is generally:",
+          "options": {
+            "A": "Designed to be recharged repeatedly",
+            "B": "Designed for single use",
+            "C": "A fuel cell",
+            "D": "Always contains lead"
+          },
+          "correctOption": "B",
+          "explanation": "Primary cells are not designed for routine recharging.",
+          "translations": {
+            "ur": {
+              "question": "پرائمری بیٹری کی درست خصوصیت کیا ہے؟",
+              "options": {
+                "A": "بار بار چارج کرنے کے لیے بنائی گئی",
+                "B": "ایک بار استعمال کے لیے بنائی گئی",
+                "C": "فیول سیل",
+                "D": "ہمیشہ سیسہ رکھتی ہے"
+              },
+              "explanation": "Primary cells are not designed for routine recharging."
+            },
+            "sd": {
+              "question": "پرائمري بيٽري جي صحيح خاصيت ڪهڙي آهي؟",
+              "options": {
+                "A": "بار بار چارج لاءِ ٺهيل",
+                "B": "هڪ ڀيرو استعمال لاءِ ٺهيل",
+                "C": "فيول سيل",
+                "D": "هميشه سيسو رکي ٿي"
+              },
+              "explanation": "Primary cells are not designed for routine recharging."
+            }
+          }
+        },
+        {
+          "question": "A secondary battery can be recharged because:",
+          "options": {
+            "A": "Its reaction can be driven in reverse",
+            "B": "It has no chemical reaction",
+            "C": "It uses no electrodes",
+            "D": "It never discharges"
+          },
+          "correctOption": "A",
+          "explanation": "An external power source drives the cell reaction in reverse during charging.",
+          "translations": {
+            "ur": {
+              "question": "سیکنڈری بیٹری دوبارہ چارج کیوں ہو سکتی ہے؟",
+              "options": {
+                "A": "اس کے تعامل کو الٹی سمت چلایا جا سکتا ہے",
+                "B": "اس میں کیمیائی تعامل نہیں ہوتا",
+                "C": "اس میں الیکٹروڈ نہیں ہوتے",
+                "D": "یہ کبھی ختم نہیں ہوتی"
+              },
+              "explanation": "An external power source drives the cell reaction in reverse during charging."
+            },
+            "sd": {
+              "question": "سيڪنڊري بيٽري ٻيهر چارج ڇو ٿي سگهي ٿي؟",
+              "options": {
+                "A": "ان جو عمل ابتو هلائي سگهجي ٿو",
+                "B": "ان ۾ ڪيميائي عمل ناهي",
+                "C": "ان ۾ اليڪٽروڊ ناهن",
+                "D": "اها ڪڏهن ختم نٿي ٿئي"
+              },
+              "explanation": "An external power source drives the cell reaction in reverse during charging."
+            }
+          }
+        },
+        {
+          "question": "In a hydrogen–oxygen fuel cell, the overall product is commonly:",
+          "options": {
+            "A": "Carbon dioxide",
+            "B": "Water",
+            "C": "Sulfuric acid",
+            "D": "Ammonia"
+          },
+          "correctOption": "B",
+          "explanation": "Hydrogen and oxygen combine electrochemically to form water.",
+          "translations": {
+            "ur": {
+              "question": "ہائیڈروجن آکسیجن فیول سیل کی مجموعی پیداوار کیا ہے؟",
+              "options": {
+                "A": "کاربن ڈائی آکسائیڈ",
+                "B": "پانی",
+                "C": "سلفیورک ایسڈ",
+                "D": "امونیا"
+              },
+              "explanation": "Hydrogen and oxygen combine electrochemically to form water."
+            },
+            "sd": {
+              "question": "هائيڊروجن-آڪسيجن فيول سيل جي مجموعي پيداوار ڇا آهي؟",
+              "options": {
+                "A": "ڪاربان ڊاءِ آڪسائيڊ",
+                "B": "پاڻي",
+                "C": "سلفيورڪ تيزاب",
+                "D": "امونيا"
+              },
+              "explanation": "Hydrogen and oxygen combine electrochemically to form water."
+            }
+          }
+        },
+        {
+          "question": "Rusting of iron generally requires:",
+          "options": {
+            "A": "Nitrogen only",
+            "B": "Oxygen and water",
+            "C": "Carbon dioxide only",
+            "D": "Dry oxygen only"
+          },
+          "correctOption": "B",
+          "explanation": "Both oxygen and water are needed for ordinary rusting; salts can accelerate corrosion.",
+          "translations": {
+            "ur": {
+              "question": "لوہے کو عام طور زنگ لگنے کے لیے کیا درکار ہے؟",
+              "options": {
+                "A": "صرف نائٹروجن",
+                "B": "آکسیجن اور پانی",
+                "C": "صرف کاربن ڈائی آکسائیڈ",
+                "D": "صرف خشک آکسیجن"
+              },
+              "explanation": "Both oxygen and water are needed for ordinary rusting; salts can accelerate corrosion."
+            },
+            "sd": {
+              "question": "لوهه کي عام زنگ لاءِ ڇا گهربل آهي؟",
+              "options": {
+                "A": "صرف نائٽروجن",
+                "B": "آڪسيجن ۽ پاڻي",
+                "C": "صرف ڪاربان ڊاءِ آڪسائيڊ",
+                "D": "صرف سڪي آڪسيجن"
+              },
+              "explanation": "Both oxygen and water are needed for ordinary rusting; salts can accelerate corrosion."
+            }
+          }
+        },
+        {
+          "question": "Galvanising protects iron mainly by coating it with:",
+          "options": {
+            "A": "Copper",
+            "B": "Zinc",
+            "C": "Silver",
+            "D": "Tin only"
+          },
+          "correctOption": "B",
+          "explanation": "Zinc forms a protective coating and can act sacrificially if the surface is scratched.",
+          "translations": {
+            "ur": {
+              "question": "لوہے پر جست کاری کے لیے کون سی دھات چڑھائی جاتی ہے؟",
+              "options": {
+                "A": "تانبا",
+                "B": "زنک",
+                "C": "چاندی",
+                "D": "صرف ٹِن"
+              },
+              "explanation": "Zinc forms a protective coating and can act sacrificially if the surface is scratched."
+            },
+            "sd": {
+              "question": "لوهه تي galvanising لاءِ ڪهڙي ڌاتو چاڙهبي آهي؟",
+              "options": {
+                "A": "ٽامو",
+                "B": "زنڪ",
+                "C": "چاندي",
+                "D": "صرف ٽن"
+              },
+              "explanation": "Zinc forms a protective coating and can act sacrificially if the surface is scratched."
+            }
+          }
+        },
+        {
+          "question": "In electroplating, the object being coated is usually the:",
+          "options": {
+            "A": "Anode",
+            "B": "Cathode",
+            "C": "Salt bridge",
+            "D": "Reference electrode"
+          },
+          "correctOption": "B",
+          "explanation": "Metal ions are reduced onto the object at the cathode.",
+          "translations": {
+            "ur": {
+              "question": "الیکٹروپلیٹنگ میں جس چیز پر تہہ چڑھائی جاتی ہے وہ عموماً کیا ہوتی ہے؟",
+              "options": {
+                "A": "اینوڈ",
+                "B": "کیتھوڈ",
+                "C": "سالٹ برج",
+                "D": "حوالہ الیکٹروڈ"
+              },
+              "explanation": "Metal ions are reduced onto the object at the cathode."
+            },
+            "sd": {
+              "question": "Electroplating ۾ جنهن شيءِ تي تهه چاڙهبي آهي اها عام طور ڇا هوندي؟",
+              "options": {
+                "A": "اينوڊ",
+                "B": "ڪيٿوڊ",
+                "C": "سالٽ برج",
+                "D": "حوالو اليڪٽروڊ"
+              },
+              "explanation": "Metal ions are reduced onto the object at the cathode."
+            }
+          }
+        },
+        {
+          "question": "Which method can protect exposed steel even when a small scratch occurs in the coating?",
+          "options": {
+            "A": "Zinc",
+            "B": "Gold",
+            "C": "Copper",
+            "D": "Silver"
+          },
+          "correctOption": "A",
+          "explanation": "Zinc is more readily oxidised than iron and can provide sacrificial protection.",
+          "translations": {
+            "ur": {
+              "question": "زنک کی تہہ میں خراش آنے پر بھی لوہے کو کون سا تحفظ مل سکتا ہے؟",
+              "options": {
+                "A": "زنک",
+                "B": "سونا",
+                "C": "تانبا",
+                "D": "چاندی"
+              },
+              "explanation": "Zinc is more readily oxidised than iron and can provide sacrificial protection."
+            },
+            "sd": {
+              "question": "ڪوٽنگ ۾ خراش اچڻ باوجود لوهه کي ڪهڙي ڌاتو قرباني تحفظ ڏئي سگهي ٿي؟",
+              "options": {
+                "A": "زنڪ",
+                "B": "سون",
+                "C": "ٽامو",
+                "D": "چاندي"
+              },
+              "explanation": "Zinc is more readily oxidised than iron and can provide sacrificial protection."
+            }
+          }
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define two key terms in chapter 12: electrochemistry and explain their relationship.",
-          "modelAnswer": "Electrochemistry links chemical reactions with electrical energy. Oxidation involves loss of electrons and reduction involves gain. Galvanic cells generate electrical energy from spontaneous redox reactions; electrolytic cells use electrical energy to drive non-spontaneous reactions.",
+          "question": "For Zn + Cu²⁺ → Zn²⁺ + Cu, identify the species oxidised and reduced, the oxidising and reducing agents, and justify each choice using oxidation numbers.",
+          "modelAnswer": "Zn changes from 0 to +2, so it loses two electrons and is oxidised; Zn is the reducing agent. Cu²⁺ changes from +2 to 0, so it gains electrons and is reduced; Cu²⁺ is the oxidising agent.",
           "rubric": [
-            "Correct definitions (2)",
-            "Relationship/explanation (2)",
-            "Clear expression (1)"
-          ]
+            "Zn oxidation number change 0 to +2 and oxidation (2)",
+            "Cu change +2 to 0 and reduction (2)",
+            "Correct agents (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "Zn + Cu²⁺ → Zn²⁺ + Cu میں متکسد و مختزل مادّوں اور تکسیدی و مختزلی عوامل کی شناخت عددِ تکسید کی مدد سے کریں۔",
+              "modelAnswer": "Zn کا عددِ تکسید 0 سے +2 ہوتا ہے، اس لیے وہ دو الیکٹران دے کر متکسد ہوتا ہے اور مختزلی عامل ہے۔ Cu²⁺ کا عدد +2 سے 0 ہوتا ہے، اس لیے وہ الیکٹران لے کر مختزل ہوتا ہے اور تکسیدی عامل ہے۔",
+              "rubric": [
+                "زنک کی تبدیلی 0 سے +2 اور تکسید (2)",
+                "تانبے کی تبدیلی +2 سے 0 اور اختزال (2)",
+                "عوامل کی درست شناخت (1)"
+              ]
+            },
+            "sd": {
+              "question": "Zn + Cu²⁺ → Zn²⁺ + Cu ۾ oxidation numbers جي مدد سان oxidized ۽ reduced مادا ۽ ٻنهي agents جي سڃاڻپ ڪريو.",
+              "modelAnswer": "Zn جو oxidation number 0 کان +2 ٿئي ٿو، تنهنڪري اهو ٻه اليڪٽران ڏئي oxidize ٿئي ٿو ۽ reducing agent آهي. Cu²⁺ جو انگ +2 کان 0 ٿئي ٿو، تنهنڪري اهو اليڪٽران وٺي reduce ٿئي ٿو ۽ oxidizing agent آهي.",
+              "rubric": [
+                "زنڪ جي تبديلي 0 کان +2 ۽ آڪسائيڊيشن (2)",
+                "ٽامي جي تبديلي +2 کان 0 ۽ ريڊڪشن (2)",
+                "agents جي صحيح سڃاڻپ (1)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "Balance the following reaction in acidic solution by the half-reaction method: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺. Show the electron balance.",
+          "modelAnswer": "Reduction: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Oxidation: Fe²⁺ → Fe³⁺ + e⁻; multiply by 5. Overall: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.",
+          "rubric": [
+            "Correct permanganate reduction half-reaction (2)",
+            "Iron oxidation half-reaction and electron matching (1)",
+            "Correct balanced overall equation (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "تیزابی محلول میں نصف تعامل کے طریقے سے مساوات MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ برابر کریں اور الیکٹرانوں کا توازن دکھائیں۔",
+              "modelAnswer": "اختزال: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O۔ تکسید: Fe²⁺ → Fe³⁺ + e⁻؛ اسے پانچ سے ضرب دیں۔ مجموعی مساوات: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺۔",
+              "rubric": [
+                "پرمنگنیٹ نصف تعامل درست (2)",
+                "آہن نصف تعامل اور الیکٹران برابر (1)",
+                "مجموعی مساوات درست (2)"
+              ]
+            },
+            "sd": {
+              "question": "تيزابي محلول ۾ half-reaction طريقي سان MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ کي balance ڪريو ۽ اليڪٽرانن جو حساب ڏيکاريو.",
+              "modelAnswer": "Reduction: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Oxidation: Fe²⁺ → Fe³⁺ + e⁻؛ ان کي پنج سان ضرب ڏيو. گڏيل مساوات: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.",
+              "rubric": [
+                "permanganate اڌ عمل صحيح (2)",
+                "لوهه جو اڌ عمل ۽ اليڪٽران برابر (1)",
+                "گڏيل مساوات صحيح (2)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "A cell has E°cathode = +0.34 V and E°anode = −0.76 V (both as reduction potentials). Calculate E°cell and state whether the reaction is spontaneous under standard conditions.",
+          "modelAnswer": "E°cell = E°cathode − E°anode = 0.34 − (−0.76) = +1.10 V. The positive value indicates a spontaneous galvanic reaction under standard conditions.",
+          "rubric": [
+            "Correct equation (1)",
+            "Correct substitution with sign (2)",
+            "Answer +1.10 V (1)",
+            "Correct spontaneity interpretation (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک سیل کے لیے E°cathode = +0.34 V اور E°anode = −0.76 V ہیں۔ E°cell معلوم کریں اور معیاری حالات میں خودبخود ہونے کے بارے میں بتائیں۔",
+              "modelAnswer": "E°cell = 0.34 − (−0.76) = +1.10 V۔ مثبت قدر ظاہر کرتی ہے کہ معیاری حالات میں گیلوانک تعامل خودبخود ہو سکتا ہے۔",
+              "rubric": [
+                "درست مساوات (1)",
+                "درست عددی تبدیلی اور نشان (2)",
+                "+1.10 V درست (1)",
+                "خودبخود ہونے کی درست تشریح (1)"
+              ]
+            },
+            "sd": {
+              "question": "سيل ۾ E°cathode = +0.34 V ۽ E°anode = −0.76 V آهن. E°cell ڳڻيو ۽ معياري حالتن ۾ spontaneity ٻڌايو.",
+              "modelAnswer": "E°cell = 0.34 − (−0.76) = +1.10 V. مثبت قدر ڏيکاري ٿي ته معياري حالتن ۾ galvanic عمل پاڻمرادو ٿي سگهي ٿو.",
+              "rubric": [
+                "صحيح مساوات (1)",
+                "صحيح substitution ۽ sign (2)",
+                "+1.10 V صحيح (1)",
+                "spontaneity جي صحيح وضاحت (1)"
+              ]
+            }
+          }
         },
         {
           "type": "erq",
           "marks": 10,
-          "question": "Explain chapter 12: electrochemistry and discuss one practical or numerical application.",
-          "modelAnswer": "Electrochemistry links chemical reactions with electrical energy. Oxidation involves loss of electrons and reduction involves gain. Galvanic cells generate electrical energy from spontaneous redox reactions; electrolytic cells use electrical energy to drive non-spontaneous reactions. Include a worked or clearly described example, state the principle used and conclude with the meaning of the result.",
+          "question": "Explain oxidation and reduction using electron transfer and oxidation numbers. Describe how to balance a redox equation in acidic solution by the ion-electron method, and use a suitable example to show why both mass and charge must balance.",
+          "modelAnswer": "Oxidation is electron loss and an increase in oxidation number; reduction is electron gain and a decrease. A redox equation contains both processes. Separate it into half-reactions, balance atoms other than O and H, use H₂O for O and H⁺ for H in acid, then add electrons to balance charge. Multiply half-reactions to cancel electrons, add and cancel common species. For MnO₄⁻ + Fe²⁺, the balanced equation is MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺. Atom counts and total charge are equal on both sides.",
           "rubric": [
-            "Accurate concept (3)",
-            "Application/example (3)",
-            "Reasoning and steps (2)",
-            "Clarity and units (2)"
-          ]
+            "Electron-transfer and oxidation-number definitions (2)",
+            "Correct half-reaction method sequence (4)",
+            "Valid balanced example (2)",
+            "Mass and charge verification (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "الیکٹران کی منتقلی اور اعدادِ تکسید کی مدد سے تکسید و اختزال بیان کریں۔ تیزابی محلول میں آئن-الیکٹران طریقے سے ریڈوکس مساوات برابر کرنے کے مراحل لکھیں اور مثال سے واضح کریں کہ مادّے اور چارج دونوں کا توازن کیوں ضروری ہے۔",
+              "modelAnswer": "تکسید الیکٹران کے اخراج اور عددِ تکسید میں اضافے کو کہتے ہیں؛ اختزال الیکٹران کے حصول اور عدد میں کمی ہے۔ مساوات کو نصف تعاملات میں تقسیم کریں، O اور H کے علاوہ ایٹم برابر کریں، تیزاب میں O کے لیے پانی اور H کے لیے H⁺ شامل کریں، پھر چارج کے لیے الیکٹران شامل کریں۔ الیکٹران منسوخ کرنے کے بعد نصف تعاملات جمع کریں۔ مثال: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺۔ دونوں طرف ایٹم اور کل چارج برابر ہونے چاہئیں۔",
+              "rubric": [
+                "تعریفیں اور عددِ تکسید (2)",
+                "نصف تعامل طریقے کے درست مراحل (4)",
+                "متوازن مثال (2)",
+                "مادّے اور چارج کی جانچ (2)"
+              ]
+            },
+            "sd": {
+              "question": "اليڪٽرانن جي منتقلي ۽ oxidation numbers سان آڪسائيڊيشن ۽ ريڊڪشن بيان ڪريو. تيزابي محلول ۾ ion-electron طريقي سان ريڊوڪس مساوات balance ڪرڻ جا مرحلا لکو ۽ مثال سان ٻڌايو ته مادّي ۽ چارج ٻنهي جو توازن ڇو ضروري آهي.",
+              "modelAnswer": "آڪسائيڊيشن اليڪٽران وڃائڻ ۽ oxidation number وڌڻ آهي؛ ريڊڪشن اليڪٽران وٺڻ ۽ انگ گهٽجڻ آهي. مساوات کي اڌ عملن ۾ ورهايو، O ۽ H کان سواءِ ايٽم برابر ڪريو، تيزاب ۾ O لاءِ پاڻي ۽ H لاءِ H⁺ شامل ڪريو، پوءِ چارج لاءِ اليڪٽران شامل ڪريو. اليڪٽران ختم ڪري اڌ عمل گڏ ڪريو. مثال: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺. ٻنهي پاسن تي ايٽم ۽ ڪل چارج برابر هجن.",
+              "rubric": [
+                "وصفون ۽ oxidation number (2)",
+                "اڌ عمل جا صحيح مرحلا (4)",
+                "متوازن مثال (2)",
+                "مادّي ۽ چارج جي جاچ (2)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "erq",
+          "marks": 10,
+          "question": "Compare galvanic cells, primary and secondary batteries, and hydrogen fuel cells. Explain electrode roles and cell potential, describe lead–acid battery discharge and recharge, and discuss corrosion prevention by galvanising and electroplating.",
+          "modelAnswer": "A galvanic cell converts spontaneous redox chemical energy into electrical energy. Oxidation occurs at the anode and reduction at the cathode; electrons move through the external circuit from anode to cathode. E°cell = E°cathode − E°anode using reduction potentials. Primary batteries are not designed for recharging; secondary batteries can be recharged by reversing the cell reaction with an external supply. A lead–acid battery discharges by oxidation of Pb at the negative plate and reduction of PbO₂ at the positive plate in sulfuric acid; charging reverses the reactions. A hydrogen fuel cell uses continuously supplied hydrogen and oxygen to produce electrical energy and water. Corrosion is metal deterioration; galvanising coats iron with sacrificial zinc, while electroplating deposits a chosen metal layer by electrolysis, with the object normally as cathode.",
+          "rubric": [
+            "Galvanic cell and electrode roles/potential (3)",
+            "Primary vs secondary battery (1)",
+            "Lead–acid discharge and recharge (2)",
+            "Fuel cell principle and product (1)",
+            "Corrosion definition and galvanising/electroplating (3)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "گیلوانک سیل، پرائمری و سیکنڈری بیٹری اور ہائیڈروجن فیول سیل کا موازنہ کریں۔ الیکٹروڈ کے کردار اور سیل پوٹینشل بیان کریں، لیڈ ایسڈ بیٹری کی ڈسچارج و چارجنگ اور جست کاری و الیکٹروپلیٹنگ سے زنگ کی روک تھام سمجھائیں۔",
+              "modelAnswer": "گیلوانک سیل خودبخود ریڈوکس تعامل کی کیمیائی توانائی کو بجلی میں بدلتا ہے۔ اینوڈ پر تکسید اور کیتھوڈ پر اختزال ہوتا ہے؛ الیکٹران بیرونی سرکٹ میں اینوڈ سے کیتھوڈ جاتے ہیں۔ E°cell = E°cathode − E°anode۔ پرائمری بیٹری دوبارہ چارج کے لیے نہیں؛ سیکنڈری بیٹری کا تعامل بیرونی منبع سے الٹ کر چارج کیا جا سکتا ہے۔ لیڈ ایسڈ بیٹری میں ڈسچارج کے وقت Pb متکسد اور PbO₂ مختزل ہوتا ہے؛ چارجنگ میں عمل الٹ جاتا ہے۔ ہائیڈروجن فیول سیل ہائیڈروجن اور آکسیجن سے بجلی اور پانی بناتا ہے۔ جست کاری میں زنک قربانی تحفظ دیتا ہے؛ الیکٹروپلیٹنگ میں الیکٹرولائسز سے دھات کی تہہ چڑھتی ہے۔",
+              "rubric": [
+                "گیلوانک سیل، الیکٹروڈ اور پوٹینشل (3)",
+                "پرائمری و سیکنڈری فرق (1)",
+                "لیڈ ایسڈ ڈسچارج و چارج (2)",
+                "فیول سیل کا اصول و پیداوار (1)",
+                "زنگ، جست کاری اور الیکٹروپلیٹنگ (3)"
+              ]
+            },
+            "sd": {
+              "question": "Galvanic cell، primary ۽ secondary batteries ۽ hydrogen fuel cell جو مقابلو ڪريو. اليڪٽروڊن جا ڪم ۽ cell potential بيان ڪريو، lead-acid بيٽري جي discharge ۽ recharge ۽ galvanising ۽ electroplating سان corrosion جي روڪٿام سمجهايو.",
+              "modelAnswer": "Galvanic cell پاڻمرادو redox عمل جي ڪيميائي توانائي کي بجلي ۾ بدلائي ٿو. Anode تي آڪسائيڊيشن ۽ cathode تي ريڊڪشن ٿئي ٿي؛ اليڪٽران ٻاهرين سرڪٽ ۾ anode کان cathode وڃن ٿا. E°cell = E°cathode − E°anode۔ Primary بيٽري ٻيهر چارج لاءِ نه هوندي؛ secondary بيٽري جو عمل ٻاهرين بجلي سان ابتو ڪري چارج ڪري سگهجي ٿو. Lead-acid بيٽري discharge وقت Pb oxidize ۽ PbO₂ reduce ٿئي ٿو؛ charging تي عمل ابتو ٿئي ٿو. Hydrogen fuel cell هائيڊروجن ۽ آڪسيجن مان بجلي ۽ پاڻي ٺاهي ٿو. Galvanising ۾ زنڪ قرباني تحفظ ڏئي ٿو؛ electroplating ۾ electrolysis سان ڌاتوءَ جي تهه چاڙهجي ٿي.",
+              "rubric": [
+                "Galvanic cell، electrodes ۽ potential (3)",
+                "Primary ۽ secondary فرق (1)",
+                "Lead-acid discharge ۽ recharge (2)",
+                "Fuel cell اصول ۽ پيداوار (1)",
+                "Corrosion، galvanising ۽ electroplating (3)"
+              ]
+            }
+          }
         }
       ],
-      "contentTier": "outline"
+      "contentTier": "exam-ready"
     }
   ],
   "contentTier": "mixed"
