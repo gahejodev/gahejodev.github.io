@@ -2,7 +2,7 @@
   "id": "biology-xi-chapter-4-bioenergetics",
   "title": "Biology XI — Chapter 4: Bioenergetics",
   "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 4 — Bioenergetics (13 periods). Five outcome-aligned lessons, 15 explained MCQs and five focused written questions (3 CRQs, 2 ERQs), with Urdu and Sindhi support and marking rubrics.",
-  "version": "2",
+  "version": "3",
   "chapters": [
     {
       "title": "Chapter 4: Bioenergetics",
@@ -565,7 +565,7 @@
           "translations": {
             "ur": {
               "question": "Define bioenergetics. Distinguish catabolism from anabolism and explain how ATP couples energy-releasing reactions to cellular work.",
-              "modelAnswer": "Bioenergetics is the study of energy transformations in living organisms. Catabolism breaks complex molecules into simpler products and releases free energy; anabolism uses energy to build complex molecules. ATP couples the two: energy released by catabolic pathways is used to regenerate ATP from ADP and phosphate, and ATP hydrolysis can drive endergonic processes such as biosynthesis, active transport and movement.",
+              "modelAnswer": "بایوانرجیٹکس جانداروں میں توانائی کی تبدیلیوں کا مطالعہ ہے۔ کیٹابولزم پیچیدہ سالمات کو توڑ کر سادہ مصنوعات بناتا اور آزاد توانائی خارج کرتا ہے؛ اینابولزم توانائی استعمال کرکے پیچیدہ سالمات بناتا ہے۔ ATP دونوں عملوں کو جوڑتا ہے: کیٹابولک راستوں سے خارج ہونے والی توانائی ADP اور فاسفیٹ سے ATP دوبارہ بنانے میں استعمال ہوتی ہے، جبکہ ATP کا ہائیڈرولائسز حیاتیاتی ترکیب، فعال نقل و حمل اور حرکت جیسے توانائی طلب عمل چلا سکتا ہے۔",
               "rubric": [
                 "درست تعریف اور بنیادی تصور (2 نمبر)",
                 "دو درست خصوصیات یا مثالیں (2 نمبر)",
@@ -574,7 +574,7 @@
             },
             "sd": {
               "question": "Define bioenergetics. Distinguish catabolism from anabolism and explain how ATP couples energy-releasing reactions to cellular work.",
-              "modelAnswer": "Bioenergetics is the study of energy transformations in living organisms. Catabolism breaks complex molecules into simpler products and releases free energy; anabolism uses energy to build complex molecules. ATP couples the two: energy released by catabolic pathways is used to regenerate ATP from ADP and phosphate, and ATP hydrolysis can drive endergonic processes such as biosynthesis, active transport and movement.",
+              "modelAnswer": "بايو انرجيٽڪس جاندارن ۾ توانائيءَ جي تبديلين جو مطالعو آهي. ڪيٽابولزم پيچيده ماليڪيولن کي ٽوڙي سادا مادا ٺاهي آزاد توانائي خارج ڪري ٿو؛ اينابولزم توانائي استعمال ڪري پيچيده ماليڪيول ٺاهي ٿو. ATP ٻنهي عملن کي ڳنڍي ٿو: ڪيٽابولزم مان نڪتل توانائي ADP ۽ فاسفيٽ مان ATP ٻيهر ٺاهڻ ۾ ڪم اچي ٿي، جڏهن ته ATP جو هائيڊرولائسز حياتياتي ٺهڻ، فعال منتقلي ۽ حرڪت جهڙن توانائي گهرندڙ عملن کي هلائي سگهي ٿو.",
               "rubric": [
                 "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
                 "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
@@ -596,7 +596,7 @@
           "translations": {
             "ur": {
               "question": "Compare cyclic and non-cyclic photophosphorylation with reference to electron pathway and products.",
-              "modelAnswer": "In non-cyclic flow, electrons originate from water at photosystem II, pass through carriers to photosystem I and ultimately reduce NADP+ to NADPH. Water splitting releases O2; the proton gradient also drives ATP synthesis. In cyclic flow, excited electrons from PSI return through carriers to PSI. This builds a proton gradient and produces additional ATP, but no water is split and neither O2 nor NADPH is produced.",
+              "modelAnswer": "غیر دوری بہاؤ میں الیکٹران فوٹو سسٹم II پر پانی سے حاصل ہوتے ہیں، الیکٹران برداروں سے گزرتے ہوئے فوٹو سسٹم I تک پہنچتے ہیں اور آخرکار NADP+ کو NADPH میں تبدیل کرنے میں مدد دیتے ہیں۔ پانی کے ٹوٹنے سے O2 خارج ہوتی ہے اور پروٹون گریڈینٹ ATP بناتا ہے۔ دوری بہاؤ میں PSI سے نکلنے والے الیکٹران برداروں کے ذریعے واپس PSI میں آتے ہیں۔ اس سے اضافی ATP بنتا ہے، مگر پانی نہیں ٹوٹتا اور نہ O2 یا NADPH بنتا ہے۔",
               "rubric": [
                 "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
                 "دو درست موازنے (2 نمبر)",
@@ -605,7 +605,7 @@
             },
             "sd": {
               "question": "Compare cyclic and non-cyclic photophosphorylation with reference to electron pathway and products.",
-              "modelAnswer": "In non-cyclic flow, electrons originate from water at photosystem II, pass through carriers to photosystem I and ultimately reduce NADP+ to NADPH. Water splitting releases O2; the proton gradient also drives ATP synthesis. In cyclic flow, excited electrons from PSI return through carriers to PSI. This builds a proton gradient and produces additional ATP, but no water is split and neither O2 nor NADPH is produced.",
+              "modelAnswer": "غير دوري وهڪري ۾ اليڪٽران فوٽو سسٽم II وٽ پاڻي مان حاصل ٿين ٿا، اليڪٽران کڻندڙن مان گذري فوٽو سسٽم I تائين پهچن ٿا ۽ آخر ۾ NADP+ کي NADPH ۾ بدلائڻ ۾ مدد ڪن ٿا. پاڻي ٽٽڻ سان O2 خارج ٿئي ٿي ۽ پروٽون گريڊينٽ ATP ٺاهي ٿو. دوري وهڪري ۾ PSI مان نڪتل اليڪٽران کڻندڙن وسيلي واپس PSI ڏانهن اچن ٿا. ان سان اضافي ATP ٺهي ٿو، پر پاڻي نٿو ٽٽي ۽ نه O2 يا NADPH ٺهي ٿو.",
               "rubric": [
                 "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
                 "ٻه صحيح مقابلا (2 مارڪون)",
@@ -627,7 +627,7 @@
           "translations": {
             "ur": {
               "question": "Describe the carbon-fixation, reduction and regeneration phases of the Calvin cycle, and explain the fate of G3P.",
-              "modelAnswer": "Rubisco attaches CO2 to RuBP; the unstable six-carbon intermediate splits into two molecules of 3-PGA. ATP and NADPH reduce 3-PGA to G3P. A fraction of G3P leaves the cycle and contributes to carbohydrate synthesis, while the remaining G3P is rearranged using ATP to regenerate RuBP so carbon fixation can continue.",
+              "modelAnswer": "Rubisco، CO2 کو RuBP کے ساتھ جوڑتا ہے۔ غیر مستحکم چھ کاربنی درمیانی مرکب ٹوٹ کر 3-PGA کے دو سالمات بناتا ہے۔ روشنی کے عمل سے حاصل ATP اور NADPH، 3-PGA کو G3P میں تبدیل کرنے کے لیے استعمال ہوتے ہیں۔ G3P کا ایک حصہ سائیکل سے نکل کر کاربوہائیڈریٹ بنانے میں حصہ لیتا ہے، جبکہ باقی G3P، ATP کی مدد سے RuBP دوبارہ بناتا ہے تاکہ کاربن فکسیشن جاری رہے۔",
               "rubric": [
                 "مراحل کی درست ترتیب (2 نمبر)",
                 "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
@@ -636,7 +636,7 @@
             },
             "sd": {
               "question": "Describe the carbon-fixation, reduction and regeneration phases of the Calvin cycle, and explain the fate of G3P.",
-              "modelAnswer": "Rubisco attaches CO2 to RuBP; the unstable six-carbon intermediate splits into two molecules of 3-PGA. ATP and NADPH reduce 3-PGA to G3P. A fraction of G3P leaves the cycle and contributes to carbohydrate synthesis, while the remaining G3P is rearranged using ATP to regenerate RuBP so carbon fixation can continue.",
+              "modelAnswer": "Rubisco، CO2 کي RuBP سان ڳنڍي ٿو. غير مستحڪم ڇهن ڪاربانن وارو وچولو مرڪب ٽٽي 3-PGA جا ٻه ماليڪيول ٺاهي ٿو. روشنيءَ واري عمل مان حاصل ATP ۽ NADPH، 3-PGA کي G3P ۾ بدلائڻ لاءِ استعمال ٿين ٿا. G3P جو ڪجهه حصو چڪر مان نڪري ڪاربوهائيڊريٽ ٺاهڻ ۾ ڪم اچي ٿو، جڏهن ته باقي G3P، ATP جي مدد سان RuBP ٻيهر ٺاهي ٿو ته جيئن ڪاربان فڪسيشن جاري رهي.",
               "rubric": [
                 "مرحلن جي صحيح ترتيب (2 مارڪون)",
                 "طريقي جي سائنسي وضاحت (2 مارڪون)",
@@ -659,7 +659,7 @@
           "translations": {
             "ur": {
               "question": "Explain how chemiosmosis links the electron transport chain to ATP synthesis during aerobic respiration.",
-              "modelAnswer": "As electrons from NADH and FADH2 pass along carriers in the inner mitochondrial membrane, released energy drives proton pumping from the matrix to the intermembrane space. This creates an electrochemical proton gradient. Protons flow back into the matrix through ATP synthase, and this flow powers phosphorylation of ADP to ATP. Oxygen is the terminal electron acceptor and combines with electrons and protons to form water.",
+              "modelAnswer": "جب NADH اور FADH2 کے الیکٹران اندرونی مائٹوکانڈریائی جھلی میں موجود برداروں سے گزرتے ہیں تو خارج ہونے والی توانائی پروٹونوں کو میٹرکس سے انٹرممبرین اسپیس میں پمپ کرتی ہے۔ اس سے الیکٹروکیمیائی پروٹون گریڈینٹ بنتا ہے۔ پروٹون ATP synthase کے ذریعے واپس میٹرکس میں آتے ہیں اور یہ بہاؤ ADP کو فاسفوریلیٹ کرکے ATP بنانے کی توانائی فراہم کرتا ہے۔ آکسیجن آخری الیکٹران قبول کنندہ ہے اور الیکٹران و پروٹون کے ساتھ مل کر پانی بناتی ہے۔",
               "rubric": [
                 "بنیادی تصورات کی درست وضاحت (4 نمبر)",
                 "ساخت اور فعل کا تعلق (3 نمبر)",
@@ -669,7 +669,7 @@
             },
             "sd": {
               "question": "Explain how chemiosmosis links the electron transport chain to ATP synthesis during aerobic respiration.",
-              "modelAnswer": "As electrons from NADH and FADH2 pass along carriers in the inner mitochondrial membrane, released energy drives proton pumping from the matrix to the intermembrane space. This creates an electrochemical proton gradient. Protons flow back into the matrix through ATP synthase, and this flow powers phosphorylation of ADP to ATP. Oxygen is the terminal electron acceptor and combines with electrons and protons to form water.",
+              "modelAnswer": "جڏهن NADH ۽ FADH2 جا اليڪٽران اندروني مائٽوڪانڊريائي جھلي ۾ موجود کڻندڙن مان گذرن ٿا ته نڪتل توانائي پروٽانن کي ميٽرڪس مان انٽرممبرين جاءِ ڏانهن پمپ ڪري ٿي. ان سان اليڪٽروڪيميائي پروٽون گريڊينٽ ٺهي ٿو. پروٽان ATP synthase وسيلي واپس ميٽرڪس ۾ اچن ٿا ۽ اهو وهڪرو ADP کي فاسفوريليٽ ڪري ATP ٺاهڻ لاءِ توانائي ڏئي ٿو. آڪسيجن آخري اليڪٽران قبول ڪندڙ آهي ۽ اليڪٽرانن ۽ پروٽانن سان ملي پاڻي ٺاهي ٿي.",
               "rubric": [
                 "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
                 "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
@@ -693,7 +693,7 @@
           "translations": {
             "ur": {
               "question": "Evaluate how C4 and CAM pathways reduce the effects of photorespiration or water stress, and identify one trade-off.",
-              "modelAnswer": "C4 plants initially fix CO2 into four-carbon acids in mesophyll cells and release CO2 near Rubisco in bundle-sheath cells, spatially concentrating CO2 and reducing Rubisco oxygenation. CAM plants open stomata at night, fix CO2 into organic acids and release it during the day, temporally separating uptake from the Calvin cycle and reducing daytime water loss. Both pathways require additional energy or metabolic steps, so their advantage depends on environmental conditions; they are not universally more efficient in cool, moist habitats.",
+              "modelAnswer": "C4 پودے میسوفل خلیوں میں CO2 کو پہلے چار کاربنی تیزابوں میں باندھتے ہیں اور بنڈل شیتھ خلیوں میں Rubisco کے قریب CO2 خارج کرتے ہیں؛ یوں CO2 مرتکز ہوتی ہے اور Rubisco کی آکسیجنی سرگرمی کم ہوتی ہے۔ CAM پودے رات کو روزن کھولتے، CO2 کو نامیاتی تیزابوں میں محفوظ کرتے اور دن میں خارج کرتے ہیں، جس سے دن کے وقت پانی کا ضیاع کم ہوتا ہے۔ دونوں راستوں میں اضافی توانائی یا میٹابولک مراحل درکار ہوتے ہیں، اس لیے ان کا فائدہ ماحول پر منحصر ہے۔",
               "rubric": [
                 "سائنسی درستگی اور گہرائی (4 نمبر)",
                 "اہمیت اور حدود کا جائزہ (3 نمبر)",
@@ -703,7 +703,7 @@
             },
             "sd": {
               "question": "Evaluate how C4 and CAM pathways reduce the effects of photorespiration or water stress, and identify one trade-off.",
-              "modelAnswer": "C4 plants initially fix CO2 into four-carbon acids in mesophyll cells and release CO2 near Rubisco in bundle-sheath cells, spatially concentrating CO2 and reducing Rubisco oxygenation. CAM plants open stomata at night, fix CO2 into organic acids and release it during the day, temporally separating uptake from the Calvin cycle and reducing daytime water loss. Both pathways require additional energy or metabolic steps, so their advantage depends on environmental conditions; they are not universally more efficient in cool, moist habitats.",
+              "modelAnswer": "C4 ٻوٽا ميسوفل خلين ۾ CO2 کي پهرين چار ڪاربانن وارن تيزابن ۾ ٻڌن ٿا ۽ بنڊل شيتھ خلين ۾ Rubisco جي ويجهو CO2 ڇڏين ٿا؛ ائين CO2 جو مقدار وڌي ٿو ۽ Rubisco جي آڪسيجني سرگرمي گهٽجي ٿي. CAM ٻوٽا رات جو روزن کولين ٿا، CO2 کي نامياتي تيزابن ۾ محفوظ ڪن ٿا ۽ ڏينهن جو خارج ڪن ٿا، جنهن سان ڏينهن جو پاڻي گهٽ ضايع ٿئي ٿو. ٻنهي رستن ۾ اضافي توانائي يا ميٽابولڪ مرحلا گهرجن ٿا، تنهنڪري فائدو ماحول تي دارومدار رکي ٿو.",
               "rubric": [
                 "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
                 "اهميت ۽ حدن جو جائزو (3 مارڪون)",
