@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Zeeroz Academy",
   "short_name": "Zeeroz",
-  "description": "Learn, practice and grow with Zeeroz Academy.",
+  "description": "Published courses, interactive science labs and free student tools.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,8 +11,12 @@
     "minimal-ui"
   ],
   "orientation": "portrait-primary",
-  "background_color": "#f5f7fc",
-  "theme_color": "#071b49",
+  "background_color": "#f4f7ff",
+  "theme_color": "#0b1533",
+  "categories": [
+    "education",
+    "productivity"
+  ],
   "icons": [
     {
       "src": "./icons/icon-192.svg",
@@ -25,6 +29,28 @@
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start learning",
+      "url": "./catalog.html",
+      "icons": [
+        {
+          "src": "./icons/icon-192.svg",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Interactive Lab",
+      "url": "./#interactive-lab-hub",
+      "icons": [
+        {
+          "src": "./icons/icon-192.svg",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
