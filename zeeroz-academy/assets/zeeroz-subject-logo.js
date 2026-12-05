@@ -31,7 +31,7 @@
   const title=document.createElement("strong");title.className="zeeroz-subject-mark__title";title.textContent=(grade?"Class "+grade+" · ":"")+layout.title;
   const word=document.createElement("span");word.className="zeeroz-subject-mark__word";word.textContent="Z E E R O Z";
   const note=document.createElement("small");note.className="zeeroz-subject-mark__note";note.textContent=layout.note;
-  copy.append(eyebrow,title,word,note);card.append(stage,copy);target.prepend(card);return card;
+  copy.append(eyebrow,title,word,note);card.append(stage,copy);target.append(card);return card;
  }
  window.ZeerozSubjectLogo={mount,identify};
 })();
