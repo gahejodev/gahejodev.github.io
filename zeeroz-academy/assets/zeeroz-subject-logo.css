@@ -1,0 +1,18 @@
+/* ZEEROZ Living Logo Engine — lightweight, letter-built subject forms */
+.zeeroz-subject-mark{display:flex;align-items:center;gap:16px;min-width:0;margin:14px 0 18px;padding:15px 17px;border:1px solid #dce6f5;border-radius:18px;background:linear-gradient(115deg,#fff,#f4f8ff);color:#10234b;overflow:hidden}
+.zeeroz-subject-mark__stage{position:relative;flex:0 0 112px;width:112px;height:112px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#e6f3ff 0%,#f4f8ff 68%,transparent 70%)}
+.zeeroz-subject-mark__letters{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:zeeroz-letter-rotation 18s linear infinite}
+.zeeroz-subject-mark__letter{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:28px;height:30px;margin:-15px 0 0 -14px;border-radius:9px;background:linear-gradient(145deg,#fff,#bde8ff 58%,#ffe08a);color:#10234b;font:950 20px/1 Inter,system-ui,sans-serif;box-shadow:0 4px 10px #0b2b6520;transform:translate(var(--x),var(--y)) rotate(var(--r));will-change:transform}
+.zeeroz-subject-mark__copy{min-width:0}
+.zeeroz-subject-mark__eyebrow{display:block;color:#147b78;font-size:9px;font-weight:950;letter-spacing:1.6px;text-transform:uppercase}
+.zeeroz-subject-mark__title{display:block;margin:3px 0;color:#10234b;font-size:18px;line-height:1.2;font-weight:900}
+.zeeroz-subject-mark__word{display:block;color:#3157d5;font-size:12px;font-weight:950;letter-spacing:4px}
+.zeeroz-subject-mark__note{display:block;margin-top:4px;color:#65738c;font-size:10px;line-height:1.4}
+@keyframes zeeroz-letter-rotation{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.zeeroz-subject-mark[data-subject="biology"] .zeeroz-subject-mark__letters{animation-duration:22s}
+.zeeroz-subject-mark[data-subject="physics"] .zeeroz-subject-mark__letters{animation-duration:16s}
+.zeeroz-subject-mark[data-subject="chemistry"] .zeeroz-subject-mark__letters{animation-duration:20s}
+.zeeroz-subject-mark[data-subject="mathematics"] .zeeroz-subject-mark__letters{animation-duration:24s}
+.zeeroz-subject-mark[data-subject="computer-science"] .zeeroz-subject-mark__letters{animation-duration:18s}
+@media(max-width:420px){.zeeroz-subject-mark{gap:11px;padding:12px}.zeeroz-subject-mark__stage{flex-basis:92px;width:92px;height:92px}.zeeroz-subject-mark__letter{width:25px;height:27px;margin:-13.5px 0 0 -12.5px;font-size:18px}.zeeroz-subject-mark__title{font-size:16px}.zeeroz-subject-mark__note{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.zeeroz-subject-mark__letters{animation:none}}
