@@ -16,3 +16,5 @@
 .zeeroz-subject-mark[data-subject="computer-science"] .zeeroz-subject-mark__letters{animation-duration:18s}
 @media(max-width:420px){.zeeroz-subject-mark{gap:11px;padding:12px}.zeeroz-subject-mark__stage{flex-basis:92px;width:92px;height:92px}.zeeroz-subject-mark__letter{width:25px;height:27px;margin:-13.5px 0 0 -12.5px;font-size:18px}.zeeroz-subject-mark__title{font-size:16px}.zeeroz-subject-mark__note{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.zeeroz-subject-mark__letters{animation:none}}
+
+.learning-toolbar .zeeroz-subject-mark{flex:1 0 100%;width:100%}
