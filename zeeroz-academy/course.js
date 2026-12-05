@@ -74,7 +74,7 @@ onAuthStateChanged(window.ZeerozFirebase.auth,async user=>{
  try{
   const snap=await getDoc(doc(db(),"courses",id));
   if(!snap.exists()||snap.data().published!==true){$("courseTitle").textContent="Course not available";$("courseDescription").textContent="This course may have been unpublished or removed.";host.textContent="Please return to the Student Dashboard.";return;}
-  const data=snap.data();$("courseTitle").textContent=data.title||"Untitled course";$("courseDescription").textContent=data.description||"No course description has been added yet.";
+  const data=snap.data();$("courseTitle").textContent=data.title||"Untitled course";$("courseDescription").textContent=data.description||"No course description has been added yet.";if(window.ZeerozSubjectLogo)window.ZeerozSubjectLogo.mount(document.querySelector(".learning-toolbar"),data.title||"","");
   const chaptersSnap=await getDocs(query(collection(db(),"courses",id,"chapters"),where("published","==",true)));
   let chapters=sortSequence(chaptersSnap.docs.map(d=>({id:d.id,...d.data()})));
   if(selectedChapter)chapters=chapters.filter(ch=>ch.id===selectedChapter);
