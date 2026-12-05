@@ -134,3 +134,12 @@ footer{background:linear-gradient(125deg,#080f29,#172d62 65%,#075b6c)!important;
 @media(min-width:1500px){.wrap{width:min(1320px,90%)}.hero-grid{grid-template-columns:1.1fr .9fr}.hero h1{font-size:clamp(76px,5vw,100px)!important}}
 @media(max-width:360px){.brand{font-size:12px}.mark{width:36px!important;height:36px!important}.platform-icon-button span{display:none}.mobile-bottom-nav{left:7px;right:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-ready [data-reveal]{opacity:1;transform:none}}
+
+.exam-pathway-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:14px}
+.exam-pathway-grid a{display:flex;align-items:center;justify-content:center;min-height:38px;padding:7px 9px;border:1px solid var(--za-line);border-radius:10px;background:var(--za-surface-2);color:var(--za-ink);font-size:11px;font-weight:850;text-align:center}
+.exam-pathway-grid a:hover{border-color:var(--za-blue);color:var(--za-blue)}
+.path-card .ico svg{width:25px;height:25px}
+:root[dir="rtl"] body{font-family:var(--za-script-font,Inter),ui-sans-serif,system-ui,sans-serif}
+.sw-update-note{position:fixed;z-index:220;left:16px;right:16px;bottom:calc(90px + env(safe-area-inset-bottom));margin:auto;width:min(520px,calc(100% - 32px));padding:14px 16px;border:1px solid var(--za-line);border-radius:16px;background:var(--za-surface);color:var(--za-ink);box-shadow:var(--za-shadow-lg);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}
+.sw-update-note button{border:0;border-radius:10px;padding:9px 13px;background:var(--za-blue);color:white;font-weight:850}
+@media(max-width:380px){.exam-pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
