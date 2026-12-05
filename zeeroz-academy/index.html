@@ -181,13 +181,7 @@ header{box-shadow:0 5px 22px #071b4910}.brand .mark{background:linear-gradient(1
 .solid-structure-visualization{margin:0}.solid-structure-heading{margin:8px 0;color:#071b49;font-size:18px}.solid-structure-intro,.solid-structure-note,.solid-structure-assumptions{color:#5f6d86;font-size:12px;margin:6px 0 10px}.solid-structure-controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.solid-structure-mode{flex:1 1 110px;min-height:40px;border:1px solid #dce5f2;border-radius:10px;padding:9px 11px;background:#edf3ff;color:#1748ad;font-weight:850;cursor:pointer}.solid-structure-mode[aria-pressed="true"]{background:#0757e8;color:#fff;border-color:#0757e8}.solid-structure-mode:focus-visible{outline:3px solid #e6a700;outline-offset:3px}.solid-structure-plot{display:block;width:100%;height:auto;max-height:240px;background:#f7faff;border:1px solid #e0e8f5;border-radius:12px}.solid-structure-readouts{display:grid;grid-template-columns:1fr;gap:7px;margin:10px 0}.solid-structure-stat{padding:8px 10px;background:#f3f7ff;border:1px solid #e2eaf7;border-radius:10px}.solid-structure-stat small{display:block;color:#65718a;font-size:10px;font-weight:750}.solid-structure-stat strong{display:block;color:#071b49;font-size:12px;line-height:1.4}.solid-structure-assumptions{font-size:10px!important;color:#6c7890!important}@media(prefers-reduced-motion:reduce){.solid-structure-visualization *{animation:none!important;transition:none!important}}
 </style>
 <!-- Google Analytics 4: Zeeroz Academy -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-G4XY9QLGCM"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-G4XY9QLGCM');
-</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G4XY9QLGCM"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-G4XY9QLGCM',{client_storage:'none',anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false});window.ZeerozAnalytics={track:(name,params={})=>gtag('event',name,{...params,transport_type:'beacon'})};</script>
 <style>
 .equilibrium-visualization{margin:10px 0;padding:12px;background:#f7faff;border:1px solid #dce6f5;border-radius:14px;min-width:0}
 .equilibrium-heading{margin:0 0 6px;color:#17336d;font-size:17px}
@@ -364,6 +358,7 @@ section{scroll-margin-top:78px}
     </span>
     <span class="touch-hint">TOUCH / HOVER TO ASSEMBLE</span>
   </button>
+  <div class="hero-science-orbit" aria-hidden="true"><span class="science-core"></span><span class="science-electron electron-a"></span><span class="science-electron electron-b"></span><span class="science-electron electron-c"></span><span class="science-orbit-line orbit-a"></span><span class="science-orbit-line orbit-b"></span><small>LIVE SCIENCE · EXPLORE</small></div>
   <span class="float f1">School Learning</span><span class="float f2">Exam Preparation</span><span class="float f3">Digital Skills</span>
 </div></div></section>
 
@@ -710,7 +705,7 @@ section{scroll-margin-top:78px}
   for(const badge of badges){
    const level=badge.dataset.level;
    const matches=packages.filter(item=>new RegExp('\\b'+level+'\\b','i').test(item.title||item.id||''));
-   badge.textContent=matches.length?matches.length+' published course'+(matches.length===1?'':'s'):'Courses being prepared';
+   badge.textContent=matches.length?matches.length+' published course'+(matches.length===1?'':'s'):'Coming soon';
    badge.style.background=matches.length?'#e7f8f3':'#f1f4fa';
    badge.style.color=matches.length?'#176c62':'#69758b';
   }

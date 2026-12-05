@@ -143,3 +143,18 @@ footer{background:linear-gradient(125deg,#080f29,#172d62 65%,#075b6c)!important;
 .sw-update-note{position:fixed;z-index:220;left:16px;right:16px;bottom:calc(90px + env(safe-area-inset-bottom));margin:auto;width:min(520px,calc(100% - 32px));padding:14px 16px;border:1px solid var(--za-line);border-radius:16px;background:var(--za-surface);color:var(--za-ink);box-shadow:var(--za-shadow-lg);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}
 .sw-update-note button{border:0;border-radius:10px;padding:9px 13px;background:var(--za-blue);color:white;font-weight:850}
 @media(max-width:380px){.exam-pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.hero-science-orbit{position:absolute;right:clamp(14px,4vw,42px);top:clamp(16px,4vw,38px);width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:#06132a70;border:1px solid #a7f4ee66;box-shadow:0 0 40px #2ce0d544;pointer-events:none}
+.hero-science-orbit small{position:absolute;top:112px;white-space:nowrap;color:#c4f5f1;font-size:8px;font-weight:900;letter-spacing:.16em}
+.science-core{width:25px;height:25px;border-radius:50%;background:radial-gradient(circle at 30% 28%,#fff,#75f0df 45%,#2872d7);box-shadow:0 0 28px #70f6e7}
+.science-orbit-line{position:absolute;width:78px;height:34px;border:1px solid #93e9efaa;border-radius:50%;transform:rotate(45deg)}
+.science-orbit-line.orbit-b{transform:rotate(-45deg)}
+.science-electron{position:absolute;width:8px;height:8px;border-radius:50%;background:#ffe49b;box-shadow:0 0 12px #ffe49b;animation:za-electron 4.5s linear infinite}
+.electron-a{animation-delay:0s}.electron-b{animation-delay:-1.5s}.electron-c{animation-delay:-3s}
+@keyframes za-electron{from{transform:rotate(0deg) translateX(39px) rotate(0deg)}to{transform:rotate(360deg) translateX(39px) rotate(-360deg)}}
+.bookmark-toggle{position:absolute;right:14px;top:14px;border:1px solid var(--za-line);border-radius:999px;padding:7px 10px;background:var(--za-surface-2);color:var(--za-muted);font-size:10px;font-weight:900;cursor:pointer}
+.bookmark-toggle[aria-pressed="true"]{background:#e2f7f2;color:#126b5d;border-color:#a7ded3}
+:root[dir="rtl"] .bookmark-toggle{right:auto;left:14px}
+.path-card{position:relative}
+@media(max-width:760px){.hero-science-orbit{width:78px;height:78px;right:20px;top:15px}.hero-science-orbit small{top:84px;font-size:7px}.science-orbit-line{width:60px;height:27px}.science-electron{width:6px;height:6px}}
+@media(prefers-reduced-motion:reduce){.science-electron{animation:none}}
