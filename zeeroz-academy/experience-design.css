@@ -1,0 +1,115 @@
+/* Zeeroz Academy — Experience Design System
+   A single, intentional visual layer for the public learning experience.
+   Keeps existing content, links, Firebase flows and interactive labs intact. */
+:root{
+  --za-ink:#101a36;
+  --za-muted:#64718d;
+  --za-paper:#f5f8ff;
+  --za-line:#dfe7f5;
+  --za-blue:#4169f5;
+  --za-cyan:#40d8d0;
+  --za-violet:#8b72ff;
+  --za-radius-xl:30px;
+  --za-shadow:0 22px 60px rgba(19,37,83,.10);
+  --za-shadow-soft:0 10px 30px rgba(19,37,83,.07);
+}
+html{scroll-padding-top:92px}
+body{color:var(--za-ink);background:#f8faff;font-family:Inter,"SF Pro Display",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.012em}
+header{background:rgba(250,252,255,.88);border-bottom:1px solid rgba(207,219,241,.78);box-shadow:0 5px 24px rgba(21,39,82,.045);backdrop-filter:blur(20px) saturate(1.4)}
+.nav{min-height:76px}
+.brand{gap:12px;letter-spacing:.045em}
+.mark{position:relative;isolation:isolate;width:46px;height:46px;border:1px solid rgba(255,255,255,.55);border-radius:16px;background:linear-gradient(145deg,#7895ff 0%,#4169f5 48%,#20c7c6 100%);box-shadow:0 8px 20px rgba(65,105,245,.28),inset 0 1px 0 rgba(255,255,255,.65)}
+.mark:after{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.32);border-radius:12px;z-index:-1}
+.brand small{letter-spacing:.19em;font-size:9px}
+.links{gap:clamp(12px,1.7vw,23px);font-size:13px}
+.links a{transition:color .2s ease,transform .2s ease}
+.links a:hover{color:var(--za-blue);transform:translateY(-1px)}
+.links .install-nav{padding:10px 16px;border:1px solid #d8e2ff;border-radius:999px;background:#eef2ff;color:#284ed0}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(70px,8vw,112px) 0 clamp(66px,7vw,96px);background:radial-gradient(ellipse at 76% 12%,rgba(71,130,255,.42),transparent 32%),radial-gradient(ellipse at 12% 95%,rgba(34,210,204,.20),transparent 36%),linear-gradient(128deg,#09132e 0%,#142c64 54%,#0a6179 100%)}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;pointer-events:none;border:1px solid rgba(180,220,255,.15);border-radius:50%;width:560px;height:560px;right:-210px;top:-340px;box-shadow:0 0 0 42px rgba(180,220,255,.025),0 0 0 88px rgba(180,220,255,.02)}
+.hero:after{width:360px;height:360px;right:auto;left:-245px;top:auto;bottom:-260px}
+.hero-grid{gap:clamp(34px,5vw,76px)}
+.eyebrow{padding:9px 14px;border-color:rgba(179,231,255,.32);background:rgba(255,255,255,.075);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);letter-spacing:.13em;font-size:10px}
+.hero h1{max-width:720px;font-size:clamp(44px,6.3vw,78px);line-height:1.01;letter-spacing:-.055em;margin:23px 0 20px;text-wrap:balance}
+.hero h1 span{background:linear-gradient(90deg,#8cf4ed 0%,#8db9ff 55%,#c3b6ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:570px;color:#dce8ff;font-size:clamp(15px,1.5vw,18px);line-height:1.8}
+.actions{gap:13px}
+.btn{min-height:50px;padding:14px 20px;border-radius:15px;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-3px)}
+.btn.primary{background:linear-gradient(135deg,#fff 0%,#e9f4ff 100%);box-shadow:0 10px 28px rgba(3,11,34,.22),inset 0 1px 0 #fff}
+.btn.secondary{border-color:rgba(255,255,255,.42);background:rgba(255,255,255,.07);backdrop-filter:blur(12px)}
+.hero-trust{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:30px;color:#c4d6f6;font-size:11px;font-weight:750;letter-spacing:.035em}
+.hero-trust i{width:4px;height:4px;border-radius:50%;background:#67e9df;box-shadow:0 0 10px #67e9df}
+.hero-art{min-height:350px;border:1px solid rgba(206,233,255,.24);border-radius:34px;background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.035));box-shadow:0 28px 80px rgba(2,9,31,.24),inset 0 1px 0 rgba(255,255,255,.18);backdrop-filter:blur(18px)}
+.brand-stage:before{content:"";position:absolute;width:270px;height:270px;border-radius:50%;background:radial-gradient(circle,rgba(83,228,222,.19),transparent 68%);filter:blur(7px)}
+.interactive-brand{filter:drop-shadow(0 18px 30px rgba(2,10,35,.28))}
+.core{box-shadow:0 18px 50px #07122d66,0 0 38px rgba(87,235,226,.22)}
+.float{border:1px solid rgba(255,255,255,.55);box-shadow:0 12px 28px rgba(4,12,38,.24);border-radius:14px}
+section{position:relative}
+section:not(.hero):not(.feature){background:transparent}
+.section-head{margin-bottom:42px}
+.section-head h2{letter-spacing:-.045em;font-size:clamp(29px,4vw,43px)}
+.section-head p{font-size:15px;line-height:1.8}
+#pathways{background:linear-gradient(180deg,#f7f9ff 0%,#fff 100%);padding-top:78px}
+.cards{gap:20px}
+.card{position:relative;overflow:hidden;border:1px solid #e2e9f6;border-radius:23px;padding:26px;background:linear-gradient(155deg,#fff 0%,#fbfcff 100%);box-shadow:0 8px 26px rgba(20,42,90,.045);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#4169f5,#39d4cb,#9b83ff);opacity:.0;transition:opacity .24s ease}
+.card:hover{transform:translateY(-6px);border-color:#c9d7fb;box-shadow:0 20px 44px rgba(26,52,111,.11)}
+.card:hover:before{opacity:1}
+.card h3{letter-spacing:-.025em}
+.discovery-preview{background:linear-gradient(180deg,#edf3ff 0%,#f8faff 100%)}
+.discovery-card{border:1px solid #dbe5f7;border-radius:28px;background:linear-gradient(125deg,#fff 0%,#f4f7ff 60%,#e8fbfa 100%);box-shadow:var(--za-shadow);padding:clamp(20px,3vw,34px)}
+.discovery-action{border-radius:14px;background:linear-gradient(110deg,#4169f5,#2551d8);box-shadow:0 9px 22px rgba(49,87,213,.22);transition:transform .2s ease,box-shadow .2s ease}
+.discovery-action:hover{transform:translateY(-2px);box-shadow:0 13px 27px rgba(49,87,213,.3)}
+.visual-lab{background:linear-gradient(180deg,#f5f8ff 0%,#edf3ff 100%)}
+.visual-lab .section-head{max-width:760px}
+.hub-tools{background:#fff}
+.feature{background:radial-gradient(ellipse at 85% 20%,rgba(72,111,246,.24),transparent 35%),linear-gradient(125deg,#101b3d,#1c3c7b 70%,#0b6977);color:#fff}
+footer{background:#09142f;color:#d9e4fa}
+button,select,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #f6c94b;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+ .hero-art{animation:za-float 8s ease-in-out infinite}
+ .brand-stage .brand-halo{animation:za-glow 5s ease-in-out infinite alternate}
+ .hero .eyebrow{animation:za-enter .7s both}
+ .hero h1{animation:za-enter .8s .08s both}
+ .hero p,.hero .actions{animation:za-enter .8s .16s both}
+ @keyframes za-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+ @keyframes za-glow{from{opacity:.45;transform:scale(.94)}to{opacity:1;transform:scale(1.06)}}
+ @keyframes za-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:900px){
+ .nav{gap:12px}
+ .links{gap:11px;font-size:12px}
+ .hero-grid{grid-template-columns:1.05fr .95fr;gap:24px}
+ .hero-art{min-height:300px}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:76px}
+ .nav{min-height:68px}
+ .mark{width:42px;height:42px;border-radius:14px}
+ .links{background:rgba(250,252,255,.98);border:1px solid #dce5f5;border-radius:20px;padding:13px;box-shadow:0 18px 45px rgba(17,35,79,.16)}
+ .links a{padding:10px 9px;border-radius:10px}
+ .links a:hover{background:#eef3ff}
+ .links .install-nav{margin-top:3px;text-align:center}
+ .hero{padding:58px 0 52px}
+ .hero-grid{grid-template-columns:1fr;gap:28px}
+ .hero h1{font-size:clamp(42px,11vw,58px);letter-spacing:-.055em}
+ .hero p{font-size:15px;line-height:1.75}
+ .hero-art{min-height:280px;border-radius:26px}
+ .hero-trust{gap:8px;margin-top:23px;font-size:10px}
+ section{padding:58px 0}
+ #pathways{padding-top:58px}
+ .cards{grid-template-columns:1fr;gap:14px}
+ .card{padding:22px;border-radius:19px}
+ .section-head{margin-bottom:28px}
+ .discovery-preview{padding:18px 0 8px}
+ .discovery-card{border-radius:22px}
+}
+@media(max-width:390px){
+ .hero{padding-top:48px}
+ .hero h1{font-size:40px}
+ .actions .btn{width:100%}
+ .hero-art{min-height:250px;padding:15px}
+ .float{font-size:10px;padding:8px 10px}
+}
