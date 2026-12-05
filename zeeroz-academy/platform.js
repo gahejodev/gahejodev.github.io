@@ -5,7 +5,7 @@
  const store={get(k,fallback=null){try{const v=localStorage.getItem(k);return v===null?fallback:JSON.parse(v)}catch(_){return fallback}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
  const today=()=>new Date().toISOString().slice(0,10);
  const reduceMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
- // Accessible skip navigation
+ // Lazy-load any non-critical images without changing layout or source URLs.\n $("img").forEach((img,i)=>{if(i>0){img.loading="lazy";img.decoding="async"}});\n // Accessible skip navigation
  if(!$(".skip-link")){const a=document.createElement("a");a.className="skip-link";a.href="#main-content";a.textContent="Skip to content";document.body.prepend(a)}
  const main=$("main");if(main&&!main.id)main.id="main-content";
  // Theme: explicit user choice wins, otherwise follow the operating system.
@@ -43,7 +43,7 @@
  const goal=$("#studyGoal"),goalStatus=$("#goalStatus"),complete=$("#completeGoal");
  const goalKey="za-study-goal",doneKey="za-study-completions",dailyKey="za-study-days";
  const weeklyTarget=()=>Math.max(1,Number(store.get("za-weekly-target",5))||5);
- function updateProgress(){const days=store.get(dailyKey,[]),recent=[...new Set(days)].sort().slice(-7),streakSet=new Set(days);let streak=0;for(let i=0;i<365;i++){const d=new Date();d.setDate(d.getDate()-i);const key=d.toISOString().slice(0,10);if(streakSet.has(key))streak++;else if(i>0)break}const pct=Math.min(100,Math.round(recent.length/weeklyTarget()*100));const ring=$("#weeklyRing");if(ring){ring.style.setProperty("--progress",pct+"%");$("#weeklyRingValue").textContent=pct+"%";ring.setAttribute("aria-label",pct+" percent of weekly study goal complete")}$("#streakValue")&&( $("#streakValue").textContent=streak+" day streak");$("#weeklyGoalCopy")&&($("#weeklyGoalCopy").textContent=recent.length+" of "+weeklyTarget()+" study days this week · Goal: "+weeklyTarget()+" days");}
+ function updateProgress(){const days=store.get(dailyKey,[]),weekKeys=Array.from({length:7},(_,i)=>{const d=new Date();d.setDate(d.getDate()-i);return d.toISOString().slice(0,10)}),recent=weekKeys.filter(k=>days.includes(k)),streakSet=new Set(days);let streak=0;for(let i=0;i<365;i++){const d=new Date();d.setDate(d.getDate()-i);const key=d.toISOString().slice(0,10);if(streakSet.has(key))streak++;else if(i>0)break}const pct=Math.min(100,Math.round(recent.length/weeklyTarget()*100));const ring=$("#weeklyRing");if(ring){ring.style.setProperty("--progress",pct+"%");$("#weeklyRingValue").textContent=pct+"%";ring.setAttribute("aria-label",pct+" percent of weekly study goal complete")}$("#streakValue")&&( $("#streakValue").textContent=streak+" day streak");$("#weeklyGoalCopy")&&($("#weeklyGoalCopy").textContent=recent.length+" of "+weeklyTarget()+" study days this week · Goal: "+weeklyTarget()+" days");}
  function markStudy(){const days=store.get(dailyKey,[]);if(!days.includes(today()))days.push(today());store.set(dailyKey,days);updateProgress()}
  if(goal){goal.value=store.get(goalKey,"")||"";if(goal.value&&goalStatus)goalStatus.textContent="Today's goal: "+goal.value}
  $("#saveGoal")?.addEventListener("click",()=>{const value=goal?.value.trim();if(!value){goalStatus.textContent="Write a study goal first.";return}store.set(goalKey,value);goalStatus.textContent="Today's goal: "+value});
