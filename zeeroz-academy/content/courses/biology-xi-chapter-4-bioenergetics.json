@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-4-bioenergetics",
   "title": "Biology XI — Chapter 4: Bioenergetics",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 4 — Bioenergetics (13 periods). Five structured lessons, 15 bilingual MCQs, 3 CRQs and 2 ERQs with Urdu and Sindhi explanations, model answers and rubrics.",
-  "version": "1",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 4 — Bioenergetics (13 periods). Five outcome-aligned lessons, 15 explained MCQs and five focused written questions (3 CRQs, 2 ERQs), with Urdu and Sindhi support and marking rubrics.",
+  "version": "2",
   "chapters": [
     {
       "title": "Chapter 4: Bioenergetics",
@@ -11,7 +11,7 @@
         {
           "title": "4.1 Energy in Living Systems",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Energy in Living Systems.\n\nBioenergetics studies energy transformations in organisms. Metabolism includes catabolism, which releases usable energy, and anabolism, which builds molecules and requires energy. ATP couples energy-releasing reactions to energy-requiring cellular work. Hydrolysis of ATP to ADP and inorganic phosphate releases usable free energy; ATP is continually regenerated from ADP using energy from respiration or photosynthesis.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can define bioenergetics and metabolism; distinguish catabolism from anabolism; explain ATP hydrolysis and regeneration; and relate exergonic reactions to cellular work.\n\nBioenergetics studies energy transformations in organisms. Metabolism includes catabolism, which releases usable energy, and anabolism, which builds molecules and requires energy. ATP couples energy-releasing reactions to energy-requiring cellular work. Hydrolysis of ATP to ADP and inorganic phosphate releases usable free energy; ATP is continually regenerated from ADP using energy from respiration or photosynthesis.\n\n**Key terms:** bioenergetics (energy transformations in living systems); metabolism (all cellular chemical reactions); catabolism (breakdown reactions); anabolism (biosynthesis); ATP/ADP; exergonic and endergonic reactions; energy coupling.\n\n**Check your understanding:** Explain how ATP hydrolysis can drive an endergonic process. Distinguish catabolism from anabolism using one cellular example of each.",
           "explanations": {
             "ur": "بایوانرجیٹکس جانداروں میں توانائی کی تبدیلیوں کا مطالعہ ہے۔ میٹابولزم میں کیٹابولزم توانائی خارج کرتا ہے جبکہ اینابولزم سالمات بناتا اور توانائی استعمال کرتا ہے۔ ATP توانائی دینے والے عمل کو توانائی طلب عمل سے جوڑتا ہے۔",
             "sd": "بايو انرجيٽڪس جاندارن ۾ توانائيءَ جي تبديلين جو مطالعو آهي. ميٽابولزم ۾ ڪيٽابولزم توانائي خارج ڪري ٿو ۽ اينابولزم ماليڪيول ٺاهي توانائي استعمال ڪري ٿو. ATP توانائي ڏيندڙ عمل کي توانائي گهرندڙ عمل سان ڳنڍي ٿو."
@@ -20,7 +20,7 @@
         {
           "title": "4.2 Photosynthetic Pigments and Light Reactions",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Photosynthetic Pigments and Light Reactions.\n\nPhotosynthesis converts light energy into chemical energy. Chlorophyll a is the primary reaction-centre pigment; chlorophyll b and carotenoids are accessory pigments that broaden light absorption and protect against photooxidative damage. Photosystems I and II are pigment-protein complexes in thylakoid membranes. In non-cyclic electron flow, water is split at PSII, oxygen is released, electrons pass through an electron transport chain, and PSI helps reduce NADP+ to NADPH. Proton gradients drive ATP synthase. Cyclic flow around PSI makes ATP without producing oxygen or NADPH.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can identify major photosynthetic pigments; locate PSI and PSII in thylakoid membranes; trace non-cyclic electron flow and photolysis; and compare cyclic with non-cyclic photophosphorylation.\n\nPhotosynthesis converts light energy into chemical energy. Chlorophyll a is the primary reaction-centre pigment; chlorophyll b and carotenoids are accessory pigments that broaden light absorption and protect against photooxidative damage. Photosystems I and II are pigment-protein complexes in thylakoid membranes. In non-cyclic electron flow, water is split at PSII, oxygen is released, electrons pass through an electron transport chain, and PSI helps reduce NADP+ to NADPH. Proton gradients drive ATP synthase. Cyclic flow around PSI makes ATP without producing oxygen or NADPH.\n\n**Key terms:** chlorophyll a; chlorophyll b; carotenoids; absorption spectrum; thylakoid; photosystem I (PSI); photosystem II (PSII); photolysis; electron transport; photophosphorylation; NADP+; chemiosmosis.\n\n**Check your understanding:** Trace non-cyclic electron flow from water to NADP+. Compare it with cyclic flow around PSI and state which products differ.",
           "explanations": {
             "ur": "ضیائی تالیف روشنی کی توانائی کو کیمیائی توانائی میں بدلتی ہے۔ کلوروفل a بنیادی ردعملی رنگ دار مادہ ہے جبکہ کلوروفل b اور کیروٹینائڈز روشنی جذب کرنے کا دائرہ بڑھاتے اور حفاظت کرتے ہیں۔ غیر دوری الیکٹران بہاؤ میں پانی ٹوٹتا ہے، آکسیجن خارج ہوتی ہے، NADPH اور ATP بنتے ہیں۔",
             "sd": "ضيائي ترڪيب روشنيءَ جي توانائي کي ڪيميائي توانائيءَ ۾ بدلائي ٿي. ڪلوروفل a بنيادي رنگدار مادو آهي، جڏهن ته ڪلوروفل b ۽ ڪيروٽينائڊ روشني جذب ڪرڻ جو دائرو وڌائين ٿا. غير دوري اليڪٽران وهڪري ۾ پاڻي ٽٽي ٿو، آڪسيجن خارج ٿئي ٿي ۽ NADPH ۽ ATP ٺهن ٿا."
@@ -29,7 +29,7 @@
         {
           "title": "4.3 Calvin Cycle and Carbon Fixation",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Calvin Cycle and Carbon Fixation.\n\nThe Calvin cycle occurs in the chloroplast stroma. Rubisco fixes carbon dioxide to ribulose-1,5-bisphosphate (RuBP), forming an unstable six-carbon intermediate that splits into 3-phosphoglycerate (3-PGA). ATP and NADPH from the light reactions reduce 3-PGA to glyceraldehyde-3-phosphate (G3P). Some G3P leaves the cycle for carbohydrate synthesis; the remainder regenerates RuBP. The cycle depends indirectly on light because it uses ATP and NADPH produced by light reactions.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can locate the Calvin cycle; explain Rubisco-mediated carbon fixation, reduction of 3-PGA and RuBP regeneration; and describe the role of G3P in carbohydrate synthesis.\n\nThe Calvin cycle occurs in the chloroplast stroma. Rubisco fixes carbon dioxide to ribulose-1,5-bisphosphate (RuBP), forming an unstable six-carbon intermediate that splits into 3-phosphoglycerate (3-PGA). ATP and NADPH from the light reactions reduce 3-PGA to glyceraldehyde-3-phosphate (G3P). Some G3P leaves the cycle for carbohydrate synthesis; the remainder regenerates RuBP. The cycle depends indirectly on light because it uses ATP and NADPH produced by light reactions.\n\n**Key terms:** stroma; carbon fixation; Rubisco; RuBP; 3-PGA; G3P; reduction; regeneration; Calvin cycle.\n\n**Check your understanding:** For three CO2 molecules fixed, identify the first stable product and explain why ATP and NADPH are needed before G3P can leave the cycle.",
           "explanations": {
             "ur": "کیلون سائیکل کلوروپلاسٹ کے اسٹروما میں ہوتا ہے۔ Rubisco کاربن ڈائی آکسائیڈ کو RuBP سے جوڑتا ہے اور 3-PGA بنتا ہے۔ روشنی کے عمل سے حاصل ATP اور NADPH اسے G3P میں تبدیل کرتے ہیں۔ کچھ G3P شکر بنانے میں استعمال ہوتا ہے اور باقی RuBP دوبارہ بناتا ہے۔",
             "sd": "ڪيلون چڪر ڪلوروپلاسٽ جي اسٽروما ۾ ٿئي ٿو. Rubisco ڪاربان ڊاءِ آڪسائيڊ کي RuBP سان ڳنڍي 3-PGA ٺاهي ٿو. روشنيءَ واري عمل مان ATP ۽ NADPH ان کي G3P ۾ بدلائين ٿا. ڪجهه G3P کنڊ ٺاهڻ لاءِ نڪري ٿو ۽ باقي RuBP ٻيهر ٺاهي ٿو."
@@ -38,7 +38,7 @@
         {
           "title": "4.4 Cellular Respiration and ATP Production",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Cellular Respiration and ATP Production.\n\nCellular respiration transfers energy from organic molecules to ATP. Glycolysis in the cytosol converts glucose to pyruvate, producing a net two ATP and NADH. In aerobic respiration, pyruvate is converted to acetyl-CoA, which enters the Krebs cycle in the mitochondrial matrix. Reduced coenzymes deliver electrons to the inner-membrane electron transport chain. Proton pumping creates an electrochemical gradient; ATP synthase uses it for oxidative phosphorylation. Without oxygen, fermentation regenerates NAD+ so glycolysis can continue; animals form lactate, while yeast can form ethanol and carbon dioxide.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can outline glycolysis, pyruvate oxidation, the Krebs cycle and oxidative phosphorylation; explain chemiosmosis; and compare aerobic respiration with fermentation.\n\nCellular respiration transfers energy from organic molecules to ATP. Glycolysis in the cytosol converts glucose to pyruvate, producing a net two ATP and NADH. In aerobic respiration, pyruvate is converted to acetyl-CoA, which enters the Krebs cycle in the mitochondrial matrix. Reduced coenzymes deliver electrons to the inner-membrane electron transport chain. Proton pumping creates an electrochemical gradient; ATP synthase uses it for oxidative phosphorylation. Without oxygen, fermentation regenerates NAD+ so glycolysis can continue; animals form lactate, while yeast can form ethanol and carbon dioxide.\n\n**Key terms:** glycolysis; pyruvate; acetyl-CoA; Krebs/citric-acid cycle; NADH; FADH2; electron transport chain; proton-motive force; ATP synthase; oxidative phosphorylation; fermentation.\n\n**Check your understanding:** Explain why oxygen shortage stops sustained aerobic electron transport, and how fermentation allows glycolysis to continue without oxygen.",
           "explanations": {
             "ur": "خلوی تنفس میں نامیاتی مادوں کی توانائی ATP میں منتقل ہوتی ہے۔ گلائیکولائسز سائٹوپلازم میں گلوکوز کو پائروویٹ میں بدل کر خالص دو ATP بناتی ہے۔ آکسیجن کی موجودگی میں پائروویٹ acetyl-CoA بنتا اور Krebs cycle میں داخل ہوتا ہے۔ الیکٹران ٹرانسپورٹ چین پروٹون گریڈینٹ بناتی ہے جس سے ATP synthase ATP بناتا ہے۔",
             "sd": "خلوي تنفس ۾ نامياتي مادن جي توانائي ATP ۾ منتقل ٿئي ٿي. گلائڪولائسز سائٽوپلازم ۾ گلوڪوز کي پائروويٽ ۾ بدلائي خالص ٻه ATP ٺاهي ٿي. آڪسيجن سان پائروويٽ acetyl-CoA بڻجي Krebs چڪر ۾ داخل ٿئي ٿو. اليڪٽران ٽرانسپورٽ چين پروٽون گريڊينٽ ٺاهي ٿي، جنهن سان ATP synthase ATP ٺاهي ٿو."
@@ -47,7 +47,7 @@
         {
           "title": "4.5 Photorespiration, C4 and CAM Adaptations",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Photorespiration, C4 and CAM Adaptations.\n\nRubisco can bind oxygen as well as carbon dioxide. When oxygenation of RuBP occurs, photorespiration uses energy and releases previously fixed carbon dioxide, reducing photosynthetic efficiency. High temperature and low internal CO2 favour this pathway. C4 plants first fix CO2 into four-carbon compounds in mesophyll cells and deliver CO2 to bundle-sheath cells, concentrating it near Rubisco. CAM plants open stomata mainly at night, store CO2 as organic acids, and release it during the day. These adaptations reduce water loss and photorespiration in hot or dry environments.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can explain Rubisco oxygenation and photorespiration; compare C3, C4 and CAM strategies; and relate environmental conditions to water conservation and carbon fixation.\n\nRubisco can bind oxygen as well as carbon dioxide. When oxygenation of RuBP occurs, photorespiration uses energy and releases previously fixed carbon dioxide, reducing photosynthetic efficiency. High temperature and low internal CO2 favour this pathway. C4 plants first fix CO2 into four-carbon compounds in mesophyll cells and deliver CO2 to bundle-sheath cells, concentrating it near Rubisco. CAM plants open stomata mainly at night, store CO2 as organic acids, and release it during the day. These adaptations reduce water loss and photorespiration in hot or dry environments.\n\n**Key terms:** Rubisco oxygenase activity; photorespiration; mesophyll; bundle-sheath; C4 pathway; CAM; stomatal regulation; malate; water-use efficiency.\n\n**Check your understanding:** Compare C4 spatial separation with CAM temporal separation. Predict how a hot, dry afternoon affects stomata and photorespiration in a C3 plant.",
           "explanations": {
             "ur": "Rubisco آکسیجن سے بھی جڑ سکتا ہے؛ اس عمل سے فوٹو ریسپائریشن ہوتی ہے جو توانائی خرچ اور پہلے سے بندھا کاربن خارج کرتی ہے۔ C4 پودے CO2 کو چار کاربن مرکبات میں محفوظ کرکے Rubisco کے قریب پہنچاتے ہیں۔ CAM پودے رات کو روزن کھول کر CO2 محفوظ کرتے اور دن میں استعمال کرتے ہیں۔",
             "sd": "Rubisco آڪسيجن سان به ڳنڍجي سگهي ٿو؛ ان سان فوٽو ريسپائريشن ٿئي ٿي، جيڪا توانائي خرچ ڪري اڳ ۾ ٻڌل ڪاربان خارج ڪري ٿي. C4 ٻوٽا CO2 کي چار ڪاربان وارن مرڪبن ۾ گڏ ڪري Rubisco تائين پهچائين ٿا. CAM ٻوٽا رات جو روزن کولين ٿا، CO2 ذخيرو ڪن ٿا ۽ ڏينهن ۾ استعمال ڪن ٿا."
@@ -64,27 +64,27 @@
             "D": "Digestive enzyme"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "ATP stores and transfers small, usable amounts of free energy between cellular reactions. It is not genetic material, a lipid or an enzyme.",
           "translations": {
             "ur": {
-              "question": "ATP transfers usable energy between cellular reactions.",
+              "question": "ATP کو خلیے کی کس چیز کے طور پر بیان کیا جاتا ہے؟",
               "options": {
                 "A": "توانائی کی کرنسی",
                 "B": "جینیاتی کوڈ",
                 "C": "جھلی کا اہم لپڈ",
                 "D": "ہاضم انزائم"
               },
-              "explanation": "درست جواب: توانائی کی کرنسی۔ A"
+              "explanation": "ATP خلیے کے مختلف کیمیائی عملوں کے درمیان قابلِ استعمال توانائی منتقل کرتا ہے؛ یہ جینیاتی مادہ، لپڈ یا انزائم نہیں۔ درست جواب: A۔"
             },
             "sd": {
-              "question": "ATP کو خلیے کی کس چیز کے طور پر بیان کیا جاتا ہے؟",
+              "question": "ATP کي خاني جي ڪهڙي حيثيت سان بيان ڪيو ويندو آهي؟",
               "options": {
                 "A": "توانائيءَ جي ڪرنسي",
                 "B": "Genetic code",
                 "C": "Main membrane lipid",
                 "D": "Digestive enzyme"
               },
-              "explanation": "صحيح جواب: توانائيءَ جي ڪرنسي۔ A"
+              "explanation": "ATP خاني جي مختلف ڪيميائي عملن وچ ۾ استعمال لائق توانائي منتقل ڪري ٿو؛ اهو جينياتي مادو، لپڊ يا اينزائم ناهي. صحيح جواب: A."
             }
           }
         },
@@ -97,27 +97,27 @@
             "D": "Anabolism"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Anabolism joins smaller molecules to build larger, more complex molecules and usually requires an input of energy.",
           "translations": {
             "ur": {
-              "question": "Anabolism requires energy to synthesise larger molecules.",
+              "question": "سادہ سالمات سے پیچیدہ سالمات بنانے کا عمل کون سا ہے؟",
               "options": {
                 "A": "کیٹابولزم",
                 "B": "فرمنٹیشن",
                 "C": "انتشار",
                 "D": "اینابولزم"
               },
-              "explanation": "درست جواب: اینابولزم۔ A"
+              "explanation": "اینابولزم چھوٹے سالمات کو جوڑ کر بڑے اور پیچیدہ سالمات بناتا ہے اور عموماً توانائی درکار ہوتی ہے۔ درست جواب: D۔"
             },
             "sd": {
-              "question": "سادہ مادوں سے پیچیدہ سالمات بنانے کا عمل؟",
+              "question": "سادن ماليڪيولن مان پيچيده ماليڪيول ٺاهڻ وارو عمل ڪهڙو آهي؟",
               "options": {
                 "A": "ڪيٽابولزم",
                 "B": "Fermentation",
                 "C": "Diffusion",
                 "D": "اينابولزم"
               },
-              "explanation": "صحيح جواب: اينابولزم۔ A"
+              "explanation": "اينابولزم ننڍن ماليڪيولن کي ملائي وڏا ۽ پيچيده ماليڪيول ٺاهي ٿو ۽ عام طور توانائي گهرندو آهي. صحيح جواب: D."
             }
           }
         },
@@ -130,27 +130,27 @@
             "D": "Chlorophyll b"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Chlorophyll a is the reaction-centre pigment in oxygenic photosynthesis; accessory pigments transfer absorbed energy to reaction centres.",
           "translations": {
             "ur": {
-              "question": "Chlorophyll a is the main reaction-centre pigment.",
+              "question": "ضیائی تالیف میں ردعملی مرکز کا بنیادی رنگ دار مادہ کون سا ہے؟",
               "options": {
                 "A": "کیروٹین",
                 "B": "زینتھوفل",
                 "C": "کلوروفل a",
                 "D": "کلوروفل b"
               },
-              "explanation": "درست جواب: کلوروفل a۔ A"
+              "explanation": "آکسیجنی ضیائی تالیف میں کلوروفل a ردعملی مرکز کا بنیادی رنگ دار مادہ ہے؛ معاون رنگ دار مادے جذب شدہ توانائی منتقل کرتے ہیں۔ درست جواب: C۔"
             },
             "sd": {
-              "question": "بنیادی ردعملی رنگ دار مادہ کون سا ہے؟",
+              "question": "ضيائي ترڪيب ۾ ردعمل مرڪز جو بنيادي رنگدار مادو ڪهڙو آهي؟",
               "options": {
                 "A": "Carotene",
                 "B": "Xanthophyll",
                 "C": "ڪلوروفل a",
                 "D": "ڪلوروفل b"
               },
-              "explanation": "صحيح جواب: ڪلوروفل a۔ A"
+              "explanation": "آڪسيجني ضيائي ترڪيب ۾ ڪلوروفل a ردعمل مرڪز جو بنيادي رنگدار مادو آهي؛ مددگار رنگدار مادا جذب ٿيل توانائي منتقل ڪن ٿا. صحيح جواب: C."
             }
           }
         },
@@ -163,27 +163,27 @@
             "D": "Calvin cycle"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "The oxygen-evolving complex associated with photosystem II splits water, supplying electrons and releasing oxygen and protons.",
           "translations": {
             "ur": {
-              "question": "The oxygen-evolving complex of PSII splits water.",
+              "question": "غیر دوری الیکٹران بہاؤ میں پانی کہاں توڑا جاتا ہے؟",
               "options": {
                 "A": "مائٹوکانڈریا",
                 "B": "فوٹو سسٹم II",
                 "C": "فوٹو سسٹم I",
                 "D": "کیلون سائیکل"
               },
-              "explanation": "درست جواب: فوٹو سسٹم II۔ A"
+              "explanation": "فوٹو سسٹم II سے وابستہ آکسیجن خارج کرنے والا کمپلیکس پانی توڑتا ہے، الیکٹران مہیا کرتا اور آکسیجن و پروٹون خارج کرتا ہے۔ درست جواب: B۔"
             },
             "sd": {
-              "question": "غیر دوری الیکٹران بہاؤ میں پانی کہاں ٹوٹتا ہے؟",
+              "question": "غير دوري اليڪٽران وهڪري ۾ پاڻي ڪٿي ٽوڙيو وڃي ٿو؟",
               "options": {
                 "A": "Mitochondrion",
                 "B": "فوٽو سسٽم II",
                 "C": "فوٽو سسٽم I",
                 "D": "Calvin cycle"
               },
-              "explanation": "صحيح جواب: فوٽو سسٽم II۔ A"
+              "explanation": "فوٽو سسٽم II سان لاڳاپيل آڪسيجن خارج ڪندڙ ڪمپليڪس پاڻي ٽوڙي اليڪٽران ڏئي ٿو ۽ آڪسيجن ۽ پروٽون خارج ڪري ٿو. صحيح جواب: B."
             }
           }
         },
@@ -196,27 +196,27 @@
             "D": "Glucose directly"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Cyclic electron flow around photosystem I builds a proton gradient for ATP synthesis; it does not split water or produce NADPH.",
           "translations": {
             "ur": {
-              "question": "Cyclic flow around PSI generates ATP without NADPH or oxygen.",
+              "question": "دوری فوٹو فاسفوریلیشن بنیادی طور پر کیا پیدا کرتی ہے؟",
               "options": {
                 "A": "صرف ATP",
                 "B": "صرف آکسیجن",
                 "C": "صرف NADPH",
                 "D": "براہ راست گلوکوز"
               },
-              "explanation": "درست جواب: صرف ATP۔ A"
+              "explanation": "فوٹو سسٹم I کے گرد دوری الیکٹران بہاؤ ATP بنانے کے لیے پروٹون گریڈینٹ پیدا کرتا ہے؛ اس میں پانی نہیں ٹوٹتا اور NADPH نہیں بنتا۔ درست جواب: A۔"
             },
             "sd": {
-              "question": "دوری فوٹو فاسفوریلیشن بنیادی طور کیا بناتی ہے؟",
+              "question": "دوري فوٽو فاسفوريليشن بنيادي طور ڇا پيدا ڪري ٿي؟",
               "options": {
                 "A": "ATP only",
                 "B": "Oxygen only",
                 "C": "NADPH only",
                 "D": "Glucose directly"
               },
-              "explanation": "صحيح جواب: ATP only۔ A"
+              "explanation": "فوٽو سسٽم I جي چوڌاري دوري اليڪٽران وهڪرو ATP ٺاهڻ لاءِ پروٽون گريڊينٽ پيدا ڪري ٿو؛ پاڻي نٿو ٽٽي ۽ NADPH نٿو ٺهي. صحيح جواب: A."
             }
           }
         },
@@ -229,27 +229,27 @@
             "D": "Stroma"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "The Calvin cycle takes place in the chloroplast stroma, where carbon fixation and reduction reactions occur.",
           "translations": {
             "ur": {
-              "question": "Carbon fixation reactions occur in the chloroplast stroma.",
+              "question": "کیلون سائیکل کلوروپلاسٹ کے کس حصے میں ہوتا ہے؟",
               "options": {
                 "A": "تھائیلاکوئڈ لومن",
                 "B": "سائٹوپلازم",
                 "C": "مائٹوکانڈریا میٹرکس",
                 "D": "اسٹروما"
               },
-              "explanation": "درست جواب: اسٹروما۔ A"
+              "explanation": "کیلون سائیکل کلوروپلاسٹ کے اسٹروما میں ہوتا ہے، جہاں کاربن فکسیشن اور تخفیفی تعاملات انجام پاتے ہیں۔ درست جواب: D۔"
             },
             "sd": {
-              "question": "کیلون سائیکل کہاں ہوتا ہے؟",
+              "question": "ڪيلون چڪر ڪلوروپلاسٽ جي ڪهڙي حصي ۾ ٿئي ٿو؟",
               "options": {
                 "A": "Thylakoid lumen",
                 "B": "Cytosol",
                 "C": "Mitochondrial matrix",
                 "D": "اسٽروما"
               },
-              "explanation": "صحيح جواب: اسٽروما۔ A"
+              "explanation": "ڪيلون چڪر ڪلوروپلاسٽ جي اسٽروما ۾ ٿئي ٿو، جتي ڪاربان فڪسيشن ۽ گهٽتائي وارا عمل ٿين ٿا. صحيح جواب: D."
             }
           }
         },
@@ -262,27 +262,27 @@
             "D": "ATP synthase"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Rubisco catalyses the addition of CO2 to RuBP during the carbon-fixation step of the Calvin cycle.",
           "translations": {
             "ur": {
-              "question": "Rubisco catalyses the initial carbon-fixation step.",
+              "question": "RuBP کے ساتھ CO2 کو کون سا انزائم جوڑتا ہے؟",
               "options": {
                 "A": "کیٹالیز",
                 "B": "ایمائلیز",
                 "C": "روبیسکو",
                 "D": "ATP سنتھیز"
               },
-              "explanation": "درست جواب: روبیسکو۔ A"
+              "explanation": "کیلون سائیکل میں کاربن فکسیشن کے دوران Rubisco، CO2 کو RuBP کے ساتھ ملانے کا عمل تیز کرتا ہے۔ درست جواب: C۔"
             },
             "sd": {
-              "question": "RuBP کے ساتھ CO2 کون سا انزائم جوڑتا ہے؟",
+              "question": "RuBP سان CO2 ڪهڙو اينزائم ڳنڍي ٿو؟",
               "options": {
                 "A": "Catalase",
                 "B": "Amylase",
                 "C": "روبِسڪو",
                 "D": "ATP سنٿيس"
               },
-              "explanation": "صحيح جواب: روبِسڪو۔ A"
+              "explanation": "ڪيلون چڪر ۾ ڪاربان فڪسيشن دوران Rubisco، CO2 کي RuBP سان ملائڻ وارو عمل تيز ڪري ٿو. صحيح جواب: C."
             }
           }
         },
@@ -295,27 +295,27 @@
             "D": "Acetyl-CoA"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "The unstable six-carbon product formed after CO2 combines with RuBP splits into two molecules of 3-phosphoglycerate (3-PGA).",
           "translations": {
             "ur": {
-              "question": "The unstable six-carbon product splits into two 3-PGA molecules.",
+              "question": "RuBP کے کاربن فکسیشن کے بعد بننے والا تین کاربنی مرکب کون سا ہے؟",
               "options": {
                 "A": "لیکٹیٹ",
                 "B": "3-PGA",
                 "C": "گلوکوز",
                 "D": "ایسیٹائل کو اے"
               },
-              "explanation": "درست جواب: 3-PGA۔ A"
+              "explanation": "CO2 اور RuBP کے ملاپ سے بننے والا غیر مستحکم چھ کاربنی مرکب ٹوٹ کر 3-phosphoglycerate (3-PGA) کے دو سالمات بناتا ہے۔ درست جواب: B۔"
             },
             "sd": {
-              "question": "RuBP کے بعد بننے والا تین کاربن مرکب؟",
+              "question": "RuBP جي ڪاربان فڪسيشن کان پوءِ ٺهندڙ ٽن ڪاربانن وارو مرڪب ڪهڙو آهي؟",
               "options": {
                 "A": "Lactate",
                 "B": "3-PGA",
                 "C": "Glucose",
                 "D": "Acetyl-CoA"
               },
-              "explanation": "صحيح جواب: 3-PGA۔ A"
+              "explanation": "CO2 ۽ RuBP جي ملڻ سان ٺهندڙ غير مستحڪم ڇهن ڪاربانن وارو مرڪب ٽٽي 3-phosphoglycerate (3-PGA) جا ٻه ماليڪيول ٺاهي ٿو. صحيح جواب: B."
             }
           }
         },
@@ -328,27 +328,27 @@
             "D": "Golgi apparatus"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Glycolysis is a sequence of enzyme-catalysed reactions in the cytosol; it does not require a mitochondrion.",
           "translations": {
             "ur": {
-              "question": "Glycolysis occurs in the cytosol.",
+              "question": "گلائیکولائسز خلیے کے کس حصے میں ہوتی ہے؟",
               "options": {
                 "A": "سائٹوپلازم",
                 "B": "مائٹوکانڈریا میٹرکس",
                 "C": "مرکزہ",
                 "D": "گولجی اپریٹس"
               },
-              "explanation": "درست جواب: سائٹوپلازم۔ A"
+              "explanation": "گلائیکولائسز سائٹوسول میں انزائموں کے ذریعے ہونے والے تعاملات کا سلسلہ ہے؛ اس کے لیے مائٹوکانڈریا ضروری نہیں۔ درست جواب: A۔"
             },
             "sd": {
-              "question": "گلائیکولائسز کہاں ہوتی ہے؟",
+              "question": "گلائڪولائسز خاني جي ڪهڙي حصي ۾ ٿئي ٿي؟",
               "options": {
                 "A": "Cytosol",
                 "B": "Mitochondrial matrix",
                 "C": "Nucleus",
                 "D": "Golgi apparatus"
               },
-              "explanation": "صحيح جواب: Cytosol۔ A"
+              "explanation": "گلائڪولائسز سائٽوسول ۾ اينزائمن وسيلي ٿيندڙ عملن جو سلسلو آهي؛ ان لاءِ مائٽوڪانڊريا ضروري ناهي. صحيح جواب: A."
             }
           }
         },
@@ -361,27 +361,27 @@
             "D": "Two ATP"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Glycolysis forms four ATP but uses two ATP in its investment phase, so the net gain is two ATP per glucose.",
           "translations": {
             "ur": {
-              "question": "Four ATP are formed but two are invested, giving a net two.",
+              "question": "ایک گلوکوز سے گلائیکولائسز کا خالص ATP فائدہ کتنا ہے؟",
               "options": {
                 "A": "چار ATP",
                 "B": "تیس ATP",
                 "C": "صفر ATP",
                 "D": "دو ATP"
               },
-              "explanation": "درست جواب: دو ATP۔ A"
+              "explanation": "گلائیکولائسز میں چار ATP بنتے ہیں مگر ابتدائی مرحلے میں دو ATP استعمال ہوتے ہیں، اس لیے خالص فائدہ فی گلوکوز دو ATP ہے۔ درست جواب: D۔"
             },
             "sd": {
-              "question": "ایک گلوکوز سے گلائیکولائسز کا خالص ATP؟",
+              "question": "هڪ گلوڪوز مان گلائڪولائسز جو خالص ATP فائدو ڪيترو آهي؟",
               "options": {
                 "A": "Four ATP",
                 "B": "Thirty ATP",
                 "C": "Zero ATP",
                 "D": "Two ATP"
               },
-              "explanation": "صحيح جواب: Two ATP۔ A"
+              "explanation": "گلائڪولائسز ۾ چار ATP ٺهن ٿا پر شروعاتي مرحلي ۾ ٻه ATP خرچ ٿين ٿا، تنهنڪري هر گلوڪوز مان خالص ٻه ATP ملن ٿا. صحيح جواب: D."
             }
           }
         },
@@ -394,27 +394,27 @@
             "D": "Calvin cycle"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Pyruvate oxidation forms acetyl-CoA, which then enters the Krebs (citric acid) cycle in aerobic respiration.",
           "translations": {
             "ur": {
-              "question": "Acetyl-CoA enters the Krebs cycle in the mitochondrial matrix.",
+              "question": "کریبس سائیکل میں داخل ہونے سے پہلے پائروویٹ کس مرکب میں تبدیل ہوتا ہے؟",
               "options": {
                 "A": "لائٹک سائیکل",
                 "B": "یوریا سائیکل",
                 "C": "کریبس سائیکل",
                 "D": "کیلون سائیکل"
               },
-              "explanation": "درست جواب: کریبس سائیکل۔ A"
+              "explanation": "پائروویٹ کے آکسیڈیشن سے acetyl-CoA بنتا ہے، جو ایروبک تنفس میں کریبس (سٹرک ایسڈ) سائیکل میں داخل ہوتا ہے۔ درست جواب: C۔"
             },
             "sd": {
-              "question": "پائروویٹ کس سائیکل سے پہلے acetyl-CoA بنتا ہے؟",
+              "question": "ڪريبس چڪر ۾ داخل ٿيڻ کان اڳ پائروويٽ ڪهڙي مرڪب ۾ بدلجي ٿو؟",
               "options": {
                 "A": "Lytic cycle",
                 "B": "Urea cycle",
                 "C": "ڪريبس چڪر",
                 "D": "Calvin cycle"
               },
-              "explanation": "صحيح جواب: ڪريبس چڪر۔ A"
+              "explanation": "پائروويٽ جي آڪسائيڊيشن سان acetyl-CoA ٺهي ٿو، جيڪو ايروبڪ تنفس ۾ ڪريبس (سٽرڪ ايسڊ) چڪر ۾ داخل ٿئي ٿو. صحيح جواب: C."
             }
           }
         },
@@ -427,27 +427,27 @@
             "D": "Glucose"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Oxygen accepts electrons at the end of the aerobic electron transport chain and combines with protons to form water.",
           "translations": {
             "ur": {
-              "question": "Oxygen accepts electrons and protons to form water.",
+              "question": "ایروبک تنفس میں آخری الیکٹران قبول کنندہ کون ہے؟",
               "options": {
                 "A": "NADH",
                 "B": "آکسیجن",
                 "C": "کاربن ڈائی آکسائیڈ",
                 "D": "گلوکوز"
               },
-              "explanation": "درست جواب: آکسیجن۔ A"
+              "explanation": "ایروبک الیکٹران ٹرانسپورٹ چین کے آخر میں آکسیجن الیکٹران قبول کرتی ہے اور پروٹون کے ساتھ مل کر پانی بناتی ہے۔ درست جواب: B۔"
             },
             "sd": {
-              "question": "ایروبک تنفس میں آخری الیکٹران قبول کنندہ؟",
+              "question": "ايروبڪ تنفس ۾ آخري اليڪٽران قبول ڪندڙ ڪير آهي؟",
               "options": {
                 "A": "NADH",
                 "B": "آڪسيجن",
                 "C": "ڪاربان ڊاءِ آڪسائيڊ",
                 "D": "Glucose"
               },
-              "explanation": "صحيح جواب: آڪسيجن۔ A"
+              "explanation": "ايروبڪ اليڪٽران ٽرانسپورٽ چين جي آخر ۾ آڪسيجن اليڪٽران قبول ڪري ٿي ۽ پروٽونن سان ملي پاڻي ٺاهي ٿي. صحيح جواب: B."
             }
           }
         },
@@ -460,27 +460,27 @@
             "D": "Glucose polymerisation"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "ATP synthase uses the energy of proton movement down an electrochemical gradient across the membrane to make ATP.",
           "translations": {
             "ur": {
-              "question": "Protons flow down an electrochemical gradient through ATP synthase.",
+              "question": "ATP synthase کو چلانے والی قوت کیا ہے؟",
               "options": {
                 "A": "پروٹون گریڈینٹ",
                 "B": "DNA کی نقل",
                 "C": "غیر نوری انتشار",
                 "D": "گلوکوز پولیمرائزیشن"
               },
-              "explanation": "درست جواب: پروٹون گریڈینٹ۔ A"
+              "explanation": "ATP synthase جھلی کے آرپار الیکٹروکیمیائی گریڈینٹ کے مطابق پروٹونوں کی حرکت سے حاصل توانائی استعمال کرکے ATP بناتا ہے۔ درست جواب: A۔"
             },
             "sd": {
-              "question": "ATP synthase کس سے چلتا ہے؟",
+              "question": "ATP synthase کي هلائيندڙ قوت ڪهڙي آهي؟",
               "options": {
                 "A": "پروٽون گريڊينٽ",
                 "B": "DNA replication",
                 "C": "Light-independent diffusion",
                 "D": "Glucose polymerisation"
               },
-              "explanation": "صحيح جواب: پروٽون گريڊينٽ۔ A"
+              "explanation": "ATP synthase جھلي پار اليڪٽروڪيميائي گريڊينٽ موجب پروٽانن جي حرڪت مان توانائي وٺي ATP ٺاهي ٿو. صحيح جواب: A."
             }
           }
         },
@@ -493,27 +493,27 @@
             "D": "Temperature is high and CO2 is low"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "High temperature and low internal CO2 increase Rubisco oxygenation of RuBP, favouring photorespiration.",
           "translations": {
             "ur": {
-              "question": "High temperature and low internal CO2 favour Rubisco oxygenation.",
+              "question": "فوٹو ریسپائریشن کن حالات میں بڑھتی ہے؟",
               "options": {
                 "A": "CO2 is high and temperature is low",
                 "B": "Stomata are fully open at night",
                 "C": "Oxygen is absent",
                 "D": "Temperature is high and CO2 is low"
               },
-              "explanation": "درست جواب: Temperature is high and CO2 is low۔ A"
+              "explanation": "زیادہ درجۂ حرارت اور خلیے کے اندر کم CO2، Rubisco کے ذریعے RuBP کی آکسیجنیشن بڑھاتے ہیں اور فوٹو ریسپائریشن کو فروغ دیتے ہیں۔ درست جواب: D۔"
             },
             "sd": {
-              "question": "فوٹو ریسپائریشن کب بڑھتی ہے؟",
+              "question": "فوٽو ريسپائريشن ڪهڙين حالتن ۾ وڌي ٿي؟",
               "options": {
                 "A": "CO2 is high and temperature is low",
                 "B": "Stomata are fully open at night",
                 "C": "Oxygen is absent",
                 "D": "Temperature is high and CO2 is low"
               },
-              "explanation": "صحيح جواب: Temperature is high and CO2 is low۔ A"
+              "explanation": "وڌيڪ گرمي پد ۽ خاني اندر گهٽ CO2، Rubisco وسيلي RuBP جي آڪسيجنيشن وڌائين ٿا ۽ فوٽو ريسپائريشن کي هٿي ڏين ٿا. صحيح جواب: D."
             }
           }
         },
@@ -526,27 +526,27 @@
             "D": "Only at noon"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "CAM plants generally open stomata at night, when evaporative water loss is lower, and store CO2 as organic acids for daytime use.",
           "translations": {
             "ur": {
-              "question": "Night opening reduces water loss in arid conditions.",
+              "question": "CAM پودے عموماً اپنے روزن کب کھولتے ہیں؟",
               "options": {
                 "A": "صرف سردیوں میں",
                 "B": "کبھی نہیں",
                 "C": "رات کے وقت",
                 "D": "صرف دوپہر میں"
               },
-              "explanation": "درست جواب: رات کے وقت۔ A"
+              "explanation": "CAM پودے عموماً رات کو روزن کھولتے ہیں جب پانی کا تبخیر کم ہوتا ہے، اور CO2 کو نامیاتی تیزابوں کی صورت میں دن کے استعمال کے لیے محفوظ کرتے ہیں۔ درست جواب: C۔"
             },
             "sd": {
-              "question": "CAM پودے عموماً روزن کب کھولتے ہیں؟",
+              "question": "CAM ٻوٽا عام طور پنهنجا روزن ڪڏهن کولين ٿا؟",
               "options": {
                 "A": "Only in winter",
                 "B": "Never",
                 "C": "At night",
                 "D": "Only at noon"
               },
-              "explanation": "صحيح جواب: At night۔ A"
+              "explanation": "CAM ٻوٽا عام طور رات جو روزن کولين ٿا، جڏهن پاڻيءَ جو ٻاڦ ٿيڻ گهٽ هوندو آهي، ۽ CO2 کي نامياتي تيزابن ۾ ڏينهن لاءِ محفوظ ڪن ٿا. صحيح جواب: C."
             }
           }
         }
@@ -555,8 +555,8 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define the central concept of Bioenergetics and explain two important features.",
-          "modelAnswer": "Bioenergetics studies energy transformations in organisms. Metabolism includes catabolism, which releases usable energy, and anabolism, which builds molecules and requires energy. ATP couples energy-releasing reactions to energy-requiring cellular work.",
+          "question": "Define bioenergetics. Distinguish catabolism from anabolism and explain how ATP couples energy-releasing reactions to cellular work.",
+          "modelAnswer": "Bioenergetics is the study of energy transformations in living organisms. Catabolism breaks complex molecules into simpler products and releases free energy; anabolism uses energy to build complex molecules. ATP couples the two: energy released by catabolic pathways is used to regenerate ATP from ADP and phosphate, and ATP hydrolysis can drive endergonic processes such as biosynthesis, active transport and movement.",
           "rubric": [
             "Correct definition and core concept (2 marks)",
             "Two accurate features or examples (2 marks)",
@@ -564,8 +564,8 @@
           ],
           "translations": {
             "ur": {
-              "question": "Bioenergetics کے بنیادی تصور کی تعریف کریں اور دو اہم خصوصیات بیان کریں۔",
-              "modelAnswer": "بایوانرجیٹکس جانداروں میں توانائی کی تبدیلیوں کا مطالعہ ہے۔ میٹابولزم میں کیٹابولزم توانائی خارج کرتا ہے جبکہ اینابولزم سالمات بناتا اور توانائی استعمال کرتا ہے۔ ATP توانائی دینے والے عمل کو توانائی طلب عمل سے جوڑتا ہے۔",
+              "question": "Define bioenergetics. Distinguish catabolism from anabolism and explain how ATP couples energy-releasing reactions to cellular work.",
+              "modelAnswer": "Bioenergetics is the study of energy transformations in living organisms. Catabolism breaks complex molecules into simpler products and releases free energy; anabolism uses energy to build complex molecules. ATP couples the two: energy released by catabolic pathways is used to regenerate ATP from ADP and phosphate, and ATP hydrolysis can drive endergonic processes such as biosynthesis, active transport and movement.",
               "rubric": [
                 "درست تعریف اور بنیادی تصور (2 نمبر)",
                 "دو درست خصوصیات یا مثالیں (2 نمبر)",
@@ -573,8 +573,8 @@
               ]
             },
             "sd": {
-              "question": "Bioenergetics جي بنيادي تصور جي وصف ڏيو ۽ ٻه اهم خاصيتون بيان ڪريو.",
-              "modelAnswer": "بايو انرجيٽڪس جاندارن ۾ توانائيءَ جي تبديلين جو مطالعو آهي. ميٽابولزم ۾ ڪيٽابولزم توانائي خارج ڪري ٿو ۽ اينابولزم ماليڪيول ٺاهي توانائي استعمال ڪري ٿو. ATP توانائي ڏيندڙ عمل کي توانائي گهرندڙ عمل سان ڳنڍي ٿو.",
+              "question": "Define bioenergetics. Distinguish catabolism from anabolism and explain how ATP couples energy-releasing reactions to cellular work.",
+              "modelAnswer": "Bioenergetics is the study of energy transformations in living organisms. Catabolism breaks complex molecules into simpler products and releases free energy; anabolism uses energy to build complex molecules. ATP couples the two: energy released by catabolic pathways is used to regenerate ATP from ADP and phosphate, and ATP hydrolysis can drive endergonic processes such as biosynthesis, active transport and movement.",
               "rubric": [
                 "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
                 "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
@@ -586,8 +586,8 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Compare two major groups or processes discussed in Bioenergetics.",
-          "modelAnswer": "A strong comparison identifies the defining structure or process of each group, explains at least two differences, and includes a relevant example. Photosynthesis converts light energy into chemical energy. Chlorophyll a is the primary reaction-centre pigment; chlorophyll b and carotenoids are accessory pigments that broaden light absorption and protect against photooxidative damage.",
+          "question": "Compare cyclic and non-cyclic photophosphorylation with reference to electron pathway and products.",
+          "modelAnswer": "In non-cyclic flow, electrons originate from water at photosystem II, pass through carriers to photosystem I and ultimately reduce NADP+ to NADPH. Water splitting releases O2; the proton gradient also drives ATP synthesis. In cyclic flow, excited electrons from PSI return through carriers to PSI. This builds a proton gradient and produces additional ATP, but no water is split and neither O2 nor NADPH is produced.",
           "rubric": [
             "Accurate description of both groups/processes (2 marks)",
             "Two valid comparisons (2 marks)",
@@ -595,8 +595,8 @@
           ],
           "translations": {
             "ur": {
-              "question": "Bioenergetics میں بیان کردہ دو اہم گروہوں یا عمل کا موازنہ کریں۔",
-              "modelAnswer": "اچھے موازنے میں دونوں گروہوں یا عمل کی بنیادی ساخت/طریقہ بیان کیا جاتا ہے، کم از کم دو فرق لکھے جاتے ہیں اور مثال دی جاتی ہے۔ ضیائی تالیف روشنی کی توانائی کو کیمیائی توانائی میں بدلتی ہے۔ کلوروفل a بنیادی ردعملی رنگ دار مادہ ہے جبکہ کلوروفل b اور کیروٹینائڈز روشنی جذب کرنے کا دائرہ بڑھاتے اور حفاظت کرتے ہیں۔ غیر دوری الیکٹران بہاؤ میں پانی ٹوٹتا ہے، آکسیجن خارج ہوتی ہے، NADPH اور ATP بنتے ہیں۔",
+              "question": "Compare cyclic and non-cyclic photophosphorylation with reference to electron pathway and products.",
+              "modelAnswer": "In non-cyclic flow, electrons originate from water at photosystem II, pass through carriers to photosystem I and ultimately reduce NADP+ to NADPH. Water splitting releases O2; the proton gradient also drives ATP synthesis. In cyclic flow, excited electrons from PSI return through carriers to PSI. This builds a proton gradient and produces additional ATP, but no water is split and neither O2 nor NADPH is produced.",
               "rubric": [
                 "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
                 "دو درست موازنے (2 نمبر)",
@@ -604,8 +604,8 @@
               ]
             },
             "sd": {
-              "question": "Bioenergetics ۾ بيان ڪيل ٻن اهم گروهن يا عملن جو مقابلو ڪريو.",
-              "modelAnswer": "سٺي مقابلي ۾ ٻنهي گروهن يا عمل جي بنيادي بناوت/طريقي جي وضاحت، گهٽ ۾ گهٽ ٻه فرق ۽ هڪ مثال شامل هجي. ضيائي ترڪيب روشنيءَ جي توانائي کي ڪيميائي توانائيءَ ۾ بدلائي ٿي. ڪلوروفل a بنيادي رنگدار مادو آهي، جڏهن ته ڪلوروفل b ۽ ڪيروٽينائڊ روشني جذب ڪرڻ جو دائرو وڌائين ٿا. غير دوري اليڪٽران وهڪري ۾ پاڻي ٽٽي ٿو، آڪسيجن خارج ٿئي ٿي ۽ NADPH ۽ ATP ٺهن ٿا.",
+              "question": "Compare cyclic and non-cyclic photophosphorylation with reference to electron pathway and products.",
+              "modelAnswer": "In non-cyclic flow, electrons originate from water at photosystem II, pass through carriers to photosystem I and ultimately reduce NADP+ to NADPH. Water splitting releases O2; the proton gradient also drives ATP synthesis. In cyclic flow, excited electrons from PSI return through carriers to PSI. This builds a proton gradient and produces additional ATP, but no water is split and neither O2 nor NADPH is produced.",
               "rubric": [
                 "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
                 "ٻه صحيح مقابلا (2 مارڪون)",
@@ -617,8 +617,8 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain one biological mechanism from Bioenergetics in a logical sequence.",
-          "modelAnswer": "The Calvin cycle occurs in the chloroplast stroma. Rubisco fixes carbon dioxide to ribulose-1,5-bisphosphate (RuBP), forming an unstable six-carbon intermediate that splits into 3-phosphoglycerate (3-PGA). ATP and NADPH from the light reactions reduce 3-PGA to glyceraldehyde-3-phosphate (G3P). Some G3P leaves the cycle for carbohydrate synthesis; the remainder regenerates RuBP. The cycle depends indirectly on light because it uses ATP and NADPH produced by light reactions.",
+          "question": "Describe the carbon-fixation, reduction and regeneration phases of the Calvin cycle, and explain the fate of G3P.",
+          "modelAnswer": "Rubisco attaches CO2 to RuBP; the unstable six-carbon intermediate splits into two molecules of 3-PGA. ATP and NADPH reduce 3-PGA to G3P. A fraction of G3P leaves the cycle and contributes to carbohydrate synthesis, while the remaining G3P is rearranged using ATP to regenerate RuBP so carbon fixation can continue.",
           "rubric": [
             "Correct sequence of steps (2 marks)",
             "Scientific explanation of mechanism (2 marks)",
@@ -626,8 +626,8 @@
           ],
           "translations": {
             "ur": {
-              "question": "Bioenergetics کے ایک حیاتیاتی طریقۂ کار کو منطقی ترتیب سے بیان کریں۔",
-              "modelAnswer": "کیلون سائیکل کلوروپلاسٹ کے اسٹروما میں ہوتا ہے۔ Rubisco کاربن ڈائی آکسائیڈ کو RuBP سے جوڑتا ہے اور 3-PGA بنتا ہے۔ روشنی کے عمل سے حاصل ATP اور NADPH اسے G3P میں تبدیل کرتے ہیں۔ کچھ G3P شکر بنانے میں استعمال ہوتا ہے اور باقی RuBP دوبارہ بناتا ہے۔",
+              "question": "Describe the carbon-fixation, reduction and regeneration phases of the Calvin cycle, and explain the fate of G3P.",
+              "modelAnswer": "Rubisco attaches CO2 to RuBP; the unstable six-carbon intermediate splits into two molecules of 3-PGA. ATP and NADPH reduce 3-PGA to G3P. A fraction of G3P leaves the cycle and contributes to carbohydrate synthesis, while the remaining G3P is rearranged using ATP to regenerate RuBP so carbon fixation can continue.",
               "rubric": [
                 "مراحل کی درست ترتیب (2 نمبر)",
                 "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
@@ -635,8 +635,8 @@
               ]
             },
             "sd": {
-              "question": "Bioenergetics جي هڪ حياتياتي طريقي کي منطقي ترتيب سان بيان ڪريو.",
-              "modelAnswer": "ڪيلون چڪر ڪلوروپلاسٽ جي اسٽروما ۾ ٿئي ٿو. Rubisco ڪاربان ڊاءِ آڪسائيڊ کي RuBP سان ڳنڍي 3-PGA ٺاهي ٿو. روشنيءَ واري عمل مان ATP ۽ NADPH ان کي G3P ۾ بدلائين ٿا. ڪجهه G3P کنڊ ٺاهڻ لاءِ نڪري ٿو ۽ باقي RuBP ٻيهر ٺاهي ٿو.",
+              "question": "Describe the carbon-fixation, reduction and regeneration phases of the Calvin cycle, and explain the fate of G3P.",
+              "modelAnswer": "Rubisco attaches CO2 to RuBP; the unstable six-carbon intermediate splits into two molecules of 3-PGA. ATP and NADPH reduce 3-PGA to G3P. A fraction of G3P leaves the cycle and contributes to carbohydrate synthesis, while the remaining G3P is rearranged using ATP to regenerate RuBP so carbon fixation can continue.",
               "rubric": [
                 "مرحلن جي صحيح ترتيب (2 مارڪون)",
                 "طريقي جي سائنسي وضاحت (2 مارڪون)",
@@ -648,8 +648,8 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the structure, function and significance of the major systems or groups covered in Bioenergetics, using examples.",
-          "modelAnswer": "Bioenergetics studies energy transformations in organisms. Metabolism includes catabolism, which releases usable energy, and anabolism, which builds molecules and requires energy. ATP couples energy-releasing reactions to energy-requiring cellular work. Hydrolysis of ATP to ADP and inorganic phosphate releases usable free energy; ATP is continually regenerated from ADP using energy from respiration or photosynthesis.\n\nPhotosynthesis converts light energy into chemical energy. Chlorophyll a is the primary reaction-centre pigment; chlorophyll b and carotenoids are accessory pigments that broaden light absorption and protect against photooxidative damage. Photosystems I and II are pigment-protein complexes in thylakoid membranes. In non-cyclic electron flow, water is split at PSII, oxygen is released, electrons pass through an electron transport chain, and PSI helps reduce NADP+ to NADPH. Proton gradients drive ATP synthase. Cyclic flow around PSI makes ATP without producing oxygen or NADPH.\n\nThe Calvin cycle occurs in the chloroplast stroma. Rubisco fixes carbon dioxide to ribulose-1,5-bisphosphate (RuBP), forming an unstable six-carbon intermediate that splits into 3-phosphoglycerate (3-PGA). ATP and NADPH from the light reactions reduce 3-PGA to glyceraldehyde-3-phosphate (G3P). Some G3P leaves the cycle for carbohydrate synthesis; the remainder regenerates RuBP. The cycle depends indirectly on light because it uses ATP and NADPH produced by light reactions.\n\nCellular respiration transfers energy from organic molecules to ATP. Glycolysis in the cytosol converts glucose to pyruvate, producing a net two ATP and NADH. In aerobic respiration, pyruvate is converted to acetyl-CoA, which enters the Krebs cycle in the mitochondrial matrix. Reduced coenzymes deliver electrons to the inner-membrane electron transport chain. Proton pumping creates an electrochemical gradient; ATP synthase uses it for oxidative phosphorylation. Without oxygen, fermentation regenerates NAD+ so glycolysis can continue; animals form lactate, while yeast can form ethanol and carbon dioxide.",
+          "question": "Explain how chemiosmosis links the electron transport chain to ATP synthesis during aerobic respiration.",
+          "modelAnswer": "As electrons from NADH and FADH2 pass along carriers in the inner mitochondrial membrane, released energy drives proton pumping from the matrix to the intermembrane space. This creates an electrochemical proton gradient. Protons flow back into the matrix through ATP synthase, and this flow powers phosphorylation of ADP to ATP. Oxygen is the terminal electron acceptor and combines with electrons and protons to form water.",
           "rubric": [
             "Accurate coverage of core concepts (4 marks)",
             "Explanation of structure-function relationships (3 marks)",
@@ -658,8 +658,8 @@
           ],
           "translations": {
             "ur": {
-              "question": "Bioenergetics میں شامل اہم نظاموں یا گروہوں کی ساخت، افعال اور اہمیت مثالوں کے ساتھ بیان کریں۔",
-              "modelAnswer": "بایوانرجیٹکس جانداروں میں توانائی کی تبدیلیوں کا مطالعہ ہے۔ میٹابولزم میں کیٹابولزم توانائی خارج کرتا ہے جبکہ اینابولزم سالمات بناتا اور توانائی استعمال کرتا ہے۔ ATP توانائی دینے والے عمل کو توانائی طلب عمل سے جوڑتا ہے۔\n\nضیائی تالیف روشنی کی توانائی کو کیمیائی توانائی میں بدلتی ہے۔ کلوروفل a بنیادی ردعملی رنگ دار مادہ ہے جبکہ کلوروفل b اور کیروٹینائڈز روشنی جذب کرنے کا دائرہ بڑھاتے اور حفاظت کرتے ہیں۔ غیر دوری الیکٹران بہاؤ میں پانی ٹوٹتا ہے، آکسیجن خارج ہوتی ہے، NADPH اور ATP بنتے ہیں۔\n\nکیلون سائیکل کلوروپلاسٹ کے اسٹروما میں ہوتا ہے۔ Rubisco کاربن ڈائی آکسائیڈ کو RuBP سے جوڑتا ہے اور 3-PGA بنتا ہے۔ روشنی کے عمل سے حاصل ATP اور NADPH اسے G3P میں تبدیل کرتے ہیں۔ کچھ G3P شکر بنانے میں استعمال ہوتا ہے اور باقی RuBP دوبارہ بناتا ہے۔\n\nخلوی تنفس میں نامیاتی مادوں کی توانائی ATP میں منتقل ہوتی ہے۔ گلائیکولائسز سائٹوپلازم میں گلوکوز کو پائروویٹ میں بدل کر خالص دو ATP بناتی ہے۔ آکسیجن کی موجودگی میں پائروویٹ acetyl-CoA بنتا اور Krebs cycle میں داخل ہوتا ہے۔ الیکٹران ٹرانسپورٹ چین پروٹون گریڈینٹ بناتی ہے جس سے ATP synthase ATP بناتا ہے۔",
+              "question": "Explain how chemiosmosis links the electron transport chain to ATP synthesis during aerobic respiration.",
+              "modelAnswer": "As electrons from NADH and FADH2 pass along carriers in the inner mitochondrial membrane, released energy drives proton pumping from the matrix to the intermembrane space. This creates an electrochemical proton gradient. Protons flow back into the matrix through ATP synthase, and this flow powers phosphorylation of ADP to ATP. Oxygen is the terminal electron acceptor and combines with electrons and protons to form water.",
               "rubric": [
                 "بنیادی تصورات کی درست وضاحت (4 نمبر)",
                 "ساخت اور فعل کا تعلق (3 نمبر)",
@@ -668,8 +668,8 @@
               ]
             },
             "sd": {
-              "question": "Bioenergetics ۾ شامل اهم نظامن يا گروهن جي بناوت، ڪم ۽ اهميت مثالن سان بيان ڪريو.",
-              "modelAnswer": "بايو انرجيٽڪس جاندارن ۾ توانائيءَ جي تبديلين جو مطالعو آهي. ميٽابولزم ۾ ڪيٽابولزم توانائي خارج ڪري ٿو ۽ اينابولزم ماليڪيول ٺاهي توانائي استعمال ڪري ٿو. ATP توانائي ڏيندڙ عمل کي توانائي گهرندڙ عمل سان ڳنڍي ٿو.\n\nضيائي ترڪيب روشنيءَ جي توانائي کي ڪيميائي توانائيءَ ۾ بدلائي ٿي. ڪلوروفل a بنيادي رنگدار مادو آهي، جڏهن ته ڪلوروفل b ۽ ڪيروٽينائڊ روشني جذب ڪرڻ جو دائرو وڌائين ٿا. غير دوري اليڪٽران وهڪري ۾ پاڻي ٽٽي ٿو، آڪسيجن خارج ٿئي ٿي ۽ NADPH ۽ ATP ٺهن ٿا.\n\nڪيلون چڪر ڪلوروپلاسٽ جي اسٽروما ۾ ٿئي ٿو. Rubisco ڪاربان ڊاءِ آڪسائيڊ کي RuBP سان ڳنڍي 3-PGA ٺاهي ٿو. روشنيءَ واري عمل مان ATP ۽ NADPH ان کي G3P ۾ بدلائين ٿا. ڪجهه G3P کنڊ ٺاهڻ لاءِ نڪري ٿو ۽ باقي RuBP ٻيهر ٺاهي ٿو.\n\nخلوي تنفس ۾ نامياتي مادن جي توانائي ATP ۾ منتقل ٿئي ٿي. گلائڪولائسز سائٽوپلازم ۾ گلوڪوز کي پائروويٽ ۾ بدلائي خالص ٻه ATP ٺاهي ٿي. آڪسيجن سان پائروويٽ acetyl-CoA بڻجي Krebs چڪر ۾ داخل ٿئي ٿو. اليڪٽران ٽرانسپورٽ چين پروٽون گريڊينٽ ٺاهي ٿي، جنهن سان ATP synthase ATP ٺاهي ٿو.",
+              "question": "Explain how chemiosmosis links the electron transport chain to ATP synthesis during aerobic respiration.",
+              "modelAnswer": "As electrons from NADH and FADH2 pass along carriers in the inner mitochondrial membrane, released energy drives proton pumping from the matrix to the intermembrane space. This creates an electrochemical proton gradient. Protons flow back into the matrix through ATP synthase, and this flow powers phosphorylation of ADP to ATP. Oxygen is the terminal electron acceptor and combines with electrons and protons to form water.",
               "rubric": [
                 "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
                 "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
@@ -682,8 +682,8 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Evaluate the biological importance, applications and limitations of the concepts in Bioenergetics.",
-          "modelAnswer": "Photosynthesis converts light energy into chemical energy. Chlorophyll a is the primary reaction-centre pigment; chlorophyll b and carotenoids are accessory pigments that broaden light absorption and protect against photooxidative damage. Photosystems I and II are pigment-protein complexes in thylakoid membranes. In non-cyclic electron flow, water is split at PSII, oxygen is released, electrons pass through an electron transport chain, and PSI helps reduce NADP+ to NADPH. Proton gradients drive ATP synthase. Cyclic flow around PSI makes ATP without producing oxygen or NADPH.\n\nThe Calvin cycle occurs in the chloroplast stroma. Rubisco fixes carbon dioxide to ribulose-1,5-bisphosphate (RuBP), forming an unstable six-carbon intermediate that splits into 3-phosphoglycerate (3-PGA). ATP and NADPH from the light reactions reduce 3-PGA to glyceraldehyde-3-phosphate (G3P). Some G3P leaves the cycle for carbohydrate synthesis; the remainder regenerates RuBP. The cycle depends indirectly on light because it uses ATP and NADPH produced by light reactions.\n\nCellular respiration transfers energy from organic molecules to ATP. Glycolysis in the cytosol converts glucose to pyruvate, producing a net two ATP and NADH. In aerobic respiration, pyruvate is converted to acetyl-CoA, which enters the Krebs cycle in the mitochondrial matrix. Reduced coenzymes deliver electrons to the inner-membrane electron transport chain. Proton pumping creates an electrochemical gradient; ATP synthase uses it for oxidative phosphorylation. Without oxygen, fermentation regenerates NAD+ so glycolysis can continue; animals form lactate, while yeast can form ethanol and carbon dioxide.\n\nRubisco can bind oxygen as well as carbon dioxide. When oxygenation of RuBP occurs, photorespiration uses energy and releases previously fixed carbon dioxide, reducing photosynthetic efficiency. High temperature and low internal CO2 favour this pathway. C4 plants first fix CO2 into four-carbon compounds in mesophyll cells and deliver CO2 to bundle-sheath cells, concentrating it near Rubisco. CAM plants open stomata mainly at night, store CO2 as organic acids, and release it during the day. These adaptations reduce water loss and photorespiration in hot or dry environments.",
+          "question": "Evaluate how C4 and CAM pathways reduce the effects of photorespiration or water stress, and identify one trade-off.",
+          "modelAnswer": "C4 plants initially fix CO2 into four-carbon acids in mesophyll cells and release CO2 near Rubisco in bundle-sheath cells, spatially concentrating CO2 and reducing Rubisco oxygenation. CAM plants open stomata at night, fix CO2 into organic acids and release it during the day, temporally separating uptake from the Calvin cycle and reducing daytime water loss. Both pathways require additional energy or metabolic steps, so their advantage depends on environmental conditions; they are not universally more efficient in cool, moist habitats.",
           "rubric": [
             "Scientific accuracy and depth (4 marks)",
             "Evaluation of significance and limitations (3 marks)",
@@ -692,8 +692,8 @@
           ],
           "translations": {
             "ur": {
-              "question": "Bioenergetics کے تصورات کی حیاتیاتی اہمیت، اطلاقات اور حدود کا جائزہ لیں۔",
-              "modelAnswer": "ضیائی تالیف روشنی کی توانائی کو کیمیائی توانائی میں بدلتی ہے۔ کلوروفل a بنیادی ردعملی رنگ دار مادہ ہے جبکہ کلوروفل b اور کیروٹینائڈز روشنی جذب کرنے کا دائرہ بڑھاتے اور حفاظت کرتے ہیں۔ غیر دوری الیکٹران بہاؤ میں پانی ٹوٹتا ہے، آکسیجن خارج ہوتی ہے، NADPH اور ATP بنتے ہیں۔\n\nکیلون سائیکل کلوروپلاسٹ کے اسٹروما میں ہوتا ہے۔ Rubisco کاربن ڈائی آکسائیڈ کو RuBP سے جوڑتا ہے اور 3-PGA بنتا ہے۔ روشنی کے عمل سے حاصل ATP اور NADPH اسے G3P میں تبدیل کرتے ہیں۔ کچھ G3P شکر بنانے میں استعمال ہوتا ہے اور باقی RuBP دوبارہ بناتا ہے۔\n\nخلوی تنفس میں نامیاتی مادوں کی توانائی ATP میں منتقل ہوتی ہے۔ گلائیکولائسز سائٹوپلازم میں گلوکوز کو پائروویٹ میں بدل کر خالص دو ATP بناتی ہے۔ آکسیجن کی موجودگی میں پائروویٹ acetyl-CoA بنتا اور Krebs cycle میں داخل ہوتا ہے۔ الیکٹران ٹرانسپورٹ چین پروٹون گریڈینٹ بناتی ہے جس سے ATP synthase ATP بناتا ہے۔\n\nRubisco آکسیجن سے بھی جڑ سکتا ہے؛ اس عمل سے فوٹو ریسپائریشن ہوتی ہے جو توانائی خرچ اور پہلے سے بندھا کاربن خارج کرتی ہے۔ C4 پودے CO2 کو چار کاربن مرکبات میں محفوظ کرکے Rubisco کے قریب پہنچاتے ہیں۔ CAM پودے رات کو روزن کھول کر CO2 محفوظ کرتے اور دن میں استعمال کرتے ہیں۔",
+              "question": "Evaluate how C4 and CAM pathways reduce the effects of photorespiration or water stress, and identify one trade-off.",
+              "modelAnswer": "C4 plants initially fix CO2 into four-carbon acids in mesophyll cells and release CO2 near Rubisco in bundle-sheath cells, spatially concentrating CO2 and reducing Rubisco oxygenation. CAM plants open stomata at night, fix CO2 into organic acids and release it during the day, temporally separating uptake from the Calvin cycle and reducing daytime water loss. Both pathways require additional energy or metabolic steps, so their advantage depends on environmental conditions; they are not universally more efficient in cool, moist habitats.",
               "rubric": [
                 "سائنسی درستگی اور گہرائی (4 نمبر)",
                 "اہمیت اور حدود کا جائزہ (3 نمبر)",
@@ -702,8 +702,8 @@
               ]
             },
             "sd": {
-              "question": "Bioenergetics جي تصورن جي حياتياتي اهميت، استعمالن ۽ حدن جو جائزو وٺو.",
-              "modelAnswer": "ضيائي ترڪيب روشنيءَ جي توانائي کي ڪيميائي توانائيءَ ۾ بدلائي ٿي. ڪلوروفل a بنيادي رنگدار مادو آهي، جڏهن ته ڪلوروفل b ۽ ڪيروٽينائڊ روشني جذب ڪرڻ جو دائرو وڌائين ٿا. غير دوري اليڪٽران وهڪري ۾ پاڻي ٽٽي ٿو، آڪسيجن خارج ٿئي ٿي ۽ NADPH ۽ ATP ٺهن ٿا.\n\nڪيلون چڪر ڪلوروپلاسٽ جي اسٽروما ۾ ٿئي ٿو. Rubisco ڪاربان ڊاءِ آڪسائيڊ کي RuBP سان ڳنڍي 3-PGA ٺاهي ٿو. روشنيءَ واري عمل مان ATP ۽ NADPH ان کي G3P ۾ بدلائين ٿا. ڪجهه G3P کنڊ ٺاهڻ لاءِ نڪري ٿو ۽ باقي RuBP ٻيهر ٺاهي ٿو.\n\nخلوي تنفس ۾ نامياتي مادن جي توانائي ATP ۾ منتقل ٿئي ٿي. گلائڪولائسز سائٽوپلازم ۾ گلوڪوز کي پائروويٽ ۾ بدلائي خالص ٻه ATP ٺاهي ٿي. آڪسيجن سان پائروويٽ acetyl-CoA بڻجي Krebs چڪر ۾ داخل ٿئي ٿو. اليڪٽران ٽرانسپورٽ چين پروٽون گريڊينٽ ٺاهي ٿي، جنهن سان ATP synthase ATP ٺاهي ٿو.\n\nRubisco آڪسيجن سان به ڳنڍجي سگهي ٿو؛ ان سان فوٽو ريسپائريشن ٿئي ٿي، جيڪا توانائي خرچ ڪري اڳ ۾ ٻڌل ڪاربان خارج ڪري ٿي. C4 ٻوٽا CO2 کي چار ڪاربان وارن مرڪبن ۾ گڏ ڪري Rubisco تائين پهچائين ٿا. CAM ٻوٽا رات جو روزن کولين ٿا، CO2 ذخيرو ڪن ٿا ۽ ڏينهن ۾ استعمال ڪن ٿا.",
+              "question": "Evaluate how C4 and CAM pathways reduce the effects of photorespiration or water stress, and identify one trade-off.",
+              "modelAnswer": "C4 plants initially fix CO2 into four-carbon acids in mesophyll cells and release CO2 near Rubisco in bundle-sheath cells, spatially concentrating CO2 and reducing Rubisco oxygenation. CAM plants open stomata at night, fix CO2 into organic acids and release it during the day, temporally separating uptake from the Calvin cycle and reducing daytime water loss. Both pathways require additional energy or metabolic steps, so their advantage depends on environmental conditions; they are not universally more efficient in cool, moist habitats.",
               "rubric": [
                 "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
                 "اهميت ۽ حدن جو جائزو (3 مارڪون)",
