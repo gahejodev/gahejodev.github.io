@@ -113,3 +113,16 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #f6c
  .hero-art{min-height:250px;padding:15px}
  .float{font-size:10px;padding:8px 10px}
 }
+
+
+/* Strong visual refresh — high-contrast pass */
+body{background:#f3f6ff!important;color:#101a36!important}
+header{background:rgba(248,250,255,.96)!important;border-bottom:1px solid #d6def2!important;box-shadow:0 8px 28px rgba(20,30,75,.10)!important}
+.hero{background:radial-gradient(ellipse at 78% 20%,rgba(48,224,213,.42),transparent 30%),radial-gradient(ellipse at 18% 85%,rgba(142,108,255,.32),transparent 34%),linear-gradient(118deg,#090e29 0%,#20205b 48%,#075d70 100%)!important;padding-top:clamp(82px,10vw,126px)!important;padding-bottom:clamp(78px,9vw,112px)!important}
+.hero h1{font-size:clamp(48px,7vw,86px)!important;line-height:.99!important;letter-spacing:-.06em!important}
+.hero-art{min-height:390px!important;border:1px solid rgba(146,238,244,.48)!important;border-radius:38px!important;background:linear-gradient(145deg,rgba(255,255,255,.20),rgba(109,174,255,.055))!important;box-shadow:0 30px 90px rgba(1,7,29,.38),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.card{border:1px solid #d5def2!important;border-radius:26px!important;background:linear-gradient(150deg,#fff 0%,#f4f7ff 100%)!important;box-shadow:0 14px 34px rgba(25,43,94,.09)!important}
+.card:hover{box-shadow:0 24px 50px rgba(25,43,94,.16)!important}
+.section-head h2{color:#121d43!important}
+footer{background:linear-gradient(120deg,#080f2b,#15295b 65%,#075b68)!important}
+@media(max-width:760px){.hero{padding-top:66px!important;padding-bottom:60px!important}.hero-art{min-height:300px!important;border-radius:28px!important}.hero h1{font-size:clamp(44px,12vw,62px)!important}}
