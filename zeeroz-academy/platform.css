@@ -174,3 +174,172 @@ footer{background:linear-gradient(125deg,#080f29,#172d62 65%,#075b6c)!important;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+
+/* Zeeroz Academy — mobile-first professional UI pass (v2) */
+:root{
+  --za-accent:#2458d8;
+  --za-accent-soft:#eaf0ff;
+  --za-gold:#f4bd36;
+  --za-card-radius:18px;
+}
+body{line-height:1.62}
+.wrap{width:min(1160px,92%)}
+.brand{font-size:14px;letter-spacing:.01em}
+.brand small{font-size:9px;letter-spacing:.16em}
+section{padding-block:clamp(42px,5.5vw,72px)}
+.section-head h2{line-height:1.15}
+.path-card,.tool-card,.visual-card,.dashboard-card{min-width:0}
+.path-card:focus-visible,.card:focus-visible,.tool-card:focus-within{
+  outline:2px solid var(--za-accent);outline-offset:3px
+}
+.site-search{min-height:48px}
+.btn,.tool-action,.platform-icon-button{touch-action:manipulation}
+@media(max-width:760px){
+  :root{--za-header:unset}
+  body{padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}
+  header{
+    position:sticky!important;top:0;z-index:80;
+    background:var(--za-surface)!important;
+    border-bottom:1px solid var(--za-line)!important;
+    box-shadow:0 3px 14px rgba(14,31,68,.07)!important
+  }
+  .nav{
+    height:auto!important;min-height:0!important;
+    display:flex!important;flex-wrap:wrap!important;
+    justify-content:space-between!important;gap:6px 10px!important;
+    padding:9px 0 7px!important
+  }
+  .brand{font-size:12px;gap:8px;min-height:40px}
+  .brand .mark{width:38px!important;height:38px!important;border-radius:12px!important}
+  .brand small{font-size:8px;letter-spacing:.13em}
+  /* Keep primary destinations visible; avoid a hidden dropdown menu. */
+  .menu{display:none!important}
+  .links,.links.open{
+    display:flex!important;position:static!important;order:3;
+    width:100%;max-width:100%;height:auto!important;max-height:none!important;
+    overflow-x:auto!important;overflow-y:hidden!important;
+    flex-direction:row!important;align-items:center!important;
+    gap:7px!important;padding:7px 0 3px!important;margin:0!important;
+    border:0!important;border-top:1px solid var(--za-line)!important;
+    border-radius:0!important;background:transparent!important;
+    box-shadow:none!important;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch
+  }
+  .links::-webkit-scrollbar{display:none}
+  .links>a:not(.install-nav){
+    display:inline-flex!important;align-items:center;justify-content:center;
+    flex:0 0 auto;width:auto!important;min-height:36px;
+    padding:8px 11px!important;border:1px solid var(--za-line)!important;
+    border-radius:999px!important;background:var(--za-surface-2);
+    color:var(--za-ink)!important;font-size:11px!important;font-weight:800;
+    white-space:nowrap
+  }
+  .links .platform-icon-button{
+    flex:0 0 auto;min-height:36px;padding:7px 10px;
+    border-radius:999px;font-size:11px
+  }
+  .links .platform-icon-button svg{width:15px;height:15px}
+  .links .home-language{
+    flex:0 0 auto;width:auto!important;padding:0 2px!important;
+    justify-content:flex-start;gap:5px;font-size:10px
+  }
+  .links .home-language span{display:none}
+  .links .home-language select{min-height:36px;max-width:94px;padding:6px 8px}
+  .links .install-nav{
+    flex:0 0 auto;min-height:36px;padding:8px 11px;
+    border-radius:999px;font-size:11px
+  }
+  .hero{
+    padding:36px 0 30px!important;
+    background:linear-gradient(145deg,#081a43 0%,#123f91 66%,#08758a 100%)!important
+  }
+  .hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
+  .eyebrow{font-size:9px;letter-spacing:.11em;padding:6px 10px}
+  .hero h1{
+    max-width:600px;margin:14px 0 11px!important;
+    font-size:clamp(36px,9.5vw,50px)!important;
+    line-height:1.04!important;letter-spacing:-.045em!important
+  }
+  .hero p{max-width:560px;font-size:14px!important;line-height:1.65!important;margin-bottom:18px!important}
+  .actions{display:grid!important;grid-template-columns:1fr 1fr;gap:9px!important}
+  .actions .btn{width:100%;min-height:48px;padding:10px 9px!important;font-size:12px!important}
+  .hero-trust{font-size:9px;gap:7px;margin-top:13px}
+  .hero-art{
+    min-height:220px!important;padding:8px!important;border-radius:20px!important;
+    background:linear-gradient(145deg,#ffffff18,#ffffff08)!important;
+    box-shadow:none!important
+  }
+  .brand-stage{min-height:220px!important}
+  .interactive-brand{width:min(230px,78vw)!important}
+  .orbit-letters span{transform:rotate(var(--a)) translateY(-88px) rotate(calc(var(--a)*-1))}
+  .academy-emblem{width:180px}
+  .academy-emblem svg{width:96px;height:80px}
+  .academy-emblem strong{font-size:19px}
+  .touch-hint{font-size:8px}
+  #pathways{padding-top:34px!important}
+  #pathways .section-head,.visual-lab .section-head,
+  #study-desk .section-head,#faq .section-head{text-align:left!important;margin:0 0 18px!important}
+  .section-head h2,#pathways .section-head h2,
+  .visual-lab .section-head h2,#study-desk .section-head h2,
+  #faq .section-head h2{font-size:26px!important;line-height:1.18!important}
+  .section-head p{font-size:13px;line-height:1.6}
+  .site-search{margin:0 0 14px!important;border-radius:14px!important}
+  .path-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  .path-card{
+    min-height:174px!important;padding:14px!important;
+    border-radius:16px!important;box-shadow:0 4px 14px rgba(17,39,84,.055)!important
+  }
+  .path-card .ico{width:38px;height:38px;border-radius:12px;font-size:18px}
+  .path-card h3{font-size:14px!important;line-height:1.3;margin:9px 0 5px!important}
+  .path-card p{font-size:11px!important;line-height:1.45;margin-bottom:9px!important}
+  .path-action,.path-card>a{font-size:11px!important}
+  .bookmark-toggle{top:9px;right:9px;padding:5px 7px;font-size:9px}
+  :root[dir="rtl"] .bookmark-toggle{right:auto;left:9px}
+  .visual-lab{padding:38px 0!important}
+  .visual-lab-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+  .visual-card{padding:15px!important;border-radius:17px!important}
+  .visual-card h3{font-size:18px!important}
+  .visual-controls{grid-template-columns:1fr 1fr;gap:9px}
+  .visual-readouts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .visual-readout{min-width:0;padding:8px 6px}
+  .visual-readout strong{font-size:12px;overflow-wrap:anywhere}
+  .tool-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+  .tool-card{padding:17px!important;border-radius:17px!important}
+  .tool-card input,.tool-card select,.tool-card textarea{font-size:16px!important;min-height:44px}
+  .tool-action{min-height:44px;padding:11px 15px}
+  .study-progress-strip{gap:12px;border-radius:16px}
+  .progress-ring{width:58px;height:58px;flex-basis:58px}
+  .cta{padding:21px!important;border-radius:18px!important}
+  .cta h2{font-size:23px!important}
+  .social-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .social-link{min-width:0;justify-content:center;padding:11px 8px;font-size:11px}
+  .mobile-bottom-nav{
+    left:10px!important;right:10px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;
+    padding:7px 4px!important;border-radius:18px!important;
+    background:var(--za-surface)!important;backdrop-filter:none!important;
+    box-shadow:0 5px 22px rgba(8,20,48,.15)!important
+  }
+  .mobile-bottom-nav a{min-height:44px;font-size:10px}
+  .mobile-bottom-nav svg{width:19px;height:19px}
+  .sw-update-note{bottom:calc(88px + env(safe-area-inset-bottom))!important}
+  footer{padding:30px 0 20px!important}
+  .foot{gap:18px}
+  .footlinks{gap:10px 14px}
+}
+@media(max-width:390px){
+  .wrap{width:92%}
+  .brand{font-size:11px}
+  .links{gap:5px!important}
+  .links>a:not(.install-nav){padding:7px 9px!important;font-size:10px!important}
+  .actions{grid-template-columns:1fr!important}
+  .path-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .path-card{min-height:182px!important;padding:12px!important}
+  .path-card h3{font-size:13px!important}
+  .path-card p{font-size:10px!important}
+  .visual-readouts{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .interactive-brand,.orbit-letters,.brand-halo,.science-electron{animation:none!important;transition:none!important}
+}
