@@ -1,8 +1,8 @@
 {
   "id": "dvm-anatomy-i-semester-1",
   "title": "DVM Semester 1 — Veterinary Anatomy-I",
-  "version": "1",
-  "contentTier": "developing",
+  "version": "3",
+  "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "Pakistan Veterinary Medical Council / HEC National Curriculum Revision Committee",
     "document": "PVMC Approved Revised DVM Curriculum 2020",
@@ -94,106 +94,110 @@
               },
               "explanation": "A median plane divides equal right and left halves."
             }
-          }
+          },
+          "topic": "Anatomical terminology and planes"
         },
         {
           "question": "Proximal means nearer to the:",
           "options": {
-            "A": "Point of attachment or origin",
-            "B": "Skin surface",
-            "C": "Tail in every species",
-            "D": "Midline only"
+            "A": "Midline only",
+            "B": "Point of attachment or origin",
+            "C": "Skin surface",
+            "D": "Tail in every species"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "Proximal means nearer the limb's point of attachment.",
           "translations": {
             "ur": {
               "question": "Proximal کا مطلب عضو کے اتصال کے مقام کے قریب ہے۔",
               "options": {
-                "A": "Point of attachment or origin",
-                "B": "Skin surface",
-                "C": "Tail in every species",
-                "D": "Midline only"
+                "A": "Midline only",
+                "B": "Point of attachment or origin",
+                "C": "Skin surface",
+                "D": "Tail in every species"
               },
               "explanation": "Proximal means nearer the limb's point of attachment."
             },
             "sd": {
               "question": "Proximal جو مطلب عضوي جي ڳانڍاپي واري هنڌ جي ويجهو آهي.",
               "options": {
-                "A": "Point of attachment or origin",
-                "B": "Skin surface",
-                "C": "Tail in every species",
-                "D": "Midline only"
+                "A": "Midline only",
+                "B": "Point of attachment or origin",
+                "C": "Skin surface",
+                "D": "Tail in every species"
               },
               "explanation": "Proximal means nearer the limb's point of attachment."
             }
-          }
+          },
+          "topic": "Anatomical terminology and planes"
         },
         {
           "question": "Which structure connects skeletal muscle to bone?",
           "options": {
-            "A": "Tendon",
-            "B": "Ligament",
-            "C": "Articular cartilage",
-            "D": "Synovial membrane"
+            "A": "Articular cartilage",
+            "B": "Synovial membrane",
+            "C": "Tendon",
+            "D": "Ligament"
           },
-          "correctOption": "A",
+          "correctOption": "C",
           "explanation": "Tendons connect muscle to bone; ligaments connect bone to bone.",
           "translations": {
             "ur": {
               "question": "کون سی ساخت پٹھے کو ہڈی سے جوڑتی ہے؟",
               "options": {
-                "A": "Tendon",
-                "B": "Ligament",
-                "C": "Articular cartilage",
-                "D": "Synovial membrane"
+                "A": "Articular cartilage",
+                "B": "Synovial membrane",
+                "C": "Tendon",
+                "D": "Ligament"
               },
               "explanation": "Tendons connect muscle to bone; ligaments connect bone to bone."
             },
             "sd": {
               "question": "ڪهڙي بناوت عضلي کي هڏي سان ڳنڍي ٿي؟",
               "options": {
-                "A": "Tendon",
-                "B": "Ligament",
-                "C": "Articular cartilage",
-                "D": "Synovial membrane"
+                "A": "Articular cartilage",
+                "B": "Synovial membrane",
+                "C": "Tendon",
+                "D": "Ligament"
               },
               "explanation": "Tendons connect muscle to bone; ligaments connect bone to bone."
             }
-          }
+          },
+          "topic": "Bones and joints"
         },
         {
           "question": "Which is characteristic of a synovial joint?",
           "options": {
-            "A": "A cavity containing synovial fluid",
-            "B": "Direct fusion of bones",
-            "C": "No articular cartilage",
-            "D": "A continuous bony bridge"
+            "A": "Direct fusion of bones",
+            "B": "No articular cartilage",
+            "C": "A continuous bony bridge",
+            "D": "A cavity containing synovial fluid"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "Synovial joints have a cavity, fluid, cartilage and capsule.",
           "translations": {
             "ur": {
               "question": "Synovial جوڑ میں cavity، fluid، cartilage اور capsule ہوتے ہیں۔",
               "options": {
-                "A": "A cavity containing synovial fluid",
-                "B": "Direct fusion of bones",
-                "C": "No articular cartilage",
-                "D": "A continuous bony bridge"
+                "A": "Direct fusion of bones",
+                "B": "No articular cartilage",
+                "C": "A continuous bony bridge",
+                "D": "A cavity containing synovial fluid"
               },
               "explanation": "Synovial joints have a cavity, fluid, cartilage and capsule."
             },
             "sd": {
               "question": "Synovial جوڙ ۾ cavity، fluid، cartilage ۽ capsule هوندا آهن.",
               "options": {
-                "A": "A cavity containing synovial fluid",
-                "B": "Direct fusion of bones",
-                "C": "No articular cartilage",
-                "D": "A continuous bony bridge"
+                "A": "Direct fusion of bones",
+                "B": "No articular cartilage",
+                "C": "A continuous bony bridge",
+                "D": "A cavity containing synovial fluid"
               },
               "explanation": "Synovial joints have a cavity, fluid, cartilage and capsule."
             }
-          }
+          },
+          "topic": "Bones and joints"
         },
         {
           "question": "The shaft of a typical long bone is the:",
@@ -226,106 +230,110 @@
               },
               "explanation": "Diaphysis is the shaft; epiphyses are the ends."
             }
-          }
+          },
+          "topic": "Muscles, vessels and nerves"
         },
         {
           "question": "Which vessel carries blood away from the heart?",
           "options": {
-            "A": "Artery",
-            "B": "Vein",
-            "C": "Capillary",
-            "D": "Lymphatic vessel"
+            "A": "Lymphatic vessel",
+            "B": "Artery",
+            "C": "Vein",
+            "D": "Capillary"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "Arteries carry blood away from the heart regardless of oxygen content.",
           "translations": {
             "ur": {
               "question": "کون سی نالی خون کو دل سے دور لے جاتی ہے؟",
               "options": {
-                "A": "Artery",
-                "B": "Vein",
-                "C": "Capillary",
-                "D": "Lymphatic vessel"
+                "A": "Lymphatic vessel",
+                "B": "Artery",
+                "C": "Vein",
+                "D": "Capillary"
               },
               "explanation": "Arteries carry blood away from the heart regardless of oxygen content."
             },
             "sd": {
               "question": "ڪهڙي نلي رت کي دل کان پري کڻي وڃي ٿي؟",
               "options": {
-                "A": "Artery",
-                "B": "Vein",
-                "C": "Capillary",
-                "D": "Lymphatic vessel"
+                "A": "Lymphatic vessel",
+                "B": "Artery",
+                "C": "Vein",
+                "D": "Capillary"
               },
               "explanation": "Arteries carry blood away from the heart regardless of oxygen content."
             }
-          }
+          },
+          "topic": "Muscles, vessels and nerves"
         },
         {
           "question": "Which muscle forms the heart wall?",
           "options": {
-            "A": "Cardiac muscle",
-            "B": "Smooth muscle",
-            "C": "Skeletal muscle",
-            "D": "Dense connective tissue"
+            "A": "Skeletal muscle",
+            "B": "Dense connective tissue",
+            "C": "Cardiac muscle",
+            "D": "Smooth muscle"
           },
-          "correctOption": "A",
+          "correctOption": "C",
           "explanation": "Cardiac muscle forms the myocardium.",
           "translations": {
             "ur": {
               "question": "دل کی دیوار کون سا عضلہ بناتا ہے؟",
               "options": {
-                "A": "Cardiac muscle",
-                "B": "Smooth muscle",
-                "C": "Skeletal muscle",
-                "D": "Dense connective tissue"
+                "A": "Skeletal muscle",
+                "B": "Dense connective tissue",
+                "C": "Cardiac muscle",
+                "D": "Smooth muscle"
               },
               "explanation": "Cardiac muscle forms the myocardium."
             },
             "sd": {
               "question": "دل جي ڀت ڪهڙو عضلو ٺاهي ٿو؟",
               "options": {
-                "A": "Cardiac muscle",
-                "B": "Smooth muscle",
-                "C": "Skeletal muscle",
-                "D": "Dense connective tissue"
+                "A": "Skeletal muscle",
+                "B": "Dense connective tissue",
+                "C": "Cardiac muscle",
+                "D": "Smooth muscle"
               },
               "explanation": "Cardiac muscle forms the myocardium."
             }
-          }
+          },
+          "topic": "Integument, lymphatic and endocrine systems"
         },
         {
           "question": "What is a key function of lymph nodes?",
           "options": {
-            "A": "Filter lymph and support immune responses",
-            "B": "Produce bile",
-            "C": "Store urine",
-            "D": "Generate adult red cells"
+            "A": "Produce bile",
+            "B": "Store urine",
+            "C": "Generate adult red cells",
+            "D": "Filter lymph and support immune responses"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "Lymph nodes filter lymph and support immune-cell interactions.",
           "translations": {
             "ur": {
               "question": "Lymph nodes لمف کو فلٹر اور مدافعتی عمل میں مدد دیتے ہیں۔",
               "options": {
-                "A": "Filter lymph and support immune responses",
-                "B": "Produce bile",
-                "C": "Store urine",
-                "D": "Generate adult red cells"
+                "A": "Produce bile",
+                "B": "Store urine",
+                "C": "Generate adult red cells",
+                "D": "Filter lymph and support immune responses"
               },
               "explanation": "Lymph nodes filter lymph and support immune-cell interactions."
             },
             "sd": {
               "question": "Lymph nodes لمف فلٽر ڪري مدافعتي عمل ۾ مدد ڪن ٿا.",
               "options": {
-                "A": "Filter lymph and support immune responses",
-                "B": "Produce bile",
-                "C": "Store urine",
-                "D": "Generate adult red cells"
+                "A": "Produce bile",
+                "B": "Store urine",
+                "C": "Generate adult red cells",
+                "D": "Filter lymph and support immune responses"
               },
               "explanation": "Lymph nodes filter lymph and support immune-cell interactions."
             }
-          }
+          },
+          "topic": "Integument, lymphatic and endocrine systems"
         },
         {
           "question": "Which plane separates dorsal and ventral portions?",
@@ -358,40 +366,42 @@
               },
               "explanation": "A dorsal plane separates dorsal and ventral portions."
             }
-          }
+          },
+          "topic": "Comparative practical study and welfare"
         },
         {
           "question": "Which term means farther from a limb's attachment?",
           "options": {
-            "A": "Distal",
-            "B": "Proximal",
-            "C": "Medial",
-            "D": "Cranial"
+            "A": "Cranial",
+            "B": "Distal",
+            "C": "Proximal",
+            "D": "Medial"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "Distal means farther from the point of attachment.",
           "translations": {
             "ur": {
               "question": "Distal کا مطلب اتصال کے مقام سے دور ہے۔",
               "options": {
-                "A": "Distal",
-                "B": "Proximal",
-                "C": "Medial",
-                "D": "Cranial"
+                "A": "Cranial",
+                "B": "Distal",
+                "C": "Proximal",
+                "D": "Medial"
               },
               "explanation": "Distal means farther from the point of attachment."
             },
             "sd": {
               "question": "Distal جو مطلب ڳانڍاپي واري هنڌ کان پري آهي.",
               "options": {
-                "A": "Distal",
-                "B": "Proximal",
-                "C": "Medial",
-                "D": "Cranial"
+                "A": "Cranial",
+                "B": "Distal",
+                "C": "Proximal",
+                "D": "Medial"
               },
               "explanation": "Distal means farther from the point of attachment."
             }
-          }
+          },
+          "topic": "Comparative practical study and welfare"
         }
       ],
       "writtenQuestions": [
@@ -421,5 +431,6 @@
         }
       ]
     }
-  ]
+  ],
+  "description": "Species-aware anatomical terminology, skeletal framework, joints, muscles, vessels, nerves, integument and related systems, with supervised practical foundations."
 }

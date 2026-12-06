@@ -1,8 +1,8 @@
 {
   "id": "veterinary-officer-jobs-pakistan-preparation",
   "title": "Veterinary Officer & Livestock Jobs — Pakistan Recruitment Preparation",
-  "description": "Original foundation preparation for Veterinary Officer, Research Officer and related livestock/poultry recruitment tests. Includes official SPSC 2025 and FPSC 2025 test-pattern references, professional veterinary topics, production and One Health, English and general ability. Not an official past-paper collection.",
-  "version": "2",
+  "description": "Original foundation preparation for Veterinary Officer, Research Officer and related livestock/poultry recruitment tests. Includes official SPSC 2025 and FPSC 2025 test-pattern references, professional veterinary topics, production and One Health, English and general ability. Not an official past-paper collection. Detailed original timed MCQ practice is provided in the separate Veterinary Recruitment Exams question-bank package.",
+  "version": "4",
   "curriculumAlignment": {
     "authority": "Sindh Public Service Commission (SPSC) and Federal Public Service Commission (FPSC)",
     "primarySources": [
@@ -31,102 +31,62 @@
           "title": "1.3 Practice and professional judgement",
           "type": "text",
           "content": "Attempt questions without notes, explain why distractors are wrong, and revisit weak topics. For clinical or animal-health scenarios, prioritise animal welfare, biosafety, accurate records and consultation with qualified supervisors. Never treat a practice question as an official commission question."
+        },
+        {
+          "title": "Practice bank and timed mock pathway",
+          "type": "text",
+          "content": "Use the separate registered course “Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank” for original explained MCQs. Practice questions are not official past papers. Use the current advertisement for the post-specific test pattern."
         }
       ],
       "questions": [
         {
-          "question": "According to SPSC 2025, what share is Professional/Academic?",
+          "question": "Which official source should be checked first for a current SPSC vacancy?",
           "options": {
-            "A": "60%",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "The current SPSC advertisement and syllabus",
+            "B": "An old coaching handout",
+            "C": "A social-media post",
+            "D": "A different commission's syllabus"
           },
           "correctOption": "A",
-          "explanation": "60% is correct according to the stated syllabus concept."
+          "explanation": "The current official notice controls eligibility, syllabus and deadlines.",
+          "topic": "Recruitment blueprints and source checking"
         },
         {
-          "question": "In the cited FPSC 2025 test, how many marks are English?",
+          "question": "In the cited SPSC 2025 Veterinary Officer pattern, English carries:",
           "options": {
-            "A": "20 marks",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "50%",
+            "B": "20%",
+            "C": "10%",
+            "D": "30%"
           },
-          "correctOption": "A",
-          "explanation": "20 marks is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "What overrides an old preparation guide?",
-          "options": {
-            "A": "The latest post-specific official notice",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "The latest post-specific official notice is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "An answer key provides what?",
-          "options": {
-            "A": "Correct options for a particular paper type",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Correct options for a particular paper type is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Should original practice questions be called official past-paper questions?",
-          "options": {
-            "A": "No",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "No is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Which commission issued the cited Livestock & Fisheries syllabus?",
-          "options": {
-            "A": "SPSC",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "SPSC is correct according to the stated syllabus concept."
+          "correctOption": "B",
+          "explanation": "The cited SPSC 2025 scheme assigns 20% to English.",
+          "topic": "Recruitment blueprints and source checking"
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
-          "question": "Explain how two subjects in Recruitment blueprints and source checking contribute to the knowledge and competence of a veterinary graduate.",
           "marks": 5,
-          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "question": "List the essential preparation steps for Recruitment blueprints and source checking and explain why official source checking matters.",
+          "modelAnswer": "Read the current post-specific notice, verify eligibility and registration, identify the syllabus and test scheme, plan study time, use recognised references and practise original questions. Official sources prevent preparation against outdated or unrelated requirements.",
           "rubric": [
-            "Names relevant subjects (1)",
-            "Explains first contribution (1)",
-            "Explains second contribution (1)",
-            "Connects learning to veterinary work (1)",
-            "Clear and accurate (1)"
+            "Identifies current official notice (2)",
+            "Explains eligibility/syllabus checking (1)",
+            "Gives practical study steps (2)"
           ]
         },
         {
           "type": "erq",
-          "question": "Prepare a structured learning and practical-skills plan for Recruitment blueprints and source checking, connecting theory, assessment and professional competence.",
           "marks": 10,
-          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "question": "Develop a structured preparation strategy for Recruitment blueprints and source checking, including knowledge revision, timed practice and professional conduct.",
+          "modelAnswer": "A sound strategy starts with the latest official syllabus, maps topics to study resources, allocates time by the published weighting, uses timed practice and an error log, revises weak areas and prepares clear interview examples. Veterinary scenarios must prioritise animal welfare, public health, biosecurity, documentation and working within competence.",
           "rubric": [
-            "Accurate subject map (2)",
-            "Logical study plan (2)",
-            "Theory-to-practical links (2)",
-            "Assessment and revision (2)",
-            "Safety and supervision (1)",
-            "Clarity (1)"
+            "Official syllabus and eligibility (2)",
+            "Topic-based study plan (2)",
+            "Timed practice and analysis (2)",
+            "Interview/professional preparation (2)",
+            "Ethics, welfare and safety (2)"
           ]
         }
       ]
@@ -149,102 +109,62 @@
           "title": "2.3 Practice and professional judgement",
           "type": "text",
           "content": "Attempt questions without notes, explain why distractors are wrong, and revisit weak topics. For clinical or animal-health scenarios, prioritise animal welfare, biosafety, accurate records and consultation with qualified supervisors. Never treat a practice question as an official commission question."
+        },
+        {
+          "title": "Practice bank and timed mock pathway",
+          "type": "text",
+          "content": "Use the separate registered course “Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank” for original explained MCQs. Practice questions are not official past papers. Use the current advertisement for the post-specific test pattern."
         }
       ],
       "questions": [
         {
-          "question": "Pathology studies what?",
+          "question": "In the cited FPSC Veterinary Officer scheme, the Professional Test carries:",
           "options": {
-            "A": "Disease-related structural and functional changes",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "100 marks",
+            "B": "80 marks",
+            "C": "20 marks",
+            "D": "40 marks"
           },
-          "correctOption": "A",
-          "explanation": "Disease-related structural and functional changes is correct according to the stated syllabus concept."
+          "correctOption": "B",
+          "explanation": "The cited FPSC schemes allocate 80 marks to the Professional Test.",
+          "topic": "Professional veterinary sciences"
         },
         {
-          "question": "Which discipline studies bacteria, fungi and viruses?",
+          "question": "Which subjects are explicitly included in the cited FPSC Veterinary Officer professional syllabus?",
           "options": {
-            "A": "Microbiology",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "Only animal economics",
+            "B": "Only computer programming",
+            "C": "Pathology, parasitology and microbiology",
+            "D": "Only English literature"
           },
-          "correctOption": "A",
-          "explanation": "Microbiology is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Helminths are what?",
-          "options": {
-            "A": "Parasitic worms",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Parasitic worms is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Heritability describes what?",
-          "options": {
-            "A": "Genetic contribution to variation in a population",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Genetic contribution to variation in a population is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "A differential diagnosis is what?",
-          "options": {
-            "A": "A list of plausible causes",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "A list of plausible causes is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Biosecurity prevents what?",
-          "options": {
-            "A": "Introduction and spread of infectious hazards",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Introduction and spread of infectious hazards is correct according to the stated syllabus concept."
+          "correctOption": "C",
+          "explanation": "The FPSC syllabus lists pathology, parasitology and microbiology among professional subjects.",
+          "topic": "Professional veterinary sciences"
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
-          "question": "Explain how two subjects in Professional veterinary sciences contribute to the knowledge and competence of a veterinary graduate.",
           "marks": 5,
-          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "question": "List the essential preparation steps for Professional veterinary sciences and explain why official source checking matters.",
+          "modelAnswer": "Read the current post-specific notice, verify eligibility and registration, identify the syllabus and test scheme, plan study time, use recognised references and practise original questions. Official sources prevent preparation against outdated or unrelated requirements.",
           "rubric": [
-            "Names relevant subjects (1)",
-            "Explains first contribution (1)",
-            "Explains second contribution (1)",
-            "Connects learning to veterinary work (1)",
-            "Clear and accurate (1)"
+            "Identifies current official notice (2)",
+            "Explains eligibility/syllabus checking (1)",
+            "Gives practical study steps (2)"
           ]
         },
         {
           "type": "erq",
-          "question": "Prepare a structured learning and practical-skills plan for Professional veterinary sciences, connecting theory, assessment and professional competence.",
           "marks": 10,
-          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "question": "Develop a structured preparation strategy for Professional veterinary sciences, including knowledge revision, timed practice and professional conduct.",
+          "modelAnswer": "A sound strategy starts with the latest official syllabus, maps topics to study resources, allocates time by the published weighting, uses timed practice and an error log, revises weak areas and prepares clear interview examples. Veterinary scenarios must prioritise animal welfare, public health, biosecurity, documentation and working within competence.",
           "rubric": [
-            "Accurate subject map (2)",
-            "Logical study plan (2)",
-            "Theory-to-practical links (2)",
-            "Assessment and revision (2)",
-            "Safety and supervision (1)",
-            "Clarity (1)"
+            "Official syllabus and eligibility (2)",
+            "Topic-based study plan (2)",
+            "Timed practice and analysis (2)",
+            "Interview/professional preparation (2)",
+            "Ethics, welfare and safety (2)"
           ]
         }
       ]
@@ -267,102 +187,62 @@
           "title": "3.3 Practice and professional judgement",
           "type": "text",
           "content": "Attempt questions without notes, explain why distractors are wrong, and revisit weak topics. For clinical or animal-health scenarios, prioritise animal welfare, biosafety, accurate records and consultation with qualified supervisors. Never treat a practice question as an official commission question."
+        },
+        {
+          "title": "Practice bank and timed mock pathway",
+          "type": "text",
+          "content": "Use the separate registered course “Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank” for original explained MCQs. Practice questions are not official past papers. Use the current advertisement for the post-specific test pattern."
         }
       ],
       "questions": [
         {
-          "question": "A herd health plan combines prevention with what?",
+          "question": "Which is a major purpose of differential diagnosis?",
           "options": {
-            "A": "Monitoring and timely response",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "Select a drug without assessment",
+            "B": "Replace patient history",
+            "C": "Compare plausible causes of clinical findings",
+            "D": "Confirm a diagnosis without evidence"
           },
-          "correctOption": "A",
-          "explanation": "Monitoring and timely response is correct according to the stated syllabus concept."
+          "correctOption": "C",
+          "explanation": "Differential diagnosis compares plausible explanations for findings.",
+          "topic": "Livestock, poultry and One Health"
         },
         {
-          "question": "Brooding provides what to chicks?",
+          "question": "Which information is essential for traceable sample submission?",
           "options": {
-            "A": "Warmth and early-life care",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "Only container colour",
+            "B": "Only farm name",
+            "C": "No label if delivered quickly",
+            "D": "Species, patient identity, site and collection details"
           },
-          "correctOption": "A",
-          "explanation": "Warmth and early-life care is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "A zoonosis spreads between which populations?",
-          "options": {
-            "A": "Animals and humans",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Animals and humans is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "One Health integrates animal, human and what health?",
-          "options": {
-            "A": "Environmental health",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Environmental health is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Why are flock records useful?",
-          "options": {
-            "A": "They reveal trends and support outbreak investigation",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "They reveal trends and support outbreak investigation is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Food safety controls hazards where?",
-          "options": {
-            "A": "Across the food chain",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Across the food chain is correct according to the stated syllabus concept."
+          "correctOption": "D",
+          "explanation": "Correct sample identification supports reliable interpretation.",
+          "topic": "Livestock, poultry and One Health"
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
-          "question": "Explain how two subjects in Livestock, poultry and One Health contribute to the knowledge and competence of a veterinary graduate.",
           "marks": 5,
-          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "question": "List the essential preparation steps for Livestock, poultry and One Health and explain why official source checking matters.",
+          "modelAnswer": "Read the current post-specific notice, verify eligibility and registration, identify the syllabus and test scheme, plan study time, use recognised references and practise original questions. Official sources prevent preparation against outdated or unrelated requirements.",
           "rubric": [
-            "Names relevant subjects (1)",
-            "Explains first contribution (1)",
-            "Explains second contribution (1)",
-            "Connects learning to veterinary work (1)",
-            "Clear and accurate (1)"
+            "Identifies current official notice (2)",
+            "Explains eligibility/syllabus checking (1)",
+            "Gives practical study steps (2)"
           ]
         },
         {
           "type": "erq",
-          "question": "Prepare a structured learning and practical-skills plan for Livestock, poultry and One Health, connecting theory, assessment and professional competence.",
           "marks": 10,
-          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "question": "Develop a structured preparation strategy for Livestock, poultry and One Health, including knowledge revision, timed practice and professional conduct.",
+          "modelAnswer": "A sound strategy starts with the latest official syllabus, maps topics to study resources, allocates time by the published weighting, uses timed practice and an error log, revises weak areas and prepares clear interview examples. Veterinary scenarios must prioritise animal welfare, public health, biosecurity, documentation and working within competence.",
           "rubric": [
-            "Accurate subject map (2)",
-            "Logical study plan (2)",
-            "Theory-to-practical links (2)",
-            "Assessment and revision (2)",
-            "Safety and supervision (1)",
-            "Clarity (1)"
+            "Official syllabus and eligibility (2)",
+            "Topic-based study plan (2)",
+            "Timed practice and analysis (2)",
+            "Interview/professional preparation (2)",
+            "Ethics, welfare and safety (2)"
           ]
         }
       ]
@@ -385,105 +265,66 @@
           "title": "4.3 Practice and professional judgement",
           "type": "text",
           "content": "Attempt questions without notes, explain why distractors are wrong, and revisit weak topics. For clinical or animal-health scenarios, prioritise animal welfare, biosafety, accurate records and consultation with qualified supervisors. Never treat a practice question as an official commission question."
+        },
+        {
+          "title": "Practice bank and timed mock pathway",
+          "type": "text",
+          "content": "Use the separate registered course “Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank” for original explained MCQs. Practice questions are not official past papers. Use the current advertisement for the post-specific test pattern."
         }
       ],
       "questions": [
         {
-          "question": "Diagnosis most nearly means what?",
+          "question": "Which system integrates human, animal and environmental health?",
           "options": {
-            "A": "Identification of a condition from evidence",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "Single-farm production",
+            "B": "Feed conversion",
+            "C": "Clinical chemistry only",
+            "D": "One Health"
           },
-          "correctOption": "A",
-          "explanation": "Identification of a condition from evidence is correct according to the stated syllabus concept."
+          "correctOption": "D",
+          "explanation": "One Health recognises connected health risks across these domains.",
+          "topic": "English and general ability"
         },
         {
-          "question": "Where should a current recruitment notice be checked?",
+          "question": "What does incidence count?",
           "options": {
-            "A": "The relevant official commission website",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
+            "A": "New cases over a specified period",
+            "B": "All existing cases at one moment",
+            "C": "Only recovered animals",
+            "D": "Only deaths"
           },
           "correctOption": "A",
-          "explanation": "The relevant official commission website is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "An analogy tests what?",
-          "options": {
-            "A": "A relationship between pairs of ideas",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "A relationship between pairs of ideas is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Everyday science assesses what?",
-          "options": {
-            "A": "Basic scientific understanding in daily life",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Basic scientific understanding in daily life is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "What is a sensible timed-test strategy?",
-          "options": {
-            "A": "Allocate time and return to flagged questions",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Allocate time and return to flagged questions is correct according to the stated syllabus concept."
-        },
-        {
-          "question": "Why date-stamp current-affairs notes?",
-          "options": {
-            "A": "Facts and office holders change",
-            "B": "A plausible but incorrect alternative",
-            "C": "An unrelated alternative",
-            "D": "None of these"
-          },
-          "correctOption": "A",
-          "explanation": "Facts and office holders change is correct according to the stated syllabus concept."
+          "explanation": "Incidence measures new cases over time.",
+          "topic": "English and general ability"
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
-          "question": "Explain how two subjects in English and general ability contribute to the knowledge and competence of a veterinary graduate.",
           "marks": 5,
-          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "question": "List the essential preparation steps for English and general ability and explain why official source checking matters.",
+          "modelAnswer": "Read the current post-specific notice, verify eligibility and registration, identify the syllabus and test scheme, plan study time, use recognised references and practise original questions. Official sources prevent preparation against outdated or unrelated requirements.",
           "rubric": [
-            "Names relevant subjects (1)",
-            "Explains first contribution (1)",
-            "Explains second contribution (1)",
-            "Connects learning to veterinary work (1)",
-            "Clear and accurate (1)"
+            "Identifies current official notice (2)",
+            "Explains eligibility/syllabus checking (1)",
+            "Gives practical study steps (2)"
           ]
         },
         {
           "type": "erq",
-          "question": "Prepare a structured learning and practical-skills plan for English and general ability, connecting theory, assessment and professional competence.",
           "marks": 10,
-          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "question": "Develop a structured preparation strategy for English and general ability, including knowledge revision, timed practice and professional conduct.",
+          "modelAnswer": "A sound strategy starts with the latest official syllabus, maps topics to study resources, allocates time by the published weighting, uses timed practice and an error log, revises weak areas and prepares clear interview examples. Veterinary scenarios must prioritise animal welfare, public health, biosecurity, documentation and working within competence.",
           "rubric": [
-            "Accurate subject map (2)",
-            "Logical study plan (2)",
-            "Theory-to-practical links (2)",
-            "Assessment and revision (2)",
-            "Safety and supervision (1)",
-            "Clarity (1)"
+            "Official syllabus and eligibility (2)",
+            "Topic-based study plan (2)",
+            "Timed practice and analysis (2)",
+            "Interview/professional preparation (2)",
+            "Ethics, welfare and safety (2)"
           ]
         }
       ]
     }
-  ]
+  ],
+  "contentTier": "outline"
 }
