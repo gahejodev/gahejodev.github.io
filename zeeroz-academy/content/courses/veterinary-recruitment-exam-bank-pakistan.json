@@ -1,8 +1,8 @@
 {
   "id": "veterinary-recruitment-exam-bank-pakistan",
   "title": "Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank",
-  "description": "A 40-question original practice bank with separate SPSC and FPSC test-pattern guidance, professional veterinary science, livestock and One Health, English, arithmetic and interview practice. Not an official past-paper collection.",
-  "version": "5",
+  "description": "A 80-question original practice bank with separate SPSC and FPSC test-pattern guidance, professional veterinary science, livestock and One Health, English, arithmetic and interview practice. Not an official past-paper collection.",
+  "version": "6",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "SPSC and FPSC official published recruitment syllabi",
@@ -46,6 +46,15 @@
           "explanations": {
             "ur": "باب کے MCQs مقررہ وقت میں حل کریں۔ جمع کرانے کے بعد وضاحتیں پڑھیں اور 70 فیصد سے کم کارکردگی والے موضوعات دہرائیں۔ انٹرویو میں شواہد، جانوروں کی فلاح، عوامی صحت، رابطے اور اپنی مہارت کی حدود کا خیال رکھیں۔",
             "sd": "باب جا MCQs مقرر وقت اندر حل ڪريو. جمع ڪرائڻ کان پوءِ وضاحتون پڙهو ۽ 70 سيڪڙو کان گهٽ نتيجي وارا موضوع ورجايو. انٽرويو ۾ ثبوت، جانورن جي ڀلائي، عوامي صحت، رابطي ۽ پنهنجي قابليت جون حدون ذهن ۾ رکو."
+          }
+        },
+        {
+          "title": "1.4 STS and other provincial testing-service project notices",
+          "type": "text",
+          "content": "SIBA Testing Services (STS), NTS and provincial commissions may administer different recruitment projects with different eligibility rules, test structures, dates and syllabi. Do not assume a single permanent STS pattern. For each project, verify the official advertisement, syllabus, candidate portal notice, test slip, reporting instructions and published answer key. Keep a dated copy of the notice and distinguish an official paper or answer key from independently written practice material.",
+          "explanations": {
+            "ur": "SIBA Testing Services (STS)، NTS اور صوبائی کمیشن مختلف بھرتی منصوبوں کے لیے الگ اہلیت، ٹیسٹ، تاریخیں اور نصاب دے سکتے ہیں۔ STS کا ایک مستقل عمومی pattern فرض نہ کریں۔ ہر منصوبے کے لیے سرکاری اشتہار، syllabus، candidate portal، test slip، ہدایات اور شائع شدہ answer key کی تصدیق کریں۔",
+            "sd": "SIBA Testing Services (STS)، NTS ۽ صوبائي ڪميشن مختلف ڀرتي منصوبن لاءِ الڳ اهليت، test، تاريخون ۽ syllabus ڏئي سگهن ٿا. STS جو هڪ مستقل عام pattern فرض نه ڪريو. هر منصوبي لاءِ سرڪاري اشتهار، syllabus، candidate portal، test slip، هدايتون ۽ شايع ٿيل answer key چيڪ ڪريو."
           }
         }
       ],
@@ -591,6 +600,40 @@
                 "D": "The exact documents listed in the current advertisement or call letter"
               },
               "explanation": "The official notice determines required documents and format."
+            }
+          }
+        },
+        {
+          "question": "When preparing for an STS recruitment project, which source should determine the test pattern?",
+          "options": {
+            "A": "A general social-media post",
+            "B": "An old paper from another commission",
+            "C": "The official advertisement and syllabus for that specific project",
+            "D": "A pattern copied from a different STS project"
+          },
+          "correctOption": "C",
+          "explanation": "Each STS project must be prepared according to its own official notice.",
+          "topic": "STS project-specific recruitment notices",
+          "translations": {
+            "ur": {
+              "question": "STS کے recruitment project کی تیاری میں test pattern کس سے طے ہونا چاہیے؟",
+              "options": {
+                "A": "A general social-media post",
+                "B": "An old paper from another commission",
+                "C": "The official advertisement and syllabus for that specific project",
+                "D": "A pattern copied from a different STS project"
+              },
+              "explanation": "Each STS project must be prepared according to its own official notice."
+            },
+            "sd": {
+              "question": "STS recruitment project جي تياري ۾ test pattern ڪهڙي شيءِ مان طئي ٿيڻ گهرجي؟",
+              "options": {
+                "A": "A general social-media post",
+                "B": "An old paper from another commission",
+                "C": "The official advertisement and syllabus for that specific project",
+                "D": "A pattern copied from a different STS project"
+              },
+              "explanation": "Each STS project must be prepared according to its own official notice."
             }
           }
         }
