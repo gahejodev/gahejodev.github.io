@@ -521,12 +521,28 @@
       "contentTier": "mixed"
     },
     {
+      "id": "veterinary-medicine-dvm-pvmc-2020",
+      "title": "Doctor of Veterinary Medicine (DVM) — PVMC Curriculum Pathway",
+      "path": "zeeroz-academy/content/courses/veterinary-medicine-dvm-pvmc-2020.json",
+      "version": "1",
+      "order": 1,
+      "contentTier": "foundation"
+    },
+    {
       "id": "sindh-teaching-licence-elementary-prep",
       "title": "Sindh Teaching Licence Test Preparation — Elementary (2024 syllabus)",
       "path": "zeeroz-academy/content/courses/sindh-teaching-licence-elementary-prep.json",
       "version": "1",
       "order": 1,
       "contentTier": "developing"
+    },
+    {
+      "id": "veterinary-officer-jobs-pakistan-preparation",
+      "title": "Veterinary Officer & Livestock Jobs — Pakistan Recruitment Preparation",
+      "path": "zeeroz-academy/content/courses/veterinary-officer-jobs-pakistan-preparation.json",
+      "version": "1",
+      "order": 2,
+      "contentTier": "foundation"
     }
   ],
   "auditTimestamp": "2026-12-04"
