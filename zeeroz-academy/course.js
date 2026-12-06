@@ -94,6 +94,11 @@ onAuthStateChanged(window.ZeerozFirebase.auth,async user=>{
   const stats=node("div","course-stats");
   [["CHAPTERS",chapters.length],["LESSONS",lessonTotal],["MCQs",mcqTotal],["WRITTEN QUESTIONS",writtenTotal]].forEach(([label,value])=>{const box=node("div","course-stat");box.append(node("span","",label),node("strong","",String(value)));stats.append(box)});
   host.append(stats);
+  if(mcqTotal){
+   const fullMock=node("a","quiz-button","Full course timed mock · "+Math.max(10,Math.ceil(mcqTotal*0.75))+" min");
+   fullMock.href="./quiz.html?courseId="+encodeURIComponent(id)+"&chapterId=all&mode=mock&minutes="+Math.max(10,Math.ceil(mcqTotal*0.75));
+   fullMock.style.display="inline-block";fullMock.style.margin="0 0 18px";host.append(fullMock);
+  }
   if(selectedChapter){const back=node("a","quiz-button","← Back to subject chapters");back.href="./student-dashboard.html";host.prepend(back);}
   prepared.forEach(({chapter,lessons,written,mcqCount},i)=>{
    const card=node("article","chapter");
