@@ -1,0 +1,1196 @@
+{
+  "id": "veterinary-medicine-dvm-pvmc-2020",
+  "title": "Doctor of Veterinary Medicine (DVM) — PVMC Curriculum Pathway",
+  "description": "Ten-semester map of the PVMC-approved DVM Curriculum 2020, with course maps, foundation lessons, original MCQs and written practice. Foundation tier: detailed course-by-course lectures, practical manuals and exam-ready banks will be expanded in subsequent releases.",
+  "version": "1",
+  "curriculumAlignment": {
+    "authority": "Pakistan Veterinary Medical Council (PVMC) and HEC National Curriculum Revision Committee",
+    "document": "Revised DVM Curriculum 2020",
+    "programmeDuration": "Ten semesters; internship and university-specific approved scheme apply",
+    "primarySource": "https://pvmc.gov.pk/SiteImage/Downloads/PVMC%20APPROVED%20DVM%20CURRICULUM%202020%20WITH%20HOLY%20QURAN%20TRANSLATION%20ETHICS.pdf",
+    "sourceChecked": "2026-12-06",
+    "scopeNote": "This is a semester-level foundation map, not a replacement for complete course outlines, supervised practical training, university assessment rules or PVMC registration requirements."
+  },
+  "chapters": [
+    {
+      "title": "Semester 1 — Veterinary Foundations",
+      "description": "Veterinary Anatomy-I; General Veterinary Histology; Veterinary Physiology-I; Biochemistry; Mathematics; Functional English; Islamic Studies/Ethics; Animal Welfare and Ethics.",
+      "lessons": [
+        {
+          "title": "1.1 Official semester course map",
+          "type": "text",
+          "content": "Veterinary Anatomy-I; General Veterinary Histology; Veterinary Physiology-I; Biochemistry; Mathematics; Functional English; Islamic Studies/Ethics; Animal Welfare and Ethics.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "1.2 Core scientific concepts",
+          "type": "text",
+          "content": "Anatomy covers anatomical terminology, planes, bones, muscles, joints, integument, lymphatic and nervous systems. Histology studies cells and tissues microscopically; physiology explains normal function; biochemistry links biomolecules and metabolism. Practical learning includes comparative limb anatomy and tissue identification.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "1.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Animal welfare requires prevention of avoidable pain, suitable nutrition, housing, humane handling and evidence-based care. Students begin safe observation, record keeping, professional ethics and species-aware anatomical identification.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Histology studies what?",
+          "options": {
+            "A": "Tissues",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Tissues is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Which plane divides the body into left and right portions?",
+          "options": {
+            "A": "Sagittal plane",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Sagittal plane is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Which discipline explains normal body functions?",
+          "options": {
+            "A": "Physiology",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Physiology is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "What is the central aim of animal welfare?",
+          "options": {
+            "A": "Protect health and minimise suffering",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Protect health and minimise suffering is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Which molecule is a key cellular energy currency?",
+          "options": {
+            "A": "ATP",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "ATP is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Why name the animal species in comparative anatomy?",
+          "options": {
+            "A": "Structures vary among species",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Structures vary among species is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 1 — Veterinary Foundations contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 1 — Veterinary Foundations, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 2 — Systems, Microbiology and Production",
+      "description": "Veterinary Anatomy-II; Systemic Histology and Embryology; Veterinary Physiology-II; Communication Skills; General Veterinary Microbiology; Introduction to Poultry Production; Fundamentals of Livestock Production; Pakistan Studies.",
+      "lessons": [
+        {
+          "title": "2.1 Official semester course map",
+          "type": "text",
+          "content": "Veterinary Anatomy-II; Systemic Histology and Embryology; Veterinary Physiology-II; Communication Skills; General Veterinary Microbiology; Introduction to Poultry Production; Fundamentals of Livestock Production; Pakistan Studies.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "2.2 Core scientific concepts",
+          "type": "text",
+          "content": "Systemic anatomy and histology connect tissues into organ systems; embryology follows development. Microbiology introduces bacteria, fungi and viruses with laboratory biosafety. Poultry and livestock courses introduce breeds, housing, husbandry, production systems and herd/flock health.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "2.3 Practical competencies and revision",
+          "type": "text",
+          "content": "A veterinarian must understand both the animal and its production environment. Practicals require aseptic technique, specimen labelling, contamination control and welfare-aware husbandry.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Embryology studies what?",
+          "options": {
+            "A": "Development before birth",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Development before birth is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Aseptic technique prevents what?",
+          "options": {
+            "A": "Microbial contamination",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Microbial contamination is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Viruses replicate inside what?",
+          "options": {
+            "A": "Living host cells",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Living host cells is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Biosecurity reduces what?",
+          "options": {
+            "A": "Entry and spread of infectious agents",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Entry and spread of infectious agents is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Cattle are classified as what?",
+          "options": {
+            "A": "Ruminants",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Ruminants is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Why label a diagnostic specimen?",
+          "options": {
+            "A": "To maintain identity and traceability",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "To maintain identity and traceability is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 2 — Systems, Microbiology and Production contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 2 — Systems, Microbiology and Production, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 3 — Nutrition, Pharmacology and Disease",
+      "description": "Principles of Animal Nutrition; General and Systemic Pharmacology; General Veterinary Pathology; General Veterinary Parasitology and Protozoology; Veterinary Immunology; Molecular Biology; Lab and Zoo Animal Management.",
+      "lessons": [
+        {
+          "title": "3.1 Official semester course map",
+          "type": "text",
+          "content": "Principles of Animal Nutrition; General and Systemic Pharmacology; General Veterinary Pathology; General Veterinary Parasitology and Protozoology; Veterinary Immunology; Molecular Biology; Lab and Zoo Animal Management.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "3.2 Core scientific concepts",
+          "type": "text",
+          "content": "Nutrition evaluates energy, protein, minerals, vitamins and water. Pharmacology studies drug action, dose-response, routes and adverse effects. Pathology explains cellular injury and inflammation. Parasitology covers protozoa and parasites; immunology explains host defence; molecular biology introduces DNA, RNA and gene expression.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "3.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Clinical decisions must distinguish a disease mechanism from a sign. Drug use requires diagnosis, species-appropriate prescribing, withdrawal-time awareness and professional oversight. Animal collection management requires welfare, enrichment, quarantine and safe handling.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Pharmacodynamics describes what?",
+          "options": {
+            "A": "What a drug does to the body",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "What a drug does to the body is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Inflammation responds to what?",
+          "options": {
+            "A": "Tissue injury or harmful stimuli",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Tissue injury or harmful stimuli is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Antibodies are produced by which cells?",
+          "options": {
+            "A": "Plasma cells",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Plasma cells is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Protozoa are generally what?",
+          "options": {
+            "A": "Single-celled eukaryotes",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Single-celled eukaryotes is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "DNA stores what?",
+          "options": {
+            "A": "Hereditary information",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Hereditary information is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Nutrition evaluates which essentials?",
+          "options": {
+            "A": "Energy, protein, minerals, vitamins and water",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Energy, protein, minerals, vitamins and water is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 3 — Nutrition, Pharmacology and Disease contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 3 — Nutrition, Pharmacology and Disease, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 4 — Feed, Toxicology and Pathogens",
+      "description": "Livestock Feed Resources and Forage Conservation; Veterinary Chemotherapy and Toxicology; Veterinary Bacteriology and Mycology; Systemic Veterinary Pathology; Veterinary Helminthology; Animal Breeding and Genetics-I.",
+      "lessons": [
+        {
+          "title": "4.1 Official semester course map",
+          "type": "text",
+          "content": "Livestock Feed Resources and Forage Conservation; Veterinary Chemotherapy and Toxicology; Veterinary Bacteriology and Mycology; Systemic Veterinary Pathology; Veterinary Helminthology; Animal Breeding and Genetics-I.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "4.2 Core scientific concepts",
+          "type": "text",
+          "content": "Feed resources include pasture, forage and crop residues; conservation includes hay and silage. Toxicology examines exposure, dose, route and effects. Bacteriology and mycology study bacterial and fungal pathogens; systemic pathology links lesions to organ systems; helminthology studies parasitic worms.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "4.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Investigations record history, feed changes, exposures, signs, sample quality and herd patterns. Suspected toxins and infectious material require PPE, isolation, decontamination and diagnostic referral.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Silage preservation mainly relies on what?",
+          "options": {
+            "A": "Anaerobic fermentation",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Anaerobic fermentation is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Toxicity depends on dose and what else?",
+          "options": {
+            "A": "Exposure route and susceptibility",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Exposure route and susceptibility is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Helminths are what?",
+          "options": {
+            "A": "Parasitic worms",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Parasitic worms is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Mycology studies what?",
+          "options": {
+            "A": "Fungi",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Fungi is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "A lesion is what?",
+          "options": {
+            "A": "A structural or functional tissue abnormality",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "A structural or functional tissue abnormality is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Selective breeding changes what?",
+          "options": {
+            "A": "Frequency of selected heritable traits",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Frequency of selected heritable traits is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 4 — Feed, Toxicology and Pathogens contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 4 — Feed, Toxicology and Pathogens, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 5 — Clinical Pathology, Virology and Reproduction",
+      "description": "Poultry Nutrition and Feed Technology; Animal Breeding and Genetics-II; Veterinary Clinical Pathology; Veterinary Entomology and Acarology; Veterinary Virology; Biorisk Management; Veterinary Reproductive Physiology; Veterinary Internal Medicine-I.",
+      "lessons": [
+        {
+          "title": "5.1 Official semester course map",
+          "type": "text",
+          "content": "Poultry Nutrition and Feed Technology; Animal Breeding and Genetics-II; Veterinary Clinical Pathology; Veterinary Entomology and Acarology; Veterinary Virology; Biorisk Management; Veterinary Reproductive Physiology; Veterinary Internal Medicine-I.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "5.2 Core scientific concepts",
+          "type": "text",
+          "content": "Clinical pathology evaluates blood, urine and other samples. Entomology and acarology cover insects and mites, including vectors. Virology studies viral structure and replication. Reproductive physiology covers hormones, cycles and fertility; internal medicine introduces systematic medical assessment.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "5.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Biorisk management identifies biological hazards and applies containment, safe work practices, decontamination and incident reporting. Laboratory results must be interpreted with history and examination.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Acarology studies what?",
+          "options": {
+            "A": "Mites and ticks",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Mites and ticks is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Viruses replicate only inside what?",
+          "options": {
+            "A": "Living host cells",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Living host cells is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Biorisk management controls what?",
+          "options": {
+            "A": "Biological hazards",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Biological hazards is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Which hormone surge triggers ovulation in many mammals?",
+          "options": {
+            "A": "Luteinizing hormone",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Luteinizing hormone is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "A vector transmits what?",
+          "options": {
+            "A": "An infectious agent between hosts",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "An infectious agent between hosts is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Clinical pathology supports what?",
+          "options": {
+            "A": "Diagnosis and monitoring",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Diagnosis and monitoring is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 5 — Clinical Pathology, Virology and Reproduction contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 5 — Clinical Pathology, Virology and Reproduction, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 6 — Medicine, Public Health and Clinical Skills",
+      "description": "Zoonosis and Food Safety; Principles of Dairy Production; Veterinary Internal Medicine-II; Meat Inspection and Necropsy Practice; Diagnostic Imaging; Obstetrics and Genital Diseases; Medicine Clinic-I; Surgery Clinic-I; Theriogenology Clinic-I.",
+      "lessons": [
+        {
+          "title": "6.1 Official semester course map",
+          "type": "text",
+          "content": "Zoonosis and Food Safety; Principles of Dairy Production; Veterinary Internal Medicine-II; Meat Inspection and Necropsy Practice; Diagnostic Imaging; Obstetrics and Genital Diseases; Medicine Clinic-I; Surgery Clinic-I; Theriogenology Clinic-I.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "6.2 Core scientific concepts",
+          "type": "text",
+          "content": "Zoonoses pass between animals and humans. Food safety addresses hazards along the food chain. Dairy production includes herd health and milk hygiene. Internal medicine advances diagnostic reasoning; meat inspection and necropsy examine lesions and public-health risks; imaging supports diagnosis; obstetrics covers pregnancy and parturition.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "6.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Clinical rotations develop supervised history taking, physical examination, differential diagnosis, sample collection and record keeping. Meat inspection and necropsy follow legal, hygienic and biosafety procedures.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A zoonosis is transmitted between whom?",
+          "options": {
+            "A": "Animals and humans",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Animals and humans is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Pasteurisation reduces what?",
+          "options": {
+            "A": "Pathogenic microorganisms",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Pathogenic microorganisms is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Necropsy examines what?",
+          "options": {
+            "A": "A dead animal",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "A dead animal is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Radiography uses what?",
+          "options": {
+            "A": "X-rays",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "X-rays is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "One Health links human, animal and what health?",
+          "options": {
+            "A": "Environmental",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Environmental is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Clinical rotations require what?",
+          "options": {
+            "A": "Qualified supervision",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Qualified supervision is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 6 — Medicine, Public Health and Clinical Skills contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 6 — Medicine, Public Health and Clinical Skills, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 7 — Advanced Medicine, Surgery and Production",
+      "description": "Beef and Mutton Production; Veterinary Internal Medicine-III; Anaesthesiology and Intensive Care; Reproductive Biotechnology; Commercial Poultry Production; Biostatistics; Medicine Clinic-II; Surgery Clinic-II; Theriogenology Clinic-II.",
+      "lessons": [
+        {
+          "title": "7.1 Official semester course map",
+          "type": "text",
+          "content": "Beef and Mutton Production; Veterinary Internal Medicine-III; Anaesthesiology and Intensive Care; Reproductive Biotechnology; Commercial Poultry Production; Biostatistics; Medicine Clinic-II; Surgery Clinic-II; Theriogenology Clinic-II.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "7.2 Core scientific concepts",
+          "type": "text",
+          "content": "Advanced medicine integrates multi-system assessment. Anaesthesiology covers patient evaluation, planning, monitoring, pain control and recovery. Reproductive biotechnology includes assisted reproduction. Poultry production includes flock management; biostatistics supports interpretation of veterinary data.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "7.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Clinical and production decisions account for species, age, welfare, biosecurity and economic context. Anaesthesia and surgery require trained supervision, appropriate facilities and monitoring.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Biostatistics interprets what?",
+          "options": {
+            "A": "Data and variation",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Data and variation is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Anaesthesia requires monitoring of what?",
+          "options": {
+            "A": "Patient vital functions and anaesthetic depth",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Patient vital functions and anaesthetic depth is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "A flock health plan includes what?",
+          "options": {
+            "A": "Biosecurity and preventive health",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Biosecurity and preventive health is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Reproductive biotechnology may include what?",
+          "options": {
+            "A": "Assisted reproductive techniques",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Assisted reproductive techniques is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Analgesia means what?",
+          "options": {
+            "A": "Pain relief",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Pain relief is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Beef production targets what?",
+          "options": {
+            "A": "Meat production",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Meat production is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 7 — Advanced Medicine, Surgery and Production contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 7 — Advanced Medicine, Surgery and Production, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 8 — Population Health, Surgery and Extension",
+      "description": "Breeder and Hatchery Management; Veterinary Epidemiology and Public Health; Small Animal Surgery; Fisheries and Aquaculture; Medicine Clinic-III; Surgery Clinic-III; Theriogenology Clinic-III; Livestock Extension Education.",
+      "lessons": [
+        {
+          "title": "8.1 Official semester course map",
+          "type": "text",
+          "content": "Breeder and Hatchery Management; Veterinary Epidemiology and Public Health; Small Animal Surgery; Fisheries and Aquaculture; Medicine Clinic-III; Surgery Clinic-III; Theriogenology Clinic-III; Livestock Extension Education.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "8.2 Core scientific concepts",
+          "type": "text",
+          "content": "Epidemiology studies disease distribution and determinants in populations. Hatchery management covers breeder health, egg handling, incubation and chick quality. Small-animal surgery and clinics develop supervised case management. Fisheries and aquaculture introduce aquatic animal production and health; extension education transfers evidence into farmer practice.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "8.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Outbreak investigation uses a case definition, descriptive data, hypothesis generation and appropriate sampling. Extension work requires listening, culturally appropriate communication and practical recommendations.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Epidemiology studies disease at what level?",
+          "options": {
+            "A": "Population",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Population is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Incidence counts what?",
+          "options": {
+            "A": "New cases over a specified period",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "New cases over a specified period is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "A case definition helps do what?",
+          "options": {
+            "A": "Identify consistent cases",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Identify consistent cases is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Hatchery biosecurity protects which stages?",
+          "options": {
+            "A": "Eggs and newly hatched chicks",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Eggs and newly hatched chicks is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Extension education transfers what?",
+          "options": {
+            "A": "Practical knowledge and skills",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Practical knowledge and skills is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Aquaculture produces what?",
+          "options": {
+            "A": "Aquatic organisms",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Aquatic organisms is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 8 — Population Health, Surgery and Extension contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 8 — Population Health, Surgery and Extension, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 9 — Advanced Practice and Enterprise",
+      "description": "Entrepreneurship; Dairy Technology; Poultry Pathology; Large Animal Surgery and Shoeing; Medicine Clinic-IV; Surgery Clinic-IV; Theriogenology Clinic-IV.",
+      "lessons": [
+        {
+          "title": "9.1 Official semester course map",
+          "type": "text",
+          "content": "Entrepreneurship; Dairy Technology; Poultry Pathology; Large Animal Surgery and Shoeing; Medicine Clinic-IV; Surgery Clinic-IV; Theriogenology Clinic-IV.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "9.2 Core scientific concepts",
+          "type": "text",
+          "content": "Dairy technology covers hygienic milk handling and processing. Poultry pathology relates lesions to flock health. Large-animal surgery and shoeing require species-specific anatomy, safe restraint and supervised competence. Entrepreneurship develops service planning, budgeting and responsible business practice.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "9.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Advanced clinics consolidate judgement, referral, client communication, welfare, infection control and follow-up. Students recognise limits of competence and seek senior support.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Poultry pathology investigates what?",
+          "options": {
+            "A": "Disease-related tissue changes in birds",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Disease-related tissue changes in birds is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Milk hygiene controls what?",
+          "options": {
+            "A": "Contamination and quality hazards",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Contamination and quality hazards is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "When is referral appropriate?",
+          "options": {
+            "A": "When a case exceeds competence or resources",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "When a case exceeds competence or resources is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Hoof care should consider what?",
+          "options": {
+            "A": "Species, anatomy and welfare",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Species, anatomy and welfare is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Entrepreneurship identifies what?",
+          "options": {
+            "A": "A need and feasible service",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "A need and feasible service is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Clinical follow-up checks what?",
+          "options": {
+            "A": "Response and ongoing needs",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Response and ongoing needs is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 9 — Advanced Practice and Enterprise contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 9 — Advanced Practice and Enterprise, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Semester 10 — Internship and Professional Practice",
+      "description": "Technical English: Report Writing and Presentation; Livestock Economics and Business Management; Supervised Internship.",
+      "lessons": [
+        {
+          "title": "10.1 Official semester course map",
+          "type": "text",
+          "content": "Technical English: Report Writing and Presentation; Livestock Economics and Business Management; Supervised Internship.\n\nThis chapter maps the course titles listed for this semester in the PVMC-approved DVM Curriculum 2020. Universities may publish approved course codes, timetables and local practical arrangements. The DVM programme spans ten semesters and includes theory, laboratory, farm and clinical learning."
+        },
+        {
+          "title": "10.2 Core scientific concepts",
+          "type": "text",
+          "content": "The final semester develops technical reporting, presentations, livestock economics, business management and supervised workplace experience. Internship connects academic learning with clinical, farm, laboratory, public-health or production settings.\n\nStudy method: build a glossary, draw labelled diagrams, compare species where relevant, and connect each concept with a supervised laboratory, farm or clinical skill."
+        },
+        {
+          "title": "10.3 Practical competencies and revision",
+          "type": "text",
+          "content": "Interns maintain a logbook, follow workplace safety and confidentiality, respect animal welfare and work within delegated supervision. Competence is demonstrated through reliable practice, reflection and feedback.\n\nRevision task: create a concept map linking the semester's subjects. Record uncertain points for discussion with the course instructor. This foundation guide does not replace complete course outlines or practical manuals."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A case report distinguishes observation from what?",
+          "options": {
+            "A": "Interpretation or diagnosis",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Interpretation or diagnosis is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "An internship logbook records what?",
+          "options": {
+            "A": "Dated supervised activities and learning",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Dated supervised activities and learning is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Livestock economics evaluates what?",
+          "options": {
+            "A": "Costs, returns and resource use",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Costs, returns and resource use is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Confidentiality protects whose information?",
+          "options": {
+            "A": "Client and patient information",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Client and patient information is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "A presentation adapts to what?",
+          "options": {
+            "A": "Audience and purpose",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Audience and purpose is correct. Review the relevant semester learning concept."
+        },
+        {
+          "question": "Professional competence includes recognising what?",
+          "options": {
+            "A": "Limits of one's competence",
+            "B": "A different but incorrect concept",
+            "C": "An unrelated veterinary term",
+            "D": "A conclusion not supported by the topic"
+          },
+          "correctOption": "A",
+          "explanation": "Limits of one's competence is correct. Review the relevant semester learning concept."
+        }
+      ],
+      "writtenQuestions": [
+        {
+          "type": "crq",
+          "question": "Explain how two subjects in Semester 10 — Internship and Professional Practice contribute to the knowledge and competence of a veterinary graduate.",
+          "marks": 5,
+          "modelAnswer": "Identify two relevant subjects, explain the knowledge or skill each develops, and connect them to animal health, production, welfare, diagnosis or professional communication.",
+          "rubric": [
+            "Names relevant subjects (1)",
+            "Explains first contribution (1)",
+            "Explains second contribution (1)",
+            "Connects learning to veterinary work (1)",
+            "Clear and accurate (1)"
+          ]
+        },
+        {
+          "type": "erq",
+          "question": "Prepare a structured learning and practical-skills plan for Semester 10 — Internship and Professional Practice, connecting theory, assessment and professional competence.",
+          "marks": 10,
+          "modelAnswer": "Map the official subjects, set weekly learning targets, use diagrams and concept maps, prepare for laboratory or practical sessions, maintain a logbook, practise assessment questions and seek instructor feedback. Practical tasks must follow institutional safety rules and authorised supervision.",
+          "rubric": [
+            "Accurate subject map (2)",
+            "Logical study plan (2)",
+            "Theory-to-practical links (2)",
+            "Assessment and revision (2)",
+            "Safety and supervision (1)",
+            "Clarity (1)"
+          ]
+        }
+      ]
+    }
+  ]
+}
