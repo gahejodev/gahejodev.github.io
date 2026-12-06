@@ -1,56 +1,56 @@
 {
   "id": "biology-xi-chapter-5-acellular-life",
   "title": "Biology XI — Chapter 5: Acellular Life",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 5 — Acellular Life (12 periods). Five structured lessons, 15 bilingual MCQs, 3 CRQs and 2 ERQs with Urdu and Sindhi explanations, model answers and rubrics.",
-  "version": "1",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 5 — Acellular Life (12 periods). Five outcome-aligned lessons, 15 chapter-specific explained MCQs, three focused CRQs and two ERQs with model answers and marking rubrics; Urdu and Sindhi support.",
+  "version": "2",
   "chapters": [
     {
       "title": "Chapter 5: Acellular Life",
-      "description": "DCAR Sindh 2024, Grade XI, Chapter 5; 12 periods.",
+      "description": "DCAR Sindh 2024, Grade XI, Chapter 5; 12 periods. Focus: viral structure and host dependence, bacteriophage replication, HIV, and distinctions among viruses, viroids and prions.",
       "lessons": [
         {
           "title": "5.1 Discovery and Structure of Viruses",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Discovery and Structure of Viruses.\n\nViruses are acellular infectious agents containing DNA or RNA enclosed in a protein capsid; some have a lipid envelope with surface proteins. They lack ribosomes and independent metabolism, so they cannot reproduce without host cells. Their status at the boundary of living and non-living systems reflects this dependence: they evolve and replicate in cells but are inert outside them. Bacteriophages infect bacteria; HIV is an enveloped retrovirus with RNA and reverse transcriptase.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can describe the evidence that viruses are acellular; distinguish a virion from a virus-infected cell; identify genome, capsid, capsomeres and envelope; and relate each structure to its role.\n\nViruses are infectious biological entities that are not made of cells. A complete extracellular particle is a virion. It contains one type of nucleic-acid genome (DNA or RNA) enclosed by a protein capsid built from capsomeres. Some viruses also have a lipid envelope acquired from a host-cell membrane; viral glycoprotein spikes in that envelope help the particle attach to a susceptible cell. Viruses have no cytoplasm, ribosomes or independent ATP-generating metabolism. Their particles can be crystallised and remain inert outside a suitable host, yet viral genomes replicate and evolve inside cells. These contrasting properties explain why viruses are often described as lying at the boundary of living and non-living systems. Bacteriophages are viruses of bacteria; influenza virus and HIV infect human cells.\n\n**Key terms:** virion (complete infectious particle); capsid (protein coat); capsomere (capsid subunit); envelope (host-derived lipid membrane); viral genome (DNA or RNA); bacteriophage (bacterium-infecting virus).\n\n**Check your understanding:** Compare an enveloped and a non-enveloped virus. Explain why the capsid is essential even when an envelope is present.",
           "explanations": {
-            "ur": "وائرس غیر خلوی متعدی عوامل ہیں جن میں DNA یا RNA پروٹین کیپسڈ میں بند ہوتا ہے؛ بعض کے گرد لپڈ غلاف بھی ہوتا ہے۔ ان میں رائبوسوم اور آزاد میٹابولزم نہیں ہوتا، اس لیے میزبان خلیے کے بغیر افزائش نہیں کر سکتے۔",
-            "sd": "وائرس غير خلوي وچڙندڙ عامل آهن، جن ۾ DNA يا RNA پروٽين ڪيپسڊ ۾ بند هوندو آهي؛ ڪجهه جي چوڌاري لپڊ غلاف هوندو آهي. انهن وٽ رائبوسوم ۽ آزاد ميٽابولزم ناهي، تنهنڪري ميزبان خليي کان سواءِ وڌي نٿا سگهن."
+            "ur": "وائرس غير خلوی متعدی عامل ہیں۔ مکمل بیرونی متعدی ذرّے کو ویرین کہتے ہیں۔ اس میں DNA یا RNA کا جینوم پروٹین کیپسڈ میں ہوتا ہے۔ بعض وائرس میزبان خلیے سے حاصل کردہ لپڈ غلاف اور سطحی گلائکوپروٹین رکھتے ہیں جو مخصوص خلیے سے جڑنے میں مدد دیتے ہیں۔ وائرس میں سائٹوپلازم، رائبوسوم اور آزاد توانائی بنانے کا نظام نہیں ہوتا؛ اس لیے مناسب میزبان خلیے کے بغیر نئے وائرس نہیں بنا سکتے۔",
+            "sd": "وائرس غير خلوي متعدي عامل آهي. مڪمل ٻاهرين متعدي ذرڙي کي ويريئن چوندا آهن. ان ۾ DNA يا RNA جو جينوم پروٽين جي ڪيپسڊ ۾ هوندو آهي. ڪي وائرس ميزبان خلئي مان حاصل ڪيل لپڊ غلاف ۽ مٿاڇري جا گلائڪوپروٽين رکندا آهن، جيڪي مخصوص خلئي سان ڳنڍجڻ ۾ مدد ڏين ٿا. وائرس ۾ سائٽوپلازم، رائبوسوم ۽ آزاد توانائي ٺاهڻ وارو نظام ناهي؛ تنهنڪري مناسب ميزبان خلئي کان سواءِ نوان وائرس نٿا ٺاهي سگهن."
           }
         },
         {
           "title": "5.2 Host Dependence and Viral Classification",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Host Dependence and Viral Classification.\n\nViruses are classified by host range, capsid shape, envelope and genome type. They may carry DNA or RNA, single- or double-stranded, and genomes may be segmented. Attachment proteins recognise specific host-cell receptors, determining host range and tissue tropism. Outside a host, virions are inert particles; some persist in protected forms or environmental reservoirs until they encounter a suitable cell.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can explain host specificity and tissue tropism; classify viruses by genome, capsid, envelope and host; outline the stages of a general replication cycle; and explain why antiviral drugs target viral processes rather than bacterial structures.\n\nA virus can enter a cell only when its attachment protein binds a compatible receptor and the cell supports later replication steps. This receptor compatibility contributes to host range and tissue tropism. Viruses are described by the kind of genome (DNA or RNA; single- or double-stranded), capsid symmetry, presence or absence of an envelope, and the host they infect. After attachment, entry and uncoating, the viral genome is expressed and copied using viral and host machinery; proteins and genomes are assembled into new virions, which leave by lysis or budding depending on the virus. Replication strategies differ, so this is a general outline rather than one universal pathway. Antiviral medicines interfere with selected viral enzymes or entry steps; antibiotics target bacterial structures or processes and do not treat viral infections.\n\n**Key terms:** host range (organisms a virus can infect); tissue tropism (preferred cell/tissue types); receptor (cell-surface binding molecule); uncoating (release of genome); budding (enveloped particle exits through membrane); antiviral (drug that inhibits viral replication).\n\n**Check your understanding:** Why can a virus infect one cell type but not another? Give two classification features that do not depend on the host species.",
           "explanations": {
-            "ur": "وائرس کی درجہ بندی میزبان، کیپسڈ کی شکل، غلاف اور جینوم کی بنیاد پر ہوتی ہے۔ سطحی پروٹین مخصوص میزبان رسیپٹر پہچانتے ہیں، جس سے میزبان اور متاثر ہونے والے ٹشو کا تعین ہوتا ہے۔",
-            "sd": "وائرس جي درجابندي ميزبان، ڪيپسڊ جي شڪل، غلاف ۽ جينوم موجب ٿئي ٿي. مٿاڇري جا پروٽين مخصوص ميزبان ري سيپٽر سڃاڻن ٿا، جنهن سان ميزبان ۽ متاثر ٿيندڙ ٽشو طئي ٿئي ٿو."
+            "ur": "وائرس اسی وقت خلیے میں داخل ہو سکتا ہے جب اس کا اتصال کرنے والا پروٹین موزوں رسیپٹر سے ملے۔ یہ مطابقت میزبان کی حد اور متاثر ہونے والے ٹشو کا تعین کرتی ہے۔ وائرس کو DNA یا RNA، سنگل یا ڈبل اسٹرینڈ جینوم، کیپسڈ کی ساخت، غلاف کی موجودگی اور میزبان کے لحاظ سے بیان کیا جاتا ہے۔ عمومی چکر میں اتصال، داخلہ، جینوم کا آزاد ہونا، نقل اور پروٹین سازی، نئے ذرات کی تشکیل اور اخراج شامل ہیں؛ ہر وائرس کا طریقہ یکساں نہیں۔ اینٹی وائرل ادویات وائرس کے مخصوص عمل روکتی ہیں، جبکہ اینٹی بایوٹکس بیکٹیریا کے خلاف کام کرتی ہیں۔",
+            "sd": "وائرس تڏهن ئي خلئي ۾ داخل ٿي سگهي ٿو، جڏهن ان جو ڳنڍجڻ وارو پروٽين مناسب ري سيپٽر سان ملي. ان مطابقت سان ميزبان جي حد ۽ متاثر ٿيندڙ ٽشو طئي ٿئي ٿو. وائرس کي DNA يا RNA، سنگل يا ڊبل اسٽرينڊ جينوم، ڪيپسڊ جي بناوت، غلاف جي موجودگي ۽ ميزبان موجب بيان ڪيو وڃي ٿو. عام چڪر ۾ ڳنڍجڻ، داخل ٿيڻ، جينوم آزاد ٿيڻ، نقل ۽ پروٽين ٺاهڻ، نون ذرڙن جي گڏجڻ ۽ خارج ٿيڻ جا مرحلا آهن؛ هر وائرس جو طريقو ساڳيو ناهي. اينٽي وائرل دوائون وائرس جي مخصوص عملن کي روڪين ٿيون، جڏهن ته اينٽي بايوٽڪس بيڪٽيريا خلاف ڪم ڪن ٿيون."
           }
         },
         {
           "title": "5.3 Bacteriophage Lytic and Lysogenic Cycles",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Bacteriophage Lytic and Lysogenic Cycles.\n\nIn the lytic cycle a bacteriophage attaches to a bacterium, injects its genome, directs synthesis of viral components, assembles new particles and lyses the cell to release them. In lysogeny, phage DNA integrates into the bacterial chromosome as a prophage and is copied with the host DNA. Stress can trigger induction into the lytic cycle. Phages are also tools in molecular genetics and bacterial control research.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can sequence the lytic cycle; define prophage and lysogeny; compare lytic and lysogenic outcomes; and explain how environmental stress can induce a prophage.\n\nA bacteriophage infects a bacterial cell. In a typical lytic pathway, the phage attaches to a receptor, delivers its genome, uses host resources to make phage nucleic acid and proteins, assembles particles and causes host-cell lysis so progeny are released. In the lysogenic pathway of a temperate phage, the phage genome integrates into the bacterial chromosome (or is maintained as a stable element) and is copied when the host divides. The integrated phage DNA is called a prophage. Certain stresses can induce the prophage to leave the lysogenic state and enter productive replication. Lysogeny does not mean that the bacterium is already bursting; it can continue dividing while carrying the prophage.\n\n**Key terms:** bacteriophage (bacterial virus); lytic cycle (replication ending in cell lysis); lysogeny (prophage-maintaining state); prophage (phage genome maintained in host); induction (switch to productive replication); burst (release of progeny particles).\n\n**Check your understanding:** A bacterial culture contains cells carrying a prophage but shows no immediate lysis. Explain this observation and predict one condition that could trigger a change.",
           "explanations": {
-            "ur": "لائٹک سائیکل میں بیکٹیریوفیج بیکٹیریا سے جڑ کر جینوم داخل کرتا، نئے وائرس بناتا اور خلیہ پھاڑ کر خارج ہوتا ہے۔ لائسوجینی میں وائرل DNA بیکٹیریا کے کروموسوم میں شامل ہو کر نقل ہوتا رہتا ہے۔",
-            "sd": "لائٽڪ چڪر ۾ بيڪٽيريوفيج بيڪٽيريا سان ڳنڍجي جينوم داخل ڪري ٿو، نوان وائرس ٺاهي خليي کي ڦاڙي ٻاهر نڪري ٿو. لائيسوجيني ۾ وائرل DNA بيڪٽيريا جي ڪروموسوم ۾ شامل ٿي ان سان گڏ نقل ٿئي ٿو."
+            "ur": "بیکٹیریوفیج بیکٹیریا کو متاثر کرتا ہے۔ لائٹک چکر میں وائرس خلیے سے جڑ کر جینوم داخل کرتا ہے، میزبان کے وسائل سے وائرل اجزا بناتا ہے، نئے ذرات جمع کرتا ہے اور خلیہ پھاڑ کر ذرات خارج کرتا ہے۔ لائسوجینک حالت میں معتدل فَیج کا جینوم بیکٹیریا کے کروموسوم میں شامل ہو کر پروفیج بن سکتا ہے اور میزبان کی تقسیم کے ساتھ نقل ہوتا ہے۔ بعض دباؤ والی حالتیں پروفیج کو لائٹک چکر میں داخل کر سکتی ہیں۔ لائسوجینی میں بیکٹیریا فوراً نہیں پھٹتا بلکہ تقسیم جاری رکھ سکتا ہے۔",
+            "sd": "بيڪٽيريوفيج بيڪٽيريا کي متاثر ڪري ٿو. لائٽڪ چڪر ۾ وائرس خلئي سان ڳنڍجي جينوم داخل ڪري ٿو، ميزبان جي وسيلن سان وائرل جزا ٺاهي ٿو، نوان ذرڙا گڏ ڪري ٿو ۽ خلئي کي ڦاڙي ذرڙا آزاد ڪري ٿو. لائيسوجينڪ حالت ۾ معتدل فيج جو جينوم بيڪٽيريا جي ڪروموسوم ۾ شامل ٿي پروفيج بڻجي سگهي ٿو ۽ ميزبان جي ورهاڱي سان نقل ٿئي ٿو. ڪجهه دٻاءُ وارا حالتون پروفيج کي لائٽڪ چڪر ڏانهن موڙي سگهن ٿيون. لائيسوجيني ۾ بيڪٽيريا لازمي طور فوري طور نٿو ڦاٽي؛ اهو ورهائبو رهي سگهي ٿو."
           }
         },
         {
           "title": "5.4 HIV, AIDS and Prevention",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in HIV, AIDS and Prevention.\n\nHIV is an enveloped retrovirus that targets cells bearing CD4 receptors, especially helper T lymphocytes. Reverse transcriptase converts viral RNA into DNA; integrase inserts it into host DNA. New virions assemble and bud from the cell. Progressive loss of immune function can lead to AIDS and opportunistic infections. Antiretroviral therapy suppresses viral replication. Prevention includes screened blood, sterile injection equipment, barrier protection and prevention of parent-to-child transmission; ordinary social contact does not transmit HIV.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can identify HIV as an enveloped retrovirus; sequence reverse transcription and integration; distinguish HIV infection from AIDS; describe evidence-based prevention; and reject common transmission myths without stigma.\n\nHIV is an enveloped RNA retrovirus. Its surface glycoproteins bind CD4 and a co-receptor on susceptible immune cells, including helper T lymphocytes. After entry, reverse transcriptase makes DNA from the viral RNA; integrase inserts viral DNA into host DNA. The cell can then produce viral RNA and proteins, and new particles bud from the membrane. Untreated infection can progressively damage immune function. AIDS is the advanced clinical stage of HIV infection, not a synonym for every HIV-positive result. Antiretroviral therapy suppresses replication and helps people live longer, healthier lives; sustained viral suppression also prevents sexual transmission. Prevention includes tested blood products, sterile injection equipment, effective barrier methods, testing and appropriate treatment during pregnancy and breastfeeding. HIV is not spread by handshakes, shared meals, ordinary classroom contact or mosquito bites.\n\n**Key terms:** CD4 receptor (immune-cell surface marker); retrovirus (RNA virus using reverse transcription); reverse transcriptase (RNA-to-DNA enzyme); integrase (inserts viral DNA); antiretroviral therapy (combination treatment suppressing HIV); AIDS (advanced stage of HIV infection).\n\n**Check your understanding:** Explain the order of reverse transcription and integration. State two genuine transmission routes and two examples of contact that do not transmit HIV.",
           "explanations": {
-            "ur": "HIV ایک ریٹرو وائرس ہے جو CD4 رسیپٹر والے خلیوں، خصوصاً helper T cells، کو متاثر کرتا ہے۔ Reverse transcriptase RNA کو DNA میں بدلتا ہے اور integrase اسے میزبان DNA میں شامل کرتا ہے۔ علاج وائرس کی افزائش دباتا ہے؛ محفوظ خون، جراثیم سے پاک آلات اور محفوظ جنسی رویہ بچاؤ میں مدد دیتے ہیں۔",
-            "sd": "HIV ريٽرو وائرس آهي، جيڪو CD4 ري سيپٽر وارن خلين، خاص ڪري helper T خلين کي متاثر ڪري ٿو. Reverse transcriptase RNA کي DNA ۾ بدلائي ٿو ۽ integrase ان کي ميزبان DNA ۾ شامل ڪري ٿو. علاج وائرس جي واڌ کي دٻائي ٿو؛ محفوظ رت، جراثيم کان پاڪ اوزار ۽ محفوظ جنسي رويو بچاءَ ۾ مدد ڪن ٿا."
+            "ur": "HIV ایک لپڈ غلاف والا RNA ریٹرو وائرس ہے۔ اس کے سطحی گلائکوپروٹین CD4 اور معاون رسیپٹر سے جڑتے ہیں۔ داخلے کے بعد ریورس ٹرانسکرپٹیز RNA سے DNA بناتا ہے، پھر انٹیگریز وائرل DNA کو میزبان DNA میں شامل کرتا ہے۔ علاج نہ ہونے پر مدافعتی نظام کمزور ہو سکتا ہے۔ AIDS، HIV انفیکشن کا ترقی یافتہ مرحلہ ہے؛ ہر HIV مثبت شخص کو فوراً AIDS نہیں ہوتا۔ اینٹی ریٹرو وائرل علاج وائرس کی نقل دباتا ہے۔ HIV متاثرہ خون، مشترکہ سوئی/سرنج اور بعض جنسی یا پیدائشی راستوں سے منتقل ہو سکتا ہے؛ ہاتھ ملانے، ساتھ کھانے یا مچھر کے کاٹنے سے نہیں۔",
+            "sd": "HIV هڪ لپڊ غلاف وارو RNA ريٽرو وائرس آهي. ان جا سطحی گلائڪوپروٽين CD4 ۽ گڏيل ري سيپٽر سان ڳنڍجن ٿا. داخل ٿيڻ کان پوءِ ريورس ٽرانسڪرپٽيز RNA مان DNA ٺاهي ٿو، پوءِ انٽيگريز وائرل DNA کي ميزبان DNA ۾ شامل ڪري ٿو. علاج نه ٿيڻ سان مدافعتي نظام ڪمزور ٿي سگهي ٿو. AIDS، HIV انفيڪشن جو ترقي يافته مرحلو آهي؛ هر HIV مثبت ماڻهو کي فوري AIDS ناهي. اينٽي ريٽرووائرل علاج وائرس جي نقل کي دٻائي ٿو. HIV متاثر رت، گڏيل سوئي/سرنج ۽ ڪجهه جنسي يا پيدائشي رستن سان منتقل ٿي سگهي ٿو؛ هٿ ملائڻ، گڏجي کاڌو کائڻ يا مڇر جي چڪ سان نه ٿو پکڙجي."
           }
         },
         {
           "title": "5.5 Viral Diseases, Viroids and Prions",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Viral Diseases, Viroids and Prions.\n\nViral diseases include hepatitis C, herpes, polio and cotton leaf curl disease; transmission routes and prevention differ by virus. Vaccines prevent several viral infections, while antibiotics do not treat viruses. Viroids are small infectious RNA molecules without a protein coat, mainly affecting plants. Prions are misfolded infectious proteins that induce abnormal folding of normal proteins and cause transmissible spongiform encephalopathies. Public-health control relies on surveillance, vaccination where available, hygiene and targeted prevention.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\nBy the end of this lesson, learners can compare viruses, viroids and prions by composition; distinguish viral from bacterial disease treatment; explain plant viroid infection and prion propagation; and select prevention strategies appropriate to a transmission route.\n\nViral diseases have different transmission routes and controls: polio can spread by the faecal–oral route, hepatitis C mainly through blood exposure, and many respiratory viruses through infectious particles from the respiratory tract. Vaccines prevent several viral diseases, but antibiotics do not act on viruses. Viroids are very small, circular, single-stranded infectious RNA molecules without a protein capsid; they are important plant pathogens and can disrupt gene regulation. Prions are infectious misfolded proteins with no nucleic-acid genome; they propagate by inducing the abnormal folding of normal host proteins and are associated with transmissible spongiform encephalopathies. Thus, the three agents differ fundamentally in what carries the infectious information: nucleic acid plus capsid for viruses, RNA alone for viroids, and abnormal protein for prions.\n\n**Key terms:** viroid (small infectious RNA without capsid); prion (infectious misfolded protein); zoonotic (transmitted from animals to humans); faecal–oral transmission (pathogen passed through contaminated faeces to mouth); vaccine (prepares immune response); sterilisation (validated destruction/removal of all microbial life forms, including resistant forms).\n\n**Check your understanding:** Construct a comparison of a virus, viroid and prion by infectious material and typical host. Explain why antibiotic treatment is inappropriate for an uncomplicated viral infection.",
           "explanations": {
-            "ur": "وائرل بیماریوں میں ہیپاٹائٹس C، ہرپس، پولیو اور کپاس کا لیف کرل شامل ہیں۔ اینٹی بایوٹکس وائرس کا علاج نہیں کرتیں۔ وائرائیڈ چھوٹے متعدی RNA ہوتے ہیں جبکہ پرائیون غلط تہہ شدہ متعدی پروٹین ہیں۔",
-            "sd": "وائرل بيمارين ۾ هيپاٽائٽس C، هرپس، پوليو ۽ ڪپهه جو ليف ڪرل شامل آهن. اينٽي بايوٽڪ وائرس جو علاج نٿيون ڪن. وائرائڊ ننڍا وچڙندڙ RNA آهن، جڏهن ته پرائين غلط ويڙهيل وچڙندڙ پروٽين آهن."
+            "ur": "وائرل بیماریوں کے پھیلنے کے راستے مختلف ہیں: پولیو آلودہ پانی یا خوراک سے، ہیپاٹائٹس C زیادہ تر خون کے رابطے سے، اور کئی تنفسی وائرس سانس کے ذرات سے پھیلتے ہیں۔ ویکسین بعض وائرل بیماریوں سے بچاتی ہیں، مگر اینٹی بایوٹکس وائرس پر اثر نہیں کرتیں۔ وائرائیڈ چھوٹے گول سنگل اسٹرینڈ RNA ہوتے ہیں، ان میں پروٹین کیپسڈ نہیں ہوتا اور یہ پودوں کو متاثر کرتے ہیں۔ پرائیون غلط تہہ شدہ متعدی پروٹین ہیں؛ ان میں نیوکلیک ایسڈ جینوم نہیں ہوتا اور یہ عام پروٹینوں کی ساخت بدل کر پھیلتے ہیں۔",
+            "sd": "وائرل بيمارين جا پکڙجڻ جا رستا مختلف آهن: پوليو گندي پاڻي/کاڌي ذريعي، هيپاٽائٽس C گهڻو ڪري رت جي رابطي سان، ۽ ڪيترائي ساهه وارا وائرس تنفسي ذرڙن سان پکڙجن ٿا. ويڪسين ڪجهه وائرل بيمارين کان بچائين ٿيون، پر اينٽي بايوٽڪس وائرس تي اثر نٿيون ڪن. وائرائڊ ننڍا گول سنگل اسٽرينڊ RNA آهن، جن وٽ پروٽين ڪيپسڊ ناهي ۽ اهي ٻوٽن کي متاثر ڪن ٿا. پرائين غلط ويڙهيل متعدي پروٽين آهن؛ انهن وٽ نيوڪليڪ ايسڊ جينوم ناهي ۽ اهي عام پروٽينن جي بناوت بدلائي پکڙجن ٿا."
           }
         }
       ],
@@ -64,7 +64,7 @@
             "D": "Viroid"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Virion is the complete infectious particle outside a host cell; a ribosome is a cellular structure, while viroids and prions are distinct infectious agents.",
           "translations": {
             "ur": {
               "question": "A virion is the extracellular infectious particle.",
@@ -74,7 +74,7 @@
                 "C": "پرائیون",
                 "D": "وائرائیڈ"
               },
-              "explanation": "درست جواب: وائریون۔ A"
+              "explanation": "درست جواب: Virion۔ وائریون میزبان خلیے سے باہر مکمل متعدی ذرہ ہے؛ رائبوسوم خلوی ساخت ہے، جبکہ وائرائیڈ اور پرائیون الگ متعدی عوامل ہیں۔"
             },
             "sd": {
               "question": "مکمل متعدی وائرس ذرہ کیا کہلاتا ہے؟",
@@ -84,7 +84,7 @@
                 "C": "Prion",
                 "D": "Viroid"
               },
-              "explanation": "صحيح جواب: وائريون۔ A"
+              "explanation": "صحيح جواب: Virion۔ وائريئن ميزبان خليي کان ٻاهر مڪمل وچڙندڙ ذرڙو آهي؛ رائبوسوم خلوي بناوت آهي، جڏهن ته وائرائڊ ۽ پرائين الڳ وچڙندڙ عامل آهن."
             }
           }
         },
@@ -97,7 +97,7 @@
             "D": "Capsid"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "The capsid is the protein coat surrounding the viral genome. An envelope, when present, is an additional lipid layer and is not the capsid.",
           "translations": {
             "ur": {
               "question": "The capsid encloses and protects the viral genome.",
@@ -107,7 +107,7 @@
                 "C": "صرف غلاف",
                 "D": "کیپسڈ"
               },
-              "explanation": "درست جواب: کیپسڈ۔ A"
+              "explanation": "درست جواب: Capsid۔ کیپسڈ وائرس کے جینوم کے گرد پروٹین غلاف ہے۔ غلافِ لپڈ اضافی تہہ ہے، کیپسڈ نہیں۔"
             },
             "sd": {
               "question": "وائرس کے پروٹین غلاف کو کیا کہتے ہیں؟",
@@ -117,7 +117,7 @@
                 "C": "Envelope only",
                 "D": "ڪيپسڊ"
               },
-              "explanation": "صحيح جواب: ڪيپسڊ۔ A"
+              "explanation": "صحيح جواب: Capsid۔ ڪيپسڊ وائرس جي جينوم چوڌاري پروٽين جو ڍڪ آهي. لپڊ غلاف اضافي تهه آهي، ڪيپسڊ نه."
             }
           }
         },
@@ -130,7 +130,7 @@
             "D": "Genetic material"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Viruses lack ribosomes and independent metabolic machinery, so they depend on host-cell systems to make proteins and replicate their genomes.",
           "translations": {
             "ur": {
               "question": "Viruses rely on host machinery for replication and protein synthesis.",
@@ -140,7 +140,7 @@
                 "C": "آزاد پروٹین سازی اور میٹابولزم",
                 "D": "جینیاتی مادہ"
               },
-              "explanation": "درست جواب: آزاد پروٹین سازی اور میٹابولزم۔ A"
+              "explanation": "درست جواب: Independent protein synthesis and metabolism۔ وائرس میں رائبوسوم اور آزاد میٹابولزم نہیں؛ اس لیے پروٹین سازی اور جینوم کی نقل کے لیے میزبان خلیے پر انحصار کرتے ہیں۔"
             },
             "sd": {
               "question": "وائرس کو میزبان خلیے کی ضرورت کیوں ہوتی ہے؟",
@@ -150,7 +150,7 @@
                 "C": "Independent protein synthesis and metabolism",
                 "D": "Genetic material"
               },
-              "explanation": "صحيح جواب: Independent protein synthesis and metabolism۔ A"
+              "explanation": "صحيح جواب: Independent protein synthesis and metabolism۔ وائرس وٽ رائبوسوم ۽ آزاد ميٽابولزم ناهي؛ تنهنڪري پروٽين ٺاهڻ ۽ جينوم نقل ڪرڻ لاءِ ميزبان خليي تي ڀاڙين ٿا."
             }
           }
         },
@@ -163,7 +163,7 @@
             "D": "Viroids"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "HIV is a retrovirus because it uses reverse transcriptase to make DNA from its RNA genome.",
           "translations": {
             "ur": {
               "question": "HIV is an enveloped retrovirus.",
@@ -173,7 +173,7 @@
                 "C": "بیکٹیریوفیج",
                 "D": "Viroids"
               },
-              "explanation": "درست جواب: ریٹرو وائرس۔ A"
+              "explanation": "درست جواب: Retroviruses۔ HIV ریٹرو وائرس ہے کیونکہ یہ اپنے RNA سے DNA بنانے کے لیے ریورس ٹرانسکرپٹیز استعمال کرتا ہے۔"
             },
             "sd": {
               "question": "HIV کس گروہ سے تعلق رکھتا ہے؟",
@@ -183,7 +183,7 @@
                 "C": "Bacteriophages",
                 "D": "Viroids"
               },
-              "explanation": "صحيح جواب: ريٽرو وائرس۔ A"
+              "explanation": "صحيح جواب: Retroviruses۔ HIV ريٽرو وائرس آهي، ڇاڪاڻ⁠تہ اهو پنهنجي RNA مان DNA ٺاهڻ لاءِ ريورس ٽرانسڪرپٽيز استعمال ڪري ٿو."
             }
           }
         },
@@ -196,7 +196,7 @@
             "D": "Catalase"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Reverse transcriptase synthesises DNA using viral RNA as the template; this is a defining step in the HIV replication cycle.",
           "translations": {
             "ur": {
               "question": "Reverse transcriptase copies viral RNA into DNA.",
@@ -206,7 +206,7 @@
                 "C": "ایمائلیز",
                 "D": "کیٹالیز"
               },
-              "explanation": "درست جواب: Reverse transcriptase۔ A"
+              "explanation": "درست جواب: Reverse transcriptase۔ ریورس ٹرانسکرپٹیز وائرل RNA کو سانچے کے طور پر استعمال کر کے DNA بناتا ہے۔"
             },
             "sd": {
               "question": "HIV RNA سے DNA کون سا انزائم بناتا ہے؟",
@@ -216,7 +216,7 @@
                 "C": "Amylase",
                 "D": "Catalase"
               },
-              "explanation": "صحيح جواب: Reverse transcriptase۔ A"
+              "explanation": "صحيح جواب: Reverse transcriptase۔ ريورس ٽرانسڪرپٽيز وائرل RNA کي سانچي طور استعمال ڪري DNA ٺاهي ٿو."
             }
           }
         },
@@ -229,7 +229,7 @@
             "D": "Host-cell lysis"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "The lytic cycle produces new phage particles and ends by lysing the bacterial host cell, releasing progeny.",
           "translations": {
             "ur": {
               "question": "New phages are released when the bacterial cell lyses.",
@@ -239,7 +239,7 @@
                 "C": "میوسس",
                 "D": "میزبان خلیے کا پھٹنا"
               },
-              "explanation": "درست جواب: میزبان خلیے کا پھٹنا۔ A"
+              "explanation": "درست جواب: Host-cell lysis۔ لائٹک چکر میں نئے فَیج بنتے ہیں اور آخر میں بیکٹیریا کا خلیہ پھٹ کر انہیں خارج کرتا ہے۔"
             },
             "sd": {
               "question": "لائٹک سائیکل کا اختتام کس سے ہوتا ہے؟",
@@ -249,7 +249,7 @@
                 "C": "Meiosis",
                 "D": "Host-cell lysis"
               },
-              "explanation": "صحيح جواب: Host-cell lysis۔ A"
+              "explanation": "صحيح جواب: Host-cell lysis۔ لائٽڪ چڪر ۾ نوان فيج ٺهن ٿا ۽ آخر ۾ بيڪٽيريا جو خانو ڦاٽي انهن کي آزاد ڪري ٿو."
             }
           }
         },
@@ -262,7 +262,7 @@
             "D": "Capsomere"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Integrated or stably maintained bacteriophage DNA in a lysogenic bacterium is called a prophage.",
           "translations": {
             "ur": {
               "question": "Integrated phage DNA is called a prophage.",
@@ -272,7 +272,7 @@
                 "C": "پروفیج",
                 "D": "کیپسومیر"
               },
-              "explanation": "درست جواب: پروفیج۔ A"
+              "explanation": "درست جواب: Prophage۔ لائسوجینک بیکٹیریا میں شامل یا مستحکم طور پر موجود فَیج DNA کو پروفیج کہتے ہیں۔"
             },
             "sd": {
               "question": "لائسوجینی میں شامل فاج DNA کیا کہلاتا ہے؟",
@@ -282,7 +282,7 @@
                 "C": "پروفاج",
                 "D": "Capsomere"
               },
-              "explanation": "صحيح جواب: پروفاج۔ A"
+              "explanation": "صحيح جواب: Prophage۔ لائيسوجينڪ بيڪٽيريا ۾ شامل يا مستحڪم فيج DNA کي پروفيج چئبو آهي."
             }
           }
         },
@@ -295,7 +295,7 @@
             "D": "Chlorophyll"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "HIV entry involves binding to CD4 and a co-receptor on susceptible immune cells; peptidoglycan is bacterial cell-wall material.",
           "translations": {
             "ur": {
               "question": "CD4-bearing helper T cells are major HIV targets.",
@@ -305,7 +305,7 @@
                 "C": "Insulin receptors",
                 "D": "کلوروفل"
               },
-              "explanation": "درست جواب: CD4 رسیپٹرز۔ A"
+              "explanation": "درست جواب: CD4 receptors۔ HIV حساس مدافعتی خلیوں کے CD4 اور معاون رسیپٹر سے جڑتا ہے؛ پیپٹائڈوگلیکین بیکٹیریا کی دیوار کا مادہ ہے۔"
             },
             "sd": {
               "question": "HIV بنیادی طور کن رسیپٹر والے خلیوں کو متاثر کرتا ہے؟",
@@ -315,7 +315,7 @@
                 "C": "Insulin receptors",
                 "D": "Chlorophyll"
               },
-              "explanation": "صحيح جواب: CD4 ري سيپٽر۔ A"
+              "explanation": "صحيح جواب: CD4 receptors۔ HIV حساس مدافعتي خلين جي CD4 ۽ مددگار ري سيپٽر سان ڳنڍجي ٿو؛ پيپٽائيڊوگليڪن بيڪٽيريا جي ڀت جو مادو آهي."
             }
           }
         },
@@ -328,7 +328,7 @@
             "D": "Plant vascular system"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "AIDS is the advanced stage of HIV infection characterised by severe immune impairment and susceptibility to opportunistic disease.",
           "translations": {
             "ur": {
               "question": "HIV progressively damages immune function.",
@@ -338,7 +338,7 @@
                 "C": "ہڈیوں کا نظام",
                 "D": "پودوں کا وعائی نظام"
               },
-              "explanation": "درست جواب: مدافعتی نظام۔ A"
+              "explanation": "درست جواب: Immune system۔ AIDS، HIV انفیکشن کا ترقی یافتہ مرحلہ ہے جس میں مدافعتی نظام شدید متاثر ہوتا ہے۔"
             },
             "sd": {
               "question": "AIDS کس نظام کی شدید کمزوری سے متعلق ہے؟",
@@ -348,7 +348,7 @@
                 "C": "Skeletal system",
                 "D": "Plant vascular system"
               },
-              "explanation": "صحيح جواب: مدافعتي نظام۔ A"
+              "explanation": "صحيح جواب: Immune system۔ AIDS، HIV انفيڪشن جو ترقي يافته مرحلو آهي، جنهن ۾ مدافعتي نظام سخت متاثر ٿئي ٿو."
             }
           }
         },
@@ -361,7 +361,7 @@
             "D": "Viruses"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Antibiotics act on bacterial targets such as cell-wall synthesis or bacterial ribosomes; they do not treat viral infections.",
           "translations": {
             "ur": {
               "question": "Antibiotics target bacterial structures or processes, not viruses.",
@@ -371,7 +371,7 @@
                 "C": "بیکٹیریا کی خلوی دیوار",
                 "D": "وائرس"
               },
-              "explanation": "درست جواب: وائرس۔ A"
+              "explanation": "درست جواب: Viruses۔ اینٹی بایوٹکس بیکٹیریا کے اہداف پر اثر کرتی ہیں؛ وائرس کا علاج نہیں کرتیں۔"
             },
             "sd": {
               "question": "اینٹی بایوٹکس عموماً کس کے خلاف مؤثر نہیں؟",
@@ -381,7 +381,7 @@
                 "C": "Bacterial cell walls",
                 "D": "وائرس"
               },
-              "explanation": "صحيح جواب: وائرس۔ A"
+              "explanation": "صحيح جواب: Viruses۔ اينٽي بايوٽڪس بيڪٽيريا جي هدفن تي اثر ڪن ٿيون؛ وائرس جو علاج نٿيون ڪن."
             }
           }
         },
@@ -394,7 +394,7 @@
             "D": "Misfolded protein"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "A viroid is a small infectious RNA molecule without a protein coat, typically associated with plant disease.",
           "translations": {
             "ur": {
               "question": "Viroids are small naked infectious RNA molecules.",
@@ -404,7 +404,7 @@
                 "C": "چھوٹا متعدی RNA",
                 "D": "غلط تہہ شدہ پروٹین"
               },
-              "explanation": "درست جواب: چھوٹا متعدی RNA۔ A"
+              "explanation": "درست جواب: Small infectious RNA۔ وائرائیڈ چھوٹا متعدی RNA ہے جس کے گرد پروٹین کیپسڈ نہیں ہوتا اور یہ عموماً پودوں کو متاثر کرتا ہے۔"
             },
             "sd": {
               "question": "وائرائیڈ بنیادی طور کس سے بنتے ہیں؟",
@@ -414,7 +414,7 @@
                 "C": "ننڍو وچڙندڙ RNA",
                 "D": "Misfolded protein"
               },
-              "explanation": "صحيح جواب: ننڍو وچڙندڙ RNA۔ A"
+              "explanation": "صحيح جواب: Small infectious RNA۔ وائرائڊ ننڍڙو وچڙندڙ RNA آهي، جنهن وٽ پروٽين ڪيپسڊ ناهي ۽ اهو عام طور ٻوٽن کي متاثر ڪري ٿو."
             }
           }
         },
@@ -427,7 +427,7 @@
             "D": "Carbohydrates"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Prions are infectious misfolded proteins that induce abnormal folding of normal host proteins; they contain no nucleic-acid genome.",
           "translations": {
             "ur": {
               "question": "Prions are abnormal proteins that induce misfolding.",
@@ -437,7 +437,7 @@
                 "C": "لپڈ",
                 "D": "کاربوہائیڈریٹس"
               },
-              "explanation": "درست جواب: پروٹین۔ A"
+              "explanation": "درست جواب: Proteins۔ پرائیون غلط تہہ شدہ متعدی پروٹین ہے جو عام پروٹین کی تہہ بدلوا سکتا ہے؛ اس میں نیوکلیک ایسڈ جینوم نہیں ہوتا۔"
             },
             "sd": {
               "question": "پرائیون متعدی طور کیا ہوتے ہیں؟",
@@ -447,7 +447,7 @@
                 "C": "Lipids",
                 "D": "Carbohydrates"
               },
-              "explanation": "صحيح جواب: پروٽين۔ A"
+              "explanation": "صحيح جواب: Proteins۔ پرائين غلط ويڙهيل وچڙندڙ پروٽين آهي، جيڪو عام پروٽين جي بناوت بدلائي سگهي ٿو؛ ان ۾ نيوڪليڪ ايسڊ جينوم ناهي."
             }
           }
         },
@@ -460,7 +460,7 @@
             "D": "Capsid RNA"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Many viral envelopes are acquired from host-cell membranes during budding, with viral proteins inserted into the membrane.",
           "translations": {
             "ur": {
               "question": "Enveloped viruses acquire membrane from host cells during budding.",
@@ -470,7 +470,7 @@
                 "C": "نباتاتی سیلولوز",
                 "D": "کیپسڈ RNA"
               },
-              "explanation": "درست جواب: میزبان خلیے کی جھلی۔ A"
+              "explanation": "درست جواب: Host-cell membrane۔ بہت سے وائرس budding کے دوران میزبان خلیے کی جھلی سے اپنا لپڈ غلاف حاصل کرتے ہیں۔"
             },
             "sd": {
               "question": "وائرس کا غلاف عموماً کہاں سے حاصل ہوتا ہے؟",
@@ -480,7 +480,7 @@
                 "C": "Plant cellulose",
                 "D": "Capsid RNA"
               },
-              "explanation": "صحيح جواب: Host-cell membrane۔ A"
+              "explanation": "صحيح جواب: Host-cell membrane۔ ڪيترائي وائرس budding دوران ميزبان خلئي جي جھلي مان لپڊ غلاف حاصل ڪن ٿا."
             }
           }
         },
@@ -493,7 +493,7 @@
             "D": "Bacteria"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "A bacteriophage is defined as a virus that infects bacteria.",
           "translations": {
             "ur": {
               "question": "Bacteriophages are viruses that infect bacteria.",
@@ -503,7 +503,7 @@
                 "C": "صرف پھول دار پودے",
                 "D": "بیکٹیریا"
               },
-              "explanation": "درست جواب: بیکٹیریا۔ A"
+              "explanation": "درست جواب: Bacteria۔ بیکٹیریوفیج وہ وائرس ہے جو بیکٹیریا کو متاثر کرتا ہے۔"
             },
             "sd": {
               "question": "بیکٹیریوفیج کس کو متاثر کرتا ہے؟",
@@ -513,7 +513,7 @@
                 "C": "Flowering plants only",
                 "D": "بيڪٽيريا"
               },
-              "explanation": "صحيح جواب: بيڪٽيريا۔ A"
+              "explanation": "صحيح جواب: Bacteria۔ بيڪٽيريوفيج اهو وائرس آهي جيڪو بيڪٽيريا کي متاثر ڪري ٿو."
             }
           }
         },
@@ -526,7 +526,7 @@
             "D": "Sharing needles"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Sterile injection equipment prevents blood-borne exposure through shared needles; handshakes do not transmit HIV.",
           "translations": {
             "ur": {
               "question": "Sterile equipment and screened blood reduce transmission risk.",
@@ -536,7 +536,7 @@
                 "C": "جراثیم سے پاک انجیکشن آلات",
                 "D": "سوئیاں بانٹنا"
               },
-              "explanation": "درست جواب: جراثیم سے پاک انجیکشن آلات۔ A"
+              "explanation": "درست جواب: Sterile injection equipment۔ جراثیم سے پاک انجیکشن آلات مشترکہ سوئی سے خون کے ذریعے انفیکشن کا خطرہ روکتے ہیں؛ ہاتھ ملانے سے HIV نہیں پھیلتا۔"
             },
             "sd": {
               "question": "HIV کی منتقلی روکنے میں کون سا اقدام مددگار ہے؟",
@@ -546,7 +546,7 @@
                 "C": "Sterile injection equipment",
                 "D": "Sharing needles"
               },
-              "explanation": "صحيح جواب: Sterile injection equipment۔ A"
+              "explanation": "صحيح جواب: Sterile injection equipment۔ جراثيم کان پاڪ انجڪشن اوزار گڏيل سوئي وسيلي رت جي انفيڪشن جو خطرو گهٽائين ٿا؛ هٿ ملائڻ سان HIV نٿو پکڙجي."
             }
           }
         }
@@ -555,30 +555,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define the central concept of Acellular Life and explain two important features.",
-          "modelAnswer": "Viruses are acellular infectious agents containing DNA or RNA enclosed in a protein capsid; some have a lipid envelope with surface proteins. They lack ribosomes and independent metabolism, so they cannot reproduce without host cells. Their status at the boundary of living and non-living systems reflects this dependence: they evolve and replicate in cells but are inert outside them.",
+          "question": "Describe the basic structure of an enveloped virus and explain the function of its genome, capsid and envelope.",
+          "modelAnswer": "A virion contains a DNA or RNA genome enclosed by a protein capsid made of capsomeres. In an enveloped virus, an additional lipid membrane is acquired from a host-cell membrane during release. Viral glycoproteins in the envelope bind compatible host receptors and help entry; the capsid protects the genome and assists its delivery. Viruses lack ribosomes and independent metabolism.",
           "rubric": [
-            "Correct definition and core concept (2 marks)",
-            "Two accurate features or examples (2 marks)",
-            "Clear scientific terminology (1 mark)"
+            "Identifies DNA or RNA genome and capsid (2 marks)",
+            "Explains envelope origin and glycoprotein role (2 marks)",
+            "Uses accurate terminology (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Acellular Life کے بنیادی تصور کی تعریف کریں اور دو اہم خصوصیات بیان کریں۔",
+              "question": "ایک غلاف والے وائرس کی بنیادی ساخت بیان کریں اور جینوم، کیپسڈ اور غلاف کے افعال سمجھائیں۔",
               "modelAnswer": "وائرس غیر خلوی متعدی عوامل ہیں جن میں DNA یا RNA پروٹین کیپسڈ میں بند ہوتا ہے؛ بعض کے گرد لپڈ غلاف بھی ہوتا ہے۔ ان میں رائبوسوم اور آزاد میٹابولزم نہیں ہوتا، اس لیے میزبان خلیے کے بغیر افزائش نہیں کر سکتے۔",
               "rubric": [
-                "درست تعریف اور بنیادی تصور (2 نمبر)",
-                "دو درست خصوصیات یا مثالیں (2 نمبر)",
-                "درست سائنسی اصطلاحات (1 نمبر)"
+                "Identifies DNA or RNA genome and capsid (2 نمبر)",
+                "Explains envelope origin and glycoprotein role (2 نمبر)",
+                "Uses accurate terminology (1 mark)"
               ]
             },
             "sd": {
-              "question": "Acellular Life جي بنيادي تصور جي وصف ڏيو ۽ ٻه اهم خاصيتون بيان ڪريو.",
+              "question": "غلاف واري وائرس جي بنيادي بناوت بيان ڪريو ۽ جينوم، ڪيپسڊ ۽ غلاف جا ڪم سمجهايو.",
               "modelAnswer": "وائرس غير خلوي وچڙندڙ عامل آهن، جن ۾ DNA يا RNA پروٽين ڪيپسڊ ۾ بند هوندو آهي؛ ڪجهه جي چوڌاري لپڊ غلاف هوندو آهي. انهن وٽ رائبوسوم ۽ آزاد ميٽابولزم ناهي، تنهنڪري ميزبان خليي کان سواءِ وڌي نٿا سگهن.",
               "rubric": [
-                "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
-                "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
-                "صحيح سائنسي اصطلاحون (1 مارڪ)"
+                "Identifies DNA or RNA genome and capsid (2 مارڪون)",
+                "Explains envelope origin and glycoprotein role (2 مارڪون)",
+                "Uses accurate terminology (1 mark)"
               ]
             }
           }
@@ -586,30 +586,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Compare two major groups or processes discussed in Acellular Life.",
-          "modelAnswer": "A strong comparison identifies the defining structure or process of each group, explains at least two differences, and includes a relevant example. Viruses are classified by host range, capsid shape, envelope and genome type. They may carry DNA or RNA, single- or double-stranded, and genomes may be segmented.",
+          "question": "Differentiate the lytic and lysogenic cycles of a temperate bacteriophage.",
+          "modelAnswer": "In the lytic cycle, phage genes direct synthesis and assembly of new phage particles and the bacterial cell is lysed to release them. In lysogeny, phage DNA is maintained in the bacterial chromosome as a prophage and copied as the bacterium divides; no immediate lysis is required. Environmental stress can induce the prophage to enter productive replication.",
           "rubric": [
-            "Accurate description of both groups/processes (2 marks)",
-            "Two valid comparisons (2 marks)",
-            "Relevant example and clarity (1 mark)"
+            "Describes lytic replication and cell lysis (2 marks)",
+            "Defines prophage/lysogeny accurately (2 marks)",
+            "States possible induction (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Acellular Life میں بیان کردہ دو اہم گروہوں یا عمل کا موازنہ کریں۔",
+              "question": "بیکٹیریوفیج کے لائٹک اور لائسوجینک چکروں میں فرق بیان کریں۔",
               "modelAnswer": "اچھے موازنے میں دونوں گروہوں یا عمل کی بنیادی ساخت/طریقہ بیان کیا جاتا ہے، کم از کم دو فرق لکھے جاتے ہیں اور مثال دی جاتی ہے۔ وائرس کی درجہ بندی میزبان، کیپسڈ کی شکل، غلاف اور جینوم کی بنیاد پر ہوتی ہے۔ سطحی پروٹین مخصوص میزبان رسیپٹر پہچانتے ہیں، جس سے میزبان اور متاثر ہونے والے ٹشو کا تعین ہوتا ہے۔",
               "rubric": [
-                "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
-                "دو درست موازنے (2 نمبر)",
-                "متعلقہ مثال اور وضاحت (1 نمبر)"
+                "Describes lytic replication and cell lysis (2 نمبر)",
+                "Defines prophage/lysogeny accurately (2 نمبر)",
+                "States possible induction (1 mark)"
               ]
             },
             "sd": {
-              "question": "Acellular Life ۾ بيان ڪيل ٻن اهم گروهن يا عملن جو مقابلو ڪريو.",
+              "question": "بيڪٽيريوفيج جي لائٽڪ ۽ لائيسوجينڪ چڪرن ۾ فرق بيان ڪريو.",
               "modelAnswer": "سٺي مقابلي ۾ ٻنهي گروهن يا عمل جي بنيادي بناوت/طريقي جي وضاحت، گهٽ ۾ گهٽ ٻه فرق ۽ هڪ مثال شامل هجي. وائرس جي درجابندي ميزبان، ڪيپسڊ جي شڪل، غلاف ۽ جينوم موجب ٿئي ٿي. مٿاڇري جا پروٽين مخصوص ميزبان ري سيپٽر سڃاڻن ٿا، جنهن سان ميزبان ۽ متاثر ٿيندڙ ٽشو طئي ٿئي ٿو.",
               "rubric": [
-                "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
-                "ٻه صحيح مقابلا (2 مارڪون)",
-                "لاڳاپيل مثال ۽ وضاحت (1 مارڪ)"
+                "Describes lytic replication and cell lysis (2 مارڪون)",
+                "Defines prophage/lysogeny accurately (2 مارڪون)",
+                "States possible induction (1 mark)"
               ]
             }
           }
@@ -617,30 +617,33 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain one biological mechanism from Acellular Life in a logical sequence.",
-          "modelAnswer": "In the lytic cycle a bacteriophage attaches to a bacterium, injects its genome, directs synthesis of viral components, assembles new particles and lyses the cell to release them. In lysogeny, phage DNA integrates into the bacterial chromosome as a prophage and is copied with the host DNA. Stress can trigger induction into the lytic cycle. Phages are also tools in molecular genetics and bacterial control research.",
+          "question": "Explain how HIV enters a susceptible immune cell and converts its RNA genome into a form that can persist in the host genome.",
+          "modelAnswer": "HIV envelope glycoproteins bind CD4 and a co-receptor on a susceptible cell. Following entry and uncoating, reverse transcriptase makes DNA using viral RNA as a template. Integrase then inserts viral DNA into host-cell DNA. The integrated viral DNA can direct production of viral RNA and proteins.",
           "rubric": [
-            "Correct sequence of steps (2 marks)",
-            "Scientific explanation of mechanism (2 marks)",
-            "Correct terminology (1 mark)"
+            "CD4/co-receptor attachment and entry (1 mark)",
+            "Reverse transcription from RNA to DNA (2 marks)",
+            "Integration by integrase (1 mark)",
+            "Clear sequence and terms (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Acellular Life کے ایک حیاتیاتی طریقۂ کار کو منطقی ترتیب سے بیان کریں۔",
+              "question": "HIV کے حساس مدافعتی خلیے میں داخل ہونے اور RNA کو میزبان جینوم میں شامل ہونے کے قابل DNA میں بدلنے کا طریقہ سمجھائیں۔",
               "modelAnswer": "لائٹک سائیکل میں بیکٹیریوفیج بیکٹیریا سے جڑ کر جینوم داخل کرتا، نئے وائرس بناتا اور خلیہ پھاڑ کر خارج ہوتا ہے۔ لائسوجینی میں وائرل DNA بیکٹیریا کے کروموسوم میں شامل ہو کر نقل ہوتا رہتا ہے۔",
               "rubric": [
-                "مراحل کی درست ترتیب (2 نمبر)",
-                "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
-                "درست اصطلاحات (1 نمبر)"
+                "CD4/co-receptor attachment and entry (1 mark)",
+                "Reverse transcription from RNA to DNA (2 نمبر)",
+                "Integration by integrase (1 mark)",
+                "Clear sequence and terms (1 mark)"
               ]
             },
             "sd": {
-              "question": "Acellular Life جي هڪ حياتياتي طريقي کي منطقي ترتيب سان بيان ڪريو.",
+              "question": "HIV جي حساس مدافعتي خليي ۾ داخل ٿيڻ ۽ RNA کي ميزبان جينوم ۾ شامل ٿيڻ جهڙي DNA ۾ بدلائڻ جو طريقو سمجهايو.",
               "modelAnswer": "لائٽڪ چڪر ۾ بيڪٽيريوفيج بيڪٽيريا سان ڳنڍجي جينوم داخل ڪري ٿو، نوان وائرس ٺاهي خليي کي ڦاڙي ٻاهر نڪري ٿو. لائيسوجيني ۾ وائرل DNA بيڪٽيريا جي ڪروموسوم ۾ شامل ٿي ان سان گڏ نقل ٿئي ٿو.",
               "rubric": [
-                "مرحلن جي صحيح ترتيب (2 مارڪون)",
-                "طريقي جي سائنسي وضاحت (2 مارڪون)",
-                "صحيح اصطلاحون (1 مارڪ)"
+                "CD4/co-receptor attachment and entry (1 mark)",
+                "Reverse transcription from RNA to DNA (2 مارڪون)",
+                "Integration by integrase (1 mark)",
+                "Clear sequence and terms (1 mark)"
               ]
             }
           }
@@ -648,33 +651,33 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the structure, function and significance of the major systems or groups covered in Acellular Life, using examples.",
-          "modelAnswer": "Viruses are acellular infectious agents containing DNA or RNA enclosed in a protein capsid; some have a lipid envelope with surface proteins. They lack ribosomes and independent metabolism, so they cannot reproduce without host cells. Their status at the boundary of living and non-living systems reflects this dependence: they evolve and replicate in cells but are inert outside them. Bacteriophages infect bacteria; HIV is an enveloped retrovirus with RNA and reverse transcriptase.\n\nViruses are classified by host range, capsid shape, envelope and genome type. They may carry DNA or RNA, single- or double-stranded, and genomes may be segmented. Attachment proteins recognise specific host-cell receptors, determining host range and tissue tropism. Outside a host, virions are inert particles; some persist in protected forms or environmental reservoirs until they encounter a suitable cell.\n\nIn the lytic cycle a bacteriophage attaches to a bacterium, injects its genome, directs synthesis of viral components, assembles new particles and lyses the cell to release them. In lysogeny, phage DNA integrates into the bacterial chromosome as a prophage and is copied with the host DNA. Stress can trigger induction into the lytic cycle. Phages are also tools in molecular genetics and bacterial control research.\n\nHIV is an enveloped retrovirus that targets cells bearing CD4 receptors, especially helper T lymphocytes. Reverse transcriptase converts viral RNA into DNA; integrase inserts it into host DNA. New virions assemble and bud from the cell. Progressive loss of immune function can lead to AIDS and opportunistic infections. Antiretroviral therapy suppresses viral replication. Prevention includes screened blood, sterile injection equipment, barrier protection and prevention of parent-to-child transmission; ordinary social contact does not transmit HIV.",
+          "question": "Explain the structure, replication and biological significance of viruses. Include a comparison of lytic and lysogenic bacteriophage infection.",
+          "modelAnswer": "Viruses are acellular infectious agents. A virion contains either DNA or RNA enclosed by a protein capsid; some have a host-derived lipid envelope with attachment glycoproteins. They lack ribosomes and independent metabolism, so they rely on host cells for protein synthesis and genome replication. Host-receptor compatibility helps determine host range and tissue tropism.\n\nA general replication sequence includes attachment, entry, uncoating, synthesis of viral nucleic acid and proteins, assembly and release. The details differ among virus groups. In a lytic bacteriophage infection, new phage particles are made and the bacterial cell lyses. In lysogeny, a temperate phage genome is maintained as a prophage and copied with the host; induction can later initiate productive replication.\n\nViruses cause diseases in humans, animals and plants, but some are useful in research, vaccine development and phage-based studies. Prevention depends on the specific transmission route and may include vaccination, hygiene, screening and targeted public-health measures. Antibiotics do not treat viral infections.",
           "rubric": [
-            "Accurate coverage of core concepts (4 marks)",
-            "Explanation of structure-function relationships (3 marks)",
-            "Relevant examples and applications (2 marks)",
-            "Organisation and terminology (1 mark)"
+            "Virion structure and acellular nature (2 marks)",
+            "Host dependence and replication sequence (3 marks)",
+            "Accurate lytic/lysogenic comparison (3 marks)",
+            "Significance, prevention and terminology (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Acellular Life میں شامل اہم نظاموں یا گروہوں کی ساخت، افعال اور اہمیت مثالوں کے ساتھ بیان کریں۔",
+              "question": "وائرس کی ساخت، افزائش اور حیاتیاتی اہمیت بیان کریں۔ لائٹک اور لائسوجینک بیکٹیریوفیج انفیکشن کا موازنہ بھی کریں۔",
               "modelAnswer": "وائرس غیر خلوی متعدی عوامل ہیں جن میں DNA یا RNA پروٹین کیپسڈ میں بند ہوتا ہے؛ بعض کے گرد لپڈ غلاف بھی ہوتا ہے۔ ان میں رائبوسوم اور آزاد میٹابولزم نہیں ہوتا، اس لیے میزبان خلیے کے بغیر افزائش نہیں کر سکتے۔\n\nوائرس کی درجہ بندی میزبان، کیپسڈ کی شکل، غلاف اور جینوم کی بنیاد پر ہوتی ہے۔ سطحی پروٹین مخصوص میزبان رسیپٹر پہچانتے ہیں، جس سے میزبان اور متاثر ہونے والے ٹشو کا تعین ہوتا ہے۔\n\nلائٹک سائیکل میں بیکٹیریوفیج بیکٹیریا سے جڑ کر جینوم داخل کرتا، نئے وائرس بناتا اور خلیہ پھاڑ کر خارج ہوتا ہے۔ لائسوجینی میں وائرل DNA بیکٹیریا کے کروموسوم میں شامل ہو کر نقل ہوتا رہتا ہے۔\n\nHIV ایک ریٹرو وائرس ہے جو CD4 رسیپٹر والے خلیوں، خصوصاً helper T cells، کو متاثر کرتا ہے۔ Reverse transcriptase RNA کو DNA میں بدلتا ہے اور integrase اسے میزبان DNA میں شامل کرتا ہے۔ علاج وائرس کی افزائش دباتا ہے؛ محفوظ خون، جراثیم سے پاک آلات اور محفوظ جنسی رویہ بچاؤ میں مدد دیتے ہیں۔",
               "rubric": [
-                "بنیادی تصورات کی درست وضاحت (4 نمبر)",
-                "ساخت اور فعل کا تعلق (3 نمبر)",
-                "متعلقہ مثالیں اور اطلاقات (2 نمبر)",
-                "ترتیب اور اصطلاحات (1 نمبر)"
+                "Virion structure and acellular nature (2 نمبر)",
+                "Host dependence and replication sequence (3 نمبر)",
+                "Accurate lytic/lysogenic comparison (3 نمبر)",
+                "Significance, prevention and terminology (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Acellular Life ۾ شامل اهم نظامن يا گروهن جي بناوت، ڪم ۽ اهميت مثالن سان بيان ڪريو.",
+              "question": "وائرس جي بناوت، واڌ ۽ حياتياتي اهميت بيان ڪريو. لائٽڪ ۽ لائيسوجينڪ بيڪٽيريوفيج انفيڪشن جو مقابلو پڻ ڪريو.",
               "modelAnswer": "وائرس غير خلوي وچڙندڙ عامل آهن، جن ۾ DNA يا RNA پروٽين ڪيپسڊ ۾ بند هوندو آهي؛ ڪجهه جي چوڌاري لپڊ غلاف هوندو آهي. انهن وٽ رائبوسوم ۽ آزاد ميٽابولزم ناهي، تنهنڪري ميزبان خليي کان سواءِ وڌي نٿا سگهن.\n\nوائرس جي درجابندي ميزبان، ڪيپسڊ جي شڪل، غلاف ۽ جينوم موجب ٿئي ٿي. مٿاڇري جا پروٽين مخصوص ميزبان ري سيپٽر سڃاڻن ٿا، جنهن سان ميزبان ۽ متاثر ٿيندڙ ٽشو طئي ٿئي ٿو.\n\nلائٽڪ چڪر ۾ بيڪٽيريوفيج بيڪٽيريا سان ڳنڍجي جينوم داخل ڪري ٿو، نوان وائرس ٺاهي خليي کي ڦاڙي ٻاهر نڪري ٿو. لائيسوجيني ۾ وائرل DNA بيڪٽيريا جي ڪروموسوم ۾ شامل ٿي ان سان گڏ نقل ٿئي ٿو.\n\nHIV ريٽرو وائرس آهي، جيڪو CD4 ري سيپٽر وارن خلين، خاص ڪري helper T خلين کي متاثر ڪري ٿو. Reverse transcriptase RNA کي DNA ۾ بدلائي ٿو ۽ integrase ان کي ميزبان DNA ۾ شامل ڪري ٿو. علاج وائرس جي واڌ کي دٻائي ٿو؛ محفوظ رت، جراثيم کان پاڪ اوزار ۽ محفوظ جنسي رويو بچاءَ ۾ مدد ڪن ٿا.",
               "rubric": [
-                "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
-                "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
-                "لاڳاپيل مثال ۽ استعمال (2 مارڪون)",
-                "ترتيب ۽ اصطلاحون (1 مارڪ)"
+                "Virion structure and acellular nature (2 مارڪون)",
+                "Host dependence and replication sequence (3 مارڪون)",
+                "Accurate lytic/lysogenic comparison (3 مارڪون)",
+                "Significance, prevention and terminology (2 مارڪون)"
               ]
             }
           }
@@ -682,33 +685,36 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Evaluate the biological importance, applications and limitations of the concepts in Acellular Life.",
-          "modelAnswer": "Viruses are classified by host range, capsid shape, envelope and genome type. They may carry DNA or RNA, single- or double-stranded, and genomes may be segmented. Attachment proteins recognise specific host-cell receptors, determining host range and tissue tropism. Outside a host, virions are inert particles; some persist in protected forms or environmental reservoirs until they encounter a suitable cell.\n\nIn the lytic cycle a bacteriophage attaches to a bacterium, injects its genome, directs synthesis of viral components, assembles new particles and lyses the cell to release them. In lysogeny, phage DNA integrates into the bacterial chromosome as a prophage and is copied with the host DNA. Stress can trigger induction into the lytic cycle. Phages are also tools in molecular genetics and bacterial control research.\n\nHIV is an enveloped retrovirus that targets cells bearing CD4 receptors, especially helper T lymphocytes. Reverse transcriptase converts viral RNA into DNA; integrase inserts it into host DNA. New virions assemble and bud from the cell. Progressive loss of immune function can lead to AIDS and opportunistic infections. Antiretroviral therapy suppresses viral replication. Prevention includes screened blood, sterile injection equipment, barrier protection and prevention of parent-to-child transmission; ordinary social contact does not transmit HIV.\n\nViral diseases include hepatitis C, herpes, polio and cotton leaf curl disease; transmission routes and prevention differ by virus. Vaccines prevent several viral infections, while antibiotics do not treat viruses. Viroids are small infectious RNA molecules without a protein coat, mainly affecting plants. Prions are misfolded infectious proteins that induce abnormal folding of normal proteins and cause transmissible spongiform encephalopathies. Public-health control relies on surveillance, vaccination where available, hygiene and targeted prevention.",
+          "question": "Compare viruses, viroids and prions, then explain HIV infection and evidence-based prevention without perpetuating transmission myths.",
+          "modelAnswer": "Viruses contain a DNA or RNA genome inside a protein capsid and may have a lipid envelope. Viroids are small infectious RNA molecules without a capsid and mainly cause plant diseases. Prions are infectious misfolded proteins; they have no nucleic-acid genome and propagate by inducing abnormal folding of normal proteins.\n\nHIV is an enveloped RNA retrovirus. It binds CD4 and a co-receptor on susceptible immune cells. Reverse transcriptase makes DNA from viral RNA and integrase inserts this DNA into the host genome. Progressive immune damage can lead to AIDS, the advanced stage of infection. Antiretroviral therapy suppresses viral replication and supports long-term health.\n\nPrevention includes tested blood products, sterile injection equipment, effective barrier methods, testing and appropriate treatment to prevent parent-to-child transmission. HIV is not spread by handshakes, shared food, ordinary classroom contact or mosquito bites. Accurate education reduces stigma and helps people seek testing and care.",
           "rubric": [
-            "Scientific accuracy and depth (4 marks)",
-            "Evaluation of significance and limitations (3 marks)",
-            "Examples or real-world applications (2 marks)",
-            "Clear structure (1 mark)"
+            "Correct composition-based comparison of all three agents (3 marks)",
+            "HIV entry and reverse transcription/integration (3 marks)",
+            "Accurate distinction between HIV and AIDS (1 mark)",
+            "Evidence-based prevention and non-transmission examples (2 marks)",
+            "Clear, non-stigmatising scientific communication (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Acellular Life کے تصورات کی حیاتیاتی اہمیت، اطلاقات اور حدود کا جائزہ لیں۔",
+              "question": "وائرس، وائرائیڈ اور پرائیون کا موازنہ کریں، پھر HIV انفیکشن اور اس سے بچاؤ کے درست طریقے بیان کریں، بغیر غلط فہمیوں کے۔",
               "modelAnswer": "وائرس کی درجہ بندی میزبان، کیپسڈ کی شکل، غلاف اور جینوم کی بنیاد پر ہوتی ہے۔ سطحی پروٹین مخصوص میزبان رسیپٹر پہچانتے ہیں، جس سے میزبان اور متاثر ہونے والے ٹشو کا تعین ہوتا ہے۔\n\nلائٹک سائیکل میں بیکٹیریوفیج بیکٹیریا سے جڑ کر جینوم داخل کرتا، نئے وائرس بناتا اور خلیہ پھاڑ کر خارج ہوتا ہے۔ لائسوجینی میں وائرل DNA بیکٹیریا کے کروموسوم میں شامل ہو کر نقل ہوتا رہتا ہے۔\n\nHIV ایک ریٹرو وائرس ہے جو CD4 رسیپٹر والے خلیوں، خصوصاً helper T cells، کو متاثر کرتا ہے۔ Reverse transcriptase RNA کو DNA میں بدلتا ہے اور integrase اسے میزبان DNA میں شامل کرتا ہے۔ علاج وائرس کی افزائش دباتا ہے؛ محفوظ خون، جراثیم سے پاک آلات اور محفوظ جنسی رویہ بچاؤ میں مدد دیتے ہیں۔\n\nوائرل بیماریوں میں ہیپاٹائٹس C، ہرپس، پولیو اور کپاس کا لیف کرل شامل ہیں۔ اینٹی بایوٹکس وائرس کا علاج نہیں کرتیں۔ وائرائیڈ چھوٹے متعدی RNA ہوتے ہیں جبکہ پرائیون غلط تہہ شدہ متعدی پروٹین ہیں۔",
               "rubric": [
-                "سائنسی درستگی اور گہرائی (4 نمبر)",
-                "اہمیت اور حدود کا جائزہ (3 نمبر)",
-                "مثالیں یا عملی اطلاقات (2 نمبر)",
-                "واضح ترتیب (1 نمبر)"
+                "Correct composition-based comparison of all three agents (3 نمبر)",
+                "HIV entry and reverse transcription/integration (3 نمبر)",
+                "Accurate distinction between HIV and AIDS (1 mark)",
+                "Evidence-based prevention and non-transmission examples (2 نمبر)",
+                "Clear, non-stigmatising scientific communication (1 mark)"
               ]
             },
             "sd": {
-              "question": "Acellular Life جي تصورن جي حياتياتي اهميت، استعمالن ۽ حدن جو جائزو وٺو.",
+              "question": "وائرس، وائرائڊ ۽ پرائين جو مقابلو ڪريو، پوءِ HIV انفيڪشن ۽ ان کان بچاءَ جا صحيح طريقا بيان ڪريو.",
               "modelAnswer": "وائرس جي درجابندي ميزبان، ڪيپسڊ جي شڪل، غلاف ۽ جينوم موجب ٿئي ٿي. مٿاڇري جا پروٽين مخصوص ميزبان ري سيپٽر سڃاڻن ٿا، جنهن سان ميزبان ۽ متاثر ٿيندڙ ٽشو طئي ٿئي ٿو.\n\nلائٽڪ چڪر ۾ بيڪٽيريوفيج بيڪٽيريا سان ڳنڍجي جينوم داخل ڪري ٿو، نوان وائرس ٺاهي خليي کي ڦاڙي ٻاهر نڪري ٿو. لائيسوجيني ۾ وائرل DNA بيڪٽيريا جي ڪروموسوم ۾ شامل ٿي ان سان گڏ نقل ٿئي ٿو.\n\nHIV ريٽرو وائرس آهي، جيڪو CD4 ري سيپٽر وارن خلين، خاص ڪري helper T خلين کي متاثر ڪري ٿو. Reverse transcriptase RNA کي DNA ۾ بدلائي ٿو ۽ integrase ان کي ميزبان DNA ۾ شامل ڪري ٿو. علاج وائرس جي واڌ کي دٻائي ٿو؛ محفوظ رت، جراثيم کان پاڪ اوزار ۽ محفوظ جنسي رويو بچاءَ ۾ مدد ڪن ٿا.\n\nوائرل بيمارين ۾ هيپاٽائٽس C، هرپس، پوليو ۽ ڪپهه جو ليف ڪرل شامل آهن. اينٽي بايوٽڪ وائرس جو علاج نٿيون ڪن. وائرائڊ ننڍا وچڙندڙ RNA آهن، جڏهن ته پرائين غلط ويڙهيل وچڙندڙ پروٽين آهن.",
               "rubric": [
-                "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
-                "اهميت ۽ حدن جو جائزو (3 مارڪون)",
-                "مثالون يا عملي استعمال (2 مارڪون)",
-                "واضح ترتيب (1 مارڪ)"
+                "Correct composition-based comparison of all three agents (3 مارڪون)",
+                "HIV entry and reverse transcription/integration (3 مارڪون)",
+                "Accurate distinction between HIV and AIDS (1 mark)",
+                "Evidence-based prevention and non-transmission examples (2 مارڪون)",
+                "Clear, non-stigmatising scientific communication (1 mark)"
               ]
             }
           }
