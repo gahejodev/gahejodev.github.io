@@ -2,7 +2,7 @@
   "id": "veterinary-recruitment-exam-bank-pakistan",
   "title": "Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank",
   "description": "A 40-question original practice bank with separate SPSC and FPSC test-pattern guidance, professional veterinary science, livestock and One Health, English, arithmetic and interview practice. Not an official past-paper collection.",
-  "version": "4",
+  "version": "5",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "SPSC and FPSC official published recruitment syllabi",
@@ -321,6 +321,278 @@
             }
           },
           "topic": "2 Preparation method and professional judgement"
+        },
+        {
+          "question": "Which document is authoritative for age relaxation and domicile conditions?",
+          "options": {
+            "A": "The current official vacancy advertisement",
+            "B": "A previous candidate's application",
+            "C": "A coaching centre timetable",
+            "D": "An unrelated department's service rules"
+          },
+          "correctOption": "A",
+          "explanation": "Eligibility conditions must be verified in the current post-specific notice.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "عمر میں رعایت اور domicile کی شرط کس دستاویز سے معلوم ہوگی؟",
+              "options": {
+                "A": "The current official vacancy advertisement",
+                "B": "A previous candidate's application",
+                "C": "A coaching centre timetable",
+                "D": "An unrelated department's service rules"
+              },
+              "explanation": "Eligibility conditions must be verified in the current post-specific notice."
+            },
+            "sd": {
+              "question": "عمر ۾ رعايت ۽ domicile جي شرط ڪهڙي دستاويز مان معلوم ٿيندي؟",
+              "options": {
+                "A": "The current official vacancy advertisement",
+                "B": "A previous candidate's application",
+                "C": "A coaching centre timetable",
+                "D": "An unrelated department's service rules"
+              },
+              "explanation": "Eligibility conditions must be verified in the current post-specific notice."
+            }
+          }
+        },
+        {
+          "question": "If a post requires professional registration, a candidate should:",
+          "options": {
+            "A": "Wait until after appointment to read the notice",
+            "B": "Verify the required registration status and validity before applying",
+            "C": "Assume a degree alone always replaces registration",
+            "D": "Submit an expired card without checking"
+          },
+          "correctOption": "B",
+          "explanation": "The advertisement defines required registration and supporting evidence.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "اگر آسامی professional registration مانگے تو امیدوار کو کیا کرنا چاہیے؟",
+              "options": {
+                "A": "Wait until after appointment to read the notice",
+                "B": "Verify the required registration status and validity before applying",
+                "C": "Assume a degree alone always replaces registration",
+                "D": "Submit an expired card without checking"
+              },
+              "explanation": "The advertisement defines required registration and supporting evidence."
+            },
+            "sd": {
+              "question": "جيڪڏهن آسامي professional registration گهري ته اميدوار کي ڇا ڪرڻ گهرجي؟",
+              "options": {
+                "A": "Wait until after appointment to read the notice",
+                "B": "Verify the required registration status and validity before applying",
+                "C": "Assume a degree alone always replaces registration",
+                "D": "Submit an expired card without checking"
+              },
+              "explanation": "The advertisement defines required registration and supporting evidence."
+            }
+          }
+        },
+        {
+          "question": "A post-specific syllabus is important because:",
+          "options": {
+            "A": "Every commission uses the same percentages",
+            "B": "Old papers permanently define the pattern",
+            "C": "Different posts can test different competencies and weightings",
+            "D": "All government tests have identical questions"
+          },
+          "correctOption": "C",
+          "explanation": "The current post notice defines the assessed competencies.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "ہر آسامی کا الگ syllabus کیوں اہم ہے؟",
+              "options": {
+                "A": "Every commission uses the same percentages",
+                "B": "Old papers permanently define the pattern",
+                "C": "Different posts can test different competencies and weightings",
+                "D": "All government tests have identical questions"
+              },
+              "explanation": "The current post notice defines the assessed competencies."
+            },
+            "sd": {
+              "question": "هر آسامي جو الڳ syllabus ڇو اهم آهي؟",
+              "options": {
+                "A": "Every commission uses the same percentages",
+                "B": "Old papers permanently define the pattern",
+                "C": "Different posts can test different competencies and weightings",
+                "D": "All government tests have identical questions"
+              },
+              "explanation": "The current post notice defines the assessed competencies."
+            }
+          }
+        },
+        {
+          "question": "What is the best way to allocate study time when a syllabus gives topic weightings?",
+          "options": {
+            "A": "Study only the easiest section",
+            "B": "Ignore the weighting and revise randomly",
+            "C": "Study only general knowledge",
+            "D": "Prioritise proportionally while retaining revision across all sections"
+          },
+          "correctOption": "D",
+          "explanation": "Published weightings can guide a balanced time allocation.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "syllabus میں weightings ہوں تو study time کیسے تقسیم کریں؟",
+              "options": {
+                "A": "Study only the easiest section",
+                "B": "Ignore the weighting and revise randomly",
+                "C": "Study only general knowledge",
+                "D": "Prioritise proportionally while retaining revision across all sections"
+              },
+              "explanation": "Published weightings can guide a balanced time allocation."
+            },
+            "sd": {
+              "question": "syllabus ۾ weightings هجن ته study time ڪيئن ورهايو؟",
+              "options": {
+                "A": "Study only the easiest section",
+                "B": "Ignore the weighting and revise randomly",
+                "C": "Study only general knowledge",
+                "D": "Prioritise proportionally while retaining revision across all sections"
+              },
+              "explanation": "Published weightings can guide a balanced time allocation."
+            }
+          }
+        },
+        {
+          "question": "Before travelling for a recruitment test, a candidate should verify:",
+          "options": {
+            "A": "Test date, reporting time, venue and required identification from the official notice",
+            "B": "Only the weather forecast",
+            "C": "Only the post's salary",
+            "D": "An old venue from a previous test"
+          },
+          "correctOption": "A",
+          "explanation": "Official instructions determine the current test logistics.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "ٹیسٹ کے لیے روانہ ہونے سے پہلے کیا verify کرنا چاہیے؟",
+              "options": {
+                "A": "Test date, reporting time, venue and required identification from the official notice",
+                "B": "Only the weather forecast",
+                "C": "Only the post's salary",
+                "D": "An old venue from a previous test"
+              },
+              "explanation": "Official instructions determine the current test logistics."
+            },
+            "sd": {
+              "question": "ٽيسٽ لاءِ روانو ٿيڻ کان اڳ ڇا verify ڪرڻ گهرجي؟",
+              "options": {
+                "A": "Test date, reporting time, venue and required identification from the official notice",
+                "B": "Only the weather forecast",
+                "C": "Only the post's salary",
+                "D": "An old venue from a previous test"
+              },
+              "explanation": "Official instructions determine the current test logistics."
+            }
+          }
+        },
+        {
+          "question": "If negative marking is not mentioned in the official instructions, a candidate should:",
+          "options": {
+            "A": "Leave every uncertain question blank automatically",
+            "B": "Not assume a penalty; follow the issued test instructions",
+            "C": "Assume every wrong answer loses one mark",
+            "D": "Use a penalty from another commission"
+          },
+          "correctOption": "B",
+          "explanation": "Marking rules must come from the actual test instructions.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "اگر negative marking نہ لکھی ہو تو کیا کرنا چاہیے؟",
+              "options": {
+                "A": "Leave every uncertain question blank automatically",
+                "B": "Not assume a penalty; follow the issued test instructions",
+                "C": "Assume every wrong answer loses one mark",
+                "D": "Use a penalty from another commission"
+              },
+              "explanation": "Marking rules must come from the actual test instructions."
+            },
+            "sd": {
+              "question": "جيڪڏهن negative marking لکيل نه هجي ته ڇا ڪرڻ گهرجي؟",
+              "options": {
+                "A": "Leave every uncertain question blank automatically",
+                "B": "Not assume a penalty; follow the issued test instructions",
+                "C": "Assume every wrong answer loses one mark",
+                "D": "Use a penalty from another commission"
+              },
+              "explanation": "Marking rules must come from the actual test instructions."
+            }
+          }
+        },
+        {
+          "question": "Which approach best protects a candidate from fraudulent recruitment messages?",
+          "options": {
+            "A": "Trust messages asking for passwords",
+            "B": "Share identity documents in public groups",
+            "C": "Use official commission portals and verified contact channels",
+            "D": "Pay an intermediary who promises selection"
+          },
+          "correctOption": "C",
+          "explanation": "Official channels help verify notices and avoid scams.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "جعلی بھرتی پیغامات سے بچنے کا بہترین طریقہ کیا ہے؟",
+              "options": {
+                "A": "Trust messages asking for passwords",
+                "B": "Share identity documents in public groups",
+                "C": "Use official commission portals and verified contact channels",
+                "D": "Pay an intermediary who promises selection"
+              },
+              "explanation": "Official channels help verify notices and avoid scams."
+            },
+            "sd": {
+              "question": "جعلي ڀرتي پيغامن کان بچڻ جو بهترين طريقو ڇا آهي؟",
+              "options": {
+                "A": "Trust messages asking for passwords",
+                "B": "Share identity documents in public groups",
+                "C": "Use official commission portals and verified contact channels",
+                "D": "Pay an intermediary who promises selection"
+              },
+              "explanation": "Official channels help verify notices and avoid scams."
+            }
+          }
+        },
+        {
+          "question": "A candidate's document checklist should be prepared using:",
+          "options": {
+            "A": "A random checklist from another province",
+            "B": "Only documents used by a friend",
+            "C": "No checklist",
+            "D": "The exact documents listed in the current advertisement or call letter"
+          },
+          "correctOption": "D",
+          "explanation": "The official notice determines required documents and format.",
+          "topic": "SPSC and provincial Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "دستاویزات کی checklist کس بنیاد پر بنانی چاہیے؟",
+              "options": {
+                "A": "A random checklist from another province",
+                "B": "Only documents used by a friend",
+                "C": "No checklist",
+                "D": "The exact documents listed in the current advertisement or call letter"
+              },
+              "explanation": "The official notice determines required documents and format."
+            },
+            "sd": {
+              "question": "دستاويزن جي checklist ڪهڙي بنياد تي ٺاهڻ گهرجي؟",
+              "options": {
+                "A": "A random checklist from another province",
+                "B": "Only documents used by a friend",
+                "C": "No checklist",
+                "D": "The exact documents listed in the current advertisement or call letter"
+              },
+              "explanation": "The official notice determines required documents and format."
+            }
+          }
         }
       ],
       "writtenQuestions": [
@@ -654,6 +926,278 @@
             }
           },
           "topic": "2 Preparation method and professional judgement"
+        },
+        {
+          "question": "Which subject area is a common professional component in Veterinary Officer tests?",
+          "options": {
+            "A": "Veterinary pathology and infectious disease",
+            "B": "Advanced literary criticism only",
+            "C": "Architectural drawing",
+            "D": "Corporate taxation only"
+          },
+          "correctOption": "A",
+          "explanation": "Professional veterinary syllabi commonly include pathology and infectious disease topics.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "Veterinary Officer کے professional test میں کون سا شعبہ عام ہے؟",
+              "options": {
+                "A": "Veterinary pathology and infectious disease",
+                "B": "Advanced literary criticism only",
+                "C": "Architectural drawing",
+                "D": "Corporate taxation only"
+              },
+              "explanation": "Professional veterinary syllabi commonly include pathology and infectious disease topics."
+            },
+            "sd": {
+              "question": "Veterinary Officer جي professional test ۾ ڪهڙو شعبو عام آهي؟",
+              "options": {
+                "A": "Veterinary pathology and infectious disease",
+                "B": "Advanced literary criticism only",
+                "C": "Architectural drawing",
+                "D": "Corporate taxation only"
+              },
+              "explanation": "Professional veterinary syllabi commonly include pathology and infectious disease topics."
+            }
+          }
+        },
+        {
+          "question": "Why are species-specific reference intervals important in clinical pathology?",
+          "options": {
+            "A": "Reference intervals never depend on method",
+            "B": "Normal values can differ between species and laboratories",
+            "C": "All animals have identical blood values",
+            "D": "Only body weight affects every result"
+          },
+          "correctOption": "B",
+          "explanation": "Species and method affect interpretation of laboratory values.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "clinical pathology میں species-specific reference intervals کیوں اہم ہیں؟",
+              "options": {
+                "A": "Reference intervals never depend on method",
+                "B": "Normal values can differ between species and laboratories",
+                "C": "All animals have identical blood values",
+                "D": "Only body weight affects every result"
+              },
+              "explanation": "Species and method affect interpretation of laboratory values."
+            },
+            "sd": {
+              "question": "clinical pathology ۾ species-specific reference intervals ڇو اهم آهن؟",
+              "options": {
+                "A": "Reference intervals never depend on method",
+                "B": "Normal values can differ between species and laboratories",
+                "C": "All animals have identical blood values",
+                "D": "Only body weight affects every result"
+              },
+              "explanation": "Species and method affect interpretation of laboratory values."
+            }
+          }
+        },
+        {
+          "question": "Which test is designed to detect specific nucleic-acid sequences?",
+          "options": {
+            "A": "Gross post-mortem inspection alone",
+            "B": "Feed proximate analysis",
+            "C": "PCR-based molecular test",
+            "D": "Routine auscultation"
+          },
+          "correctOption": "C",
+          "explanation": "PCR amplifies target nucleic acid sequences.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "کون سا ٹیسٹ مخصوص nucleic-acid sequence شناخت کرتا ہے؟",
+              "options": {
+                "A": "Gross post-mortem inspection alone",
+                "B": "Feed proximate analysis",
+                "C": "PCR-based molecular test",
+                "D": "Routine auscultation"
+              },
+              "explanation": "PCR amplifies target nucleic acid sequences."
+            },
+            "sd": {
+              "question": "ڪهڙو test مخصوص nucleic-acid sequence سڃاڻي ٿو؟",
+              "options": {
+                "A": "Gross post-mortem inspection alone",
+                "B": "Feed proximate analysis",
+                "C": "PCR-based molecular test",
+                "D": "Routine auscultation"
+              },
+              "explanation": "PCR amplifies target nucleic acid sequences."
+            }
+          }
+        },
+        {
+          "question": "What is the main role of a differential diagnosis list?",
+          "options": {
+            "A": "Replace clinical history",
+            "B": "Guarantee one diagnosis without evidence",
+            "C": "Choose a treatment without examination",
+            "D": "Organise plausible explanations and guide testing"
+          },
+          "correctOption": "D",
+          "explanation": "Differentials structure clinical reasoning and diagnostic choices.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "Differential diagnosis list کا بنیادی کام کیا ہے؟",
+              "options": {
+                "A": "Replace clinical history",
+                "B": "Guarantee one diagnosis without evidence",
+                "C": "Choose a treatment without examination",
+                "D": "Organise plausible explanations and guide testing"
+              },
+              "explanation": "Differentials structure clinical reasoning and diagnostic choices."
+            },
+            "sd": {
+              "question": "Differential diagnosis list جو بنيادي ڪم ڇا آهي؟",
+              "options": {
+                "A": "Replace clinical history",
+                "B": "Guarantee one diagnosis without evidence",
+                "C": "Choose a treatment without examination",
+                "D": "Organise plausible explanations and guide testing"
+              },
+              "explanation": "Differentials structure clinical reasoning and diagnostic choices."
+            }
+          }
+        },
+        {
+          "question": "Which factor is essential when interpreting a parasitology result?",
+          "options": {
+            "A": "Parasite life cycle, host and sample timing",
+            "B": "Only the sample container shape",
+            "C": "Only the farm's postal code",
+            "D": "The owner's preferred treatment"
+          },
+          "correctOption": "A",
+          "explanation": "Life cycle and sampling context affect test sensitivity and meaning.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "parasitology result سمجھتے وقت کیا ضروری ہے؟",
+              "options": {
+                "A": "Parasite life cycle, host and sample timing",
+                "B": "Only the sample container shape",
+                "C": "Only the farm's postal code",
+                "D": "The owner's preferred treatment"
+              },
+              "explanation": "Life cycle and sampling context affect test sensitivity and meaning."
+            },
+            "sd": {
+              "question": "parasitology result سمجهندي ڇا ضروري آهي؟",
+              "options": {
+                "A": "Parasite life cycle, host and sample timing",
+                "B": "Only the sample container shape",
+                "C": "Only the farm's postal code",
+                "D": "The owner's preferred treatment"
+              },
+              "explanation": "Life cycle and sampling context affect test sensitivity and meaning."
+            }
+          }
+        },
+        {
+          "question": "Which record is useful for assessing reproductive performance in a herd?",
+          "options": {
+            "A": "Only monthly electricity bills",
+            "B": "Breeding dates, pregnancy outcomes and calving records",
+            "C": "Only coat colour",
+            "D": "Only the farm logo"
+          },
+          "correctOption": "B",
+          "explanation": "Reproductive records help assess fertility and herd performance.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "herd کی reproductive performance کے لیے کون سا record مفید ہے؟",
+              "options": {
+                "A": "Only monthly electricity bills",
+                "B": "Breeding dates, pregnancy outcomes and calving records",
+                "C": "Only coat colour",
+                "D": "Only the farm logo"
+              },
+              "explanation": "Reproductive records help assess fertility and herd performance."
+            },
+            "sd": {
+              "question": "herd جي reproductive performance لاءِ ڪهڙو record مفيد آهي؟",
+              "options": {
+                "A": "Only monthly electricity bills",
+                "B": "Breeding dates, pregnancy outcomes and calving records",
+                "C": "Only coat colour",
+                "D": "Only the farm logo"
+              },
+              "explanation": "Reproductive records help assess fertility and herd performance."
+            }
+          }
+        },
+        {
+          "question": "Which is a valid reason for repeating a laboratory test?",
+          "options": {
+            "A": "A different answer is preferred",
+            "B": "The patient has a familiar name",
+            "C": "The sample was unsuitable or the result conflicts with the clinical picture",
+            "D": "The first result is inconvenient"
+          },
+          "correctOption": "C",
+          "explanation": "Poor sample quality or discordant findings may justify repeat testing.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "لیبارٹری ٹیسٹ دوبارہ کب کرنا مناسب ہے؟",
+              "options": {
+                "A": "A different answer is preferred",
+                "B": "The patient has a familiar name",
+                "C": "The sample was unsuitable or the result conflicts with the clinical picture",
+                "D": "The first result is inconvenient"
+              },
+              "explanation": "Poor sample quality or discordant findings may justify repeat testing."
+            },
+            "sd": {
+              "question": "ليبارٽري test ٻيهر ڪڏهن ڪرڻ مناسب آهي؟",
+              "options": {
+                "A": "A different answer is preferred",
+                "B": "The patient has a familiar name",
+                "C": "The sample was unsuitable or the result conflicts with the clinical picture",
+                "D": "The first result is inconvenient"
+              },
+              "explanation": "Poor sample quality or discordant findings may justify repeat testing."
+            }
+          }
+        },
+        {
+          "question": "Which principle guides antimicrobial selection?",
+          "options": {
+            "A": "Use the broadest drug for every condition",
+            "B": "Choose by colour of packaging",
+            "C": "Share leftover medication",
+            "D": "Evidence-based indication, likely agent, susceptibility and veterinary oversight"
+          },
+          "correctOption": "D",
+          "explanation": "Antimicrobial use should be justified and guided by diagnosis and stewardship.",
+          "topic": "FPSC Veterinary Officer recruitment",
+          "translations": {
+            "ur": {
+              "question": "antimicrobial selection کا بنیادی اصول کیا ہے؟",
+              "options": {
+                "A": "Use the broadest drug for every condition",
+                "B": "Choose by colour of packaging",
+                "C": "Share leftover medication",
+                "D": "Evidence-based indication, likely agent, susceptibility and veterinary oversight"
+              },
+              "explanation": "Antimicrobial use should be justified and guided by diagnosis and stewardship."
+            },
+            "sd": {
+              "question": "antimicrobial selection جو بنيادي اصول ڇا آهي؟",
+              "options": {
+                "A": "Use the broadest drug for every condition",
+                "B": "Choose by colour of packaging",
+                "C": "Share leftover medication",
+                "D": "Evidence-based indication, likely agent, susceptibility and veterinary oversight"
+              },
+              "explanation": "Antimicrobial use should be justified and guided by diagnosis and stewardship."
+            }
+          }
         }
       ],
       "writtenQuestions": [
@@ -987,6 +1531,278 @@
             }
           },
           "topic": "2 Preparation method and professional judgement"
+        },
+        {
+          "question": "Which parasite group includes tapeworms?",
+          "options": {
+            "A": "Cestodes",
+            "B": "Nematodes",
+            "C": "Trematodes",
+            "D": "Arthropods"
+          },
+          "correctOption": "A",
+          "explanation": "Tapeworms are cestodes.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "Tapeworms کس parasite group میں آتے ہیں؟",
+              "options": {
+                "A": "Cestodes",
+                "B": "Nematodes",
+                "C": "Trematodes",
+                "D": "Arthropods"
+              },
+              "explanation": "Tapeworms are cestodes."
+            },
+            "sd": {
+              "question": "Tapeworms ڪهڙي parasite group ۾ اچن ٿا؟",
+              "options": {
+                "A": "Cestodes",
+                "B": "Nematodes",
+                "C": "Trematodes",
+                "D": "Arthropods"
+              },
+              "explanation": "Tapeworms are cestodes."
+            }
+          }
+        },
+        {
+          "question": "A vector is an organism that:",
+          "options": {
+            "A": "Sterilises the environment",
+            "B": "Transmits an infectious agent between hosts",
+            "C": "Always causes disease without an agent",
+            "D": "Produces antibodies for the host"
+          },
+          "correctOption": "B",
+          "explanation": "Vectors transmit pathogens between hosts.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "Vector سے کیا مراد ہے؟",
+              "options": {
+                "A": "Sterilises the environment",
+                "B": "Transmits an infectious agent between hosts",
+                "C": "Always causes disease without an agent",
+                "D": "Produces antibodies for the host"
+              },
+              "explanation": "Vectors transmit pathogens between hosts."
+            },
+            "sd": {
+              "question": "Vector مان ڇا مراد آهي؟",
+              "options": {
+                "A": "Sterilises the environment",
+                "B": "Transmits an infectious agent between hosts",
+                "C": "Always causes disease without an agent",
+                "D": "Produces antibodies for the host"
+              },
+              "explanation": "Vectors transmit pathogens between hosts."
+            }
+          }
+        },
+        {
+          "question": "Which practice reduces antimicrobial resistance pressure?",
+          "options": {
+            "A": "Share incomplete courses",
+            "B": "Use the same drug in every species without review",
+            "C": "Avoid unnecessary antimicrobial use and follow stewardship",
+            "D": "Use antibiotics for viral infections routinely"
+          },
+          "correctOption": "C",
+          "explanation": "Prudent antimicrobial use reduces selection pressure for resistance.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "antimicrobial resistance کا دباؤ کیسے کم ہوتا ہے؟",
+              "options": {
+                "A": "Share incomplete courses",
+                "B": "Use the same drug in every species without review",
+                "C": "Avoid unnecessary antimicrobial use and follow stewardship",
+                "D": "Use antibiotics for viral infections routinely"
+              },
+              "explanation": "Prudent antimicrobial use reduces selection pressure for resistance."
+            },
+            "sd": {
+              "question": "antimicrobial resistance جو دٻاءُ ڪيئن گهٽجي ٿو؟",
+              "options": {
+                "A": "Share incomplete courses",
+                "B": "Use the same drug in every species without review",
+                "C": "Avoid unnecessary antimicrobial use and follow stewardship",
+                "D": "Use antibiotics for viral infections routinely"
+              },
+              "explanation": "Prudent antimicrobial use reduces selection pressure for resistance."
+            }
+          }
+        },
+        {
+          "question": "Which is a common clinical chemistry sample type?",
+          "options": {
+            "A": "Hoof trimming debris only",
+            "B": "Feed pellet alone",
+            "C": "Hair colour swab",
+            "D": "Serum or plasma"
+          },
+          "correctOption": "D",
+          "explanation": "Serum or plasma is used for many clinical chemistry tests.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "clinical chemistry کے لیے عام sample کیا ہے؟",
+              "options": {
+                "A": "Hoof trimming debris only",
+                "B": "Feed pellet alone",
+                "C": "Hair colour swab",
+                "D": "Serum or plasma"
+              },
+              "explanation": "Serum or plasma is used for many clinical chemistry tests."
+            },
+            "sd": {
+              "question": "clinical chemistry لاءِ عام sample ڪهڙو آهي؟",
+              "options": {
+                "A": "Hoof trimming debris only",
+                "B": "Feed pellet alone",
+                "C": "Hair colour swab",
+                "D": "Serum or plasma"
+              },
+              "explanation": "Serum or plasma is used for many clinical chemistry tests."
+            }
+          }
+        },
+        {
+          "question": "Which nutrient is essential for protein synthesis?",
+          "options": {
+            "A": "Amino acids",
+            "B": "Bile pigments",
+            "C": "Uric acid",
+            "D": "Carbon dioxide"
+          },
+          "correctOption": "A",
+          "explanation": "Amino acids are the building blocks of proteins.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "protein synthesis کے لیے کیا ضروری ہے؟",
+              "options": {
+                "A": "Amino acids",
+                "B": "Bile pigments",
+                "C": "Uric acid",
+                "D": "Carbon dioxide"
+              },
+              "explanation": "Amino acids are the building blocks of proteins."
+            },
+            "sd": {
+              "question": "protein synthesis لاءِ ڇا ضروري آهي؟",
+              "options": {
+                "A": "Amino acids",
+                "B": "Bile pigments",
+                "C": "Uric acid",
+                "D": "Carbon dioxide"
+              },
+              "explanation": "Amino acids are the building blocks of proteins."
+            }
+          }
+        },
+        {
+          "question": "A vaccine primarily aims to:",
+          "options": {
+            "A": "Guarantee lifelong protection in every animal",
+            "B": "Prime immune protection against a specific infectious agent",
+            "C": "Treat every active infection immediately",
+            "D": "Replace all biosecurity"
+          },
+          "correctOption": "B",
+          "explanation": "Vaccines stimulate specific immune responses; protection varies by product and host.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "ویکسین کا بنیادی مقصد کیا ہے؟",
+              "options": {
+                "A": "Guarantee lifelong protection in every animal",
+                "B": "Prime immune protection against a specific infectious agent",
+                "C": "Treat every active infection immediately",
+                "D": "Replace all biosecurity"
+              },
+              "explanation": "Vaccines stimulate specific immune responses; protection varies by product and host."
+            },
+            "sd": {
+              "question": "Vaccine جو بنيادي مقصد ڇا آهي؟",
+              "options": {
+                "A": "Guarantee lifelong protection in every animal",
+                "B": "Prime immune protection against a specific infectious agent",
+                "C": "Treat every active infection immediately",
+                "D": "Replace all biosecurity"
+              },
+              "explanation": "Vaccines stimulate specific immune responses; protection varies by product and host."
+            }
+          }
+        },
+        {
+          "question": "Which pathology term means cell death with tissue injury and inflammation?",
+          "options": {
+            "A": "Hyperplasia",
+            "B": "Metaplasia",
+            "C": "Necrosis",
+            "D": "Hypertrophy"
+          },
+          "correctOption": "C",
+          "explanation": "Necrosis is cell death associated with membrane damage and inflammation.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "بافت کی چوٹ اور سوزش کے ساتھ cell death کو کیا کہتے ہیں؟",
+              "options": {
+                "A": "Hyperplasia",
+                "B": "Metaplasia",
+                "C": "Necrosis",
+                "D": "Hypertrophy"
+              },
+              "explanation": "Necrosis is cell death associated with membrane damage and inflammation."
+            },
+            "sd": {
+              "question": "بافت جي زخم ۽ سوزش سان cell death کي ڇا چئبو آهي؟",
+              "options": {
+                "A": "Hyperplasia",
+                "B": "Metaplasia",
+                "C": "Necrosis",
+                "D": "Hypertrophy"
+              },
+              "explanation": "Necrosis is cell death associated with membrane damage and inflammation."
+            }
+          }
+        },
+        {
+          "question": "Which finding should prompt urgent veterinary assessment?",
+          "options": {
+            "A": "A normal appetite",
+            "B": "A clean water trough",
+            "C": "A routine weight record",
+            "D": "Severe respiratory distress or collapse"
+          },
+          "correctOption": "D",
+          "explanation": "Respiratory distress and collapse are emergency warning signs.",
+          "topic": "Professional veterinary sciences question bank",
+          "translations": {
+            "ur": {
+              "question": "کون سی علامت فوری ویٹرنری جائزہ چاہتی ہے؟",
+              "options": {
+                "A": "A normal appetite",
+                "B": "A clean water trough",
+                "C": "A routine weight record",
+                "D": "Severe respiratory distress or collapse"
+              },
+              "explanation": "Respiratory distress and collapse are emergency warning signs."
+            },
+            "sd": {
+              "question": "ڪهڙي علامت فوري ويٽرنري جائزو گهري ٿي؟",
+              "options": {
+                "A": "A normal appetite",
+                "B": "A clean water trough",
+                "C": "A routine weight record",
+                "D": "Severe respiratory distress or collapse"
+              },
+              "explanation": "Respiratory distress and collapse are emergency warning signs."
+            }
+          }
         }
       ],
       "writtenQuestions": [
@@ -1320,6 +2136,278 @@
             }
           },
           "topic": "2 Preparation method and professional judgement"
+        },
+        {
+          "question": "Which is an example of indirect disease transmission?",
+          "options": {
+            "A": "Contaminated equipment or fomites",
+            "B": "Direct animal-to-animal contact only",
+            "C": "Inherited coat colour",
+            "D": "Normal digestion"
+          },
+          "correctOption": "A",
+          "explanation": "Fomites can carry infectious agents between hosts.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "Indirect transmission کی مثال کیا ہے؟",
+              "options": {
+                "A": "Contaminated equipment or fomites",
+                "B": "Direct animal-to-animal contact only",
+                "C": "Inherited coat colour",
+                "D": "Normal digestion"
+              },
+              "explanation": "Fomites can carry infectious agents between hosts."
+            },
+            "sd": {
+              "question": "Indirect transmission جو مثال ڇا آهي؟",
+              "options": {
+                "A": "Contaminated equipment or fomites",
+                "B": "Direct animal-to-animal contact only",
+                "C": "Inherited coat colour",
+                "D": "Normal digestion"
+              },
+              "explanation": "Fomites can carry infectious agents between hosts."
+            }
+          }
+        },
+        {
+          "question": "Why is visitor access control used on farms?",
+          "options": {
+            "A": "To avoid keeping records",
+            "B": "To reduce pathogen introduction and spread",
+            "C": "To increase unnecessary movement",
+            "D": "To replace vaccination"
+          },
+          "correctOption": "B",
+          "explanation": "Access control is part of farm biosecurity.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "فارم پر visitor access control کیوں ہوتا ہے؟",
+              "options": {
+                "A": "To avoid keeping records",
+                "B": "To reduce pathogen introduction and spread",
+                "C": "To increase unnecessary movement",
+                "D": "To replace vaccination"
+              },
+              "explanation": "Access control is part of farm biosecurity."
+            },
+            "sd": {
+              "question": "فارم تي visitor access control ڇو هوندو آهي؟",
+              "options": {
+                "A": "To avoid keeping records",
+                "B": "To reduce pathogen introduction and spread",
+                "C": "To increase unnecessary movement",
+                "D": "To replace vaccination"
+              },
+              "explanation": "Access control is part of farm biosecurity."
+            }
+          }
+        },
+        {
+          "question": "Which record helps detect a developing poultry health problem?",
+          "options": {
+            "A": "Only staff leave records",
+            "B": "Only egg carton colour",
+            "C": "Daily mortality, feed and water intake",
+            "D": "Only annual building repairs"
+          },
+          "correctOption": "C",
+          "explanation": "Changes in mortality, intake and production can signal flock problems.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "پولٹری میں صحت کے مسئلے کا پتہ کون سا record دیتا ہے؟",
+              "options": {
+                "A": "Only staff leave records",
+                "B": "Only egg carton colour",
+                "C": "Daily mortality, feed and water intake",
+                "D": "Only annual building repairs"
+              },
+              "explanation": "Changes in mortality, intake and production can signal flock problems."
+            },
+            "sd": {
+              "question": "Poultry ۾ صحت جي مسئلي جو پتو ڪهڙو record ڏئي ٿو؟",
+              "options": {
+                "A": "Only staff leave records",
+                "B": "Only egg carton colour",
+                "C": "Daily mortality, feed and water intake",
+                "D": "Only annual building repairs"
+              },
+              "explanation": "Changes in mortality, intake and production can signal flock problems."
+            }
+          }
+        },
+        {
+          "question": "Which is an important milk hygiene control?",
+          "options": {
+            "A": "Leaving milk warm for extended periods",
+            "B": "Using visibly dirty containers",
+            "C": "Mixing rejected milk into saleable milk",
+            "D": "Cleaning milking equipment and rapid cooling"
+          },
+          "correctOption": "D",
+          "explanation": "Equipment sanitation and cooling reduce contamination and microbial growth.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "دودھ کی صفائی کا اہم کنٹرول کیا ہے؟",
+              "options": {
+                "A": "Leaving milk warm for extended periods",
+                "B": "Using visibly dirty containers",
+                "C": "Mixing rejected milk into saleable milk",
+                "D": "Cleaning milking equipment and rapid cooling"
+              },
+              "explanation": "Equipment sanitation and cooling reduce contamination and microbial growth."
+            },
+            "sd": {
+              "question": "کير جي صفائي جو اهم ڪنٽرول ڇا آهي؟",
+              "options": {
+                "A": "Leaving milk warm for extended periods",
+                "B": "Using visibly dirty containers",
+                "C": "Mixing rejected milk into saleable milk",
+                "D": "Cleaning milking equipment and rapid cooling"
+              },
+              "explanation": "Equipment sanitation and cooling reduce contamination and microbial growth."
+            }
+          }
+        },
+        {
+          "question": "What is the main purpose of disease surveillance?",
+          "options": {
+            "A": "Detect patterns and changes in disease occurrence",
+            "B": "Guarantee that no disease exists",
+            "C": "Replace clinical diagnosis in every animal",
+            "D": "Calculate farm profit only"
+          },
+          "correctOption": "A",
+          "explanation": "Surveillance monitors disease patterns to support prevention and response.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "disease surveillance کا بنیادی مقصد کیا ہے؟",
+              "options": {
+                "A": "Detect patterns and changes in disease occurrence",
+                "B": "Guarantee that no disease exists",
+                "C": "Replace clinical diagnosis in every animal",
+                "D": "Calculate farm profit only"
+              },
+              "explanation": "Surveillance monitors disease patterns to support prevention and response."
+            },
+            "sd": {
+              "question": "disease surveillance جو بنيادي مقصد ڇا آهي؟",
+              "options": {
+                "A": "Detect patterns and changes in disease occurrence",
+                "B": "Guarantee that no disease exists",
+                "C": "Replace clinical diagnosis in every animal",
+                "D": "Calculate farm profit only"
+              },
+              "explanation": "Surveillance monitors disease patterns to support prevention and response."
+            }
+          }
+        },
+        {
+          "question": "Which action supports animal welfare during handling?",
+          "options": {
+            "A": "Crowd animals unnecessarily",
+            "B": "Use low-stress, species-appropriate handling and trained personnel",
+            "C": "Use force regardless of response",
+            "D": "Ignore signs of distress"
+          },
+          "correctOption": "B",
+          "explanation": "Low-stress handling reduces fear, injury and distress.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "جانور کو سنبھالتے وقت welfare کیسے بہتر ہوتی ہے؟",
+              "options": {
+                "A": "Crowd animals unnecessarily",
+                "B": "Use low-stress, species-appropriate handling and trained personnel",
+                "C": "Use force regardless of response",
+                "D": "Ignore signs of distress"
+              },
+              "explanation": "Low-stress handling reduces fear, injury and distress."
+            },
+            "sd": {
+              "question": "جانور کي سنڀاليندي welfare ڪيئن بهتر ٿئي ٿي؟",
+              "options": {
+                "A": "Crowd animals unnecessarily",
+                "B": "Use low-stress, species-appropriate handling and trained personnel",
+                "C": "Use force regardless of response",
+                "D": "Ignore signs of distress"
+              },
+              "explanation": "Low-stress handling reduces fear, injury and distress."
+            }
+          }
+        },
+        {
+          "question": "Why are farm treatment records important?",
+          "options": {
+            "A": "They guarantee zero disease",
+            "B": "They are needed only for tax",
+            "C": "Traceability, withdrawal periods and herd-health review",
+            "D": "They replace diagnosis"
+          },
+          "correctOption": "C",
+          "explanation": "Treatment records support food safety, follow-up and management.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "فارم پر علاج کے records کیوں اہم ہیں؟",
+              "options": {
+                "A": "They guarantee zero disease",
+                "B": "They are needed only for tax",
+                "C": "Traceability, withdrawal periods and herd-health review",
+                "D": "They replace diagnosis"
+              },
+              "explanation": "Treatment records support food safety, follow-up and management."
+            },
+            "sd": {
+              "question": "فارم تي علاج جا records ڇو اهم آهن؟",
+              "options": {
+                "A": "They guarantee zero disease",
+                "B": "They are needed only for tax",
+                "C": "Traceability, withdrawal periods and herd-health review",
+                "D": "They replace diagnosis"
+              },
+              "explanation": "Treatment records support food safety, follow-up and management."
+            }
+          }
+        },
+        {
+          "question": "Which step is appropriate after a suspected notifiable disease is identified?",
+          "options": {
+            "A": "Wait until animals recover before checking",
+            "B": "Move animals to another district",
+            "C": "Publish unverified details online",
+            "D": "Follow current legal reporting and authority guidance"
+          },
+          "correctOption": "D",
+          "explanation": "Notifiable disease reporting must follow current jurisdictional requirements.",
+          "topic": "Livestock, poultry, One Health and public service",
+          "translations": {
+            "ur": {
+              "question": "قابلِ اطلاع بیماری کے شبہے میں کیا کرنا چاہیے؟",
+              "options": {
+                "A": "Wait until animals recover before checking",
+                "B": "Move animals to another district",
+                "C": "Publish unverified details online",
+                "D": "Follow current legal reporting and authority guidance"
+              },
+              "explanation": "Notifiable disease reporting must follow current jurisdictional requirements."
+            },
+            "sd": {
+              "question": "قابلِ اطلاع بيماري جي شڪ ۾ ڇا ڪرڻ گهرجي؟",
+              "options": {
+                "A": "Wait until animals recover before checking",
+                "B": "Move animals to another district",
+                "C": "Publish unverified details online",
+                "D": "Follow current legal reporting and authority guidance"
+              },
+              "explanation": "Notifiable disease reporting must follow current jurisdictional requirements."
+            }
+          }
         }
       ],
       "writtenQuestions": [
@@ -1653,6 +2741,278 @@
             }
           },
           "topic": "2 Preparation method and professional judgement"
+        },
+        {
+          "question": "Choose the correct sentence:",
+          "options": {
+            "A": "The committee has published the syllabus.",
+            "B": "The committee have publish the syllabus.",
+            "C": "The committee publishing the syllabus yesterday.",
+            "D": "The committee has publish the syllabus."
+          },
+          "correctOption": "A",
+          "explanation": "A singular collective subject takes has in this sentence.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "درست جملہ منتخب کریں۔",
+              "options": {
+                "A": "The committee has published the syllabus.",
+                "B": "The committee have publish the syllabus.",
+                "C": "The committee publishing the syllabus yesterday.",
+                "D": "The committee has publish the syllabus."
+              },
+              "explanation": "A singular collective subject takes has in this sentence."
+            },
+            "sd": {
+              "question": "صحيح جملو چونڊيو.",
+              "options": {
+                "A": "The committee has published the syllabus.",
+                "B": "The committee have publish the syllabus.",
+                "C": "The committee publishing the syllabus yesterday.",
+                "D": "The committee has publish the syllabus."
+              },
+              "explanation": "A singular collective subject takes has in this sentence."
+            }
+          }
+        },
+        {
+          "question": "The antonym of 'adequate' is:",
+          "options": {
+            "A": "Appropriate",
+            "B": "Insufficient",
+            "C": "Sufficient",
+            "D": "Suitable"
+          },
+          "correctOption": "B",
+          "explanation": "Insufficient is the opposite of adequate.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "adequate کا متضاد کیا ہے؟",
+              "options": {
+                "A": "Appropriate",
+                "B": "Insufficient",
+                "C": "Sufficient",
+                "D": "Suitable"
+              },
+              "explanation": "Insufficient is the opposite of adequate."
+            },
+            "sd": {
+              "question": "adequate جو ابتڙ ڇا آهي؟",
+              "options": {
+                "A": "Appropriate",
+                "B": "Insufficient",
+                "C": "Sufficient",
+                "D": "Suitable"
+              },
+              "explanation": "Insufficient is the opposite of adequate."
+            }
+          }
+        },
+        {
+          "question": "A test has 80 questions and a candidate answers 60 correctly. Accuracy is:",
+          "options": {
+            "A": "80%",
+            "B": "85%",
+            "C": "75%",
+            "D": "60%"
+          },
+          "correctOption": "C",
+          "explanation": "60 divided by 80 multiplied by 100 equals 75%.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "80 سوالوں میں 60 درست ہوں تو accuracy کتنی ہے؟",
+              "options": {
+                "A": "80%",
+                "B": "85%",
+                "C": "75%",
+                "D": "60%"
+              },
+              "explanation": "60 divided by 80 multiplied by 100 equals 75%."
+            },
+            "sd": {
+              "question": "80 سوالن مان 60 صحيح هجن ته accuracy ڪيتري آهي؟",
+              "options": {
+                "A": "80%",
+                "B": "85%",
+                "C": "75%",
+                "D": "60%"
+              },
+              "explanation": "60 divided by 80 multiplied by 100 equals 75%."
+            }
+          }
+        },
+        {
+          "question": "The mean of 4, 6, 8 and 10 is:",
+          "options": {
+            "A": "6",
+            "B": "8",
+            "C": "9",
+            "D": "7"
+          },
+          "correctOption": "D",
+          "explanation": "The sum is 28 and dividing by four gives 7.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "4، 6، 8 اور 10 کا mean کیا ہے؟",
+              "options": {
+                "A": "6",
+                "B": "8",
+                "C": "9",
+                "D": "7"
+              },
+              "explanation": "The sum is 28 and dividing by four gives 7."
+            },
+            "sd": {
+              "question": "4، 6، 8 ۽ 10 جو mean ڪيترو آهي؟",
+              "options": {
+                "A": "6",
+                "B": "8",
+                "C": "9",
+                "D": "7"
+              },
+              "explanation": "The sum is 28 and dividing by four gives 7."
+            }
+          }
+        },
+        {
+          "question": "Which device is primarily used to connect a computer to a network?",
+          "options": {
+            "A": "Network interface card",
+            "B": "Printer cartridge",
+            "C": "Monitor stand",
+            "D": "Power supply fan"
+          },
+          "correctOption": "A",
+          "explanation": "A network interface card provides network connectivity.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "کمپیوٹر کو network سے جوڑنے کے لیے کون سا device استعمال ہوتا ہے؟",
+              "options": {
+                "A": "Network interface card",
+                "B": "Printer cartridge",
+                "C": "Monitor stand",
+                "D": "Power supply fan"
+              },
+              "explanation": "A network interface card provides network connectivity."
+            },
+            "sd": {
+              "question": "ڪمپيوٽر کي network سان ڳنڍڻ لاءِ ڪهڙو device استعمال ٿئي ٿو؟",
+              "options": {
+                "A": "Network interface card",
+                "B": "Printer cartridge",
+                "C": "Monitor stand",
+                "D": "Power supply fan"
+              },
+              "explanation": "A network interface card provides network connectivity."
+            }
+          }
+        },
+        {
+          "question": "Which source is best for verifying a current government policy update?",
+          "options": {
+            "A": "A five-year-old study guide",
+            "B": "The responsible official department or government publication",
+            "C": "An undated forwarded image",
+            "D": "An anonymous comment"
+          },
+          "correctOption": "B",
+          "explanation": "Official and dated government publications are the strongest verification source.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "حکومتی پالیسی کی تازہ update کہاں verify کرنی چاہیے؟",
+              "options": {
+                "A": "A five-year-old study guide",
+                "B": "The responsible official department or government publication",
+                "C": "An undated forwarded image",
+                "D": "An anonymous comment"
+              },
+              "explanation": "Official and dated government publications are the strongest verification source."
+            },
+            "sd": {
+              "question": "حڪومتي پاليسي جي نئين update ڪٿي verify ڪرڻ گهرجي؟",
+              "options": {
+                "A": "A five-year-old study guide",
+                "B": "The responsible official department or government publication",
+                "C": "An undated forwarded image",
+                "D": "An anonymous comment"
+              },
+              "explanation": "Official and dated government publications are the strongest verification source."
+            }
+          }
+        },
+        {
+          "question": "In an interview, a strong example should explain:",
+          "options": {
+            "A": "Only an unsupported claim",
+            "B": "Another person's private information",
+            "C": "The situation, your role, actions and outcome",
+            "D": "Only the job title"
+          },
+          "correctOption": "C",
+          "explanation": "A structured example demonstrates evidence and personal contribution.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "انٹرویو میں مضبوط مثال کیسے بیان کریں؟",
+              "options": {
+                "A": "Only an unsupported claim",
+                "B": "Another person's private information",
+                "C": "The situation, your role, actions and outcome",
+                "D": "Only the job title"
+              },
+              "explanation": "A structured example demonstrates evidence and personal contribution."
+            },
+            "sd": {
+              "question": "Interview ۾ مضبوط مثال ڪيئن بيان ڪجي؟",
+              "options": {
+                "A": "Only an unsupported claim",
+                "B": "Another person's private information",
+                "C": "The situation, your role, actions and outcome",
+                "D": "Only the job title"
+              },
+              "explanation": "A structured example demonstrates evidence and personal contribution."
+            }
+          }
+        },
+        {
+          "question": "If a question is unclear in a written test, the best first step is to:",
+          "options": {
+            "A": "Select the longest option automatically",
+            "B": "Ignore all instructions",
+            "C": "Change answers randomly",
+            "D": "Read it again carefully and identify exactly what is being asked"
+          },
+          "correctOption": "D",
+          "explanation": "Careful reading reduces avoidable errors.",
+          "topic": "English, general ability, interview and timed mocks",
+          "translations": {
+            "ur": {
+              "question": "اگر ٹیسٹ کا سوال واضح نہ ہو تو پہلا قدم کیا ہے؟",
+              "options": {
+                "A": "Select the longest option automatically",
+                "B": "Ignore all instructions",
+                "C": "Change answers randomly",
+                "D": "Read it again carefully and identify exactly what is being asked"
+              },
+              "explanation": "Careful reading reduces avoidable errors."
+            },
+            "sd": {
+              "question": "جيڪڏهن test جو سوال صاف نه هجي ته پهريون قدم ڇا آهي؟",
+              "options": {
+                "A": "Select the longest option automatically",
+                "B": "Ignore all instructions",
+                "C": "Change answers randomly",
+                "D": "Read it again carefully and identify exactly what is being asked"
+              },
+              "explanation": "Careful reading reduces avoidable errors."
+            }
+          }
         }
       ],
       "writtenQuestions": [
