@@ -2,7 +2,7 @@
   "id": "dvm-semester-4-veterinary-core",
   "title": "DVM Semester 4 — Feed, Toxicology, Bacteriology and Systemic Pathology",
   "description": "PVMC DVM 2020 semester 4 subject map and foundation lessons: Livestock Feed Resources and Forage Conservation; Veterinary Chemotherapy and Toxicology; Veterinary Bacteriology and Mycology; Systemic Veterinary Pathology; Veterinary Helminthology; Animal Breeding and Genetics-I. Includes bilingual explanations, practical learning guidance and original assessment practice.",
-  "version": "3",
+  "version": "4",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "Pakistan Veterinary Medical Council / HEC National Curriculum Revision Committee",
@@ -61,6 +61,60 @@
           "explanations": {
             "ur": "## سبق کے مقاصد\nBreeding, genetics and practical records کے بنیادی تصورات سمجھیں اور پیشہ ورانہ ویٹرنری عمل سے جوڑیں۔\n\n## سبق\nAnimal breeding وراثتی فرق سے مطلوبہ خصوصیات بہتر بناتی ہے، مگر صحت، فلاح اور genetic diversity کا خیال ضروری ہے۔ Phenotype، genotype اور environment سے متاثر ہوتا ہے۔ Heritability کسی آبادی میں variation کے جینیاتی حصے کو ظاہر کرتی ہے۔\n\n## عملی مطالعہ اور جائزہ\nمنظور شدہ case studies، models، تیار شدہ records یا زیرِ نگرانی demonstrations استعمال کریں۔ نوع، حالات، طریقہ اور نتائج درج کریں۔ جانوروں کی فلاح، biosecurity، PPE اور رازداری کا خیال رکھیں۔ ہر clinical procedure کے لیے تربیت اور اہل ماہر کی براہِ راست نگرانی ضروری ہے۔\n\n## دہرائی\nپانچ اصطلاحات کی تعریف کریں اور case-based سوال حل کریں۔",
             "sd": "## سبق جا مقصد\nBreeding, genetics and practical records جا بنيادي تصور سمجهو ۽ ويٽرنري ڪم سان ڳنڍيو.\n\n## سبق\nAnimal breeding وراثتي فرق وسيلي خاصيتون بهتر ڪري ٿي، پر صحت، ڀلائي ۽ genetic diversity اهم آهن. Phenotype، genotype ۽ environment سان ٺهي ٿو. Heritability آباديءَ ۾ variation جي جينياتي حصي کي ظاهر ڪري ٿي.\n\n## عملي سکيا ۽ جائزو\nمنظور ٿيل case studies، models، تيار records يا نگراني هيٺ demonstrations استعمال ڪريو. نوع، حالتون، طريقو ۽ نتيجا لکو. جانورن جي ڀلائي، biosecurity، PPE ۽ رازداري جو خيال رکو. هر clinical procedure لاءِ تربيت ۽ ماهر جي سڌي نگراني ضروري آهي.\n\n## ورجاءُ\nپنج اصطلاحن جون وصفون ڏيو ۽ case-based سوال حل ڪريو."
+          }
+        },
+        {
+          "title": "Subject module — Livestock Feed Resources and Forage Conservation",
+          "type": "text",
+          "content": "## Subject focus\nCompare pasture, cultivated forage and crop residues by dry matter, fibre, digestibility and contamination risk. Hay is conserved by drying; silage relies on controlled anaerobic fermentation. Forage quality changes with species, maturity, harvest and storage.\n\n## Practical learning outcomes\nUse representative feed sampling, label the source and date, inspect moisture and mould, and calculate dry matter with an approved teaching method.\n\n## Assessment task\nPrepare a one-page subject summary, define key terminology and explain how the topic informs animal health, production, welfare or public health. Follow official course outlines and supervised practical manuals.",
+          "explanations": {
+            "ur": "## مضمون کا خلاصہ\nچراگاہ، کاشت شدہ چارے اور فصلوں کی باقیات کا dry matter، fibre اور digestibility کے لحاظ سے موازنہ کریں۔ Hay خشک کرکے اور silage anaerobic fermentation سے محفوظ ہوتا ہے۔\n\n## عملی مطالعہ\nنمونے درست لیں، source/date لکھیں اور نمی و پھپھوندی کا جائزہ لیں۔\n\n## جائزہ\nایک صفحے کا خلاصہ بنائیں، اصطلاحات کی تعریف کریں اور جانوروں کی صحت، پیداوار یا فلاح سے تعلق واضح کریں۔ منظور شدہ course outline اور نگرانی والے practical manuals پر عمل کریں۔",
+            "sd": "## مضمون جو خلاصو\nچراگاه، پوکيل چارو ۽ فصلن جي باقيات جو dry matter، fibre ۽ digestibility موجب ڀيٽ ڪريو. Hay سڪائي ۽ silage anaerobic fermentation سان محفوظ ٿئي ٿو.\n\n## عملي سکيا\nنمونا صحيح وٺو، source/date لکو ۽ نمي ۽ ڦڦوند جو جائزو وٺو.\n\n## جائزو\nهڪ صفحي جو خلاصو ٺاهيو، اصطلاحن جون وصفون ڏيو ۽ جانورن جي صحت، پيداوار يا ڀلائي سان لاڳاپو واضح ڪريو. منظور ٿيل course outline ۽ نگراني هيٺ practical manuals تي عمل ڪريو."
+          }
+        },
+        {
+          "title": "Subject module — Veterinary Chemotherapy and Toxicology",
+          "type": "text",
+          "content": "## Subject focus\nStudy antimicrobial and antiparasitic drug classes, pharmacokinetics, adverse effects, interactions and withdrawal periods. Toxicology evaluates harmful substances by exposure route, dose, timing and host susceptibility; suspected poisoning is an urgent veterinary matter.\n\n## Practical learning outcomes\nUse case scenarios and drug-label interpretation; never calculate or administer a real animal dose without qualified veterinary direction.\n\n## Assessment task\nPrepare a one-page subject summary, define key terminology and explain how the topic informs animal health, production, welfare or public health. Follow official course outlines and supervised practical manuals.",
+          "explanations": {
+            "ur": "## مضمون کا خلاصہ\nantimicrobial اور antiparasitic ادویات، pharmacokinetics، adverse effects اور withdrawal periods پڑھیں۔ Toxicology میں زہریلے مادّے، مقدار، راستہ اور وقت اہم ہیں۔\n\n## عملی مطالعہ\ndrug label اور case scenarios پڑھیں؛ اہل ویٹرنری ہدایت کے بغیر dose نہ دیں۔\n\n## جائزہ\nایک صفحے کا خلاصہ بنائیں، اصطلاحات کی تعریف کریں اور جانوروں کی صحت، پیداوار یا فلاح سے تعلق واضح کریں۔ منظور شدہ course outline اور نگرانی والے practical manuals پر عمل کریں۔",
+            "sd": "## مضمون جو خلاصو\nantimicrobial ۽ antiparasitic دوائون، pharmacokinetics، adverse effects ۽ withdrawal periods پڙهو. Toxicology ۾ زهريلو مادو، مقدار، رستو ۽ وقت اهم آهن.\n\n## عملي سکيا\ndrug label ۽ case scenarios پڙهو؛ ماهر جي هدايت کان سواءِ dose نه ڏيو.\n\n## جائزو\nهڪ صفحي جو خلاصو ٺاهيو، اصطلاحن جون وصفون ڏيو ۽ جانورن جي صحت، پيداوار يا ڀلائي سان لاڳاپو واضح ڪريو. منظور ٿيل course outline ۽ نگراني هيٺ practical manuals تي عمل ڪريو."
+          }
+        },
+        {
+          "title": "Subject module — Veterinary Bacteriology and Mycology",
+          "type": "text",
+          "content": "## Subject focus\nCompare bacterial and fungal cell structure, growth and pathogenic mechanisms. Diagnostic approaches include microscopy, culture, biochemical identification and molecular assays, each with sampling and interpretation limitations.\n\n## Practical learning outcomes\nUse prepared slides, approved non-pathogenic teaching material and aseptic demonstrations in an authorised laboratory.\n\n## Assessment task\nPrepare a one-page subject summary, define key terminology and explain how the topic informs animal health, production, welfare or public health. Follow official course outlines and supervised practical manuals.",
+          "explanations": {
+            "ur": "## مضمون کا خلاصہ\nبیکٹیریا اور فنجائی کی ساخت، افزائش اور بیماری پیدا کرنے کے طریقوں کا موازنہ کریں۔ تشخیص میں microscopy، culture اور molecular tests شامل ہیں۔\n\n## عملی مطالعہ\nمنظور شدہ slides اور محفوظ تدریسی مواد استعمال کریں۔\n\n## جائزہ\nایک صفحے کا خلاصہ بنائیں، اصطلاحات کی تعریف کریں اور جانوروں کی صحت، پیداوار یا فلاح سے تعلق واضح کریں۔ منظور شدہ course outline اور نگرانی والے practical manuals پر عمل کریں۔",
+            "sd": "## مضمون جو خلاصو\nبيڪٽيريا ۽ فنجائي جي بناوت، واڌ ۽ بيماري پيدا ڪرڻ جي طريقن جو ڀيٽ ڪريو. تشخيص ۾ microscopy، culture ۽ molecular tests شامل آهن.\n\n## عملي سکيا\nمنظور ٿيل slides ۽ محفوظ تدريسي مواد استعمال ڪريو.\n\n## جائزو\nهڪ صفحي جو خلاصو ٺاهيو، اصطلاحن جون وصفون ڏيو ۽ جانورن جي صحت، پيداوار يا ڀلائي سان لاڳاپو واضح ڪريو. منظور ٿيل course outline ۽ نگراني هيٺ practical manuals تي عمل ڪريو."
+          }
+        },
+        {
+          "title": "Subject module — Systemic Veterinary Pathology",
+          "type": "text",
+          "content": "## Subject focus\nRelate organ-specific lesions to mechanisms such as degeneration, necrosis, inflammation, vascular injury and neoplasia. Describe lesions objectively before proposing a cause and correlate gross findings with histopathology.\n\n## Practical learning outcomes\nPractise lesion description on approved images and prepared slides; distinguish observation from interpretation.\n\n## Assessment task\nPrepare a one-page subject summary, define key terminology and explain how the topic informs animal health, production, welfare or public health. Follow official course outlines and supervised practical manuals.",
+          "explanations": {
+            "ur": "## مضمون کا خلاصہ\nاعضا کے lesions کو degeneration، necrosis، inflammation اور vascular injury جیسے mechanisms سے جوڑیں۔ سبب بتانے سے پہلے lesion کی غیر جانب دار وضاحت کریں۔\n\n## عملی مطالعہ\nمنظور شدہ تصاویر اور slides پر lesion description کی مشق کریں۔\n\n## جائزہ\nایک صفحے کا خلاصہ بنائیں، اصطلاحات کی تعریف کریں اور جانوروں کی صحت، پیداوار یا فلاح سے تعلق واضح کریں۔ منظور شدہ course outline اور نگرانی والے practical manuals پر عمل کریں۔",
+            "sd": "## مضمون جو خلاصو\nعضون جي lesions کي degeneration، necrosis، inflammation ۽ vascular injury جهڙن mechanisms سان ڳنڍيو. سبب ٻڌائڻ کان اڳ lesion جي غيرجانبدار وضاحت ڪريو.\n\n## عملي سکيا\nمنظور ٿيل تصويرن ۽ slides تي lesion description جي مشق ڪريو.\n\n## جائزو\nهڪ صفحي جو خلاصو ٺاهيو، اصطلاحن جون وصفون ڏيو ۽ جانورن جي صحت، پيداوار يا ڀلائي سان لاڳاپو واضح ڪريو. منظور ٿيل course outline ۽ نگراني هيٺ practical manuals تي عمل ڪريو."
+          }
+        },
+        {
+          "title": "Subject module — Veterinary Helminthology",
+          "type": "text",
+          "content": "## Subject focus\nStudy nematodes, cestodes and trematodes, their morphology, life cycles, hosts and disease effects. Control plans combine diagnosis, hygiene, pasture or housing management and resistance-aware treatment.\n\n## Practical learning outcomes\nUse prepared parasite specimens, life-cycle diagrams and faecal-test demonstrations in an approved laboratory.\n\n## Assessment task\nPrepare a one-page subject summary, define key terminology and explain how the topic informs animal health, production, welfare or public health. Follow official course outlines and supervised practical manuals.",
+          "explanations": {
+            "ur": "## مضمون کا خلاصہ\nnematodes، cestodes اور trematodes کی ساخت، life cycles، hosts اور بیماری کے اثرات پڑھیں۔ کنٹرول میں تشخیص، صفائی اور resistance-aware علاج شامل ہیں۔\n\n## عملی مطالعہ\nتیار parasite specimens اور life-cycle diagrams استعمال کریں۔\n\n## جائزہ\nایک صفحے کا خلاصہ بنائیں، اصطلاحات کی تعریف کریں اور جانوروں کی صحت، پیداوار یا فلاح سے تعلق واضح کریں۔ منظور شدہ course outline اور نگرانی والے practical manuals پر عمل کریں۔",
+            "sd": "## مضمون جو خلاصو\nnematodes، cestodes ۽ trematodes جي بناوت، life cycles، hosts ۽ بيماري جا اثر پڙهو. ڪنٽرول ۾ تشخيص، صفائي ۽ resistance-aware علاج شامل آهن.\n\n## عملي سکيا\nتيار parasite specimens ۽ life-cycle diagrams استعمال ڪريو.\n\n## جائزو\nهڪ صفحي جو خلاصو ٺاهيو، اصطلاحن جون وصفون ڏيو ۽ جانورن جي صحت، پيداوار يا ڀلائي سان لاڳاپو واضح ڪريو. منظور ٿيل course outline ۽ نگراني هيٺ practical manuals تي عمل ڪريو."
+          }
+        },
+        {
+          "title": "Subject module — Animal Breeding and Genetics-I",
+          "type": "text",
+          "content": "## Subject focus\nExplain genotype, phenotype, inheritance, variation, selection and heritability. Breeding decisions use pedigree and performance records while balancing productivity, health, welfare and genetic diversity.\n\n## Practical learning outcomes\nAnalyse anonymised pedigree and performance data; discuss unintended selection effects and inbreeding risk.\n\n## Assessment task\nPrepare a one-page subject summary, define key terminology and explain how the topic informs animal health, production, welfare or public health. Follow official course outlines and supervised practical manuals.",
+          "explanations": {
+            "ur": "## مضمون کا خلاصہ\ngenotype، phenotype، وراثت، variation، selection اور heritability سمجھیں۔ breeding میں pedigree اور performance records اہم ہیں۔\n\n## عملی مطالعہ\nگمنام pedigree اور performance data کا تجزیہ کریں۔\n\n## جائزہ\nایک صفحے کا خلاصہ بنائیں، اصطلاحات کی تعریف کریں اور جانوروں کی صحت، پیداوار یا فلاح سے تعلق واضح کریں۔ منظور شدہ course outline اور نگرانی والے practical manuals پر عمل کریں۔",
+            "sd": "## مضمون جو خلاصو\ngenotype، phenotype، وراثت، variation، selection ۽ heritability سمجهو. breeding ۾ pedigree ۽ performance records اهم آهن.\n\n## عملي سکيا\nگمنام pedigree ۽ performance data جو تجزيو ڪريو.\n\n## جائزو\nهڪ صفحي جو خلاصو ٺاهيو، اصطلاحن جون وصفون ڏيو ۽ جانورن جي صحت، پيداوار يا ڀلائي سان لاڳاپو واضح ڪريو. منظور ٿيل course outline ۽ نگراني هيٺ practical manuals تي عمل ڪريو."
           }
         }
       ],
