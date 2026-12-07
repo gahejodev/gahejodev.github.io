@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T13:31:50.594561+00:00",
+  "generatedAt": "2026-12-07T14:03:47.769134+00:00",
   "description": "Metadata-only index of public official Sindh education resource links. Open each source and verify the current syllabus/version before use.",
   "pages": [
     {
@@ -471,8 +471,38 @@
       "kind": "textbooks"
     },
     {
-      "title": "STBB eBooks Portal",
-      "url": "http://www.ebooks.stbb.edu.pk/",
+      "title": "English",
+      "url": "https://portal.stbb.edu.pk/ebooks/index.php?medium=English",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "اردو (Urdu)",
+      "url": "https://portal.stbb.edu.pk/ebooks/index.php?medium=Urdu",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "سنڌي (Sindhi)",
+      "url": "https://portal.stbb.edu.pk/ebooks/index.php?medium=Sindhi",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "ℹ️ About STBB",
+      "url": "https://portal.stbb.edu.pk/ebooks/about.php",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "✉️ Contact & Feedback",
+      "url": "https://portal.stbb.edu.pk/ebooks/contact.php",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "⭐ My Saved Books",
+      "url": "https://ebooks.stbb.edu.pk/",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
@@ -483,14 +513,26 @@
       "kind": "textbooks"
     },
     {
-      "title": "🎓 Class XI 9 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=14",
+      "title": "🎓 Class X 16 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=11",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "🏫 Class X 16 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=11",
+      "title": "🎯 Class XII 8 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=15",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "🏛️ Archived Textbooks",
+      "url": "https://portal.stbb.edu.pk/ebooks/archive.php",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "🏫 Class IX 23 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=10",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
@@ -507,110 +549,104 @@
       "kind": "textbooks"
     },
     {
-      "title": "📔 Class V 17 books",
+      "title": "📕 Class V 17 books",
       "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=6",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📕 Class III 15 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=4",
+      "title": "📖 Class ECCE / KACHI 2 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=17",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Class VII 23 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=8",
+      "title": "📖 English Comprehensive English Book XII XII",
+      "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=327",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 English Computer Education VII • 2026",
-      "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=317",
-      "source": "Sindh Textbook Board eBooks",
-      "kind": "textbooks"
-    },
-    {
-      "title": "📖 English Computer Education VIII • 2026",
+      "title": "📖 English Computer Education VIII",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=322",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 English Computer Science XI XI • 2026-27",
+      "title": "📖 English Computer Science XI XI",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=324",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 English Islamiyat VII VII • 2022-23",
+      "title": "📖 English Computer Science XII XII",
+      "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=326",
+      "source": "Sindh Textbook Board eBooks",
+      "kind": "textbooks"
+    },
+    {
+      "title": "📖 English Islamiyat VII VII",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=261",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Computer Ji Taleem - VI VI • 2025-26",
+      "title": "📖 Sindhi Computer Ji Taleem - VI VI",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=289",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Computer Ji Taleem VII • 2026",
+      "title": "📖 Sindhi Computer Ji Taleem VII",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=319",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Riazi II Sindhi II • 2025-26",
+      "title": "📖 Sindhi Riazi II Sindhi II",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=280",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Riazi Sindh IV IV • 2024-25",
+      "title": "📖 Sindhi Riazi Sindh IV IV",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=278",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Riazi Sindhi VI VI • 2024-25",
+      "title": "📖 Sindhi Riazi Sindhi VI VI",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=270",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Riazi V V • 2024-25",
+      "title": "📖 Sindhi Riazi V V",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=268",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Salees Urdu XI • 2026",
+      "title": "📖 Sindhi Salees Urdu XI",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=323",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Sindhi Sindhi Reader VI • 2026",
+      "title": "📖 Sindhi Sindhi Reader VI",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=318",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📖 Urdu Asan Sindhi IX-X X • 2026",
-      "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=316",
-      "source": "Sindh Textbook Board eBooks",
-      "kind": "textbooks"
-    },
-    {
-      "title": "📖 Urdu Computer Ki Taleem VII • 2026",
+      "title": "📖 Urdu Computer Ki Taleem VII",
       "url": "https://portal.stbb.edu.pk/ebooks/book.php?id=320",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📗 Class ECCE / KACHI 2 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=17",
+      "title": "📗 Class II 9 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=3",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
@@ -621,20 +657,20 @@
       "kind": "textbooks"
     },
     {
-      "title": "📙 Class II 9 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=3",
+      "title": "📙 Class III 15 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=4",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "📚 Class IX 23 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=10",
+      "title": "📚 Class VII 23 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=8",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     },
     {
-      "title": "🔬 Class XII 6 books",
-      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=15",
+      "title": "🔬 Class XI 9 books",
+      "url": "https://portal.stbb.edu.pk/ebooks/class.php?id=14",
       "source": "Sindh Textbook Board eBooks",
       "kind": "textbooks"
     }
