@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zeeroz.academy",
+      "sha256_cert_fingerprints": [
+        "42:C8:DB:C0:23:3C:AA:77:3F:21:45:A2:07:BD:CF:E3:E9:6B:6B:DE:6B:40:AF:78:39:C9:88:D7:A6:FE:A5:C6"
+      ]
+    }
+  }
+]
