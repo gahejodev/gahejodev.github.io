@@ -316,15 +316,27 @@ section{scroll-margin-top:78px}
 </style>
 <script>
 (function(){
- const lab=document.querySelector('.visual-lab');
- const toggle=document.getElementById('visualLabToggle');
- if(!lab||!toggle)return;
- toggle.addEventListener('click',function(){
-  const expanded=lab.classList.toggle('expanded');
-  toggle.setAttribute('aria-expanded',String(expanded));
-  toggle.innerHTML=expanded?'Show fewer experiments <span aria-hidden="true">−</span>':'Explore all interactive experiments <span aria-hidden="true">＋</span>';
-  if(expanded){window.dispatchEvent(new Event('resize'));}
- });
+ function initialiseVisualLabToggle(){
+  const lab=document.querySelector('.visual-lab');
+  const toggle=document.getElementById('visualLabToggle');
+  if(!lab||!toggle||toggle.dataset.bound==='true')return;
+  toggle.dataset.bound='true';
+  toggle.addEventListener('click',function(){
+   const expanded=lab.classList.toggle('expanded');
+   toggle.setAttribute('aria-expanded',String(expanded));
+   toggle.innerHTML=expanded?'Show fewer experiments <span aria-hidden="true">−</span>':'Explore all interactive experiments <span aria-hidden="true">＋</span>';
+   if(expanded){
+    window.dispatchEvent(new Event('resize'));
+    const firstNewCard=lab.querySelector('.visual-card:nth-child(5)');
+    firstNewCard?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'});
+   }
+  });
+ }
+ if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',initialiseVisualLabToggle,{once:true});
+ }else{
+  initialiseVisualLabToggle();
+ }
 })();
 </script>
 
