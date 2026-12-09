@@ -180,6 +180,25 @@ header{box-shadow:0 5px 22px #071b4910}.brand .mark{background:url("./icons/icon
   
 .solid-structure-visualization{margin:0}.solid-structure-heading{margin:8px 0;color:#071b49;font-size:18px}.solid-structure-intro,.solid-structure-note,.solid-structure-assumptions{color:#5f6d86;font-size:12px;margin:6px 0 10px}.solid-structure-controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.solid-structure-mode{flex:1 1 110px;min-height:40px;border:1px solid #dce5f2;border-radius:10px;padding:9px 11px;background:#edf3ff;color:#1748ad;font-weight:850;cursor:pointer}.solid-structure-mode[aria-pressed="true"]{background:#0757e8;color:#fff;border-color:#0757e8}.solid-structure-mode:focus-visible{outline:3px solid #e6a700;outline-offset:3px}.solid-structure-plot{display:block;width:100%;height:auto;max-height:240px;background:#f7faff;border:1px solid #e0e8f5;border-radius:12px}.solid-structure-readouts{display:grid;grid-template-columns:1fr;gap:7px;margin:10px 0}.solid-structure-stat{padding:8px 10px;background:#f3f7ff;border:1px solid #e2eaf7;border-radius:10px}.solid-structure-stat small{display:block;color:#65718a;font-size:10px;font-weight:750}.solid-structure-stat strong{display:block;color:#071b49;font-size:12px;line-height:1.4}.solid-structure-assumptions{font-size:10px!important;color:#6c7890!important}@media(prefers-reduced-motion:reduce){.solid-structure-visualization *{animation:none!important;transition:none!important}}
 </style>
+<style id="expanded-visual-model-styles">
+/* Reusable, lightweight styling for the existing browser-native lesson models */
+.visual-lab:not(.expanded) .visual-card:nth-child(n+5){display:none}
+.visual-more-wrap{display:flex!important}
+.lesson-visualization{margin:12px 0;padding:13px;background:#f7faff;border:1px solid #dce6f5;border-radius:14px;min-width:0}
+.lesson-visualization h4{margin:0 0 6px;color:#17336d;font-size:17px}
+.lesson-visualization p{color:#5e6b82;font-size:12px;line-height:1.55;margin:7px 0 11px}
+.lesson-visualization svg{display:block;width:100%;height:auto;max-height:300px;background:#fff;border:1px solid #e3eaf5;border-radius:11px;margin:10px 0}
+.lesson-visualization label{display:block;color:#253a65;font-size:12px;font-weight:800;margin:7px 0}
+.lesson-visualization select,.lesson-visualization button{min-height:40px;border:1px solid #d6e1f2;border-radius:9px;padding:8px 11px;background:#edf3ff;color:#17336d;font:inherit;font-size:12px;font-weight:800}
+.lesson-visualization input[type=range]{display:block;width:100%;min-height:28px;accent-color:#0757e8}
+.lesson-visualization button:focus-visible,.lesson-visualization select:focus-visible,.lesson-visualization input:focus-visible{outline:3px solid #e6a700;outline-offset:3px}
+.vsepr-stats,.buffer-readouts,.nephron-readouts,.isotope-readouts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0}
+.vsepr-stat,.buffer-stat,.nephron-stat,.isotope-stat{min-width:0;padding:8px;background:#f1f5ff;border:1px solid #e0e8f7;border-radius:9px}
+.vsepr-stat small,.buffer-stat small,.nephron-stat small,.isotope-stat small{display:block;color:#65738c;font-size:10px;font-weight:800}
+.vsepr-stat strong,.buffer-stat strong,.nephron-stat strong,.isotope-stat strong{display:block;color:#12356f;font-size:12px;overflow-wrap:anywhere}
+@media(max-width:640px){.lesson-visualization{padding:10px}.vsepr-stats,.buffer-readouts,.nephron-readouts,.isotope-readouts{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.lesson-visualization *{animation:none!important;transition:none!important}}
+</style>
 <!-- Google Analytics 4: Zeeroz Academy -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4XY9QLGCM"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-G4XY9QLGCM',{client_storage:'none',anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false});window.ZeerozAnalytics={track:(name,params={})=>gtag('event',name,{...params,transport_type:'beacon'})};</script>
 <style>
@@ -280,7 +299,7 @@ section{scroll-margin-top:78px}
  .visual-card p{font-size:12px}
  /* All experiment cards remain available on mobile; no JavaScript expansion required. */
  
- .visual-more-wrap{display:none!important}.visual-more{width:100%;min-height:46px}
+ .visual-more-wrap{display:flex!important}.visual-more{width:100%;min-height:46px}
  #study-desk .section-head h2,#faq .section-head h2{font-size:26px}
  .tool-card{padding:17px}
  .cta{padding:20px}
@@ -522,6 +541,41 @@ section{scroll-margin-top:78px}
    <article class="visual-card" id="equilibriumLabCard" aria-label="Live Chemistry chemical equilibrium model">
     <span class="visual-tag">Live Chemistry experiment</span>
     <div id="equilibriumHomeDemo"></div>
+    <div class="visual-actions"><a href="catalog.html?level=XI">Explore Class XI Chemistry →</a></div>
+   </article>
+   <article class="visual-card" id="vseprLabCard" aria-label="Live Chemistry molecular geometry explorer">
+    <span class="visual-tag">Live Chemistry explorer</span>
+    <h3>Molecular Shapes &amp; Bond Angles</h3>
+    <p>Choose a molecule and compare its electron-domain geometry, molecular shape, bond angle and polarity.</p>
+    <div id="vseprHomeDemo"></div>
+    <div class="visual-actions"><a href="catalog.html?level=XI">Explore Class XI Chemistry →</a></div>
+   </article>
+   <article class="visual-card" id="gasLabCard" aria-label="Live Chemistry gas particle model">
+    <span class="visual-tag">Live Chemistry experiment</span>
+    <h3>Gas Particles &amp; Pressure</h3>
+    <p>Change particle count and temperature to explore random molecular motion and collisions with the container walls.</p>
+    <div id="gasHomeDemo"></div>
+    <div class="visual-actions"><a href="catalog.html?level=XI">Explore Class XI Chemistry →</a></div>
+   </article>
+   <article class="visual-card" id="bufferLabCard" aria-label="Live Chemistry buffer action model">
+    <span class="visual-tag">Live Chemistry model</span>
+    <h3>Buffer Action &amp; pH</h3>
+    <p>Explore how a weak-acid/conjugate-base buffer resists small additions of acid or base, and where its capacity is limited.</p>
+    <div id="bufferHomeDemo"></div>
+    <div class="visual-actions"><a href="catalog.html?level=XI">Explore Class XI Chemistry →</a></div>
+   </article>
+   <article class="visual-card" id="nephronLabCard" aria-label="Live Biology nephron and urine formation explorer">
+    <span class="visual-tag">Live Biology explorer</span>
+    <h3>Kidney Filtration &amp; Nephron</h3>
+    <p>Step through filtration, selective reabsorption and secretion to understand how urine is formed.</p>
+    <div id="nephronHomeDemo"></div>
+    <div class="visual-actions"><a href="catalog.html?level=X">Explore Class X Biology →</a></div>
+   </article>
+   <article class="visual-card" id="isotopeLabCard" aria-label="Live Chemistry isotope abundance calculator">
+    <span class="visual-tag">Live Chemistry calculator</span>
+    <h3>Isotopes &amp; Relative Atomic Mass</h3>
+    <p>Adjust isotope abundance and see how the weighted mean relative atomic mass changes.</p>
+    <div id="isotopeHomeDemo"></div>
     <div class="visual-actions"><a href="catalog.html?level=XI">Explore Class XI Chemistry →</a></div>
    </article>
   </div>
@@ -836,7 +890,7 @@ section{scroll-margin-top:78px}
 
 
 <script type="module">
-import { mountLiquidModel, mountSolidStructureModel, mountChemicalEquilibriumModel, mountCirculationModel } from "./visual-learning.js";
+import { mountLiquidModel, mountSolidStructureModel, mountChemicalEquilibriumModel, mountCirculationModel, mountVseprModel, mountGasParticleModel, mountBufferModel, mountNephronModel, mountIsotopeAbundanceModel } from "./visual-learning.js";
 const target=document.getElementById("liquidHomeDemo");
 if(target){let language="en";try{language=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}mountLiquidModel(target,{language});}
 const solidTarget=document.getElementById("solidHomeDemo");
@@ -845,6 +899,13 @@ const equilibriumTarget=document.getElementById("equilibriumHomeDemo");
 if(equilibriumTarget){let language="en";try{language=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}mountChemicalEquilibriumModel(equilibriumTarget,{language});}
 const circulationTarget=document.getElementById("circulationHomeDemo");
 if(circulationTarget){let language="en";try{language=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}mountCirculationModel(circulationTarget,{language});}
+const extraModels=[
+ ["vseprHomeDemo",mountVseprModel],["gasHomeDemo",mountGasParticleModel],
+ ["bufferHomeDemo",mountBufferModel],["nephronHomeDemo",mountNephronModel],
+ ["isotopeHomeDemo",mountIsotopeAbundanceModel]
+];
+let extraLanguage="en";try{extraLanguage=localStorage.getItem("zeerozCourseLanguage")||"en"}catch(_){}
+extraModels.forEach(([id,mount])=>{const target=document.getElementById(id);if(target)mount(target,{language:extraLanguage});});
 </script>
 <script>
 (() => {
