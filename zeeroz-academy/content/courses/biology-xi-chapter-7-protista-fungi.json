@@ -58,10 +58,10 @@
         {
           "question": "Which feature establishes that Amoeba is eukaryotic?",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "A membrane-bound nucleus",
+            "B": "A cell wall made of peptidoglycan",
+            "C": "A protein coat without cytoplasm",
+            "D": "Absence of DNA"
           },
           "correctOption": "A",
           "explanation": "A eukaryotic cell has a membrane-bound nucleus; Amoeba also contains membrane-bound organelles.",
@@ -91,10 +91,10 @@
         {
           "question": "Why is traditional Protista described as polyphyletic?",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "All members are one exclusive evolutionary clade",
+            "B": "Members represent several evolutionary branches",
+            "C": "All members are prokaryotes",
+            "D": "All members are parasitic"
           },
           "correctOption": "B",
           "explanation": "Traditional protists represent several eukaryotic evolutionary branches rather than one exclusive clade.",
@@ -124,10 +124,10 @@
         {
           "question": "Which structure does Amoeba use to engulf a food particle?",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Cilia",
+            "B": "Flagella",
+            "C": "Pseudopodia",
+            "D": "Hyphae"
           },
           "correctOption": "C",
           "explanation": "Pseudopodia are temporary cytoplasmic extensions used in movement and phagocytosis.",
@@ -157,10 +157,10 @@
         {
           "question": "Paramecium moves mainly by coordinated action of:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Pseudopodia",
+            "B": "Cilia",
+            "C": "Hyphae",
+            "D": "Spores"
           },
           "correctOption": "A",
           "explanation": "Numerous cilia beat in a coordinated manner to move the cell and direct food towards its oral groove.",
@@ -190,10 +190,10 @@
         {
           "question": "Which protist group is primarily photosynthetic?",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Algae",
+            "B": "Slime moulds",
+            "C": "Oomycetes",
+            "D": "All protozoans"
           },
           "correctOption": "D",
           "explanation": "Algae contain photosynthetic pigments and act as primary producers in many aquatic ecosystems.",
@@ -223,10 +223,10 @@
         {
           "question": "Phytophthora, associated with potato late blight, belongs to:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "True fungi",
+            "B": "Oomycetes",
+            "C": "Basidiomycetes",
+            "D": "Yeasts"
           },
           "correctOption": "B",
           "explanation": "Oomycetes are fungus-like stramenopiles, not true fungi; their wall composition and evolutionary history differ.",
@@ -256,10 +256,10 @@
         {
           "question": "A key component of typical fungal cell walls is:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Cellulose",
+            "B": "Peptidoglycan",
+            "C": "Chitin",
+            "D": "Silica"
           },
           "correctOption": "C",
           "explanation": "Chitin is a characteristic structural polysaccharide of fungal walls.",
@@ -289,10 +289,10 @@
         {
           "question": "The network formed by branching fungal hyphae is called:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Ascus",
+            "B": "Basidium",
+            "C": "Hypha",
+            "D": "Mycelium"
           },
           "correctOption": "A",
           "explanation": "A mycelium is the interwoven mass of hyphae that absorbs nutrients from the substrate.",
@@ -322,10 +322,10 @@
         {
           "question": "Fungi obtain soluble nutrients mainly by:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Photosynthesis",
+            "B": "Ingestion into a stomach",
+            "C": "Internal digestion only",
+            "D": "Extracellular digestion followed by absorption"
           },
           "correctOption": "D",
           "explanation": "Fungi secrete enzymes, digest substrates externally and absorb the resulting small molecules.",
@@ -355,10 +355,10 @@
         {
           "question": "Which fungus is typically unicellular?",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Yeast",
+            "B": "Mushroom",
+            "C": "Bread mould",
+            "D": "Rust fungus"
           },
           "correctOption": "B",
           "explanation": "Many yeasts are unicellular fungi, unlike filamentous moulds that grow as hyphae.",
@@ -388,10 +388,10 @@
         {
           "question": "Ascospores are produced inside a structure called an:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Basidium",
+            "B": "Ascus",
+            "C": "Sporangium of a bacterium",
+            "D": "Root nodule"
           },
           "correctOption": "A",
           "explanation": "An ascus is a sac-like cell in which ascospores develop.",
@@ -421,10 +421,10 @@
         {
           "question": "Basidiospores are formed on:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Asci",
+            "B": "Hyphae",
+            "C": "Basidia",
+            "D": "Pseudopodia"
           },
           "correctOption": "C",
           "explanation": "Basidiospores develop externally on specialised club-shaped basidia.",
@@ -454,10 +454,10 @@
         {
           "question": "The historical term Deuteromycetes referred mainly to fungi:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "That reproduce only by binary fission",
+            "B": "Whose sexual stage was not known",
+            "C": "That have no nuclei",
+            "D": "That are all unicellular"
           },
           "correctOption": "D",
           "explanation": "It was an artificial form-group based on the absence of a known sexual stage, not a modern natural phylum.",
@@ -487,10 +487,10 @@
         {
           "question": "In a mycorrhizal association, the plant commonly supplies the fungus with:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "Photosynthetic carbohydrates",
+            "B": "Peptidoglycan",
+            "C": "Chitin",
+            "D": "Oxygen only"
           },
           "correctOption": "B",
           "explanation": "The plant provides organic carbon; fungal hyphae can improve plant access to water and minerals.",
@@ -520,10 +520,10 @@
         {
           "question": "A lichen consists of a fungus associated with:",
           "options": {
-            "A": "A prokaryotic ribosome only",
-            "B": "A structure unrelated to the stated process",
-            "C": "A specialised cell feature",
-            "D": "A photosynthetic pigment"
+            "A": "A virus",
+            "B": "A bacterium",
+            "C": "An alga or cyanobacterium",
+            "D": "A protozoan"
           },
           "correctOption": "C",
           "explanation": "The photosynthetic partner supplies organic carbon while the fungus provides structure and protection.",
