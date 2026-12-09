@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-7-protista-fungi",
   "title": "Biology XI — Chapter 7: Protista and Fungi",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 7 — Protista and Fungi (12 periods). Five structured lessons, 15 bilingual MCQs, 3 CRQs and 2 ERQs with Urdu and Sindhi explanations, model answers and rubrics.",
-  "version": "1",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 7 — Protista and Fungi (12 periods). Five expanded, outcome-led lessons with scientific comparisons, applied case studies, 15 chapter-specific MCQs, 3 CRQs and 2 ERQs. Urdu/Sindhi support retained; tier remains developing pending full translation audit.",
+  "version": "2",
   "chapters": [
     {
       "title": "Chapter 7: Protista and Fungi",
@@ -11,7 +11,7 @@
         {
           "title": "7.1 Protists as Diverse Eukaryotes",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Protists as Diverse Eukaryotes.\n\nProtists are a diverse collection of eukaryotes that do not fit into the animal, plant or fungus kingdoms as traditionally defined. The group is polyphyletic rather than one natural evolutionary lineage. Many are unicellular, while some are colonial or multicellular. They inhabit aquatic and moist environments and may be photosynthetic, heterotrophic or mixotrophic. Protists are important producers, decomposers, symbionts and pathogens.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Distinguish eukaryotic protists from prokaryotes.\n- Explain why traditional Protista is a convenient but evolutionarily diverse grouping.\n- Relate protist structure and nutrition to aquatic habitats.\n\nProtists possess a nucleus and membrane-bound organelles. Most are unicellular, but colonial and multicellular forms also occur. The traditional kingdom Protista is not a single natural clade: its members represent several eukaryotic evolutionary branches. This is why modern classification uses evolutionary relationships rather than treating every protist as one lineage.\n\nProtists commonly live in water or moist environments. Their nutrition varies: algae photosynthesise, amoeboid and ciliate forms ingest food, and some species combine photosynthesis with heterotrophy. A freshwater pond illustrates their ecological range: microscopic algae act as primary producers, protozoans graze on microbes, and parasites affect host populations.\n\n**Key terms:** eukaryote (cell with a nucleus), unicellular, colonial, autotroph, heterotroph, mixotroph, polyphyletic (members from different evolutionary lineages).\n\n**Worked example:** Amoeba and Paramecium are both heterotrophic protists, but Amoeba changes shape and engulfs food with pseudopodia, whereas Paramecium uses coordinated cilia and an oral groove.\n\n**Revision:** Protists are eukaryotic and diverse; habitat, nutrition and locomotion vary widely. Do not define all protists as animal-like or unicellular.\n\n**Check:** Why is the traditional Protista grouping not considered a single evolutionary lineage?",
           "explanations": {
             "ur": "پروٹسٹس یوکاریوٹک جانداروں کا متنوع گروہ ہیں جو روایتی جانور، پودے یا فنجائی گروہوں میں شامل نہیں ہوتے۔ یہ ایک ہی ارتقائی سلسلہ نہیں بلکہ مختلف نسبوں پر مشتمل ہیں۔ کئی یک خلوی اور بعض نوآبادیاتی یا کثیر خلوی ہوتے ہیں۔",
             "sd": "پروٽسٽس يوڪاريوٽڪ جاندارن جو متنوع گروهه آهن، جيڪي روايتي جانورن، ٻوٽن يا فنجائي ۾ نٿا اچن. هي هڪ ئي ارتقائي سلسلو نه پر مختلف نسلن تي ٻڌل آهن. ڪيترائي هڪ خليي وارا ۽ ڪجهه ڪالوني يا گهڻن خلين وارا آهن."
@@ -20,7 +20,7 @@
         {
           "title": "7.2 Major Groups of Protists",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Major Groups of Protists.\n\nProtozoa are mostly heterotrophic and often motile; examples include Amoeba and Paramecium. Algae are photosynthetic and range from unicellular forms to large seaweeds. Myxomycota (slime moulds) have amoeboid feeding stages and produce spores. Oomycota are fungus-like organisms, often with cellulose-rich walls and aquatic or plant-parasitic lifestyles; they are not true fungi. Protists contribute to aquatic food webs and oxygen production, while some cause disease.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Compare protozoans, algae, slime moulds and oomycetes.\n- Identify their nutrition, locomotion and ecological roles.\n- Explain why oomycetes are fungus-like rather than true fungi.\n\nProtozoans are mostly heterotrophic; Amoeba moves and captures food using pseudopodia, while Paramecium uses cilia. Many algae contain chlorophyll and photosynthesise. They range from single cells such as Chlamydomonas to large seaweeds and support aquatic food webs.\n\nSlime moulds have amoeboid feeding stages and commonly form spore-producing structures. Oomycetes include water moulds and plant pathogens. Their cell walls commonly contain cellulose and their biology differs from true fungi, whose walls typically contain chitin. The potato late-blight pathogen Phytophthora is an oomycete, not a true fungus.\n\n**Key terms:** protozoan, algae, pseudopodium, cilium, thallus, slime mould, oomycete, sporangium.\n\n**Worked comparison:** A green algal cell can make organic food using light; Amoeba obtains organic matter by engulfing particles. Both are eukaryotes but use different nutritional strategies.\n\n**Case study:** A pond becomes green during nutrient enrichment. Rapid algal growth can reduce light penetration; when large amounts of algae die, microbial decomposition may lower dissolved oxygen. Nutrient runoff management helps reduce such blooms.\n\n**Revision:** Classify examples by cell organisation, nutrition and life cycle, not merely by appearance.",
           "explanations": {
             "ur": "پروٹوزوا عموماً غیر خودغذائی اور حرکت کرنے والے ہوتے ہیں، مثلاً امیبا اور پیرا میشیم۔ الجی ضیائی تالیف کرتی ہے۔ مائکسومائکوٹا سلائم مولڈز ہیں جبکہ اوومی کوٹا فنجائی جیسے مگر حقیقی فنجائی نہیں۔",
             "sd": "پروٽوزوا عام طور غير خودغذائي ۽ حرڪت ڪندڙ هوندا آهن، مثال طور اميبا ۽ پيراميشيم. الجي ضيائي ترڪيب ڪن ٿا. مائڪسومائڪوٽا سلائم مولڊ آهن، جڏهن ته اومي ڪوٽا فنجائي جهڙا پر حقيقي فنجائي ناهن."
@@ -29,7 +29,7 @@
         {
           "title": "7.3 General Characteristics of Fungi",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in General Characteristics of Fungi.\n\nFungi are eukaryotic heterotrophs that absorb nutrients after external digestion. Their cell walls typically contain chitin. Most grow as hyphae forming a mycelium; yeast is unicellular. Fungi store glycogen and may reproduce sexually or asexually using spores. They are important decomposers and also form mutualistic associations such as mycorrhizae with plant roots and lichens with photosynthetic partners.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Describe fungal cell organisation and nutrition.\n- Explain hyphae, mycelium and extracellular digestion.\n- Relate fungal adaptations to decomposition and symbiosis.\n\nFungi are eukaryotic absorptive heterotrophs. They release digestive enzymes onto or into their food source and absorb soluble products. Most fungi grow as thread-like hyphae; a network of hyphae forms a mycelium. Their cell walls typically contain chitin, and stored carbohydrate is commonly glycogen. Yeasts are unicellular fungi.\n\nFungal hyphae provide a large surface area for absorption. Septate hyphae have cross-walls; coenocytic hyphae lack regular septa and contain continuous cytoplasm with many nuclei. Fungi reproduce by spores, and reproduction may be sexual or asexual depending on the species and conditions.\n\n**Key terms:** hypha, mycelium, septum, chitin, absorptive heterotroph, extracellular digestion, yeast, spore.\n\n**Worked example:** Bread mould grows hyphae over bread. Enzymes digest complex food outside the hyphae; small soluble molecules are then absorbed.\n\n**Revision:** Fungi are not photosynthetic plants. Their absorptive nutrition, chitin-rich walls and spore-based reproduction distinguish them from plants and animals.\n\n**Check:** Explain how a branching mycelium improves nutrient uptake.",
           "explanations": {
             "ur": "فنجائی یوکاریوٹک غیر خودغذائی جاندار ہیں جو بیرونی ہضم کے بعد غذائی اجزا جذب کرتے ہیں۔ ان کی دیوار میں عموماً کائٹن ہوتا ہے۔ بیشتر ہائفے سے مائیسیلیم بناتے ہیں جبکہ خمیر یک خلوی ہے۔",
             "sd": "فنجائي يوڪاريوٽڪ غير خودغذائي جاندار آهن، جيڪي ٻاهرين هضم کان پوءِ غذائي جزا جذب ڪن ٿا. انهن جي ڀت ۾ عام طور ڪائٽن هوندو آهي. گهڻا هائفي مان مائيسيليم ٺاهين ٿا، جڏهن ته خمير هڪ خليي وارو آهي."
@@ -38,7 +38,7 @@
         {
           "title": "7.4 Fungal Diversity and Reproduction",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Fungal Diversity and Reproduction.\n\nTraditional textbook groups include Zygomycota, Ascomycota, Basidiomycota and Deuteromycota (an artificial group for fungi with no known sexual stage). Zygomycetes form zygospores; ascomycetes produce ascospores in asci; basidiomycetes produce basidiospores on basidia. Modern fungal classification has changed with molecular evidence, so these textbook group names are useful for the stated syllabus but not all represent current formal phyla.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Compare major textbook fungal groups by reproductive structures.\n- Distinguish sexual from asexual spore formation.\n- Recognise that textbook groupings may differ from modern phylogeny.\n\nTraditional school classifications describe zygomycetes, ascomycetes, basidiomycetes and deuteromycetes. These labels are useful for recognising textbook examples, but fungal systematics has changed as DNA evidence has improved classification. Deuteromycetes is a historical form-group for fungi whose sexual stage was not known; it is not a natural modern phylum.\n\nIn the traditional account, zygomycetes form resistant zygospores during sexual reproduction. Ascomycetes produce ascospores inside sac-like asci; yeasts, morels and many moulds belong to this broad group. Basidiomycetes produce basidiospores externally on club-shaped basidia; mushrooms, puffballs and rusts are familiar examples.\n\nAsexual spores can disperse rapidly and permit reproduction when conditions are favourable. Sexual reproduction combines genetic material and can generate variation. Exact life cycles differ among species, so identify the structure named in the question rather than assuming one universal cycle.\n\n**Key terms:** zygospore, ascus, ascospore, basidium, basidiospore, conidium, sexual reproduction, asexual reproduction.\n\n**Worked comparison:** An ascospore develops inside an ascus; a basidiospore develops on the outside of a basidium.\n\n**Revision:** Learn the spore–structure pairings and remember that traditional school groups are not all equivalent to current evolutionary taxa.",
           "explanations": {
             "ur": "درسی کتابوں میں زائیگومائکوٹا، ایسکومائکوٹا، بیسڈیومائکوٹا اور ڈیوٹیرومائکوٹا کے گروہ بیان کیے جاتے ہیں۔ ایسکومائسیٹس میں آسکس کے اندر آسکوسپورز جبکہ بیسڈیومائسیٹس میں بیسڈیا پر بیسڈیوسپورز بنتے ہیں۔ جدید درجہ بندی میں سالماتی شواہد کے باعث تبدیلیاں آئی ہیں۔",
             "sd": "درسي ڪتابن ۾ زائگو مائڪوٽا، ايسڪو مائڪوٽا، بيسيڊيو مائڪوٽا ۽ ڊيوٽيرو مائڪوٽا جا گروهه بيان ٿين ٿا. ايسڪومائسيٽس ۾ آسڪس اندر آسڪوسپور ۽ بيسيڊيو مائسيٽس ۾ بيسيڊيا تي بيسيڊيو اسپور ٺهن ٿا. جديد درجابندي ماليڪيولي ثبوتن سبب تبديل ٿي آهي."
@@ -47,7 +47,7 @@
         {
           "title": "7.5 Uses, Ecology and Disease",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Uses, Ecology and Disease.\n\nYeasts are used in baking and fermentation; fungi produce medicines such as penicillin and other bioactive compounds. Edible mushrooms are foods, while some fungi spoil crops or cause human and plant diseases. Mycorrhizae improve mineral and water uptake for plants; lichens combine a fungus with an alga or cyanobacterium. Decomposer fungi recycle nutrients. Fungal infections require appropriate antifungal treatment; antibiotics that target bacteria do not treat fungal disease.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Explain ecological and economic roles of fungi.\n- Describe mycorrhizae and lichens as associations.\n- Distinguish fungal disease from bacterial disease.\n\nFungi are major decomposers. They secrete enzymes that break down dead organic matter and return mineral nutrients to ecosystems. Yeast fermentation is used in bread-making and food production; selected fungi produce medicines and industrial enzymes. Edible mushrooms are foods, while crop pathogens and food-spoilage fungi can cause economic losses.\n\nMycorrhizae are associations between fungal hyphae and plant roots. The fungus can improve access to water and mineral nutrients, especially phosphate; the plant supplies photosynthetic sugars. A lichen is a stable association involving a fungus and a photosynthetic partner, usually an alga or cyanobacterium. The photosynthetic partner supplies organic carbon while the fungus provides structure and helps retain water and minerals.\n\nFungi can cause diseases such as ringworm and candidiasis. Antifungal medicines target fungal structures or metabolism; antibacterial antibiotics do not reliably treat fungal infections because fungi are eukaryotes and differ from bacteria.\n\n**Key terms:** decomposer, mycorrhiza, lichen, mutualism, fermentation, pathogen, antifungal.\n\n**Case study:** A farmer notices poor seedling growth in nutrient-poor soil. Explain how suitable mycorrhizal associations may improve root nutrient uptake, while noting that the benefit depends on plant, fungus and soil conditions.\n\n**Revision:** Fungi recycle nutrients, support symbioses, provide useful products and can also cause disease or crop loss.",
           "explanations": {
             "ur": "خمیر بیکنگ اور فرمنٹیشن میں استعمال ہوتا ہے؛ فنجائی سے پینسلین جیسی ادویات حاصل ہوتی ہیں۔ مشروم خوراک ہیں، مگر بعض فنجائی فصلوں اور انسانوں میں بیماری پیدا کرتی ہیں۔ مائیکورائزا پودوں کی معدنی غذائیت بہتر کرتی ہے۔",
             "sd": "خمير بيڪنگ ۽ فرمينٽيشن ۾ استعمال ٿئي ٿو؛ فنجائي مان پينسلين جهڙيون دوائون ملن ٿيون. مشروم کاڌو آهن، پر ڪجهه فنجائي فصلن ۽ انسانن ۾ بيماري پيدا ڪن ٿا. مائيڪورائزا ٻوٽن جي معدني غذا بهتر ڪري ٿي."
@@ -56,497 +56,497 @@
       ],
       "questions": [
         {
-          "question": "Protists are best described as:",
+          "question": "Which feature establishes that Amoeba is eukaryotic?",
           "options": {
-            "A": "A diverse polyphyletic group of eukaryotes",
-            "B": "All bacteria",
-            "C": "Only multicellular plants",
-            "D": "A type of virus"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "A eukaryotic cell has a membrane-bound nucleus; Amoeba also contains membrane-bound organelles.",
           "translations": {
             "ur": {
-              "question": "Protists do not form one single evolutionary lineage.",
+              "question": "Which feature establishes that Amoeba is eukaryotic?",
               "options": {
-                "A": "A diverse polyphyletic group of eukaryotes",
-                "B": "All bacteria",
-                "C": "Only multicellular plants",
-                "D": "A type of virus"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: A diverse polyphyletic group of eukaryotes۔ A"
+              "explanation": "درست جواب: It contains a membrane-bound nucleus."
             },
             "sd": {
-              "question": "پروٹسٹس کی بہترین وضاحت کیا ہے؟",
+              "question": "Which feature establishes that Amoeba is eukaryotic?",
               "options": {
-                "A": "A diverse polyphyletic group of eukaryotes",
-                "B": "All bacteria",
-                "C": "Only multicellular plants",
-                "D": "A type of virus"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: A diverse polyphyletic group of eukaryotes۔ A"
+              "explanation": "صحيح جواب: It contains a membrane-bound nucleus."
             }
           }
         },
         {
-          "question": "Amoeba is commonly classified among:",
+          "question": "Why is traditional Protista described as polyphyletic?",
           "options": {
-            "A": "Basidiomycota",
-            "B": "Bacteria",
-            "C": "Gymnosperms",
-            "D": "Protozoa"
-          },
-          "correctOption": "D",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Amoeba is a heterotrophic protozoan.",
-              "options": {
-                "A": "بیسڈیومائکوٹا",
-                "B": "بیکٹیریا",
-                "C": "جمناسپرم",
-                "D": "پروٹوزوا"
-              },
-              "explanation": "درست جواب: پروٹوزوا۔ A"
-            },
-            "sd": {
-              "question": "امیبا کس گروہ میں شامل ہے؟",
-              "options": {
-                "A": "Basidiomycota",
-                "B": "بيڪٽيريا",
-                "C": "جمناسپرم",
-                "D": "پروٽوزوا"
-              },
-              "explanation": "صحيح جواب: پروٽوزوا۔ A"
-            }
-          }
-        },
-        {
-          "question": "Paramecium moves mainly using:",
-          "options": {
-            "A": "Pili",
-            "B": "Pseudoseeds",
-            "C": "Cilia",
-            "D": "Hyphae"
-          },
-          "correctOption": "C",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Cilia beat to move Paramecium and sweep food.",
-              "options": {
-                "A": "پائلی",
-                "B": "فرضی بیج",
-                "C": "سیلیا",
-                "D": "ہائفے"
-              },
-              "explanation": "درست جواب: سیلیا۔ A"
-            },
-            "sd": {
-              "question": "پیرا میشیم حرکت کے لیے کیا استعمال کرتا ہے؟",
-              "options": {
-                "A": "Pili",
-                "B": "Pseudoseeds",
-                "C": "Cilia",
-                "D": "Hyphae"
-              },
-              "explanation": "صحيح جواب: Cilia۔ A"
-            }
-          }
-        },
-        {
-          "question": "Photosynthetic protists include:",
-          "options": {
-            "A": "Mould-free viruses",
-            "B": "Algae",
-            "C": "Prions",
-            "D": "Bacteriophages"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Traditional protists represent several eukaryotic evolutionary branches rather than one exclusive clade.",
           "translations": {
             "ur": {
-              "question": "Algae perform photosynthesis in aquatic ecosystems.",
+              "question": "Why is traditional Protista described as polyphyletic?",
               "options": {
-                "A": "Mould-free viruses",
-                "B": "الجی",
-                "C": "Prions",
-                "D": "بیکٹیریوفیج"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: الجی۔ A"
+              "explanation": "درست جواب: Its members do not all descend from one exclusive common ancestor within that grouping."
             },
             "sd": {
-              "question": "ضیائی تالیف کرنے والے پروٹسٹس کون ہیں؟",
+              "question": "Why is traditional Protista described as polyphyletic?",
               "options": {
-                "A": "Mould-free viruses",
-                "B": "الجي",
-                "C": "Prions",
-                "D": "Bacteriophages"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: الجي۔ A"
+              "explanation": "صحيح جواب: Its members do not all descend from one exclusive common ancestor within that grouping."
             }
           }
         },
         {
-          "question": "Slime moulds are traditionally placed in:",
+          "question": "Which structure does Amoeba use to engulf a food particle?",
           "options": {
-            "A": "Myxomycota",
-            "B": "Ascomycota",
-            "C": "Archaea",
-            "D": "Mollusca"
-          },
-          "correctOption": "A",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Myxomycota includes slime moulds.",
-              "options": {
-                "A": "مائکسومائکوٹا",
-                "B": "ایسکومائکوٹا",
-                "C": "آرکیا",
-                "D": "مولسکا"
-              },
-              "explanation": "درست جواب: مائکسومائکوٹا۔ A"
-            },
-            "sd": {
-              "question": "سلائم مولڈ کس گروہ میں آتے ہیں؟",
-              "options": {
-                "A": "مائڪسومائڪوٽا",
-                "B": "ايسڪومائڪوٽا",
-                "C": "Archaea",
-                "D": "مولسڪا"
-              },
-              "explanation": "صحيح جواب: مائڪسومائڪوٽا۔ A"
-            }
-          }
-        },
-        {
-          "question": "Oomycota are:",
-          "options": {
-            "A": "True flowering plants",
-            "B": "Bacteria with peptidoglycan",
-            "C": "Mammals",
-            "D": "Fungus-like protists"
-          },
-          "correctOption": "D",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Oomycota resemble fungi but are not true fungi.",
-              "options": {
-                "A": "حقیقی پھول دار پودے",
-                "B": "Bacteria with peptidoglycan",
-                "C": "ممالیہ",
-                "D": "فنجائی جیسے پروٹسٹس"
-              },
-              "explanation": "درست جواب: فنجائی جیسے پروٹسٹس۔ A"
-            },
-            "sd": {
-              "question": "اوومی کوٹا کیا ہیں؟",
-              "options": {
-                "A": "True flowering plants",
-                "B": "Bacteria with peptidoglycan",
-                "C": "Mammals",
-                "D": "Fungus-like protists"
-              },
-              "explanation": "صحيح جواب: Fungus-like protists۔ A"
-            }
-          }
-        },
-        {
-          "question": "The main structural component of most fungal cell walls is:",
-          "options": {
-            "A": "Cellulose only",
-            "B": "Lignin",
-            "C": "Chitin",
-            "D": "Peptidoglycan"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Pseudopodia are temporary cytoplasmic extensions used in movement and phagocytosis.",
           "translations": {
             "ur": {
-              "question": "Fungal walls typically contain chitin.",
+              "question": "Which structure does Amoeba use to engulf a food particle?",
               "options": {
-                "A": "Cellulose only",
-                "B": "Lignin",
-                "C": "کائٹن",
-                "D": "پیپٹائڈوگلیکین"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: کائٹن۔ A"
+              "explanation": "درست جواب: Pseudopodia"
             },
             "sd": {
-              "question": "زیادہ تر فنجائی کی دیوار میں کیا ہوتا ہے؟",
+              "question": "Which structure does Amoeba use to engulf a food particle?",
               "options": {
-                "A": "Cellulose only",
-                "B": "Lignin",
-                "C": "ڪائٽن",
-                "D": "پيپٽائيڊوگليڪن"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: ڪائٽن۔ A"
+              "explanation": "صحيح جواب: Pseudopodia"
             }
           }
         },
         {
-          "question": "The mass of fungal hyphae is called:",
+          "question": "Paramecium moves mainly by coordinated action of:",
           "options": {
-            "A": "Thallus of bacteria",
-            "B": "Mycelium",
-            "C": "Capsid",
-            "D": "Nucleoid"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "A",
+          "explanation": "Numerous cilia beat in a coordinated manner to move the cell and direct food towards its oral groove.",
+          "translations": {
+            "ur": {
+              "question": "Paramecium moves mainly by coordinated action of:",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: Cilia"
+            },
+            "sd": {
+              "question": "Paramecium moves mainly by coordinated action of:",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: Cilia"
+            }
+          }
+        },
+        {
+          "question": "Which protist group is primarily photosynthetic?",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "D",
+          "explanation": "Algae contain photosynthetic pigments and act as primary producers in many aquatic ecosystems.",
+          "translations": {
+            "ur": {
+              "question": "Which protist group is primarily photosynthetic?",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: Algae"
+            },
+            "sd": {
+              "question": "Which protist group is primarily photosynthetic?",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: Algae"
+            }
+          }
+        },
+        {
+          "question": "Phytophthora, associated with potato late blight, belongs to:",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Oomycetes are fungus-like stramenopiles, not true fungi; their wall composition and evolutionary history differ.",
           "translations": {
             "ur": {
-              "question": "Hyphae collectively form a mycelium.",
+              "question": "Phytophthora, associated with potato late blight, belongs to:",
               "options": {
-                "A": "Thallus of bacteria",
-                "B": "مائیسیلیم",
-                "C": "کیپسڈ",
-                "D": "نیوکلیوئڈ"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: مائیسیلیم۔ A"
+              "explanation": "درست جواب: Oomycetes"
             },
             "sd": {
-              "question": "فنجائی کے ہائفے کے مجموعے کو کیا کہتے ہیں؟",
+              "question": "Phytophthora, associated with potato late blight, belongs to:",
               "options": {
-                "A": "Thallus of bacteria",
-                "B": "مائيسيليم",
-                "C": "ڪيپسڊ",
-                "D": "نيوڪليوئڊ"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: مائيسيليم۔ A"
+              "explanation": "صحيح جواب: Oomycetes"
             }
           }
         },
         {
-          "question": "A unicellular fungus commonly used in baking is:",
+          "question": "A key component of typical fungal cell walls is:",
           "options": {
-            "A": "Yeast",
-            "B": "Agaricus",
-            "C": "Rhizopus fruiting body",
-            "D": "Moss"
-          },
-          "correctOption": "A",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Yeast ferments sugars and produces carbon dioxide.",
-              "options": {
-                "A": "خمیر",
-                "B": "اگاریکس",
-                "C": "رائزوپس کی تولیدی ساخت",
-                "D": "کائی"
-              },
-              "explanation": "درست جواب: خمیر۔ A"
-            },
-            "sd": {
-              "question": "بیکنگ میں استعمال ہونے والی یک خلوی فنجائی؟",
-              "options": {
-                "A": "خمير",
-                "B": "Agaricus",
-                "C": "Rhizopus fruiting body",
-                "D": "Moss"
-              },
-              "explanation": "صحيح جواب: خمير۔ A"
-            }
-          }
-        },
-        {
-          "question": "Ascospores are produced in structures called:",
-          "options": {
-            "A": "Basidia",
-            "B": "Capsids",
-            "C": "Sporangia of viruses",
-            "D": "Asci"
-          },
-          "correctOption": "D",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Ascomycetes form ascospores inside asci.",
-              "options": {
-                "A": "بیسڈیا",
-                "B": "کیپسڈ",
-                "C": "وائرس کے اسپورینجیا",
-                "D": "آسائی"
-              },
-              "explanation": "درست جواب: آسائی۔ A"
-            },
-            "sd": {
-              "question": "آسکوسپورز کس ساخت میں بنتے ہیں؟",
-              "options": {
-                "A": "بيسيڊيا",
-                "B": "Capsids",
-                "C": "Sporangia of viruses",
-                "D": "آسائي"
-              },
-              "explanation": "صحيح جواب: آسائي۔ A"
-            }
-          }
-        },
-        {
-          "question": "Basidiospores are produced on:",
-          "options": {
-            "A": "Pili",
-            "B": "Ribosomes",
-            "C": "Basidia",
-            "D": "Asci"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Chitin is a characteristic structural polysaccharide of fungal walls.",
           "translations": {
             "ur": {
-              "question": "Basidiomycetes produce spores on basidia.",
+              "question": "A key component of typical fungal cell walls is:",
               "options": {
-                "A": "پائلی",
-                "B": "رائبوسوم",
-                "C": "بیسڈیا",
-                "D": "آسائی"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: بیسڈیا۔ A"
+              "explanation": "درست جواب: Chitin"
             },
             "sd": {
-              "question": "بیسڈیوسپورز کہاں بنتے ہیں؟",
+              "question": "A key component of typical fungal cell walls is:",
               "options": {
-                "A": "Pili",
-                "B": "Ribosomes",
-                "C": "بيسيڊيا",
-                "D": "آسائي"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: بيسيڊيا۔ A"
+              "explanation": "صحيح جواب: Chitin"
             }
           }
         },
         {
-          "question": "Mycorrhiza is an association between fungi and:",
+          "question": "The network formed by branching fungal hyphae is called:",
           "options": {
-            "A": "Bacterial flagella",
-            "B": "Plant roots",
-            "C": "Animal bones",
-            "D": "Virus capsids"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "A",
+          "explanation": "A mycelium is the interwoven mass of hyphae that absorbs nutrients from the substrate.",
+          "translations": {
+            "ur": {
+              "question": "The network formed by branching fungal hyphae is called:",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: Mycelium"
+            },
+            "sd": {
+              "question": "The network formed by branching fungal hyphae is called:",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: Mycelium"
+            }
+          }
+        },
+        {
+          "question": "Fungi obtain soluble nutrients mainly by:",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "D",
+          "explanation": "Fungi secrete enzymes, digest substrates externally and absorb the resulting small molecules.",
+          "translations": {
+            "ur": {
+              "question": "Fungi obtain soluble nutrients mainly by:",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: Extracellular digestion followed by absorption"
+            },
+            "sd": {
+              "question": "Fungi obtain soluble nutrients mainly by:",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: Extracellular digestion followed by absorption"
+            }
+          }
+        },
+        {
+          "question": "Which fungus is typically unicellular?",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Many yeasts are unicellular fungi, unlike filamentous moulds that grow as hyphae.",
           "translations": {
             "ur": {
-              "question": "Mycorrhizae improve plant nutrient and water uptake.",
+              "question": "Which fungus is typically unicellular?",
               "options": {
-                "A": "بیکٹیریائی فلیجیلا",
-                "B": "پودوں کی جڑیں",
-                "C": "جانوروں کی ہڈیاں",
-                "D": "وائرس کیپسڈ"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: پودوں کی جڑیں۔ A"
+              "explanation": "درست جواب: Yeast"
             },
             "sd": {
-              "question": "مائیکورائزا فنجائی اور کس کے درمیان تعلق ہے؟",
+              "question": "Which fungus is typically unicellular?",
               "options": {
-                "A": "Bacterial flagella",
-                "B": "ٻوٽن جون پاڙون",
-                "C": "Animal bones",
-                "D": "Virus capsids"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: ٻوٽن جون پاڙون۔ A"
+              "explanation": "صحيح جواب: Yeast"
             }
           }
         },
         {
-          "question": "A lichen is a partnership of a fungus with:",
+          "question": "Ascospores are produced inside a structure called an:",
           "options": {
-            "A": "An alga or cyanobacterium",
-            "B": "A mammal",
-            "C": "A virus only",
-            "D": "A flowering seed"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "An ascus is a sac-like cell in which ascospores develop.",
           "translations": {
             "ur": {
-              "question": "The photosynthetic partner supplies organic carbon.",
+              "question": "Ascospores are produced inside a structure called an:",
               "options": {
-                "A": "الجی یا سائانو بیکٹیریا",
-                "B": "ممالیہ",
-                "C": "صرف وائرس",
-                "D": "پھول دار بیج"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: الجی یا سائانو بیکٹیریا۔ A"
+              "explanation": "درست جواب: Ascus"
             },
             "sd": {
-              "question": "لائیکن میں فنجائی کس کے ساتھ رہتی ہے؟",
+              "question": "Ascospores are produced inside a structure called an:",
               "options": {
-                "A": "An alga or cyanobacterium",
-                "B": "A mammal",
-                "C": "A virus only",
-                "D": "A flowering seed"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: An alga or cyanobacterium۔ A"
+              "explanation": "صحيح جواب: Ascus"
             }
           }
         },
         {
-          "question": "Penicillin was originally obtained from a:",
+          "question": "Basidiospores are formed on:",
           "options": {
-            "A": "Virus",
-            "B": "Moss",
-            "C": "Prion",
-            "D": "Fungus"
-          },
-          "correctOption": "D",
-          "explanation": "A",
-          "translations": {
-            "ur": {
-              "question": "Penicillin is produced by Penicillium fungi.",
-              "options": {
-                "A": "وائرس",
-                "B": "کائی",
-                "C": "پرائیون",
-                "D": "فنجائی"
-              },
-              "explanation": "درست جواب: فنجائی۔ A"
-            },
-            "sd": {
-              "question": "پینسلین اصل میں کس سے حاصل ہوئی؟",
-              "options": {
-                "A": "Virus",
-                "B": "Moss",
-                "C": "Prion",
-                "D": "فنجائي"
-              },
-              "explanation": "صحيح جواب: فنجائي۔ A"
-            }
-          }
-        },
-        {
-          "question": "Fungi are ecologically important because they:",
-          "options": {
-            "A": "Produce no enzymes",
-            "B": "Cannot interact with plants",
-            "C": "Decompose and recycle nutrients",
-            "D": "Stop decomposition"
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Basidiospores develop externally on specialised club-shaped basidia.",
           "translations": {
             "ur": {
-              "question": "Fungi break down organic matter and return nutrients.",
+              "question": "Basidiospores are formed on:",
               "options": {
-                "A": "کوئی انزائم نہ بنانا",
-                "B": "پودوں سے تعامل نہ کر سکنا",
-                "C": "گلانا اور غذائی اجزا کو دوبارہ گردش میں لانا",
-                "D": "گلنے کا عمل روکنا"
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: گلانا اور غذائی اجزا کو دوبارہ گردش میں لانا۔ A"
+              "explanation": "درست جواب: Basidia"
             },
             "sd": {
-              "question": "فنجائی ماحولیاتی طور پر کیوں اہم ہیں؟",
+              "question": "Basidiospores are formed on:",
               "options": {
-                "A": "Produce no enzymes",
-                "B": "Cannot interact with plants",
-                "C": "Decompose and recycle nutrients",
-                "D": "Stop decomposition"
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Decompose and recycle nutrients۔ A"
+              "explanation": "صحيح جواب: Basidia"
+            }
+          }
+        },
+        {
+          "question": "The historical term Deuteromycetes referred mainly to fungi:",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "D",
+          "explanation": "It was an artificial form-group based on the absence of a known sexual stage, not a modern natural phylum.",
+          "translations": {
+            "ur": {
+              "question": "The historical term Deuteromycetes referred mainly to fungi:",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: Whose sexual stage was not known"
+            },
+            "sd": {
+              "question": "The historical term Deuteromycetes referred mainly to fungi:",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: Whose sexual stage was not known"
+            }
+          }
+        },
+        {
+          "question": "In a mycorrhizal association, the plant commonly supplies the fungus with:",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "B",
+          "explanation": "The plant provides organic carbon; fungal hyphae can improve plant access to water and minerals.",
+          "translations": {
+            "ur": {
+              "question": "In a mycorrhizal association, the plant commonly supplies the fungus with:",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: Photosynthetic carbohydrates"
+            },
+            "sd": {
+              "question": "In a mycorrhizal association, the plant commonly supplies the fungus with:",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: Photosynthetic carbohydrates"
+            }
+          }
+        },
+        {
+          "question": "A lichen consists of a fungus associated with:",
+          "options": {
+            "A": "A prokaryotic ribosome only",
+            "B": "A structure unrelated to the stated process",
+            "C": "A specialised cell feature",
+            "D": "A photosynthetic pigment"
+          },
+          "correctOption": "C",
+          "explanation": "The photosynthetic partner supplies organic carbon while the fungus provides structure and protection.",
+          "translations": {
+            "ur": {
+              "question": "A lichen consists of a fungus associated with:",
+              "options": {
+                "A": "صرف پروکاریوٹک رائبوسوم",
+                "B": "بیان کردہ عمل سے غیر متعلق ساخت",
+                "C": "خصوصی خلوی ساخت",
+                "D": "ضیائی تالیفی رنگ دار مادہ"
+              },
+              "explanation": "درست جواب: An alga or cyanobacterium"
+            },
+            "sd": {
+              "question": "A lichen consists of a fungus associated with:",
+              "options": {
+                "A": "صرف پروڪاريوٽڪ رائبو سوم",
+                "B": "بيان ڪيل عمل سان غير لاڳاپيل بناوت",
+                "C": "خاص خلوي بناوت",
+                "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
+              },
+              "explanation": "صحيح جواب: An alga or cyanobacterium"
             }
           }
         }
@@ -555,30 +555,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define the central concept of Protista and Fungi and explain two important features.",
-          "modelAnswer": "Protists are a diverse collection of eukaryotes that do not fit into the animal, plant or fungus kingdoms as traditionally defined. The group is polyphyletic rather than one natural evolutionary lineage. Many are unicellular, while some are colonial or multicellular.",
+          "question": "Compare Amoeba and Paramecium in locomotion and feeding.",
+          "modelAnswer": "Amoeba forms pseudopodia by extending its cytoplasm; these extensions help it move and surround food by phagocytosis. Paramecium uses coordinated cilia for movement and sweeps food towards an oral groove. Both are unicellular heterotrophic eukaryotes, but their locomotory structures and feeding mechanisms differ.",
           "rubric": [
-            "Correct definition and core concept (2 marks)",
-            "Two accurate features or examples (2 marks)",
-            "Clear scientific terminology (1 mark)"
+            "Amoeba pseudopodia and their role (2)",
+            "Paramecium cilia/oral groove and role (2)",
+            "Accurate comparison (1)"
           ],
           "translations": {
             "ur": {
-              "question": "Protista and Fungi کے بنیادی تصور کی تعریف کریں اور دو اہم خصوصیات بیان کریں۔",
-              "modelAnswer": "پروٹسٹس یوکاریوٹک جانداروں کا متنوع گروہ ہیں جو روایتی جانور، پودے یا فنجائی گروہوں میں شامل نہیں ہوتے۔ یہ ایک ہی ارتقائی سلسلہ نہیں بلکہ مختلف نسبوں پر مشتمل ہیں۔ کئی یک خلوی اور بعض نوآبادیاتی یا کثیر خلوی ہوتے ہیں۔",
+              "question": "Compare Amoeba and Paramecium in locomotion and feeding.",
+              "modelAnswer": "Amoeba forms pseudopodia by extending its cytoplasm; these extensions help it move and surround food by phagocytosis. Paramecium uses coordinated cilia for movement and sweeps food towards an oral groove. Both are unicellular heterotrophic eukaryotes, but their locomotory structures and feeding mechanisms differ.",
               "rubric": [
-                "درست تعریف اور بنیادی تصور (2 نمبر)",
-                "دو درست خصوصیات یا مثالیں (2 نمبر)",
-                "درست سائنسی اصطلاحات (1 نمبر)"
+                "Amoeba pseudopodia and their role (2)",
+                "Paramecium cilia/oral groove and role (2)",
+                "Accurate comparison (1)"
               ]
             },
             "sd": {
-              "question": "Protista and Fungi جي بنيادي تصور جي وصف ڏيو ۽ ٻه اهم خاصيتون بيان ڪريو.",
-              "modelAnswer": "پروٽسٽس يوڪاريوٽڪ جاندارن جو متنوع گروهه آهن، جيڪي روايتي جانورن، ٻوٽن يا فنجائي ۾ نٿا اچن. هي هڪ ئي ارتقائي سلسلو نه پر مختلف نسلن تي ٻڌل آهن. ڪيترائي هڪ خليي وارا ۽ ڪجهه ڪالوني يا گهڻن خلين وارا آهن.",
+              "question": "Compare Amoeba and Paramecium in locomotion and feeding.",
+              "modelAnswer": "Amoeba forms pseudopodia by extending its cytoplasm; these extensions help it move and surround food by phagocytosis. Paramecium uses coordinated cilia for movement and sweeps food towards an oral groove. Both are unicellular heterotrophic eukaryotes, but their locomotory structures and feeding mechanisms differ.",
               "rubric": [
-                "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
-                "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
-                "صحيح سائنسي اصطلاحون (1 مارڪ)"
+                "Amoeba pseudopodia and their role (2)",
+                "Paramecium cilia/oral groove and role (2)",
+                "Accurate comparison (1)"
               ]
             }
           }
@@ -586,30 +586,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Compare two major groups or processes discussed in Protista and Fungi.",
-          "modelAnswer": "A strong comparison identifies the defining structure or process of each group, explains at least two differences, and includes a relevant example. Protozoa are mostly heterotrophic and often motile; examples include Amoeba and Paramecium. Algae are photosynthetic and range from unicellular forms to large seaweeds.",
+          "question": "Explain why oomycetes are not classified as true fungi, giving two distinguishing features.",
+          "modelAnswer": "Oomycetes are fungus-like eukaryotes but belong to a different evolutionary lineage. Their cell walls commonly contain cellulose and their life cycles often include motile biflagellate zoospores. True fungal walls typically contain chitin and fungi do not produce the characteristic oomycete zoospores. Phytophthora is a plant-pathogenic oomycete.",
           "rubric": [
-            "Accurate description of both groups/processes (2 marks)",
-            "Two valid comparisons (2 marks)",
-            "Relevant example and clarity (1 mark)"
+            "Different evolutionary lineage (1)",
+            "Cell-wall distinction (2)",
+            "Zoospore or valid example (2)"
           ],
           "translations": {
             "ur": {
-              "question": "Protista and Fungi میں بیان کردہ دو اہم گروہوں یا عمل کا موازنہ کریں۔",
-              "modelAnswer": "اچھے موازنے میں دونوں گروہوں یا عمل کی بنیادی ساخت/طریقہ بیان کیا جاتا ہے، کم از کم دو فرق لکھے جاتے ہیں اور مثال دی جاتی ہے۔ پروٹوزوا عموماً غیر خودغذائی اور حرکت کرنے والے ہوتے ہیں، مثلاً امیبا اور پیرا میشیم۔ الجی ضیائی تالیف کرتی ہے۔ مائکسومائکوٹا سلائم مولڈز ہیں جبکہ اوومی کوٹا فنجائی جیسے مگر حقیقی فنجائی نہیں۔",
+              "question": "Explain why oomycetes are not classified as true fungi, giving two distinguishing features.",
+              "modelAnswer": "Oomycetes are fungus-like eukaryotes but belong to a different evolutionary lineage. Their cell walls commonly contain cellulose and their life cycles often include motile biflagellate zoospores. True fungal walls typically contain chitin and fungi do not produce the characteristic oomycete zoospores. Phytophthora is a plant-pathogenic oomycete.",
               "rubric": [
-                "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
-                "دو درست موازنے (2 نمبر)",
-                "متعلقہ مثال اور وضاحت (1 نمبر)"
+                "Different evolutionary lineage (1)",
+                "Cell-wall distinction (2)",
+                "Zoospore or valid example (2)"
               ]
             },
             "sd": {
-              "question": "Protista and Fungi ۾ بيان ڪيل ٻن اهم گروهن يا عملن جو مقابلو ڪريو.",
-              "modelAnswer": "سٺي مقابلي ۾ ٻنهي گروهن يا عمل جي بنيادي بناوت/طريقي جي وضاحت، گهٽ ۾ گهٽ ٻه فرق ۽ هڪ مثال شامل هجي. پروٽوزوا عام طور غير خودغذائي ۽ حرڪت ڪندڙ هوندا آهن، مثال طور اميبا ۽ پيراميشيم. الجي ضيائي ترڪيب ڪن ٿا. مائڪسومائڪوٽا سلائم مولڊ آهن، جڏهن ته اومي ڪوٽا فنجائي جهڙا پر حقيقي فنجائي ناهن.",
+              "question": "Explain why oomycetes are not classified as true fungi, giving two distinguishing features.",
+              "modelAnswer": "Oomycetes are fungus-like eukaryotes but belong to a different evolutionary lineage. Their cell walls commonly contain cellulose and their life cycles often include motile biflagellate zoospores. True fungal walls typically contain chitin and fungi do not produce the characteristic oomycete zoospores. Phytophthora is a plant-pathogenic oomycete.",
               "rubric": [
-                "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
-                "ٻه صحيح مقابلا (2 مارڪون)",
-                "لاڳاپيل مثال ۽ وضاحت (1 مارڪ)"
+                "Different evolutionary lineage (1)",
+                "Cell-wall distinction (2)",
+                "Zoospore or valid example (2)"
               ]
             }
           }
@@ -617,30 +617,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain one biological mechanism from Protista and Fungi in a logical sequence.",
-          "modelAnswer": "Fungi are eukaryotic heterotrophs that absorb nutrients after external digestion. Their cell walls typically contain chitin. Most grow as hyphae forming a mycelium; yeast is unicellular. Fungi store glycogen and may reproduce sexually or asexually using spores. They are important decomposers and also form mutualistic associations such as mycorrhizae with plant roots and lichens with photosynthetic partners.",
+          "question": "Describe how mycorrhizae benefit a plant and what the fungus receives.",
+          "modelAnswer": "Fungal hyphae extend beyond the root surface and increase the soil volume explored, improving uptake of water and mineral nutrients such as phosphate. In return, the plant supplies sugars and other photosynthetic carbon compounds to the fungus. The strength of the benefit depends on the partners and environmental conditions.",
           "rubric": [
-            "Correct sequence of steps (2 marks)",
-            "Scientific explanation of mechanism (2 marks)",
-            "Correct terminology (1 mark)"
+            "Improved water/mineral uptake (2)",
+            "Plant provides photosynthetic carbon (2)",
+            "Balanced mutualistic explanation (1)"
           ],
           "translations": {
             "ur": {
-              "question": "Protista and Fungi کے ایک حیاتیاتی طریقۂ کار کو منطقی ترتیب سے بیان کریں۔",
-              "modelAnswer": "فنجائی یوکاریوٹک غیر خودغذائی جاندار ہیں جو بیرونی ہضم کے بعد غذائی اجزا جذب کرتے ہیں۔ ان کی دیوار میں عموماً کائٹن ہوتا ہے۔ بیشتر ہائفے سے مائیسیلیم بناتے ہیں جبکہ خمیر یک خلوی ہے۔",
+              "question": "Describe how mycorrhizae benefit a plant and what the fungus receives.",
+              "modelAnswer": "Fungal hyphae extend beyond the root surface and increase the soil volume explored, improving uptake of water and mineral nutrients such as phosphate. In return, the plant supplies sugars and other photosynthetic carbon compounds to the fungus. The strength of the benefit depends on the partners and environmental conditions.",
               "rubric": [
-                "مراحل کی درست ترتیب (2 نمبر)",
-                "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
-                "درست اصطلاحات (1 نمبر)"
+                "Improved water/mineral uptake (2)",
+                "Plant provides photosynthetic carbon (2)",
+                "Balanced mutualistic explanation (1)"
               ]
             },
             "sd": {
-              "question": "Protista and Fungi جي هڪ حياتياتي طريقي کي منطقي ترتيب سان بيان ڪريو.",
-              "modelAnswer": "فنجائي يوڪاريوٽڪ غير خودغذائي جاندار آهن، جيڪي ٻاهرين هضم کان پوءِ غذائي جزا جذب ڪن ٿا. انهن جي ڀت ۾ عام طور ڪائٽن هوندو آهي. گهڻا هائفي مان مائيسيليم ٺاهين ٿا، جڏهن ته خمير هڪ خليي وارو آهي.",
+              "question": "Describe how mycorrhizae benefit a plant and what the fungus receives.",
+              "modelAnswer": "Fungal hyphae extend beyond the root surface and increase the soil volume explored, improving uptake of water and mineral nutrients such as phosphate. In return, the plant supplies sugars and other photosynthetic carbon compounds to the fungus. The strength of the benefit depends on the partners and environmental conditions.",
               "rubric": [
-                "مرحلن جي صحيح ترتيب (2 مارڪون)",
-                "طريقي جي سائنسي وضاحت (2 مارڪون)",
-                "صحيح اصطلاحون (1 مارڪ)"
+                "Improved water/mineral uptake (2)",
+                "Plant provides photosynthetic carbon (2)",
+                "Balanced mutualistic explanation (1)"
               ]
             }
           }
@@ -648,33 +648,36 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the structure, function and significance of the major systems or groups covered in Protista and Fungi, using examples.",
-          "modelAnswer": "Protists are a diverse collection of eukaryotes that do not fit into the animal, plant or fungus kingdoms as traditionally defined. The group is polyphyletic rather than one natural evolutionary lineage. Many are unicellular, while some are colonial or multicellular. They inhabit aquatic and moist environments and may be photosynthetic, heterotrophic or mixotrophic. Protists are important producers, decomposers, symbionts and pathogens.\n\nProtozoa are mostly heterotrophic and often motile; examples include Amoeba and Paramecium. Algae are photosynthetic and range from unicellular forms to large seaweeds. Myxomycota (slime moulds) have amoeboid feeding stages and produce spores. Oomycota are fungus-like organisms, often with cellulose-rich walls and aquatic or plant-parasitic lifestyles; they are not true fungi. Protists contribute to aquatic food webs and oxygen production, while some cause disease.\n\nFungi are eukaryotic heterotrophs that absorb nutrients after external digestion. Their cell walls typically contain chitin. Most grow as hyphae forming a mycelium; yeast is unicellular. Fungi store glycogen and may reproduce sexually or asexually using spores. They are important decomposers and also form mutualistic associations such as mycorrhizae with plant roots and lichens with photosynthetic partners.\n\nTraditional textbook groups include Zygomycota, Ascomycota, Basidiomycota and Deuteromycota (an artificial group for fungi with no known sexual stage). Zygomycetes form zygospores; ascomycetes produce ascospores in asci; basidiomycetes produce basidiospores on basidia. Modern fungal classification has changed with molecular evidence, so these textbook group names are useful for the stated syllabus but not all represent current formal phyla.",
+          "question": "Compare the main protist groups studied in this chapter and explain their ecological roles, using examples.",
+          "modelAnswer": "Protozoans such as Amoeba and Paramecium are mainly heterotrophic and may graze on microbes. Algae photosynthesise and form the base of many aquatic food webs, releasing oxygen. Slime moulds have amoeboid feeding stages and produce spores. Oomycetes are fungus-like organisms; some decompose organic material while others, such as Phytophthora, cause plant disease. These examples show that protists have varied nutrition, structure and ecological effects. Traditional Protista is not one evolutionary clade.",
           "rubric": [
-            "Accurate coverage of core concepts (4 marks)",
-            "Explanation of structure-function relationships (3 marks)",
-            "Relevant examples and applications (2 marks)",
-            "Organisation and terminology (1 mark)"
+            "Protozoan traits/example (2)",
+            "Algal photosynthesis/ecological role (2)",
+            "Slime mould traits (1)",
+            "Oomycete distinction/example (2)",
+            "Integrated comparison and terminology (3)"
           ],
           "translations": {
             "ur": {
-              "question": "Protista and Fungi میں شامل اہم نظاموں یا گروہوں کی ساخت، افعال اور اہمیت مثالوں کے ساتھ بیان کریں۔",
-              "modelAnswer": "پروٹسٹس یوکاریوٹک جانداروں کا متنوع گروہ ہیں جو روایتی جانور، پودے یا فنجائی گروہوں میں شامل نہیں ہوتے۔ یہ ایک ہی ارتقائی سلسلہ نہیں بلکہ مختلف نسبوں پر مشتمل ہیں۔ کئی یک خلوی اور بعض نوآبادیاتی یا کثیر خلوی ہوتے ہیں۔\n\nپروٹوزوا عموماً غیر خودغذائی اور حرکت کرنے والے ہوتے ہیں، مثلاً امیبا اور پیرا میشیم۔ الجی ضیائی تالیف کرتی ہے۔ مائکسومائکوٹا سلائم مولڈز ہیں جبکہ اوومی کوٹا فنجائی جیسے مگر حقیقی فنجائی نہیں۔\n\nفنجائی یوکاریوٹک غیر خودغذائی جاندار ہیں جو بیرونی ہضم کے بعد غذائی اجزا جذب کرتے ہیں۔ ان کی دیوار میں عموماً کائٹن ہوتا ہے۔ بیشتر ہائفے سے مائیسیلیم بناتے ہیں جبکہ خمیر یک خلوی ہے۔\n\nدرسی کتابوں میں زائیگومائکوٹا، ایسکومائکوٹا، بیسڈیومائکوٹا اور ڈیوٹیرومائکوٹا کے گروہ بیان کیے جاتے ہیں۔ ایسکومائسیٹس میں آسکس کے اندر آسکوسپورز جبکہ بیسڈیومائسیٹس میں بیسڈیا پر بیسڈیوسپورز بنتے ہیں۔ جدید درجہ بندی میں سالماتی شواہد کے باعث تبدیلیاں آئی ہیں۔",
+              "question": "Compare the main protist groups studied in this chapter and explain their ecological roles, using examples.",
+              "modelAnswer": "Protozoans such as Amoeba and Paramecium are mainly heterotrophic and may graze on microbes. Algae photosynthesise and form the base of many aquatic food webs, releasing oxygen. Slime moulds have amoeboid feeding stages and produce spores. Oomycetes are fungus-like organisms; some decompose organic material while others, such as Phytophthora, cause plant disease. These examples show that protists have varied nutrition, structure and ecological effects. Traditional Protista is not one evolutionary clade.",
               "rubric": [
-                "بنیادی تصورات کی درست وضاحت (4 نمبر)",
-                "ساخت اور فعل کا تعلق (3 نمبر)",
-                "متعلقہ مثالیں اور اطلاقات (2 نمبر)",
-                "ترتیب اور اصطلاحات (1 نمبر)"
+                "Protozoan traits/example (2)",
+                "Algal photosynthesis/ecological role (2)",
+                "Slime mould traits (1)",
+                "Oomycete distinction/example (2)",
+                "Integrated comparison and terminology (3)"
               ]
             },
             "sd": {
-              "question": "Protista and Fungi ۾ شامل اهم نظامن يا گروهن جي بناوت، ڪم ۽ اهميت مثالن سان بيان ڪريو.",
-              "modelAnswer": "پروٽسٽس يوڪاريوٽڪ جاندارن جو متنوع گروهه آهن، جيڪي روايتي جانورن، ٻوٽن يا فنجائي ۾ نٿا اچن. هي هڪ ئي ارتقائي سلسلو نه پر مختلف نسلن تي ٻڌل آهن. ڪيترائي هڪ خليي وارا ۽ ڪجهه ڪالوني يا گهڻن خلين وارا آهن.\n\nپروٽوزوا عام طور غير خودغذائي ۽ حرڪت ڪندڙ هوندا آهن، مثال طور اميبا ۽ پيراميشيم. الجي ضيائي ترڪيب ڪن ٿا. مائڪسومائڪوٽا سلائم مولڊ آهن، جڏهن ته اومي ڪوٽا فنجائي جهڙا پر حقيقي فنجائي ناهن.\n\nفنجائي يوڪاريوٽڪ غير خودغذائي جاندار آهن، جيڪي ٻاهرين هضم کان پوءِ غذائي جزا جذب ڪن ٿا. انهن جي ڀت ۾ عام طور ڪائٽن هوندو آهي. گهڻا هائفي مان مائيسيليم ٺاهين ٿا، جڏهن ته خمير هڪ خليي وارو آهي.\n\nدرسي ڪتابن ۾ زائگو مائڪوٽا، ايسڪو مائڪوٽا، بيسيڊيو مائڪوٽا ۽ ڊيوٽيرو مائڪوٽا جا گروهه بيان ٿين ٿا. ايسڪومائسيٽس ۾ آسڪس اندر آسڪوسپور ۽ بيسيڊيو مائسيٽس ۾ بيسيڊيا تي بيسيڊيو اسپور ٺهن ٿا. جديد درجابندي ماليڪيولي ثبوتن سبب تبديل ٿي آهي.",
+              "question": "Compare the main protist groups studied in this chapter and explain their ecological roles, using examples.",
+              "modelAnswer": "Protozoans such as Amoeba and Paramecium are mainly heterotrophic and may graze on microbes. Algae photosynthesise and form the base of many aquatic food webs, releasing oxygen. Slime moulds have amoeboid feeding stages and produce spores. Oomycetes are fungus-like organisms; some decompose organic material while others, such as Phytophthora, cause plant disease. These examples show that protists have varied nutrition, structure and ecological effects. Traditional Protista is not one evolutionary clade.",
               "rubric": [
-                "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
-                "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
-                "لاڳاپيل مثال ۽ استعمال (2 مارڪون)",
-                "ترتيب ۽ اصطلاحون (1 مارڪ)"
+                "Protozoan traits/example (2)",
+                "Algal photosynthesis/ecological role (2)",
+                "Slime mould traits (1)",
+                "Oomycete distinction/example (2)",
+                "Integrated comparison and terminology (3)"
               ]
             }
           }
@@ -682,33 +685,36 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Evaluate the biological importance, applications and limitations of the concepts in Protista and Fungi.",
-          "modelAnswer": "Protozoa are mostly heterotrophic and often motile; examples include Amoeba and Paramecium. Algae are photosynthetic and range from unicellular forms to large seaweeds. Myxomycota (slime moulds) have amoeboid feeding stages and produce spores. Oomycota are fungus-like organisms, often with cellulose-rich walls and aquatic or plant-parasitic lifestyles; they are not true fungi. Protists contribute to aquatic food webs and oxygen production, while some cause disease.\n\nFungi are eukaryotic heterotrophs that absorb nutrients after external digestion. Their cell walls typically contain chitin. Most grow as hyphae forming a mycelium; yeast is unicellular. Fungi store glycogen and may reproduce sexually or asexually using spores. They are important decomposers and also form mutualistic associations such as mycorrhizae with plant roots and lichens with photosynthetic partners.\n\nTraditional textbook groups include Zygomycota, Ascomycota, Basidiomycota and Deuteromycota (an artificial group for fungi with no known sexual stage). Zygomycetes form zygospores; ascomycetes produce ascospores in asci; basidiomycetes produce basidiospores on basidia. Modern fungal classification has changed with molecular evidence, so these textbook group names are useful for the stated syllabus but not all represent current formal phyla.\n\nYeasts are used in baking and fermentation; fungi produce medicines such as penicillin and other bioactive compounds. Edible mushrooms are foods, while some fungi spoil crops or cause human and plant diseases. Mycorrhizae improve mineral and water uptake for plants; lichens combine a fungus with an alga or cyanobacterium. Decomposer fungi recycle nutrients. Fungal infections require appropriate antifungal treatment; antibiotics that target bacteria do not treat fungal disease.",
+          "question": "Explain fungal organisation, nutrition, reproduction and importance, including one mutualistic association and one harmful effect.",
+          "modelAnswer": "Fungi are eukaryotic absorptive heterotrophs. Most form hyphae that make a mycelium; yeast is unicellular. They secrete enzymes for extracellular digestion and absorb soluble products. Chitin is typical of their cell walls. Fungi reproduce asexually and sexually, often through spores; asci produce ascospores and basidia produce basidiospores in familiar textbook groups. As decomposers they recycle nutrients, and yeasts are useful in fermentation. In mycorrhizae, fungal hyphae aid plant water and mineral uptake while receiving plant carbon. Fungi may also spoil food or cause diseases such as ringworm.",
           "rubric": [
-            "Scientific accuracy and depth (4 marks)",
-            "Evaluation of significance and limitations (3 marks)",
-            "Examples or real-world applications (2 marks)",
-            "Clear structure (1 mark)"
+            "Organisation and cell wall (2)",
+            "Absorptive nutrition (2)",
+            "Reproduction/spore structures (2)",
+            "Ecological/economic benefit (2)",
+            "Mutualism and harmful effect (2)"
           ],
           "translations": {
             "ur": {
-              "question": "Protista and Fungi کے تصورات کی حیاتیاتی اہمیت، اطلاقات اور حدود کا جائزہ لیں۔",
-              "modelAnswer": "پروٹوزوا عموماً غیر خودغذائی اور حرکت کرنے والے ہوتے ہیں، مثلاً امیبا اور پیرا میشیم۔ الجی ضیائی تالیف کرتی ہے۔ مائکسومائکوٹا سلائم مولڈز ہیں جبکہ اوومی کوٹا فنجائی جیسے مگر حقیقی فنجائی نہیں۔\n\nفنجائی یوکاریوٹک غیر خودغذائی جاندار ہیں جو بیرونی ہضم کے بعد غذائی اجزا جذب کرتے ہیں۔ ان کی دیوار میں عموماً کائٹن ہوتا ہے۔ بیشتر ہائفے سے مائیسیلیم بناتے ہیں جبکہ خمیر یک خلوی ہے۔\n\nدرسی کتابوں میں زائیگومائکوٹا، ایسکومائکوٹا، بیسڈیومائکوٹا اور ڈیوٹیرومائکوٹا کے گروہ بیان کیے جاتے ہیں۔ ایسکومائسیٹس میں آسکس کے اندر آسکوسپورز جبکہ بیسڈیومائسیٹس میں بیسڈیا پر بیسڈیوسپورز بنتے ہیں۔ جدید درجہ بندی میں سالماتی شواہد کے باعث تبدیلیاں آئی ہیں۔\n\nخمیر بیکنگ اور فرمنٹیشن میں استعمال ہوتا ہے؛ فنجائی سے پینسلین جیسی ادویات حاصل ہوتی ہیں۔ مشروم خوراک ہیں، مگر بعض فنجائی فصلوں اور انسانوں میں بیماری پیدا کرتی ہیں۔ مائیکورائزا پودوں کی معدنی غذائیت بہتر کرتی ہے۔",
+              "question": "Explain fungal organisation, nutrition, reproduction and importance, including one mutualistic association and one harmful effect.",
+              "modelAnswer": "Fungi are eukaryotic absorptive heterotrophs. Most form hyphae that make a mycelium; yeast is unicellular. They secrete enzymes for extracellular digestion and absorb soluble products. Chitin is typical of their cell walls. Fungi reproduce asexually and sexually, often through spores; asci produce ascospores and basidia produce basidiospores in familiar textbook groups. As decomposers they recycle nutrients, and yeasts are useful in fermentation. In mycorrhizae, fungal hyphae aid plant water and mineral uptake while receiving plant carbon. Fungi may also spoil food or cause diseases such as ringworm.",
               "rubric": [
-                "سائنسی درستگی اور گہرائی (4 نمبر)",
-                "اہمیت اور حدود کا جائزہ (3 نمبر)",
-                "مثالیں یا عملی اطلاقات (2 نمبر)",
-                "واضح ترتیب (1 نمبر)"
+                "Organisation and cell wall (2)",
+                "Absorptive nutrition (2)",
+                "Reproduction/spore structures (2)",
+                "Ecological/economic benefit (2)",
+                "Mutualism and harmful effect (2)"
               ]
             },
             "sd": {
-              "question": "Protista and Fungi جي تصورن جي حياتياتي اهميت، استعمالن ۽ حدن جو جائزو وٺو.",
-              "modelAnswer": "پروٽوزوا عام طور غير خودغذائي ۽ حرڪت ڪندڙ هوندا آهن، مثال طور اميبا ۽ پيراميشيم. الجي ضيائي ترڪيب ڪن ٿا. مائڪسومائڪوٽا سلائم مولڊ آهن، جڏهن ته اومي ڪوٽا فنجائي جهڙا پر حقيقي فنجائي ناهن.\n\nفنجائي يوڪاريوٽڪ غير خودغذائي جاندار آهن، جيڪي ٻاهرين هضم کان پوءِ غذائي جزا جذب ڪن ٿا. انهن جي ڀت ۾ عام طور ڪائٽن هوندو آهي. گهڻا هائفي مان مائيسيليم ٺاهين ٿا، جڏهن ته خمير هڪ خليي وارو آهي.\n\nدرسي ڪتابن ۾ زائگو مائڪوٽا، ايسڪو مائڪوٽا، بيسيڊيو مائڪوٽا ۽ ڊيوٽيرو مائڪوٽا جا گروهه بيان ٿين ٿا. ايسڪومائسيٽس ۾ آسڪس اندر آسڪوسپور ۽ بيسيڊيو مائسيٽس ۾ بيسيڊيا تي بيسيڊيو اسپور ٺهن ٿا. جديد درجابندي ماليڪيولي ثبوتن سبب تبديل ٿي آهي.\n\nخمير بيڪنگ ۽ فرمينٽيشن ۾ استعمال ٿئي ٿو؛ فنجائي مان پينسلين جهڙيون دوائون ملن ٿيون. مشروم کاڌو آهن، پر ڪجهه فنجائي فصلن ۽ انسانن ۾ بيماري پيدا ڪن ٿا. مائيڪورائزا ٻوٽن جي معدني غذا بهتر ڪري ٿي.",
+              "question": "Explain fungal organisation, nutrition, reproduction and importance, including one mutualistic association and one harmful effect.",
+              "modelAnswer": "Fungi are eukaryotic absorptive heterotrophs. Most form hyphae that make a mycelium; yeast is unicellular. They secrete enzymes for extracellular digestion and absorb soluble products. Chitin is typical of their cell walls. Fungi reproduce asexually and sexually, often through spores; asci produce ascospores and basidia produce basidiospores in familiar textbook groups. As decomposers they recycle nutrients, and yeasts are useful in fermentation. In mycorrhizae, fungal hyphae aid plant water and mineral uptake while receiving plant carbon. Fungi may also spoil food or cause diseases such as ringworm.",
               "rubric": [
-                "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
-                "اهميت ۽ حدن جو جائزو (3 مارڪون)",
-                "مثالون يا عملي استعمال (2 مارڪون)",
-                "واضح ترتيب (1 مارڪ)"
+                "Organisation and cell wall (2)",
+                "Absorptive nutrition (2)",
+                "Reproduction/spore structures (2)",
+                "Ecological/economic benefit (2)",
+                "Mutualism and harmful effect (2)"
               ]
             }
           }
