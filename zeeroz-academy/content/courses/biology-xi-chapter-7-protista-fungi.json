@@ -64,7 +64,7 @@
             "D": "Absence of DNA"
           },
           "correctOption": "A",
-          "explanation": "A eukaryotic cell has a membrane-bound nucleus; Amoeba also contains membrane-bound organelles.",
+          "explanation": "A eukaryotic cell has a membrane-bound nucleus.",
           "translations": {
             "ur": {
               "question": "Which feature establishes that Amoeba is eukaryotic?",
@@ -74,7 +74,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: It contains a membrane-bound nucleus."
+              "explanation": "درست جواب: A eukaryotic cell has a membrane-bound nucleus."
             },
             "sd": {
               "question": "Which feature establishes that Amoeba is eukaryotic?",
@@ -84,7 +84,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: It contains a membrane-bound nucleus."
+              "explanation": "صحيح جواب: A eukaryotic cell has a membrane-bound nucleus."
             }
           }
         },
@@ -107,7 +107,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Its members do not all descend from one exclusive common ancestor within that grouping."
+              "explanation": "درست جواب: Traditional protists represent several eukaryotic evolutionary branches rather than one exclusive clade."
             },
             "sd": {
               "question": "Why is traditional Protista described as polyphyletic?",
@@ -117,7 +117,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Its members do not all descend from one exclusive common ancestor within that grouping."
+              "explanation": "صحيح جواب: Traditional protists represent several eukaryotic evolutionary branches rather than one exclusive clade."
             }
           }
         },
@@ -140,7 +140,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Pseudopodia"
+              "explanation": "درست جواب: Pseudopodia are temporary cytoplasmic extensions used in movement and phagocytosis."
             },
             "sd": {
               "question": "Which structure does Amoeba use to engulf a food particle?",
@@ -150,7 +150,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Pseudopodia"
+              "explanation": "صحيح جواب: Pseudopodia are temporary cytoplasmic extensions used in movement and phagocytosis."
             }
           }
         },
@@ -163,7 +163,7 @@
             "D": "Spores"
           },
           "correctOption": "A",
-          "explanation": "Numerous cilia beat in a coordinated manner to move the cell and direct food towards its oral groove.",
+          "explanation": "Coordinated cilia move Paramecium and direct food towards its oral groove.",
           "translations": {
             "ur": {
               "question": "Paramecium moves mainly by coordinated action of:",
@@ -173,7 +173,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Cilia"
+              "explanation": "درست جواب: Coordinated cilia move Paramecium and direct food towards its oral groove."
             },
             "sd": {
               "question": "Paramecium moves mainly by coordinated action of:",
@@ -183,7 +183,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Cilia"
+              "explanation": "صحيح جواب: Coordinated cilia move Paramecium and direct food towards its oral groove."
             }
           }
         },
@@ -195,8 +195,8 @@
             "C": "Oomycetes",
             "D": "All protozoans"
           },
-          "correctOption": "D",
-          "explanation": "Algae contain photosynthetic pigments and act as primary producers in many aquatic ecosystems.",
+          "correctOption": "A",
+          "explanation": "Algae photosynthesise and form primary-producer populations in many aquatic ecosystems.",
           "translations": {
             "ur": {
               "question": "Which protist group is primarily photosynthetic?",
@@ -206,7 +206,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Algae"
+              "explanation": "درست جواب: Algae photosynthesise and form primary-producer populations in many aquatic ecosystems."
             },
             "sd": {
               "question": "Which protist group is primarily photosynthetic?",
@@ -216,7 +216,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Algae"
+              "explanation": "صحيح جواب: Algae photosynthesise and form primary-producer populations in many aquatic ecosystems."
             }
           }
         },
@@ -229,7 +229,7 @@
             "D": "Yeasts"
           },
           "correctOption": "B",
-          "explanation": "Oomycetes are fungus-like stramenopiles, not true fungi; their wall composition and evolutionary history differ.",
+          "explanation": "Oomycetes are fungus-like stramenopiles, not true fungi; their cell walls and evolutionary history differ.",
           "translations": {
             "ur": {
               "question": "Phytophthora, associated with potato late blight, belongs to:",
@@ -239,7 +239,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Oomycetes"
+              "explanation": "درست جواب: Oomycetes are fungus-like stramenopiles, not true fungi; their cell walls and evolutionary history differ."
             },
             "sd": {
               "question": "Phytophthora, associated with potato late blight, belongs to:",
@@ -249,7 +249,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Oomycetes"
+              "explanation": "صحيح جواب: Oomycetes are fungus-like stramenopiles, not true fungi; their cell walls and evolutionary history differ."
             }
           }
         },
@@ -262,7 +262,7 @@
             "D": "Silica"
           },
           "correctOption": "C",
-          "explanation": "Chitin is a characteristic structural polysaccharide of fungal walls.",
+          "explanation": "Chitin is a characteristic structural polysaccharide of fungal cell walls.",
           "translations": {
             "ur": {
               "question": "A key component of typical fungal cell walls is:",
@@ -272,7 +272,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Chitin"
+              "explanation": "درست جواب: Chitin is a characteristic structural polysaccharide of fungal cell walls."
             },
             "sd": {
               "question": "A key component of typical fungal cell walls is:",
@@ -282,7 +282,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Chitin"
+              "explanation": "صحيح جواب: Chitin is a characteristic structural polysaccharide of fungal cell walls."
             }
           }
         },
@@ -294,7 +294,7 @@
             "C": "Hypha",
             "D": "Mycelium"
           },
-          "correctOption": "A",
+          "correctOption": "D",
           "explanation": "A mycelium is the interwoven mass of hyphae that absorbs nutrients from the substrate.",
           "translations": {
             "ur": {
@@ -305,7 +305,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Mycelium"
+              "explanation": "درست جواب: A mycelium is the interwoven mass of hyphae that absorbs nutrients from the substrate."
             },
             "sd": {
               "question": "The network formed by branching fungal hyphae is called:",
@@ -315,7 +315,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Mycelium"
+              "explanation": "صحيح جواب: A mycelium is the interwoven mass of hyphae that absorbs nutrients from the substrate."
             }
           }
         },
@@ -338,7 +338,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Extracellular digestion followed by absorption"
+              "explanation": "درست جواب: Fungi secrete enzymes, digest substrates externally and absorb the resulting small molecules."
             },
             "sd": {
               "question": "Fungi obtain soluble nutrients mainly by:",
@@ -348,7 +348,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Extracellular digestion followed by absorption"
+              "explanation": "صحيح جواب: Fungi secrete enzymes, digest substrates externally and absorb the resulting small molecules."
             }
           }
         },
@@ -360,7 +360,7 @@
             "C": "Bread mould",
             "D": "Rust fungus"
           },
-          "correctOption": "B",
+          "correctOption": "A",
           "explanation": "Many yeasts are unicellular fungi, unlike filamentous moulds that grow as hyphae.",
           "translations": {
             "ur": {
@@ -371,7 +371,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Yeast"
+              "explanation": "درست جواب: Many yeasts are unicellular fungi, unlike filamentous moulds that grow as hyphae."
             },
             "sd": {
               "question": "Which fungus is typically unicellular?",
@@ -381,7 +381,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Yeast"
+              "explanation": "صحيح جواب: Many yeasts are unicellular fungi, unlike filamentous moulds that grow as hyphae."
             }
           }
         },
@@ -393,7 +393,7 @@
             "C": "Sporangium of a bacterium",
             "D": "Root nodule"
           },
-          "correctOption": "A",
+          "correctOption": "B",
           "explanation": "An ascus is a sac-like cell in which ascospores develop.",
           "translations": {
             "ur": {
@@ -404,7 +404,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Ascus"
+              "explanation": "درست جواب: An ascus is a sac-like cell in which ascospores develop."
             },
             "sd": {
               "question": "Ascospores are produced inside a structure called an:",
@@ -414,7 +414,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Ascus"
+              "explanation": "صحيح جواب: An ascus is a sac-like cell in which ascospores develop."
             }
           }
         },
@@ -437,7 +437,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Basidia"
+              "explanation": "درست جواب: Basidiospores develop externally on specialised club-shaped basidia."
             },
             "sd": {
               "question": "Basidiospores are formed on:",
@@ -447,7 +447,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Basidia"
+              "explanation": "صحيح جواب: Basidiospores develop externally on specialised club-shaped basidia."
             }
           }
         },
@@ -459,8 +459,8 @@
             "C": "That have no nuclei",
             "D": "That are all unicellular"
           },
-          "correctOption": "D",
-          "explanation": "It was an artificial form-group based on the absence of a known sexual stage, not a modern natural phylum.",
+          "correctOption": "B",
+          "explanation": "Deuteromycetes was an artificial historical group based on the absence of a known sexual stage.",
           "translations": {
             "ur": {
               "question": "The historical term Deuteromycetes referred mainly to fungi:",
@@ -470,7 +470,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Whose sexual stage was not known"
+              "explanation": "درست جواب: Deuteromycetes was an artificial historical group based on the absence of a known sexual stage."
             },
             "sd": {
               "question": "The historical term Deuteromycetes referred mainly to fungi:",
@@ -480,7 +480,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Whose sexual stage was not known"
+              "explanation": "صحيح جواب: Deuteromycetes was an artificial historical group based on the absence of a known sexual stage."
             }
           }
         },
@@ -492,8 +492,8 @@
             "C": "Chitin",
             "D": "Oxygen only"
           },
-          "correctOption": "B",
-          "explanation": "The plant provides organic carbon; fungal hyphae can improve plant access to water and minerals.",
+          "correctOption": "A",
+          "explanation": "The plant supplies organic carbon; fungal hyphae can improve plant access to water and minerals.",
           "translations": {
             "ur": {
               "question": "In a mycorrhizal association, the plant commonly supplies the fungus with:",
@@ -503,7 +503,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: Photosynthetic carbohydrates"
+              "explanation": "درست جواب: The plant supplies organic carbon; fungal hyphae can improve plant access to water and minerals."
             },
             "sd": {
               "question": "In a mycorrhizal association, the plant commonly supplies the fungus with:",
@@ -513,7 +513,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: Photosynthetic carbohydrates"
+              "explanation": "صحيح جواب: The plant supplies organic carbon; fungal hyphae can improve plant access to water and minerals."
             }
           }
         },
@@ -526,7 +526,7 @@
             "D": "A protozoan"
           },
           "correctOption": "C",
-          "explanation": "The photosynthetic partner supplies organic carbon while the fungus provides structure and protection.",
+          "explanation": "A lichen is an association between a fungus and an alga or cyanobacterium.",
           "translations": {
             "ur": {
               "question": "A lichen consists of a fungus associated with:",
@@ -536,7 +536,7 @@
                 "C": "خصوصی خلوی ساخت",
                 "D": "ضیائی تالیفی رنگ دار مادہ"
               },
-              "explanation": "درست جواب: An alga or cyanobacterium"
+              "explanation": "درست جواب: A lichen is an association between a fungus and an alga or cyanobacterium."
             },
             "sd": {
               "question": "A lichen consists of a fungus associated with:",
@@ -546,7 +546,7 @@
                 "C": "خاص خلوي بناوت",
                 "D": "ضيا光ي ترڪيب وارو رنگدار مادو"
               },
-              "explanation": "صحيح جواب: An alga or cyanobacterium"
+              "explanation": "صحيح جواب: A lichen is an association between a fungus and an alga or cyanobacterium."
             }
           }
         }
