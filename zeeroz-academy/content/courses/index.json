@@ -273,8 +273,9 @@
       "id": "biology-xi-chapter-8-diversity-among-plants",
       "title": "Biology XI — Chapter 8: Diversity Among Plants",
       "path": "zeeroz-academy/content/courses/biology-xi-chapter-8-diversity-among-plants.json",
-      "version": "1",
-      "order": 8
+      "version": "2",
+      "order": 8,
+      "contentTier": "developing"
     },
     {
       "id": "biology-xi-chapter-9-diversity-among-animals",
@@ -676,5 +677,5 @@
     }
   ],
   "auditTimestamp": "2026-12-04",
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-10"
 }
