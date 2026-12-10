@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-8-diversity-among-plants",
   "title": "Biology XI — Chapter 8: Diversity Among Plants",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 8 — Diversity Among Plants (15 periods). Five structured lessons, 15 bilingual MCQs, 3 CRQs and 2 ERQs with Urdu and Sindhi explanations, model answers and rubrics.",
-  "version": "1",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 8 — Diversity Among Plants (15 periods). Five lessons; 15 chapter-specific MCQs with corrected scientific rationales in English, Urdu and Sindhi; 3 CRQs and 2 ERQs with model answers and rubrics.",
+  "version": "2",
   "chapters": [
     {
       "title": "Chapter 8: Diversity Among Plants",
@@ -64,7 +64,7 @@
             "D": "Spores"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Bryophytes do not possess true xylem and phloem. They absorb water across their surfaces, which helps explain why they are generally small and associated with moist habitats.",
           "translations": {
             "ur": {
               "question": "Bryophytes do not have true xylem and phloem.",
@@ -74,7 +74,7 @@
                 "C": "خلوی دیواریں",
                 "D": "اسپور"
               },
-              "explanation": "درست جواب: حقیقی وعائی بافتیں۔ A"
+              "explanation": "برائیوفائٹس میں حقیقی زائلم اور فلوئم نہیں ہوتے۔ یہ اپنی سطح سے پانی جذب کرتے ہیں، اسی لیے عموماً چھوٹے اور نم مقامات پر پائے جاتے ہیں۔"
             },
             "sd": {
               "question": "برائیوفائٹس میں کس چیز کی کمی ہوتی ہے؟",
@@ -84,7 +84,7 @@
                 "C": "Cell walls",
                 "D": "Spores"
               },
-              "explanation": "صحيح جواب: True vascular tissues۔ A"
+              "explanation": "برائيوفائٽس ۾ حقيقي زائلم ۽ فلوئم ناهن. اهي پنهنجي سطح تان پاڻي جذب ڪن ٿا، تنهنڪري عام طور ننڍا ۽ آلاهن هنڌن تي ٿين ٿا."
             }
           }
         },
@@ -97,7 +97,7 @@
             "D": "Gametophyte"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "In mosses, the leafy gametophyte is the conspicuous, photosynthetic generation. The sporophyte remains attached to and nutritionally dependent on it.",
           "translations": {
             "ur": {
               "question": "The leafy gametophyte is dominant in bryophytes.",
@@ -107,7 +107,7 @@
                 "C": "صرف جنین",
                 "D": "گیمیٹوفائٹ"
               },
-              "explanation": "درست جواب: گیمیٹوفائٹ۔ A"
+              "explanation": "کائی میں پتوں والا گیمیٹوفائٹ نمایاں اور ضیائی تالیف کرنے والی نسل ہے۔ اسپوروفائٹ اس سے جڑا رہتا ہے اور غذائیت کے لیے اسی پر منحصر ہوتا ہے۔"
             },
             "sd": {
               "question": "کائی میں غالب نسل کون سی ہے؟",
@@ -117,7 +117,7 @@
                 "C": "Embryo only",
                 "D": "گيميٽو فائيٽ"
               },
-              "explanation": "صحيح جواب: گيميٽو فائيٽ۔ A"
+              "explanation": "ماس ۾ پنن وارو گيميٽو فائيٽ نمايان ۽ خوراڪ ٺاهيندڙ نسل آهي. اسپوروفائيٽ ان سان ڳنڍيل ۽ خوراڪ لاءِ ان تي ڀاڙيندڙ هوندو آهي."
             }
           }
         },
@@ -130,7 +130,7 @@
             "D": "Water-conducting xylem"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Rhizoids anchor bryophytes to the surface. They are not true roots and do not contain the specialised vascular tissues found in roots of vascular plants.",
           "translations": {
             "ur": {
               "question": "Rhizoids anchor bryophytes to the substrate.",
@@ -140,7 +140,7 @@
                 "C": "جڑاؤ",
                 "D": "پانی لے جانے والا زائلم"
               },
-              "explanation": "درست جواب: جڑاؤ۔ A"
+              "explanation": "رائزوئڈز برائیوفائٹس کو سطح سے مضبوطی سے جوڑتے ہیں۔ یہ حقیقی جڑیں نہیں اور ان میں وعائی پودوں جیلا خصوصی نقل و حمل کا نظام نہیں ہوتا۔"
             },
             "sd": {
               "question": "رائزوئڈز کا بنیادی کام کیا ہے؟",
@@ -150,7 +150,7 @@
                 "C": "جڪڙ",
                 "D": "Water-conducting xylem"
               },
-              "explanation": "صحيح جواب: جڪڙ۔ A"
+              "explanation": "رائزوئڊز برائيوفائٽس کي سطح سان ٻڌن ٿا. اهي حقيقي پاڙون ناهن ۽ انهن ۾ وعائي ٻوٽن جهڙو خاص آمدرفت وارو نظام ناهي."
             }
           }
         },
@@ -163,7 +163,7 @@
             "D": "Endosperm"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "A moss spore germinates into a protonema, a filamentous stage. Buds on the protonema develop into leafy gametophytes; a fern's gametophyte, by contrast, is called a prothallus.",
           "translations": {
             "ur": {
               "question": "A spore germinates into a protonema.",
@@ -173,7 +173,7 @@
                 "C": "پروتھالس",
                 "D": "اینڈوسپرم"
               },
-              "explanation": "درست جواب: پروٹونیما۔ A"
+              "explanation": "کائی کا اسپور پہلے دھاگہ نما پروٹونیما بناتا ہے۔ اس پر کلیاں بنتی ہیں جو پتوں والے گیمیٹوفائٹ میں تبدیل ہوتی ہیں؛ فرن کا گیمیٹوفائٹ پروتھالس کہلاتا ہے۔"
             },
             "sd": {
               "question": "کائی میں ابتدائی دھاگہ نما مرحلہ؟",
@@ -183,7 +183,7 @@
                 "C": "پروٿالس",
                 "D": "Endosperm"
               },
-              "explanation": "صحيح جواب: پروٽونيما۔ A"
+              "explanation": "ماس جو اسپور پهرين ڌاڳي جهڙو پروٽونيما ٺاهي ٿو. ان جون ڪليون پنن وارا گيميٽو فائيٽ بڻجن ٿيون؛ فرن جو گيميٽو فائيٽ پروٿالس سڏجي ٿو."
             }
           }
         },
@@ -196,7 +196,7 @@
             "D": "Cilia and flagella"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Xylem and phloem are the two principal vascular tissues: xylem conducts water and mineral ions, while phloem transports sugars and other organic solutes.",
           "translations": {
             "ur": {
               "question": "Xylem and phloem conduct water and assimilates.",
@@ -206,7 +206,7 @@
                 "C": "ہائفے اور مائیسیلیم",
                 "D": "سیلیا اور فلیجیلا"
               },
-              "explanation": "درست جواب: زائلم اور فلوئم۔ A"
+              "explanation": "زائلم پانی اور معدنی آئن منتقل کرتا ہے جبکہ فلوئم شکر اور دوسرے نامیاتی محلول پودے میں پہنچاتا ہے۔ دونوں وعائی بافتیں ہیں۔"
             },
             "sd": {
               "question": "وعائی بافت میں کیا شامل ہے؟",
@@ -216,7 +216,7 @@
                 "C": "Hyphae and mycelium",
                 "D": "Cilia and flagella"
               },
-              "explanation": "صحيح جواب: زائلم ۽ فلوئم۔ A"
+              "explanation": "زائلم پاڻي ۽ معدني آئن کڻي ٿو، جڏهن ته فلوئم کنڊ ۽ ٻيا نامياتي محلول ٻوٽي ۾ منتقل ڪري ٿو. ٻئي وعائي بافتون آهن."
             }
           }
         },
@@ -229,7 +229,7 @@
             "D": "Sporangia"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Fern spores develop inside sporangia, which are often clustered in sori on the underside or margins of fronds. Flowers, fruits and seeds are absent from ferns.",
           "translations": {
             "ur": {
               "question": "Sporangia often occur in sori on fern fronds.",
@@ -239,7 +239,7 @@
                 "C": "بیج",
                 "D": "اسپورینجیا"
               },
-              "explanation": "درست جواب: اسپورینجیا۔ A"
+              "explanation": "فرن کے اسپور اسپورینجیا میں بنتے ہیں، جو اکثر پتوں کے نیچے سورائی کی صورت میں جمع ہوتے ہیں۔ فرن میں پھول، پھل اور بیج نہیں ہوتے۔"
             },
             "sd": {
               "question": "فرن کے اسپور کہاں بنتے ہیں؟",
@@ -249,7 +249,7 @@
                 "C": "Seeds",
                 "D": "اسپورينجيا"
               },
-              "explanation": "صحيح جواب: اسپورينجيا۔ A"
+              "explanation": "فرن جا اسپور اسپورينجيا ۾ ٺهن ٿا، جيڪي اڪثر پنن جي هيٺان سورائي ۾ گڏ هوندا آهن. فرن ۾ گل، ڦر ۽ ٻج ناهن."
             }
           }
         },
@@ -262,7 +262,7 @@
             "D": "Protonema"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "The fern spore grows into a small, usually heart-shaped gametophyte called a prothallus. It bears the sex organs and supports sexual reproduction.",
           "translations": {
             "ur": {
               "question": "The prothallus bears the sex organs.",
@@ -272,7 +272,7 @@
                 "C": "پروتھالس",
                 "D": "پروٹونیما"
               },
-              "explanation": "درست جواب: پروتھالس۔ A"
+              "explanation": "فرن کا اسپور ایک چھوٹا، عموماً دل نما گیمیٹوفائٹ بناتا ہے جسے پروتھالس کہتے ہیں۔ اس پر جنسی اعضا بنتے ہیں۔"
             },
             "sd": {
               "question": "فرن کے چھوٹے گیمیٹوفائٹ کو کیا کہتے ہیں؟",
@@ -282,7 +282,7 @@
                 "C": "پروٿالس",
                 "D": "پروٽونيما"
               },
-              "explanation": "صحيح جواب: پروٿالس۔ A"
+              "explanation": "فرن جو اسپور ننڍڙو، اڪثر دل جي شڪل وارو گيميٽو فائيٽ ٺاهي ٿو، جنهن کي پروٿالس چئبو آهي. ان تي جنسي عضوا ٿين ٿا."
             }
           }
         },
@@ -295,7 +295,7 @@
             "D": "Produced in flowers with double fertilisation"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Gymnosperm ovules are not enclosed by an ovary, so their seeds are described as 'naked'. They are commonly borne on cone scales rather than enclosed in a fruit.",
           "translations": {
             "ur": {
               "question": "Gymnosperm seeds are often exposed on cone scales.",
@@ -305,7 +305,7 @@
                 "C": "ہمیشہ پھل کے اندر",
                 "D": "پھول میں دوہری بارآوری سے بنتے ہیں"
               },
-              "explanation": "درست جواب: بیضہ دانی میں بند نہیں۔ A"
+              "explanation": "جمناسپرم کے بیضے بیضہ دانی میں بند نہیں ہوتے، اس لیے ان کے بیج ننگے کہلاتے ہیں اور عموماً کونز کی سطح پر ہوتے ہیں۔"
             },
             "sd": {
               "question": "جمناسپرم کے بیج کس طرح ہوتے ہیں؟",
@@ -315,7 +315,7 @@
                 "C": "Always inside a fruit",
                 "D": "Produced in flowers with double fertilisation"
               },
-              "explanation": "صحيح جواب: Not enclosed in an ovary۔ A"
+              "explanation": "جمناسپرم جا اوول بيضه داني ۾ بند ناهن، تنهنڪري انهن جا ٻج 'ننگا' سڏجن ٿا ۽ عام طور ڪونز جي ڇلن تي هوندا آهن."
             }
           }
         },
@@ -328,7 +328,7 @@
             "D": "Capsids"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Pinus is a gymnosperm. Its reproductive structures are cones: pollen is produced in male cones and ovules occur on the scales of female cones.",
           "translations": {
             "ur": {
               "question": "Male and female cones bear reproductive structures.",
@@ -338,7 +338,7 @@
                 "C": "سورائی",
                 "D": "کیپسڈ"
               },
-              "explanation": "درست جواب: کونز۔ A"
+              "explanation": "Pinus جمناسپرم ہے۔ اس کے نر کونز پولن بناتے ہیں جبکہ مادہ کونز کے ترازو پر بیضے موجود ہوتے ہیں۔"
             },
             "sd": {
               "question": "Pinus میں تولیدی ساختیں کیا کہلاتی ہیں؟",
@@ -348,7 +348,7 @@
                 "C": "Sori",
                 "D": "Capsids"
               },
-              "explanation": "صحيح جواب: ڪونز۔ A"
+              "explanation": "Pinus هڪ جمناسپرم آهي. نر ڪونز پولن ٺاهين ٿا ۽ مادي ڪونز جي ڇلن تي اوول هوندا آهن."
             }
           }
         },
@@ -361,7 +361,7 @@
             "D": "Seeds enclosed in fruits"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "In angiosperms, the ovary develops into a fruit and encloses the developing seeds. This enclosure distinguishes them from gymnosperms.",
           "translations": {
             "ur": {
               "question": "The ovary develops into a fruit enclosing seeds.",
@@ -371,7 +371,7 @@
                 "C": "غالب گیمیٹوفائٹ",
                 "D": "پھلوں میں بند بیج"
               },
-              "explanation": "درست جواب: پھلوں میں بند بیج۔ A"
+              "explanation": "این جیوسپرم میں بیضہ دانی پھل بن جاتی ہے اور بیج اس کے اندر محفوظ رہتے ہیں۔ یہی خصوصیت انہیں جمناسپرم سے ممتاز کرتی ہے۔"
             },
             "sd": {
               "question": "این جیوسپرم کی نمایاں خصوصیت کیا ہے؟",
@@ -381,7 +381,7 @@
                 "C": "Dominant gametophyte",
                 "D": "ڦرن اندر بند ٻج"
               },
-              "explanation": "صحيح جواب: ڦرن اندر بند ٻج۔ A"
+              "explanation": "اينجيوسپرم ۾ بيضه داني ڦر بڻجي ٿي ۽ ٻج ان جي اندر محفوظ ٿين ٿا. اها خاصيت انهن کي جمناسپرم کان ڌار ڪري ٿي."
             }
           }
         },
@@ -394,7 +394,7 @@
             "D": "Root cap"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Pollination is the transfer of pollen from an anther to a stigma. It occurs before pollen-tube growth and fertilisation in flowering plants.",
           "translations": {
             "ur": {
               "question": "Pollination is transfer of pollen to a stigma.",
@@ -404,7 +404,7 @@
                 "C": "اسٹگما",
                 "D": "جڑ کی ٹوپی"
               },
-              "explanation": "درست جواب: اسٹگما۔ A"
+              "explanation": "پولینیشن میں پولن اینتھر سے اسٹگما تک منتقل ہوتا ہے۔ یہ پھول دار پودوں میں پولن ٹیوب اور بارآوری سے پہلے کا مرحلہ ہے۔"
             },
             "sd": {
               "question": "پولن کس حصے تک پہنچتا ہے؟",
@@ -414,7 +414,7 @@
                 "C": "اسٽيگما",
                 "D": "Root cap"
               },
-              "explanation": "صحيح جواب: اسٽيگما۔ A"
+              "explanation": "پولينيشن ۾ پولن اينٿر کان اسٽيگما تائين منتقل ٿئي ٿو. اهو پولن ٽيوب ۽ بارآوري کان اڳ وارو مرحلو آهي."
             }
           }
         },
@@ -427,7 +427,7 @@
             "D": "Two pollen grains"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Double fertilisation produces a diploid zygote from one sperm nucleus and the egg, and usually a triploid endosperm from the other sperm nucleus and the central cell.",
           "translations": {
             "ur": {
               "question": "One sperm forms a zygote; the other helps form endosperm.",
@@ -437,7 +437,7 @@
                 "C": "صرف دو جنین",
                 "D": "دو پولن دانے"
               },
-              "explanation": "درست جواب: زائیگوٹ اور اینڈوسپرم۔ A"
+              "explanation": "دوہری بارآوری میں ایک نر مرکزہ انڈے سے مل کر ڈپلائیڈ زائیگوٹ بناتا ہے، جبکہ دوسرا مرکزی خلیے سے مل کر عموماً ٹرپلائیڈ اینڈوسپرم بناتا ہے۔"
             },
             "sd": {
               "question": "دوہری بارآوری سے کیا بنتا ہے؟",
@@ -447,7 +447,7 @@
                 "C": "Two embryos only",
                 "D": "Two pollen grains"
               },
-              "explanation": "صحيح جواب: زائگوٽ ۽ اينڊوسپرم۔ A"
+              "explanation": "ٻٽي بارآوري ۾ هڪ نر مرڪز انڊي سان ملي ڊپلائيڊ زائگوٽ ٺاهي ٿو، جڏهن ته ٻيو مرڪز مرڪزي خاني سان ملي عام طور ٽرپلائيڊ اينڊوسپرم ٺاهي ٿو."
             }
           }
         },
@@ -460,7 +460,7 @@
             "D": "Rosaceae"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Wheat and rice are grasses in the family Poaceae. Their small flowers are arranged in spikelets and their fruits are characteristic grains (caryopses).",
           "translations": {
             "ur": {
               "question": "Wheat and rice are grasses in Poaceae.",
@@ -470,7 +470,7 @@
                 "C": "براسیکیسی",
                 "D": "روزاسی"
               },
-              "explanation": "درست جواب: پواسی۔ A"
+              "explanation": "گندم اور چاول گھاس کے خاندان Poaceae سے تعلق رکھتے ہیں۔ ان کے چھوٹے پھول spikelets میں ہوتے ہیں اور پھل دانے کی شکل کا ہوتا ہے۔"
             },
             "sd": {
               "question": "گندم اور چاول کس خاندان میں ہیں؟",
@@ -480,7 +480,7 @@
                 "C": "براسيڪاسي",
                 "D": "Rosaceae"
               },
-              "explanation": "صحيح جواب: پواسي۔ A"
+              "explanation": "ڪڻڪ ۽ چانور Poaceae يعني گاهه واري خاندان جا آهن. انهن جا ننڍا گل spikelets ۾ هوندا آهن ۽ ڦر داڻي جهڙو هوندو آهي."
             }
           }
         },
@@ -493,7 +493,7 @@
             "D": "Solanaceae"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Tomato and potato are members of Solanaceae. Other familiar examples include chilli and eggplant; many members have five fused petals and five stamens.",
           "translations": {
             "ur": {
               "question": "Tomato and potato are members of Solanaceae.",
@@ -503,7 +503,7 @@
                 "C": "فیباسی",
                 "D": "سولینیسی"
               },
-              "explanation": "درست جواب: سولینیسی۔ A"
+              "explanation": "ٹماٹر اور آلو Solanaceae خاندان کے پودے ہیں۔ مرچ اور بینگن بھی مثالیں ہیں؛ اس خاندان میں اکثر پانچ جڑے ہوئے پنکھڑیاں اور پانچ اسٹیمن ہوتے ہیں۔"
             },
             "sd": {
               "question": "ٹماٹر اور آلو کس خاندان میں شامل ہیں؟",
@@ -513,7 +513,7 @@
                 "C": "Fabaceae",
                 "D": "سولينياسي"
               },
-              "explanation": "صحيح جواب: سولينياسي۔ A"
+              "explanation": "ٽماٽو ۽ آلو Solanaceae خاندان جا آهن. مرچ ۽ واڱڻ به مثال آهن؛ هن خاندان ۾ اڪثر پنج ڳنڍيل پنکڙيون ۽ پنج اسٽيمن ٿين ٿا."
             }
           }
         },
@@ -526,7 +526,7 @@
             "D": "Poaceae"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Mustard belongs to Brassicaceae. Typical family features include four petals arranged in a cross and six tetradynamous stamens, although individual species can vary.",
           "translations": {
             "ur": {
               "question": "Mustard is a member of Brassicaceae.",
@@ -536,7 +536,7 @@
                 "C": "براسیکیسی",
                 "D": "پواسی"
               },
-              "explanation": "درست جواب: براسیکیسی۔ A"
+              "explanation": "سرسوں Brassicaceae خاندان سے تعلق رکھتی ہے۔ اس خاندان میں عموماً چار صلیبی ترتیب والی پنکھڑیاں اور چھ tetradynamous اسٹیمن ہوتے ہیں۔"
             },
             "sd": {
               "question": "سرسوں کس خاندان سے تعلق رکھتی ہے؟",
@@ -546,7 +546,7 @@
                 "C": "براسيڪاسي",
                 "D": "پواسي"
               },
-              "explanation": "صحيح جواب: براسيڪاسي۔ A"
+              "explanation": "سرنهن Brassicaceae خاندان سان تعلق رکي ٿي. هن خاندان ۾ عام طور چار صليبي پنکڙيون ۽ ڇهه tetradynamous اسٽيمن ٿين ٿا."
             }
           }
         }
@@ -714,6 +714,19 @@
           }
         }
       ]
+    }
+  ],
+  "curriculumAlignment": "DCAR Sindh Biology Curriculum 2024, Grade XI, Chapter 8: Diversity Among Plants (15 periods). Outcomes cover bryophytes and Polytrichum life cycle; vascular and seedless vascular groups including fern life cycle; gymnosperms and Pinus; angiosperm life cycle; and the Brassicaceae, Solanaceae and Poaceae families.",
+  "sourceReferences": [
+    {
+      "title": "Curriculum of Biology for Sindh Grades IX–XII (2024), DCAR",
+      "url": "https://www.dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf",
+      "note": "Grade XI Chapter 8: Diversity Among Plants, 15 periods; non-vascular plants (3), seedless vascular plants (6), seeded plants (6)."
+    },
+    {
+      "title": "OpenStax Biology 2e, Chapter 25: Plant Diversity",
+      "url": "https://openstax.org/books/biology-2e/pages/25-chapter-introduction",
+      "note": "Supplementary scientific cross-check for bryophytes, seedless vascular plants and alternation of generations; not a replacement for the Sindh syllabus."
     }
   ]
 }
