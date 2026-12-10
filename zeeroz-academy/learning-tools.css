@@ -1,9 +1,9 @@
 /* Public learning tools — lightweight, responsive, no third-party runtime */
 .learning-tools-showcase{padding:clamp(42px,6vw,68px) 0;background:#fff}
 .learning-tools-showcase .section-head{margin-bottom:26px}
-.learning-tools-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.learning-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .learning-tool-card{display:flex;flex-direction:column;min-width:0;min-height:238px;padding:20px;border:1px solid #e0e8f4;border-radius:20px;background:linear-gradient(155deg,#fff,#f7faff);box-shadow:0 10px 28px #102b640a}
-.learning-tool-card.vocabulary-feature{background:linear-gradient(145deg,#10264d,#1c4d8c);border-color:#244e80;color:#fff}
+.learning-tool-card.veterinary-feature{background:linear-gradient(145deg,#0d4b4c,#137f78);border-color:#1a7773;color:#fff}\n.veterinary-feature .learning-tool-icon{background:#d6f4e9;color:#0d4b4c}\n.veterinary-feature .learning-tool-label{color:#a9f0db}\n.veterinary-feature h3{color:#fff}\n.veterinary-feature p{color:#d5f1e9}\n.veterinary-feature>a{color:#b8f6df}\n.learning-tool-card.vocabulary-feature{background:linear-gradient(145deg,#10264d,#1c4d8c);border-color:#244e80;color:#fff}
 .learning-tool-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#e8f0ff;color:#174c9d;font-size:17px;font-weight:950}
 .vocabulary-feature .learning-tool-icon{background:#f4ca61;color:#10264d}
 .learning-tool-label{margin-top:14px;color:#a17a2b;font-size:9px;font-weight:950;letter-spacing:1.2px}
