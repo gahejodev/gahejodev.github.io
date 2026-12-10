@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1b3c">
+<title>Vocabulary Doctor | Zeeroz Academy</title>
+<meta name="description" content="Build academic vocabulary with English definitions, Urdu and Sindhi meanings, examples and quick practice.">
+<link rel="canonical" href="https://gahejoDEV.github.io/zeeroz-academy/vocabulary-doctor.html">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./platform.css?v=20261205-mobile-ui2"><link rel="stylesheet" href="./learning-tools.css?v=2026-12-10-b2">
+</head>
+<body>
+<header class="learning-page-top">
+ <a class="learning-brand" href="./"><span class="learning-brand-mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a>
+ <nav class="learning-page-nav"><a href="./">Home</a><a href="./student-login.html" data-vocab-i18n="studentPortal">Student Portal</a><label><span data-vocab-i18n="language">Language</span> <select id="vocabLanguage" aria-label="Choose language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label><button class="platform-icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme" title="Switch color theme">◐</button></nav>
+</header>
+<main class="learning-page-wrap">
+ <section class="learning-page-hero">
+  <span class="learning-page-kicker">ZEEROZ LEARNING TOOL</span>
+  <h1>Vocabulary Doctor</h1>
+  <p data-vocab-i18n="intro">Build stronger academic vocabulary. Search a word, understand it in three languages, see it in context and practise remembering it.</p>
+  <div class="learning-page-stats"><span id="bankCount">26 words in this starter bank</span><span data-vocab-i18n="offline">Works without an account</span><span data-vocab-i18n="practice">Quick practice</span></div>
+ </section>
+ <section class="vocab-layout" aria-label="Vocabulary learning workspace">
+  <aside class="vocab-library">
+   <div class="vocab-library-head"><h2 data-vocab-i18n="wordBank">Word bank</h2><span class="vocab-count" id="visibleCount">26 words</span></div>
+   <input class="vocab-search" id="wordSearch" type="search" placeholder="Search an English word or meaning" aria-label="Search vocabulary">
+   <div class="vocab-filters" role="group" aria-label="Filter vocabulary">
+    <button class="vocab-filter" type="button" data-category="all" aria-pressed="true" data-vocab-i18n="allWords">All words</button>
+    <button class="vocab-filter" type="button" data-category="english" aria-pressed="false" data-vocab-i18n="englishSkills">English skills</button>
+    <button class="vocab-filter" type="button" data-category="biology" aria-pressed="false" data-vocab-i18n="biology">Biology</button>
+   </div>
+   <div class="vocab-word-list" id="wordList" aria-live="polite"></div>
+  </aside>
+  <section class="vocab-workspace" aria-labelledby="selectedWord">
+   <div class="vocab-detail-top"><span class="vocab-category" id="wordCategoryTag">ENGLISH SKILLS</span><button class="vocab-save" id="saveWord" type="button">＋ Add to revision list</button></div>
+   <h2 id="selectedWord">Evidence</h2>
+   <p class="vocab-definition" id="wordDefinition">Information or facts that help show whether an idea or claim is true.</p>
+   <div class="vocab-translation-grid">
+    <div class="vocab-translation"><small>URDU MEANING</small><p id="wordUrdu">ثبوت</p></div>
+    <div class="vocab-translation"><small>SINDHI MEANING</small><p id="wordSindhi">ثبوت</p></div>
+   </div>
+   <div class="vocab-example"><small data-vocab-i18n="example">EXAMPLE IN CONTEXT</small><p id="wordExample">The scientist recorded evidence before writing a conclusion.</p></div>
+   <div class="vocab-actions"><button class="vocab-primary" id="startPractice" type="button" data-vocab-i18n="testWord">Test this word</button><button class="vocab-secondary" id="nextWord" type="button" data-vocab-i18n="nextWord">Explore another word</button></div>
+   <section class="vocab-practice" id="vocabPractice" hidden>
+    <h3 data-vocab-i18n="challenge">Quick challenge</h3><p id="practiceQuestion">Which meaning matches this word?</p>
+    <div class="vocab-options" id="practiceOptions"></div>
+    <div class="vocab-actions"><button class="vocab-primary" id="checkPractice" type="button" data-vocab-i18n="checkAnswer">Check answer</button><button class="vocab-secondary" id="nextChallenge" type="button" data-vocab-i18n="nextChallenge">Next challenge</button></div>
+    <p class="vocab-feedback" id="practiceFeedback" aria-live="polite"></p>
+   </section>
+   <div class="vocab-stats">
+    <div class="vocab-stat"><small data-vocab-i18n="availableWords">AVAILABLE WORDS</small><strong id="totalWords">26</strong></div>
+    <div class="vocab-stat"><small data-vocab-i18n="savedWords">SAVED WORDS</small><strong id="savedCount">0</strong></div>
+    <div class="vocab-stat"><small data-vocab-i18n="practicePoints">PRACTICE POINTS</small><strong id="practiceScore">0</strong></div>
+   </div>
+   <div class="vocab-saved"><h3 data-vocab-i18n="revisionList">My revision list</h3><div class="vocab-saved-list" id="savedWords"><span class="vocab-count" data-vocab-i18n="noSaved">No saved words yet.</span></div></div>
+  </section>
+ </section>
+ <section class="learning-signin-cta"><div><strong data-vocab-i18n="continueTitle">Ready for your complete learning journey?</strong><p data-vocab-i18n="continueText">Sign in to access the full student learning workspace and continue your studies.</p></div><a href="./student-login.html" data-vocab-i18n="signin">Sign In to Continue →</a></section>
+ <p class="preview-page-footer" data-vocab-i18n="localNote">Your revision list and practice score are saved on this device only.</p>
+</main>
+<script src="./platform.js?v=20261205-mobile-ui2" defer></script><script src="./vocabulary-doctor.js?v=2026-12-10-b2" defer></script>
+</body></html>

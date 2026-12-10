@@ -1,5 +1,5 @@
-const CACHE="zeeroz-academy-v5";
-const SHELL=["./","./index.html","./platform.css","./platform.js","./hero-redesign.css","./hero-redesign.js","./manifest.webmanifest","./offline.html","./icons/icon-192.svg","./icons/icon-512.svg"];
+const CACHE="zeeroz-academy-v6";
+const SHELL=["./","./index.html","./platform.css","./platform.js","./hero-redesign.css","./hero-redesign.js","./learning-tools.css","./vocabulary-doctor.html","./vocabulary-doctor.js","./public-preview.html","./public-preview.js","./manifest.webmanifest","./offline.html","./icons/icon-192.svg","./icons/icon-512.svg"];
 
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).catch(()=>{}));
