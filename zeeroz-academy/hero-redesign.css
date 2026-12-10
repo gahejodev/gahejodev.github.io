@@ -1,0 +1,93 @@
+/* ZEEROZ ACADEMY — Hybrid Futuristic homepage batch 1 */
+.hero{padding:clamp(42px,6vw,76px) 0;background:radial-gradient(circle at 78% 10%,#1c69d8 0,transparent 30%),linear-gradient(120deg,#071631 0%,#102d61 62%,#075e75 100%)}
+.hero-grid{grid-template-columns:minmax(0,1.02fr) minmax(330px,.98fr);gap:clamp(24px,4vw,54px)}
+.hero h1{font-size:clamp(39px,5.2vw,66px);letter-spacing:-2px;line-height:1.04}
+.hero p{max-width:590px;font-size:clamp(15px,1.6vw,18px);line-height:1.7}
+.hero-trust{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:23px;color:#c9d9f4;font-size:11px;font-weight:750}
+.hero-trust i{width:4px;height:4px;border-radius:50%;background:#f4ca57}
+.hero-art.brand-stage{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;min-height:0;padding:17px;border-radius:27px;overflow:hidden;background:linear-gradient(145deg,#ffffff19,#ffffff08);border:1px solid #ffffff36;box-shadow:0 24px 58px #00112f55}
+.hero-art .brand-halo{top:0;left:50%;width:220px;height:220px;transform:translateX(-50%);pointer-events:none}
+.hero-art .interactive-brand{width:min(100%,226px);height:auto;aspect-ratio:1;flex:none}
+.hero-art .orbit-letters span{width:40px;height:40px;margin:-20px;border-radius:13px;font-size:23px;transform:rotate(var(--a)) translateY(-88px) rotate(calc(var(--a)*-1))}
+.hero-art .academy-emblem{width:180px}
+.hero-art .academy-emblem svg{width:88px;height:88px}
+.hero-art .academy-emblem strong{font-size:21px}
+.hero-art .touch-hint{bottom:1px;font-size:8px}
+.hero-art .hero-science-orbit,.hero-art .float{display:none}
+.hero-showcase{position:relative;z-index:3;width:100%;padding:15px 16px 12px;border:1px solid #dbe6f5;border-radius:19px;background:linear-gradient(145deg,#fff,#f4f8ff);color:#172744;box-shadow:0 12px 30px #061b4930}
+.showcase-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.showcase-kicker{display:block;color:#b08324;font-size:9px;font-weight:950;letter-spacing:1.5px}
+.showcase-head h2{margin:2px 0 0;color:#11264a;font-size:16px;line-height:1.25}
+.showcase-tabs{display:flex;gap:4px;padding:3px;border-radius:12px;background:#eaf0fa}
+.showcase-tab{border:0;border-radius:9px;background:transparent;color:#52627c;padding:7px 10px;font:inherit;font-size:11px;font-weight:850;cursor:pointer}
+.showcase-tab[aria-pressed="true"]{background:#123d7d;color:#fff;box-shadow:0 3px 9px #0d2b5c28}
+.showcase-panel[hidden]{display:none!important}
+.showcase-plot,.showcase-cell{display:block;width:100%;height:auto;max-height:136px;border:1px solid #e2eaf5;border-radius:12px;background:linear-gradient(145deg,#f8fbff,#edf4ff)}
+.showcase-control{margin-top:9px}
+.showcase-control label{display:flex;justify-content:space-between;gap:10px;color:#30415d;font-size:11px;font-weight:850}
+.showcase-control output{color:#174c9e;font-variant-numeric:tabular-nums}
+.showcase-control input{display:block;width:100%;margin:5px 0;accent-color:#1d65c9}
+.showcase-readout{margin:7px 0 0;color:#53637d;font-size:11px;line-height:1.5}
+.organelle-choices{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.organelle-choices button{border:1px solid #d9e3f1;border-radius:9px;background:#fff;color:#30415d;padding:7px 9px;font:inherit;font-size:10px;font-weight:800;cursor:pointer}
+.organelle-choices button[aria-pressed="true"]{background:#e7f2ff;border-color:#6ca3df;color:#164c91}
+.showcase-link{display:flex;justify-content:flex-end;gap:6px;margin-top:10px;color:#1854a4;font-size:10px;font-weight:900}
+.hero-showcase button:focus-visible,.hero-showcase input:focus-visible{outline:3px solid #e6b849;outline-offset:3px}
+#pathways{padding:clamp(42px,6vw,70px) 0 58px;background:linear-gradient(180deg,#f5f8fd,#fff)}
+#pathways .section-head{margin-bottom:24px}
+#pathways .section-head h2{font-size:clamp(28px,4vw,40px)}
+#pathways .path-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+#pathways .path-card{min-height:185px;padding:18px;border:1px solid #e0e8f4;background:#fff;box-shadow:0 9px 26px #102b640a}
+#pathways .path-card h3{display:flex;flex-direction:column;gap:2px;font-size:19px;line-height:1.2}
+#pathways .path-card h3 small{color:#73819a;font-size:10px;font-weight:800;letter-spacing:.03em}
+#pathways .path-card p{font-size:12px;line-height:1.55}
+#pathways .path-subheading{grid-column:1/-1;margin:16px 0 0;color:#172b50;font-size:17px}
+#pathways .path-card .status{align-self:flex-start}
+.public-practice{padding:clamp(42px,6vw,72px) 0;background:linear-gradient(125deg,#edf4ff,#f8fbff 60%,#e9f8f5)}
+.public-practice-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(320px,1.2fr);gap:32px;align-items:center}
+.public-practice-intro h2{margin:9px 0 10px;color:#10244a;font-size:clamp(27px,3.7vw,39px);line-height:1.15;letter-spacing:-.8px}
+.public-practice-intro p{color:#5e6c84;line-height:1.7}
+.practice-source{display:inline-flex;margin-top:8px;padding:7px 10px;border-radius:20px;background:#e1ebfb;color:#234e8e;font-size:10px;font-weight:850}
+.public-mcq-card{padding:22px;border:1px solid #dce6f4;border-radius:22px;background:#fff;box-shadow:0 16px 38px #17345e12}
+.practice-card-top{display:flex;justify-content:space-between;gap:10px;color:#71809a;font-size:9px;font-weight:950;letter-spacing:1.2px}
+.public-mcq-card h3{margin:13px 0;color:#172b50;font-size:19px;line-height:1.4}
+.public-mcq-options{display:grid;gap:8px;margin:0;padding:0;border:0}
+.public-mcq-options label{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #e0e8f3;border-radius:11px;color:#354660;font-size:13px;cursor:pointer}
+.public-mcq-options label:has(input:checked){border-color:#5b94d4;background:#eff6ff}
+.public-mcq-options input{accent-color:#185db8}
+.practice-check{margin-top:13px;border:0;border-radius:10px;background:#164d99;color:#fff;padding:11px 16px;font:inherit;font-size:12px;font-weight:900;cursor:pointer}
+.practice-feedback{min-height:23px;margin:10px 0 0;color:#53627a;font-size:12px;line-height:1.55}
+.practice-feedback.is-correct{color:#13765c;font-weight:850}
+.practice-feedback.is-incorrect{color:#a34c28;font-weight:850}
+.practice-continue{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:15px;padding-top:14px;border-top:1px solid #e8edf5;color:#68768e;font-size:11px}
+.practice-continue a{color:#1754a4;font-weight:900}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#study-desk .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#study-desk .tool-card{min-height:190px}
+html[data-theme="dark"] #pathways{background:#0c1729}
+html[data-theme="dark"] #pathways .path-card,html[data-theme="dark"] .public-mcq-card,html[data-theme="dark"] .hero-showcase{background:#15243a;border-color:#2b3d58;color:#e9f0fb}
+html[data-theme="dark"] #pathways .path-card h3,html[data-theme="dark"] #pathways .path-subheading,html[data-theme="dark"] .public-mcq-card h3,html[data-theme="dark"] .showcase-head h2{color:#f0f5ff}
+html[data-theme="dark"] #pathways .path-card p,html[data-theme="dark"] .public-practice-intro p,html[data-theme="dark"] .practice-feedback{color:#b8c7dc}
+html[data-theme="dark"] .showcase-readout,html[data-theme="dark"] .practice-continue{color:#bdcbe0}
+html[data-theme="dark"] .showcase-tabs,html[data-theme="dark"] .public-mcq-options label{background:#1d304b;border-color:#354b69;color:#dce8f7}
+html[data-theme="dark"] .showcase-tab{color:#c3d2e6}
+html[data-theme="dark"] .showcase-tab[aria-pressed="true"]{background:#2768b9;color:#fff}
+html[data-theme="dark"] .organelle-choices button{background:#1d304b;border-color:#354b69;color:#dce8f7}
+@media(max-width:900px){
+ .hero-grid{grid-template-columns:minmax(0,1fr) minmax(300px,.95fr);gap:22px}
+ #pathways .path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .public-practice-grid{grid-template-columns:1fr;gap:18px}
+}
+@media(max-width:760px){
+ .hero{padding:40px 0 46px}.hero-grid{grid-template-columns:1fr;gap:23px}.hero h1{font-size:clamp(38px,10vw,54px);letter-spacing:-1.4px}.hero p{font-size:15px}
+ .hero-art.brand-stage{width:100%;max-width:560px;margin:0 auto;padding:15px}.hero-art .interactive-brand{width:205px}
+ .hero-art .orbit-letters span{transform:rotate(var(--a)) translateY(-80px) rotate(calc(var(--a)*-1))}
+ .hero-art .academy-emblem svg{width:78px;height:78px}.hero-art .academy-emblem strong{font-size:19px}.hero-showcase{padding:13px}
+ #pathways .section-head{text-align:left}#pathways .path-card{min-height:170px;padding:15px}#pathways .path-card h3{font-size:17px}.public-mcq-card{padding:17px}
+}
+@media(max-width:480px){
+ #pathways .path-grid{grid-template-columns:1fr 1fr;gap:9px}#pathways .path-card{min-height:178px;padding:13px}#pathways .path-card h3{font-size:16px}#pathways .path-card .ico{width:40px;height:40px}
+ .showcase-head{align-items:flex-start;flex-direction:column}.showcase-tabs{width:100%}.showcase-tab{flex:1}.practice-continue{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:360px){#pathways .path-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hero-art .brand-halo,.hero-art .orbit-letters{animation:none!important}.hero-art .interactive-brand,.hero-art .orbit-letters span,.hero-art .academy-emblem{transition:none!important}html{scroll-behavior:auto!important}}
