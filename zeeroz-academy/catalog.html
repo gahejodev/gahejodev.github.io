@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101b3d">
 <title>Published Courses | Zeeroz Academy</title>
-<meta name="description" content="Browse real published courses and chapter previews at Zeeroz Academy. Student sign-in is required to access full lessons and assessments.">
+<meta name="description" content="Browse published Zeeroz Academy learning packages by class and subject, explore chapter outlines and access public veterinary learning resources.">\n<meta property="og:title" content="Published Courses and Learning Packages | Zeeroz Academy">\n<meta property="og:description" content="Browse published learning packages by class, subject and learning pathway.">\n<meta property="og:type" content="website">\n<meta property="og:url" content="https://gahejoDEV.github.io/zeeroz-academy/catalog.html">
 <link rel="canonical" href="https://gahejodev.github.io/zeeroz-academy/catalog.html">
 <style>
 :root{--navy:#101b3d;--blue:#3157d5;--teal:#147b78;--ink:#17213b;--muted:#65718a;--paper:#f5f7fc;--line:#e5eaf4}
@@ -249,6 +249,23 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
     }catch(error){console.warn('Could not load course package',item.id,error);return null}
    }));
    records=sortCoursePackages(loaded.filter(Boolean));
+   const structured=document.getElementById('course-catalog-structured-data')||document.createElement('script');
+   structured.id='course-catalog-structured-data';
+   structured.type='application/ld+json';
+   const provider={"@type":"EducationalOrganization","name":"Zeeroz Academy","url":"https://gahejoDEV.github.io/zeeroz-academy/"};
+   const items=records.map((record,index)=>({
+    "@type":"ListItem",
+    "position":index+1,
+    "item":{
+     "@type":"Course",
+     "name":record.title,
+     "description":String(record.description||"Published learning package.").slice(0,500),
+     "provider":provider,
+     "educationalLevel":record.levels
+    }
+   }));
+   structured.textContent=JSON.stringify({"@context":"https://schema.org","@type":"ItemList","name":"Published Zeeroz Academy courses and learning packages","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":items.length,"itemListElement":items});
+   if(!structured.isConnected)document.head.appendChild(structured);
    draw();
   }catch(error){summary.textContent='The published course list could not be loaded right now.';grid.innerHTML='<div class="empty">Please try again in a moment. The course catalogue could not reach its public registry.</div>';console.error(error)}
  }

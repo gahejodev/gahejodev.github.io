@@ -42,6 +42,27 @@
   renderMarkdown($("#previewLessonContent"),source);
   const question=chapter.questions?.[0];
   if(!question){$("#previewQuestion").textContent=t.loadError;return}
+  const quizSchema=document.getElementById("public-preview-quiz-schema")||document.createElement("script");
+  quizSchema.id="public-preview-quiz-schema";
+  quizSchema.type="application/ld+json";
+  const options=Object.entries(question.options||{}).map(([key,value])=>({"@type":"Answer","text":key+". "+value}));
+  const correctText=String(question.correctOption||"");
+  const answerText=question.options?.[correctText]||"";
+  quizSchema.textContent=JSON.stringify({
+   "@context":"https://schema.org",
+   "@type":"Quiz",
+   "name":"Biology IX Chapter 1 — Public Practice Question",
+   "about":"Introduction to Biology",
+   "educationalLevel":"Class IX",
+   "inLanguage":["en","ur","sd"],
+   "hasPart":{
+    "@type":"Question",
+    "name":String(question.question||""),
+    "acceptedAnswer":{"@type":"Answer","text":correctText+(answerText?". "+answerText:"")},
+    "suggestedAnswer":options
+   }
+  });
+  if(!quizSchema.isConnected)document.head.appendChild(quizSchema);
   const translated=question.translations?.[lang]||question;
   $("#previewQuestion").textContent=translated.question;
   const host=$("#previewOptions");host.replaceChildren();selectedAnswer=null;
