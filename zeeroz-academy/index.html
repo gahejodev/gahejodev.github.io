@@ -852,7 +852,7 @@ section{scroll-margin-top:78px}
   for(const badge of badges){
    const level=badge.dataset.level;
    const matches=packages.filter(item=>new RegExp('\\b'+level+'\\b','i').test(item.title||item.id||''));
-   badge.textContent=matches.length?matches.length+' published course'+(matches.length===1?'':'s'):'Coming soon';
+   badge.textContent=matches.length?matches.length+' published learning package'+(matches.length===1?'':'s'):'Coming soon';
    badge.style.background=matches.length?'#e7f8f3':'#f1f4fa';
    badge.style.color=matches.length?'#176c62':'#69758b';
   }
