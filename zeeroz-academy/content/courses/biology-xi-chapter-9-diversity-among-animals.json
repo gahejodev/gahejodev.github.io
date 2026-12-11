@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-9-diversity-among-animals",
   "title": "Biology XI — Chapter 9: Diversity Among Animals",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 9 — Diversity Among Animals (20 periods). Five structured lessons, 15 bilingual MCQs, 3 CRQs and 2 ERQs with Urdu and Sindhi explanations, model answers and rubrics.",
-  "version": "1",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 9 — Diversity Among Animals. Five structured lessons; 15 MCQs with corrected scientific rationales in English, Urdu and Sindhi; three chapter-specific CRQs and two ERQs with aligned model answers, mark rubrics and Urdu/Sindhi translations.",
+  "version": "2",
   "chapters": [
     {
       "title": "Chapter 9: Diversity Among Animals",
@@ -64,7 +64,7 @@
             "D": "Mammals"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Cnidarians commonly have radial symmetry, with body parts arranged around a central axis. This suits animals such as sea anemones that interact with the environment from several directions; earthworms, insects and mammals have bilateral symmetry.",
           "translations": {
             "ur": {
               "question": "Cnidarians such as jellyfish often have radial symmetry.",
@@ -74,7 +74,7 @@
                 "C": "Insects",
                 "D": "ممالیہ"
               },
-              "explanation": "درست جواب: Cnidarians۔ A"
+              "explanation": "Cnidaria میں جسم کے حصے مرکزی محور کے گرد ترتیب پاتے ہیں، اس لیے شعاعی تقارن عام ہے۔ یہ ساخت سمندری انیمون جیسے جانوروں کے لیے موزوں ہے جو کئی سمتوں سے ماحول سے تعامل کرتے ہیں؛ کیچوے، حشرات اور ممالیہ دو طرفہ تقارن رکھتے ہیں۔"
             },
             "sd": {
               "question": "شعاعی تقارن عام طور کن میں ہوتا ہے؟",
@@ -84,7 +84,7 @@
                 "C": "Insects",
                 "D": "Mammals"
               },
-              "explanation": "صحيح جواب: Cnidarians۔ A"
+              "explanation": "Cnidaria ۾ جسم جا حصا مرڪزي محور جي چوڌاري ترتيب ۾ هوندا آهن، تنهنڪري شعاعي هم آهنگي عام آهي. اها بناوت سامونڊي انيمون جهڙن جانورن لاءِ مناسب آهي، جيڪي ڪيترين طرفن کان ماحول سان واسطو رکن ٿا؛ زميني ڪيڙا، جيت ۽ ٿڻائتا ٻطرفي هم آهنگي رکن ٿا."
             }
           }
         },
@@ -97,7 +97,7 @@
             "D": "Diploblastic"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Diploblastic animals form two embryonic germ layers: ectoderm and endoderm. Cnidarians are a familiar example; triploblastic animals also form mesoderm.",
           "translations": {
             "ur": {
               "question": "Diploblastic animals form ectoderm and endoderm.",
@@ -107,7 +107,7 @@
                 "C": "قطعاتی",
                 "D": "ڈپلوبلاسٹک"
               },
-              "explanation": "درست جواب: ڈپلوبلاسٹک۔ A"
+              "explanation": "ڈپلوبلاسٹک جانوروں میں جنین کی دو تہیں، ایکٹوڈرم اور اینڈوڈرم، بنتی ہیں۔ نائیڈیریا اس کی معروف مثال ہے؛ ٹرپلوبلاسٹک جانوروں میں میزوڈرم بھی بنتا ہے۔"
             },
             "sd": {
               "question": "دو جنینی تہوں والے جانور کیا کہلاتے ہیں؟",
@@ -117,7 +117,7 @@
                 "C": "Segmented",
                 "D": "Diploblastic"
               },
-              "explanation": "صحيح جواب: Diploblastic۔ A"
+              "explanation": "ڊپلوبلاسٽڪ جانورن ۾ جنين جون ٻه تهون، ايڪٽوڊرم ۽ اينڊوڊرم، ٺهن ٿيون. نائيڊيريا ان جو مشهور مثال آهي؛ ٽرپلوبلاسٽڪ جانورن ۾ ميزوڊرم به ٺهي ٿو."
             }
           }
         },
@@ -130,7 +130,7 @@
             "D": "Cnidaria"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Sponges are members of phylum Porifera. Their bodies contain many pores and a canal system through which water flows; choanocytes help generate the water current and capture food particles.",
           "translations": {
             "ur": {
               "question": "Porifera are pore-bearing sponges.",
@@ -140,7 +140,7 @@
                 "C": "پوریفیرا",
                 "D": "نائیڈیریا"
               },
-              "explanation": "درست جواب: پوریفیرا۔ A"
+              "explanation": "اسفنج فائلم Porifera سے تعلق رکھتے ہیں۔ ان کے جسم میں بہت سے سوراخ اور نہری نظام ہوتا ہے جس سے پانی گزرتا ہے؛ کوانوسائٹس پانی کا بہاؤ پیدا کرنے اور خوراک کے ذرات پکڑنے میں مدد دیتے ہیں۔"
             },
             "sd": {
               "question": "اسفنج کس فائلم سے تعلق رکھتے ہیں؟",
@@ -150,7 +150,7 @@
                 "C": "پوريفيرا",
                 "D": "نائيڊيريا"
               },
-              "explanation": "صحيح جواب: پوريفيرا۔ A"
+              "explanation": "اسپنج فائلم Porifera سان واسطو رکن ٿا. انهن جي جسم ۾ ڪيترائي سوراخ ۽ واهن جو نظام هوندو آهي، جنهن مان پاڻي وهي ٿو؛ choanocytes پاڻيءَ جو وهڪرو پيدا ڪرڻ ۽ خوراڪ جا ذرڙا پڪڙڻ ۾ مدد ڪن ٿا."
             }
           }
         },
@@ -163,7 +163,7 @@
             "D": "Nephridia"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Cnidocytes are specialised stinging cells. They contain or operate nematocysts, which can discharge rapidly to capture prey or defend the animal; choanocytes instead are characteristic of sponges.",
           "translations": {
             "ur": {
               "question": "Cnidocytes contain nematocysts used in prey capture and defence.",
@@ -173,7 +173,7 @@
                 "C": "کوانوسائٹس",
                 "D": "نیفریڈیا"
               },
-              "explanation": "درست جواب: نائیڈوسائٹس۔ A"
+              "explanation": "Cnidocytes مخصوص ڈنک دار خلیے ہیں۔ ان میں nematocysts ہوتے ہیں جو تیزی سے خارج ہو کر شکار پکڑنے یا دفاع میں مدد دیتے ہیں؛ اس کے برعکس choanocytes اسفنج کی خصوصیت ہیں۔"
             },
             "sd": {
               "question": "Cnidaria کے ڈنک والے خلیے کیا کہلاتے ہیں؟",
@@ -183,7 +183,7 @@
                 "C": "Choanocytes",
                 "D": "Nephridia"
               },
-              "explanation": "صحيح جواب: نائيڊوسائٽس۔ A"
+              "explanation": "Cnidocytes خاص ڊنگ وارا خليا آهن. انهن ۾ nematocysts هوندا آهن، جيڪي تيزيءَ سان خارج ٿي شڪار پڪڙڻ يا بچاءَ ۾ مدد ڪن ٿا؛ جڏهن ته choanocytes اسپنج جي خاصيت آهن."
             }
           }
         },
@@ -196,7 +196,7 @@
             "D": "Echinodermata"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Flatworms belong to phylum Platyhelminthes. They are dorsoventrally flattened and lack a true coelom; many species are parasitic, although free-living forms also exist.",
           "translations": {
             "ur": {
               "question": "Platyhelminthes are dorsoventrally flattened worms.",
@@ -206,7 +206,7 @@
                 "C": "آرتھروپوڈا",
                 "D": "ایکائنوڈرماتا"
               },
-              "explanation": "درست جواب: Platyhelminthes۔ A"
+              "explanation": "چپٹے کیڑے فائلم Platyhelminthes میں شامل ہیں۔ ان کا جسم پشت سے پیٹ کی سمت چپٹا ہوتا ہے اور حقیقی coelom نہیں ہوتا؛ بہت سی انواع طفیلی ہیں، اگرچہ آزاد زندگی گزارنے والی انواع بھی موجود ہیں۔"
             },
             "sd": {
               "question": "چپٹے کیڑے کس فائلم میں ہیں؟",
@@ -216,7 +216,7 @@
                 "C": "آرٿروپوڊا",
                 "D": "ايڪينوڊرماتا"
               },
-              "explanation": "صحيح جواب: پليٽي هيلمينٿس۔ A"
+              "explanation": "چپٽا ڪيڙا فائلم Platyhelminthes ۾ شامل آهن. انهن جو جسم پٺيءَ کان پيٽ ڏانهن چپٽو هوندو آهي ۽ حقيقي coelom نه هوندو آهي؛ ڪيتريون ئي جنسون طفيلي آهن، پر آزاد رهندڙ جنسون به موجود آهن."
             }
           }
         },
@@ -229,7 +229,7 @@
             "D": "Annelida"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Earthworms are annelids. Annelids have a segmented body and a true coelom; earthworms also help aerate and mix soil as they burrow and feed.",
           "translations": {
             "ur": {
               "question": "Annelids have segmented bodies.",
@@ -239,7 +239,7 @@
                 "C": "نائیڈیریا",
                 "D": "اینیلیڈا"
               },
-              "explanation": "درست جواب: اینیلیڈا۔ A"
+              "explanation": "کیچوے Annelida فائلم میں شامل ہیں۔ اینیلیڈز کا جسم قطعات میں تقسیم اور حقیقی coelom رکھتا ہے؛ کیچوے بل بناتے اور خوراک حاصل کرتے ہوئے مٹی میں ہوا رسانی اور آمیزش میں بھی مدد دیتے ہیں۔"
             },
             "sd": {
               "question": "کینچوا کس فائلم میں شامل ہے؟",
@@ -249,7 +249,7 @@
                 "C": "نائيڊيريا",
                 "D": "اينيليڊا"
               },
-              "explanation": "صحيح جواب: اينيليڊا۔ A"
+              "explanation": "زميني ڪيڙا Annelida فائلم ۾ شامل آهن. اينيلڊز جو جسم حصن ۾ ورهايل ۽ حقيقي coelom وارو هوندو آهي؛ زميني ڪيڙا ٻر کوٽيندي ۽ خوراڪ کائيندي مٽيءَ ۾ هوا پهچائڻ ۽ ملائڻ ۾ مدد ڪن ٿا."
             }
           }
         },
@@ -262,7 +262,7 @@
             "D": "Arthropoda"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "A muscular foot, visceral mass and mantle are the basic body regions of many molluscs. The mantle may secrete a shell, while the foot is used in movement or attachment in different groups.",
           "translations": {
             "ur": {
               "question": "Most molluscs have a foot, visceral mass and mantle.",
@@ -272,7 +272,7 @@
                 "C": "مولسکا",
                 "D": "آرتھروپوڈا"
               },
-              "explanation": "درست جواب: مولسکا۔ A"
+              "explanation": "عضلاتی پاؤں، اندرونی اعضا کا مجموعہ اور مینٹل بہت سے مولسکس کی بنیادی جسمانی ساختیں ہیں۔ مینٹل خول بنا سکتا ہے، جبکہ مختلف گروہوں میں پاؤں حرکت یا چپکنے کے لیے استعمال ہوتا ہے۔"
             },
             "sd": {
               "question": "عضلاتی پاؤں اور مینٹل کس گروہ کی خصوصیت ہیں؟",
@@ -282,7 +282,7 @@
                 "C": "مولسڪا",
                 "D": "آرٿروپوڊا"
               },
-              "explanation": "صحيح جواب: مولسڪا۔ A"
+              "explanation": "عضلاتي پير، اندروني عضون جو مجموعو ۽ mantle ڪيترن ئي مولسڪن جا بنيادي جسماني حصا آهن. mantle خول ٺاهي سگهي ٿو، جڏهن ته مختلف گروهن ۾ پير هلڻ يا چنبڙڻ لاءِ ڪم اچي ٿو."
             }
           }
         },
@@ -295,7 +295,7 @@
             "D": "Platyhelminthes"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Jointed appendages are a defining feature of arthropods. Their paired, jointed limbs allow specialised movement and feeding; the group also has a segmented body and a chitin-containing exoskeleton.",
           "translations": {
             "ur": {
               "question": "Arthropods have jointed limbs and an exoskeleton.",
@@ -305,7 +305,7 @@
                 "C": "پوریفیرا",
                 "D": "Platyhelminthes"
               },
-              "explanation": "درست جواب: آرتھروپوڈا۔ A"
+              "explanation": "جوڑ دار ضمائم آرتھروپوڈز کی بنیادی خصوصیت ہیں۔ ان کے جوڑے دار جوڑوں والے اعضا حرکت اور خوراک حاصل کرنے کے مخصوص طریقے ممکن بناتے ہیں؛ ان کا جسم قطعات اور کائٹن والے بیرونی ڈھانچے پر مشتمل ہوتا ہے۔"
             },
             "sd": {
               "question": "جوڑ دار ضمائم کس گروہ کی خصوصیت ہیں؟",
@@ -315,7 +315,7 @@
                 "C": "پوريفيرا",
                 "D": "پليٽي هيلمينٿس"
               },
-              "explanation": "صحيح جواب: آرٿروپوڊا۔ A"
+              "explanation": "جوڙيل ضمائم آرٿروپوڊز جي بنيادي خاصيت آهن. انهن جا جوڙيل عضوا هلڻ ۽ خوراڪ حاصل ڪرڻ جا خاص طريقا ممڪن بڻائين ٿا؛ انهن جو جسم حصن ۽ ڪائٽن واري ٻاهرين ڍانچي تي مشتمل هوندو آهي."
             }
           }
         },
@@ -328,7 +328,7 @@
             "D": "Keratin only"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Chitin is a tough structural polysaccharide in the arthropod exoskeleton. Cellulose is typical of plant cell walls, peptidoglycan of most bacterial cell walls, and keratin is a protein found in vertebrate structures.",
           "translations": {
             "ur": {
               "question": "Chitin is a major component of the arthropod exoskeleton.",
@@ -338,7 +338,7 @@
                 "C": "پیپٹائڈوگلیکین",
                 "D": "Keratin only"
               },
-              "explanation": "درست جواب: کائٹن۔ A"
+              "explanation": "کائٹن آرتھروپوڈز کے بیرونی ڈھانچے میں پایا جانے والا مضبوط ساختی پولی سیکرائیڈ ہے۔ سیلولوز پودوں کی خلوی دیواروں اور پیپٹائڈوگلیکین زیادہ تر بیکٹیریا کی خلوی دیواروں میں پایا جاتا ہے، جبکہ کیراٹین فقاری ساختوں کا پروٹین ہے۔"
             },
             "sd": {
               "question": "آرتھروپوڈ کے بیرونی ڈھانچے میں کیا ہوتا ہے؟",
@@ -348,7 +348,7 @@
                 "C": "پيپٽائيڊوگليڪن",
                 "D": "Keratin only"
               },
-              "explanation": "صحيح جواب: ڪائٽن۔ A"
+              "explanation": "ڪائٽن آرٿروپوڊز جي ٻاهرين ڍانچي ۾ ملندڙ مضبوط ساختي پولي سيڪرائيڊ آهي. سيلولوز ٻوٽن جي خلوي ڀتين ۽ پيپٽائيڊوگليڪن گهڻن بيڪٽيريا جي خلوي ڀتين ۾ هوندو آهي، جڏهن ته ڪيريٽن مهرادارن جي بناوتن ۾ ملندڙ پروٽين آهي."
             }
           }
         },
@@ -361,7 +361,7 @@
             "D": "Echinodermata"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Tube feet are extensions of the echinoderm water vascular system. Hydraulic pressure helps operate them in locomotion, attachment and food handling.",
           "translations": {
             "ur": {
               "question": "Echinoderms use tube feet in locomotion and feeding.",
@@ -371,7 +371,7 @@
                 "C": "نیمیٹوڈا",
                 "D": "ایکائنوڈرماتا"
               },
-              "explanation": "درست جواب: ایکائنوڈرماتا۔ A"
+              "explanation": "ٹیوب فٹ ایکائنوڈرمز کے واٹر ویسکولر نظام کے ابھار ہوتے ہیں۔ پانی کے دباؤ سے یہ حرکت، چپکنے اور خوراک سنبھالنے میں مدد دیتے ہیں۔"
             },
             "sd": {
               "question": "ٹیوب فٹ کس فائلم میں ہوتے ہیں؟",
@@ -381,7 +381,7 @@
                 "C": "Nematoda",
                 "D": "ايڪينوڊرماتا"
               },
-              "explanation": "صحيح جواب: ايڪينوڊرماتا۔ A"
+              "explanation": "ٽيوب فٽ ايڪينوڊرمز جي واٽر ويسڪيولر نظام جا وڌاءَ آهن. پاڻيءَ جو دٻاءُ انهن کي هلڻ، چنبڙڻ ۽ خوراڪ سنڀالڻ ۾ مدد ڏئي ٿو."
             }
           }
         },
@@ -394,7 +394,7 @@
             "D": "Chitinous exoskeleton"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "The notochord is a flexible supporting rod present at least during one developmental stage in chordates. The other chordate features include a dorsal hollow nerve cord, pharyngeal slits and a post-anal tail at some stage.",
           "translations": {
             "ur": {
               "question": "Chordates possess a notochord at some stage.",
@@ -404,7 +404,7 @@
                 "C": "نوٹوکارڈ",
                 "D": "کائٹن کا بیرونی ڈھانچہ"
               },
-              "explanation": "درست جواب: نوٹوکارڈ۔ A"
+              "explanation": "نوٹوکارڈ ایک لچک دار سہارا دینے والی سلاخ ہے جو کورڈیٹس میں کم از کم نشوونما کے کسی ایک مرحلے پر موجود ہوتی ہے۔ دیگر خصوصیات میں پشت کی کھوکھلی عصبی نالی، حلقی شگاف اور مقعد کے بعد دم شامل ہیں۔"
             },
             "sd": {
               "question": "کورڈیٹس کی بنیادی خصوصیت کیا ہے؟",
@@ -414,7 +414,7 @@
                 "C": "نوٽوڪارڊ",
                 "D": "Chitinous exoskeleton"
               },
-              "explanation": "صحيح جواب: نوٽوڪارڊ۔ A"
+              "explanation": "نوٽوڪارڊ هڪ لچڪدار سهارو ڏيندڙ لٺ آهي، جيڪا ڪورڊيٽس ۾ گهٽ ۾ گهٽ واڌ جي ڪنهن هڪ مرحلي تي موجود هوندي آهي. ٻين خاصيتن ۾ پٺيءَ واري کوکلي عصبي نلي، حلق جا شگاف ۽ مقعد کان پوءِ پڇ شامل آهن."
             }
           }
         },
@@ -427,7 +427,7 @@
             "D": "Asymmetry always"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Many adult echinoderms, such as sea stars, show five-part radial (pentaradial) symmetry. Their larvae are typically bilateral, an important feature when comparing echinoderm development with adult form.",
           "translations": {
             "ur": {
               "question": "Many adult echinoderms show five-part radial symmetry.",
@@ -437,7 +437,7 @@
                 "C": "صرف دو طرفہ تقارن",
                 "D": "ہمیشہ بے تقارنی"
               },
-              "explanation": "درست جواب: پانچ حصوں والا شعاعی تقارن۔ A"
+              "explanation": "سمندری ستارے جیسے بہت سے بالغ ایکائنوڈرمز میں پانچ حصوں والا شعاعی تقارن ہوتا ہے۔ ان کے لاروا عموماً دو طرفہ تقارن رکھتے ہیں؛ یہ بات بالغ جسمانی ساخت اور نشوونما کے موازنے میں اہم ہے۔"
             },
             "sd": {
               "question": "بالغ ایکائنوڈرمز میں عموماً کون سا تقارن ہوتا ہے؟",
@@ -447,7 +447,7 @@
                 "C": "Bilateral symmetry only",
                 "D": "Asymmetry always"
               },
-              "explanation": "صحيح جواب: Pentaradial symmetry۔ A"
+              "explanation": "سامونڊي تاري جهڙا ڪيترائي بالغ ايڪينوڊرم پنج حصن واري شعاعي هم آهنگي ڏيکارين ٿا. انهن جا لاروا عام طور ٻطرفي هم آهنگي وارا هوندا آهن؛ بالغ بناوت ۽ واڌ جي ڀيٽ ۾ اها ڳالهه اهم آهي."
             }
           }
         },
@@ -460,7 +460,7 @@
             "D": "Skin only in all species"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Most fishes exchange gases using gills, which provide a large surface for oxygen uptake from water. Some fish groups have additional air-breathing adaptations, so the question correctly asks for their primary general mode.",
           "translations": {
             "ur": {
               "question": "Gills exchange gases with water.",
@@ -470,7 +470,7 @@
                 "C": "ٹریکیا",
                 "D": "تمام انواع میں صرف جلد"
               },
-              "explanation": "درست جواب: گلپھڑے۔ A"
+              "explanation": "گهڻيون مچھلیاں گلپھڑوں کے ذریعے پانی سے آکسیجن حاصل کرتی ہیں۔ بعض مچھلیوں میں ہوا سے سانس لینے کی اضافی موافقتیں بھی ہوتی ہیں، اسی لیے سوال میں عمومی بنیادی طریقہ پوچھا گیا ہے۔"
             },
             "sd": {
               "question": "مچھلیاں بنیادی طور کس سے سانس لیتی ہیں؟",
@@ -480,7 +480,7 @@
                 "C": "Tracheae",
                 "D": "Skin only in all species"
               },
-              "explanation": "صحيح جواب: گلڙا۔ A"
+              "explanation": "گهڻيون مڇيون گلڙن وسيلي پاڻيءَ مان آڪسيجن حاصل ڪن ٿيون. مڇين جي ڪجهه گروهن ۾ هوا مان ساهه کڻڻ جون اضافي موافقتون به هونديون آهن، تنهنڪري سوال ۾ عام بنيادي طريقو پڇيو ويو آهي."
             }
           }
         },
@@ -493,7 +493,7 @@
             "D": "Birds"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Feathers are unique to birds among living animals and support flight, insulation, display and other functions. The other listed groups do not possess feathers.",
           "translations": {
             "ur": {
               "question": "Feathers are characteristic of birds.",
@@ -503,7 +503,7 @@
                 "C": "مولسکا",
                 "D": "پرندے"
               },
-              "explanation": "درست جواب: پرندے۔ A"
+              "explanation": "زنده جانوروں میں پرندوں کی امتیازی خصوصیت پر ہیں، جو پرواز، حرارت برقرار رکھنے، نمائش اور دیگر افعال میں مدد دیتے ہیں۔ دیے گئے دوسرے گروہوں میں پر نہیں ہوتے۔"
             },
             "sd": {
               "question": "پر کس گروہ کی نمایاں خصوصیت ہیں؟",
@@ -513,7 +513,7 @@
                 "C": "Molluscs",
                 "D": "پکي"
               },
-              "explanation": "صحيح جواب: پکي۔ A"
+              "explanation": "زنده جانورن ۾ پکين جي خاص سڃاڻپ کنڀ آهن، جيڪي اڏام، گرمي برقرار رکڻ، ڏيکاءَ ۽ ٻين ڪمن ۾ مدد ڪن ٿا. ڏنل ٻين گروهن ۾ کنڀ ناهن."
             }
           }
         },
@@ -526,7 +526,7 @@
             "D": "Feathers and beak"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Mammary glands produce milk to nourish young, and hair is a characteristic mammalian feature. Some mammals have reduced hair, but mammary glands remain a defining shared trait.",
           "translations": {
             "ur": {
               "question": "Mammary glands produce milk and hair is typical of mammals.",
@@ -536,7 +536,7 @@
                 "C": "دودھ کے غدود اور بال",
                 "D": "پر اور چونچ"
               },
-              "explanation": "درست جواب: دودھ کے غدود اور بال۔ A"
+              "explanation": "ممیری غدود بچوں کی غذا کے لیے دودھ بناتے ہیں، اور بال ممالیہ کی نمایاں خصوصیت ہیں۔ بعض ممالیہ میں بال کم ہو سکتے ہیں، مگر ممیری غدود اس گروہ کی بنیادی مشترک خصوصیت ہیں۔"
             },
             "sd": {
               "question": "ممالیہ کی نمایاں خصوصیات کیا ہیں؟",
@@ -546,7 +546,7 @@
                 "C": "کير جا غدود ۽ وار",
                 "D": "Feathers and beak"
               },
-              "explanation": "صحيح جواب: کير جا غدود ۽ وار۔ A"
+              "explanation": "ٿڻن جا غدود ٻچن جي خوراڪ لاءِ کير ٺاهين ٿا ۽ وار ٿڻائتن جي نمايان خاصيت آهن. ڪجهه ٿڻائتن ۾ وار گهٽ ٿي سگهن ٿا، پر ٿڻن جا غدود هن گروهه جي بنيادي گڏيل خاصيت آهن."
             }
           }
         }
@@ -555,30 +555,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define the central concept of Diversity Among Animals and explain two important features.",
-          "modelAnswer": "Animals are classified using body symmetry, number of germ layers, body cavity, segmentation, embryonic development and evolutionary relationships. Asymmetrical animals lack a regular body plan; radial symmetry suits many sessile or drifting animals; bilateral symmetry is associated with directional movement and cephalisation. Diploblastic animals develop two germ layers, while triploblastic animals develop three.",
+          "question": "Explain how body symmetry and embryonic germ layers are used in animal classification. Give one suitable example of a radially symmetrical animal and one of a bilaterally symmetrical animal.",
+          "modelAnswer": "Body symmetry describes how body parts are arranged around an axis. Radial symmetry, as in a cnidarian such as a sea anemone, allows interaction with the environment from several directions. Bilateral symmetry, as in an earthworm or insect, produces distinct left and right sides and is commonly associated with directional movement and cephalisation. Diploblastic animals form ectoderm and endoderm; triploblastic animals form these layers plus mesoderm, which can give rise to additional tissues and organs.",
           "rubric": [
-            "Correct definition and core concept (2 marks)",
-            "Two accurate features or examples (2 marks)",
-            "Clear scientific terminology (1 mark)"
+            "Meaning of body symmetry and radial example (2 marks)",
+            "Bilateral symmetry and suitable example (1 mark)",
+            "Correct distinction between diploblastic and triploblastic germ layers (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Animals کے بنیادی تصور کی تعریف کریں اور دو اہم خصوصیات بیان کریں۔",
-              "modelAnswer": "جانوروں کی درجہ بندی جسمانی تقارن، جنینی تہوں، جسمانی گہا، قطعات، جنینی نشوونما اور ارتقائی تعلقات سے ہوتی ہے۔ شعاعی تقارن عموماً ساکن یا تیرنے والے جانوروں میں، جبکہ دو طرفہ تقارن سمت دار حرکت میں مدد دیتا ہے۔",
+              "question": "جانوروں کی درجہ بندی میں جسمانی تقارن اور جنینی تہوں کے استعمال کی وضاحت کریں۔ شعاعی تقارن رکھنے والے جانور اور دو طرفہ تقارن رکھنے والے جانور کی ایک ایک مثال دیں۔",
+              "modelAnswer": "جسمانی تقارن سے مراد محور کے گرد جسمانی حصوں کی ترتیب ہے۔ سمندری انیمون جیسے نائیڈیرین میں شعاعی تقارن ہوتا ہے، جس سے جانور کئی سمتوں سے ماحول سے تعامل کر سکتا ہے۔ کیچوے یا حشرے میں دو طرفہ تقارن ہوتا ہے، جس میں دائیں اور بائیں حصے واضح ہوتے ہیں اور یہ سمت دار حرکت اور سر کے ارتکاز سے وابستہ ہے۔ ڈپلوبلاسٹک جانوروں میں ایکٹوڈرم اور اینڈوڈرم بنتے ہیں؛ ٹرپلوبلاسٹک جانوروں میں ان کے ساتھ میزوڈرم بھی بنتا ہے، جس سے مزید بافتیں اور اعضا بن سکتے ہیں۔",
               "rubric": [
-                "درست تعریف اور بنیادی تصور (2 نمبر)",
-                "دو درست خصوصیات یا مثالیں (2 نمبر)",
-                "درست سائنسی اصطلاحات (1 نمبر)"
+                "جسمانی تقارن کا مفہوم اور شعاعی مثال (2 نمبر)",
+                "دو طرفہ تقارن اور مناسب مثال (1 نمبر)",
+                "ڈپلوبلاسٹک اور ٹرپلوبلاسٹک جنینی تہوں میں درست فرق (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Animals جي بنيادي تصور جي وصف ڏيو ۽ ٻه اهم خاصيتون بيان ڪريو.",
-              "modelAnswer": "جانورن جي درجابندي جسماني هم آهنگي، جنيني تہن، جسماني خال، حصن، جنيني واڌ ۽ ارتقائي لاڳاپن سان ٿئي ٿي. شعاعي هم آهنگي عام طور بيٺل يا ترندڙ جانورن ۾، جڏهن ته ٻطرفي هم آهنگي رخ واري حرڪت ۾ مدد ڪري ٿي.",
+              "question": "جانورن جي درجابنديءَ ۾ جسماني هم آهنگي ۽ جنيني تهن جي استعمال جي وضاحت ڪريو. شعاعي هم آهنگي واري جانور ۽ ٻطرفي هم آهنگي واري جانور جو هڪ هڪ مثال ڏيو.",
+              "modelAnswer": "جسماني هم آهنگيءَ مان مراد محور جي چوڌاري جسم جي حصن جي ترتيب آهي. سامونڊي انيمون جهڙي نائيڊيرين ۾ شعاعي هم آهنگي هوندي آهي، جنهن سان جانور ڪيترين طرفن کان ماحول سان واسطو رکي سگهي ٿو. زميني ڪيڙي يا جيت ۾ ٻطرفي هم آهنگي هوندي آهي، جنهن ۾ ساڄو ۽ کاٻو پاسو واضح هوندو آهي ۽ اها رخ واري حرڪت ۽ مٿي واري حصي ۾ حواسن جي گڏ ٿيڻ سان لاڳاپيل آهي. ڊپلوبلاسٽڪ جانورن ۾ ايڪٽوڊرم ۽ اينڊوڊرم ٺهن ٿا؛ ٽرپلوبلاسٽڪ جانورن ۾ انهن سان گڏ ميزوڊرم به ٺهي ٿو، جنهن مان وڌيڪ بافتون ۽ عضوا ٺهي سگهن ٿا۔",
               "rubric": [
-                "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
-                "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
-                "صحيح سائنسي اصطلاحون (1 مارڪ)"
+                "جسماني هم آهنگيءَ جو مطلب ۽ شعاعي مثال (2 مارڪون)",
+                "ٻطرفي هم آهنگي ۽ مناسب مثال (1 مارڪ)",
+                "ڊپلوبلاسٽڪ ۽ ٽرپلوبلاسٽڪ جنيني تهن ۾ صحيح فرق (2 مارڪون)"
               ]
             }
           }
@@ -586,30 +586,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Compare two major groups or processes discussed in Diversity Among Animals.",
-          "modelAnswer": "A strong comparison identifies the defining structure or process of each group, explains at least two differences, and includes a relevant example. Porifera (sponges) have pores, a canal system and choanocytes; most are asymmetrical and sessile. Cnidarians have radial symmetry, a gastrovascular cavity and cnidocytes containing nematocysts for prey capture and defence.",
+          "question": "Compare Porifera and Cnidaria in body organisation, symmetry, feeding and one specialised cell or structure used by each group.",
+          "modelAnswer": "Porifera (sponges) have a porous body and canal system; water flows through the body and choanocytes trap food particles. Most sponges are asymmetrical and lack true tissues and organs. Cnidarians have true tissues, usually radial symmetry and a gastrovascular cavity. Their cnidocytes contain nematocysts used in prey capture and defence. Thus, sponges filter food from water, while cnidarians use specialised stinging cells and tentacles to capture prey.",
           "rubric": [
-            "Accurate description of both groups/processes (2 marks)",
-            "Two valid comparisons (2 marks)",
-            "Relevant example and clarity (1 mark)"
+            "Porifera body plan, water flow and choanocytes (2 marks)",
+            "Cnidaria tissues, symmetry and gastrovascular cavity (2 marks)",
+            "Correct role of cnidocytes/nematocysts (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Animals میں بیان کردہ دو اہم گروہوں یا عمل کا موازنہ کریں۔",
-              "modelAnswer": "اچھے موازنے میں دونوں گروہوں یا عمل کی بنیادی ساخت/طریقہ بیان کیا جاتا ہے، کم از کم دو فرق لکھے جاتے ہیں اور مثال دی جاتی ہے۔ Porifera میں سوراخ، نہری نظام اور choanocytes ہوتے ہیں۔ Cnidaria میں شعاعی تقارن اور زہریلے ڈنک والے cnidocytes ہوتے ہیں۔ Platyhelminthes چپٹے اور acoelomate، جبکہ nematodes غیر قطعاتی pseudocoelomate ہوتے ہیں۔",
+              "question": "Porifera اور Cnidaria کا جسمانی تنظیم، تقارن، خوراک حاصل کرنے کے طریقے اور ہر گروہ کے ایک مخصوص خلیے یا ساخت کے لحاظ سے موازنہ کریں۔",
+              "modelAnswer": "Porifera یعنی اسفنج کے جسم میں سوراخ اور نہری نظام ہوتا ہے؛ پانی جسم سے گزرتا ہے اور choanocytes خوراک کے ذرات پکڑتے ہیں۔ زیادہ تر اسفنج بے تقارن ہوتے ہیں اور ان میں حقیقی بافتیں اور اعضا نہیں ہوتے۔ Cnidaria میں حقیقی بافتیں، عموماً شعاعی تقارن اور gastrovascular cavity ہوتی ہے۔ ان کے cnidocytes میں nematocysts ہوتے ہیں جو شکار پکڑنے اور دفاع میں کام آتے ہیں۔ یوں اسفنج پانی سے خوراک چھانتے ہیں جبکہ نائیڈیریا مخصوص ڈنک دار خلیوں اور ٹینٹیکلز سے شکار پکڑتے ہیں۔",
               "rubric": [
-                "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
-                "دو درست موازنے (2 نمبر)",
-                "متعلقہ مثال اور وضاحت (1 نمبر)"
+                "Porifera کی جسمانی ساخت، پانی کا بہاؤ اور choanocytes (2 نمبر)",
+                "Cnidaria کی بافتیں، تقارن اور gastrovascular cavity (2 نمبر)",
+                "cnidocytes/nematocysts کا درست کردار (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Animals ۾ بيان ڪيل ٻن اهم گروهن يا عملن جو مقابلو ڪريو.",
-              "modelAnswer": "سٺي مقابلي ۾ ٻنهي گروهن يا عمل جي بنيادي بناوت/طريقي جي وضاحت، گهٽ ۾ گهٽ ٻه فرق ۽ هڪ مثال شامل هجي. Porifera ۾ سوراخ، واهن جو نظام ۽ choanocytes هوندا آهن. Cnidaria ۾ شعاعي هم آهنگي ۽ ڊنگ وارا cnidocytes هوندا آهن. Platyhelminthes چپٽا ۽ acoelomate، جڏهن ته nematodes بنا حصن جا pseudocoelomate هوندا آهن.",
+              "question": "Porifera ۽ Cnidaria جو جسماني تنظيم، هم آهنگي، خوراڪ حاصل ڪرڻ جي طريقي ۽ هر گروهه جي هڪ خاص خليي يا بناوت جي لحاظ کان مقابلو ڪريو.",
+              "modelAnswer": "Porifera يعني اسپنج جي جسم ۾ سوراخ ۽ واهن جو نظام هوندو آهي؛ پاڻي جسم مان وهي ٿو ۽ choanocytes خوراڪ جا ذرڙا پڪڙين ٿا. گهڻا اسپنج بي هم آهنگ هوندا آهن ۽ انهن ۾ حقيقي بافتون ۽ عضوا ناهن. Cnidaria ۾ حقيقي بافتون، عام طور شعاعي هم آهنگي ۽ gastrovascular cavity هوندي آهي. انهن جي cnidocytes ۾ nematocysts هوندا آهن، جيڪي شڪار پڪڙڻ ۽ بچاءَ لاءِ ڪم اچن ٿا. اهڙيءَ طرح اسپنج پاڻيءَ مان خوراڪ ڇاڻين ٿا، جڏهن ته نائيڊيرين خاص ڊنگ وارن خلين ۽ ٽينٽيڪلز سان شڪار پڪڙين ٿا۔",
               "rubric": [
-                "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
-                "ٻه صحيح مقابلا (2 مارڪون)",
-                "لاڳاپيل مثال ۽ وضاحت (1 مارڪ)"
+                "Porifera جي جسماني بناوت، پاڻيءَ جو وهڪرو ۽ choanocytes (2 مارڪون)",
+                "Cnidaria جون بافتون، هم آهنگي ۽ gastrovascular cavity (2 مارڪون)",
+                "cnidocytes/nematocysts جو صحيح ڪم (1 مارڪ)"
               ]
             }
           }
@@ -617,30 +617,27 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain one biological mechanism from Diversity Among Animals in a logical sequence.",
-          "modelAnswer": "Annelids are segmented worms with a true coelom and often a closed circulatory system; earthworms improve soil structure. Molluscs generally have a muscular foot, visceral mass and mantle; many have a shell and a radula. Arthropods have jointed appendages, a segmented body and a chitinous exoskeleton; they grow by moulting. Insects have three pairs of legs, arachnids four pairs, and crustaceans often have two pairs of antennae.",
+          "question": "State four defining chordate features and explain one difference between chordates and adult echinoderms.",
+          "modelAnswer": "Chordates possess a notochord, a dorsal hollow nerve cord, pharyngeal slits or pouches, and a post-anal tail at least at one developmental stage. Adult echinoderms such as sea stars typically have pentaradial symmetry and a water vascular system with tube feet; they do not possess the chordate set of diagnostic features. Echinoderm larvae are bilateral, so the comparison should distinguish larval from adult form.",
           "rubric": [
-            "Correct sequence of steps (2 marks)",
-            "Scientific explanation of mechanism (2 marks)",
-            "Correct terminology (1 mark)"
+            "Any four correct chordate features (4 marks)",
+            "One accurate contrast with adult echinoderms, including an example or feature (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Animals کے ایک حیاتیاتی طریقۂ کار کو منطقی ترتیب سے بیان کریں۔",
-              "modelAnswer": "Annelida میں قطعات اور حقیقی جسمانی گہا ہوتی ہے۔ Mollusca میں عضلاتی پاؤں، اندرونی اعضا کا مجموعہ اور mantle ہوتا ہے۔ Arthropoda میں جوڑ دار ٹانگیں، قطعات اور کائٹن کا بیرونی ڈھانچہ ہوتا ہے؛ بڑھنے کے لیے جلد اتارتے ہیں۔",
+              "question": "کورڈیٹس کی چار امتیازی خصوصیات لکھیں اور کورڈیٹس اور بالغ ایکائنوڈرمز کے درمیان ایک فرق بیان کریں۔",
+              "modelAnswer": "کورڈیٹس میں کم از کم نشوونما کے کسی ایک مرحلے پر نوٹوکارڈ، پشت کی کھوکھلی عصبی نالی، حلقی شگاف یا تھیلیاں، اور مقعد کے بعد دم موجود ہوتی ہے۔ سمندری ستارے جیسے بالغ ایکائنوڈرمز میں عموماً پانچ حصوں والا شعاعی تقارن اور ٹیوب فٹ والا واٹر ویسکولر نظام ہوتا ہے؛ ان میں کورڈیٹس کی تشخیصی خصوصیات کا مجموعہ نہیں ہوتا۔ ایکائنوڈرمز کے لاروا دو طرفہ تقارن رکھتے ہیں، اس لیے موازنے میں لاروا اور بالغ شکل کا فرق واضح رکھنا چاہیے۔",
               "rubric": [
-                "مراحل کی درست ترتیب (2 نمبر)",
-                "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
-                "درست اصطلاحات (1 نمبر)"
+                "کورڈیٹس کی کوئی بھی چار درست خصوصیات (4 نمبر)",
+                "بالغ ایکائنوڈرمز سے ایک درست فرق، مثال یا خصوصیت سمیت (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Animals جي هڪ حياتياتي طريقي کي منطقي ترتيب سان بيان ڪريو.",
-              "modelAnswer": "Annelida ۾ حصا ۽ حقيقي جسماني خال هوندو آهي. Mollusca ۾ عضلاتي پير، اندروني عضون جو مجموعو ۽ mantle هوندو آهي. Arthropoda ۾ جوڙيل ٽنگون، حصا ۽ ڪائٽن جو ٻاهريون ڍانچو هوندو آهي؛ وڌڻ لاءِ کل لاهين ٿا.",
+              "question": "ڪورڊيٽس جون چار سڃاڻپ واريون خاصيتون لکو ۽ ڪورڊيٽس ۽ بالغ ايڪينوڊرمز جي وچ ۾ هڪ فرق بيان ڪريو.",
+              "modelAnswer": "ڪورڊيٽس ۾ واڌ جي گهٽ ۾ گهٽ ڪنهن هڪ مرحلي تي نوٽوڪارڊ، پٺيءَ واري کوکلي عصبي نلي، حلق جا شگاف يا ٿيلهيون، ۽ مقعد کان پوءِ پڇ موجود هوندي آهي. سامونڊي تاري جهڙن بالغ ايڪينوڊرمز ۾ عام طور پنج حصن واري شعاعي هم آهنگي ۽ ٽيوب فٽ وارو واٽر ويسڪيولر نظام هوندو آهي؛ انهن ۾ ڪورڊيٽس وارين تشخيصي خاصيتن جو مجموعو موجود ناهي. ايڪينوڊرمز جا لاروا ٻطرفي هم آهنگي وارا هوندا آهن، تنهنڪري مقابلي ۾ لاروا ۽ بالغ شڪل جو فرق واضح رکڻ گهرجي۔",
               "rubric": [
-                "مرحلن جي صحيح ترتيب (2 مارڪون)",
-                "طريقي جي سائنسي وضاحت (2 مارڪون)",
-                "صحيح اصطلاحون (1 مارڪ)"
+                "ڪورڊيٽس جون ڪي به چار صحيح خاصيتون (4 مارڪون)",
+                "بالغ ايڪينوڊرمز کان هڪ صحيح فرق، مثال يا خاصيت سان (1 مارڪ)"
               ]
             }
           }
@@ -648,33 +645,33 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the structure, function and significance of the major systems or groups covered in Diversity Among Animals, using examples.",
-          "modelAnswer": "Animals are classified using body symmetry, number of germ layers, body cavity, segmentation, embryonic development and evolutionary relationships. Asymmetrical animals lack a regular body plan; radial symmetry suits many sessile or drifting animals; bilateral symmetry is associated with directional movement and cephalisation. Diploblastic animals develop two germ layers, while triploblastic animals develop three. Acoelomates lack a body cavity; pseudocoelomates and coelomates have different cavity linings.\n\nPorifera (sponges) have pores, a canal system and choanocytes; most are asymmetrical and sessile. Cnidarians have radial symmetry, a gastrovascular cavity and cnidocytes containing nematocysts for prey capture and defence. Platyhelminthes are dorsoventrally flattened acoelomates; many are parasitic. Nematodes are unsegmented pseudocoelomates with a complete digestive tract. These groups illustrate increasing body organisation and specialised tissues.\n\nAnnelids are segmented worms with a true coelom and often a closed circulatory system; earthworms improve soil structure. Molluscs generally have a muscular foot, visceral mass and mantle; many have a shell and a radula. Arthropods have jointed appendages, a segmented body and a chitinous exoskeleton; they grow by moulting. Insects have three pairs of legs, arachnids four pairs, and crustaceans often have two pairs of antennae.\n\nEchinoderms are marine deuterostomes with a water vascular system and tube feet; adults often show pentaradial symmetry, while larvae are bilateral. Chordates possess a notochord, dorsal hollow nerve cord, pharyngeal slits and post-anal tail at some developmental stage. Invertebrate chordates include tunicates and lancelets; vertebrates possess a vertebral column or its developmental precursor and a cranium.",
+          "question": "Compare the main invertebrate groups in this chapter by their diagnostic body features and organisation. Include Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Mollusca, Arthropoda and Echinodermata, with at least one example or distinguishing feature for each.",
+          "modelAnswer": "Porifera (sponges) have pores, a canal system and choanocytes; most lack true tissues and are asymmetrical. Cnidarians such as jellyfish and sea anemones have radial symmetry, a gastrovascular cavity and cnidocytes with nematocysts. Platyhelminthes are dorsoventrally flattened acoelomates; planarians are free-living while many flukes and tapeworms are parasitic. Nematodes are unsegmented pseudocoelomates with a complete digestive tract; examples include free-living soil nematodes and parasitic roundworms.\n\nAnnelids such as earthworms have segmented bodies and a true coelom; many have a closed circulatory system. Molluscs such as snails, clams and octopuses generally have a muscular foot, visceral mass and mantle; many have a shell, and many possess a radula. Arthropods such as insects, spiders and crabs have jointed appendages, segmented bodies and a chitin-containing exoskeleton; growth requires moulting. Echinoderms such as sea stars and sea urchins are marine animals with a water vascular system and tube feet; adults often have pentaradial symmetry and larvae are bilateral.\n\nThese diagnostic features help compare body organisation, movement, feeding and habitat, but classification should use multiple characteristics and evolutionary evidence rather than one feature alone.",
           "rubric": [
-            "Accurate coverage of core concepts (4 marks)",
-            "Explanation of structure-function relationships (3 marks)",
-            "Relevant examples and applications (2 marks)",
-            "Organisation and terminology (1 mark)"
+            "Porifera, Cnidaria, Platyhelminthes and Nematoda (4 marks)",
+            "Annelida, Mollusca and Arthropoda (3 marks)",
+            "Echinodermata and accurate examples (2 marks)",
+            "Comparative organisation and scientific clarity (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Animals میں شامل اہم نظاموں یا گروہوں کی ساخت، افعال اور اہمیت مثالوں کے ساتھ بیان کریں۔",
-              "modelAnswer": "جانوروں کی درجہ بندی جسمانی تقارن، جنینی تہوں، جسمانی گہا، قطعات، جنینی نشوونما اور ارتقائی تعلقات سے ہوتی ہے۔ شعاعی تقارن عموماً ساکن یا تیرنے والے جانوروں میں، جبکہ دو طرفہ تقارن سمت دار حرکت میں مدد دیتا ہے۔\n\nPorifera میں سوراخ، نہری نظام اور choanocytes ہوتے ہیں۔ Cnidaria میں شعاعی تقارن اور زہریلے ڈنک والے cnidocytes ہوتے ہیں۔ Platyhelminthes چپٹے اور acoelomate، جبکہ nematodes غیر قطعاتی pseudocoelomate ہوتے ہیں۔\n\nAnnelida میں قطعات اور حقیقی جسمانی گہا ہوتی ہے۔ Mollusca میں عضلاتی پاؤں، اندرونی اعضا کا مجموعہ اور mantle ہوتا ہے۔ Arthropoda میں جوڑ دار ٹانگیں، قطعات اور کائٹن کا بیرونی ڈھانچہ ہوتا ہے؛ بڑھنے کے لیے جلد اتارتے ہیں۔\n\nEchinoderms سمندری جانور ہیں جن میں water vascular system اور tube feet ہوتے ہیں۔ Chordates میں کسی مرحلے پر notochord، پشت کی کھوکھلی عصبی نالی، pharyngeal slits اور post-anal tail ہوتی ہے۔",
+              "question": "اس باب کے اہم غیر فقاری گروہوں کا ان کی امتیازی جسمانی خصوصیات اور تنظیم کے لحاظ سے موازنہ کریں۔ Porifera، Cnidaria، Platyhelminthes، Nematoda، Annelida، Mollusca، Arthropoda اور Echinodermata شامل کریں اور ہر ایک کی کم از کم ایک مثال یا امتیازی خصوصیت دیں۔",
+              "modelAnswer": "Porifera یعنی اسفنج میں سوراخ، نہری نظام اور choanocytes ہوتے ہیں؛ زیادہ تر میں حقیقی بافتیں نہیں ہوتیں اور جسم بے تقارن ہوتا ہے۔ جیلی فش اور سمندری انیمون جیسے Cnidaria میں شعاعی تقارن، gastrovascular cavity اور nematocysts والے cnidocytes ہوتے ہیں۔ Platyhelminthes پشت اور پیٹ کی سمت چپٹے acoelomates ہیں؛ planarians آزاد زندگی گزارتے ہیں جبکہ کئی flukes اور tapeworms طفیلی ہیں۔ Nematoda غیر قطعاتی pseudocoelomates ہیں جن کا نظامِ ہاضمہ مکمل ہوتا ہے؛ ان میں آزاد مٹی کے nematodes اور طفیلی roundworms شامل ہیں۔\n\nکیچوے جیسے Annelida کا جسم قطعات میں تقسیم اور حقیقی coelom رکھتا ہے؛ بہت سی انواع میں بند دورانِ خون ہوتا ہے۔ گھونگھے، کلیم اور آکٹوپس جیسے Mollusca میں عموماً عضلاتی پاؤں، اندرونی اعضا کا مجموعہ اور mantle ہوتا ہے؛ کئی میں خول اور radula بھی ہوتی ہے۔ حشرات، مکڑیوں اور کیکڑوں جیسے Arthropoda میں جوڑ دار ضمائم، قطعاتی جسم اور کائٹن والا بیرونی ڈھانچہ ہوتا ہے؛ بڑھنے کے لیے جلد اتارنا ضروری ہے۔ سمندری ستارے اور سی ارچن جیسے Echinodermata سمندری جانور ہیں جن میں واٹر ویسکولر نظام اور ٹیوب فٹ ہوتے ہیں؛ بالغ عموماً پانچ حصوں والا شعاعی تقارن رکھتے ہیں جبکہ لاروا دو طرفہ تقارن رکھتے ہیں۔\n\nیہ خصوصیات جسمانی تنظیم، حرکت، خوراک اور مسکن کے موازنے میں مدد دیتی ہیں، لیکن درجہ بندی ایک خصوصیت کے بجائے متعدد خصوصیات اور ارتقائی شواہد کی بنیاد پر ہونی چاہیے۔",
               "rubric": [
-                "بنیادی تصورات کی درست وضاحت (4 نمبر)",
-                "ساخت اور فعل کا تعلق (3 نمبر)",
-                "متعلقہ مثالیں اور اطلاقات (2 نمبر)",
-                "ترتیب اور اصطلاحات (1 نمبر)"
+                "Porifera، Cnidaria، Platyhelminthes اور Nematoda (4 نمبر)",
+                "Annelida، Mollusca اور Arthropoda (3 نمبر)",
+                "Echinodermata اور درست مثالیں (2 نمبر)",
+                "تقابلی تنظیم اور سائنسی وضاحت (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Animals ۾ شامل اهم نظامن يا گروهن جي بناوت، ڪم ۽ اهميت مثالن سان بيان ڪريو.",
-              "modelAnswer": "جانورن جي درجابندي جسماني هم آهنگي، جنيني تہن، جسماني خال، حصن، جنيني واڌ ۽ ارتقائي لاڳاپن سان ٿئي ٿي. شعاعي هم آهنگي عام طور بيٺل يا ترندڙ جانورن ۾، جڏهن ته ٻطرفي هم آهنگي رخ واري حرڪت ۾ مدد ڪري ٿي.\n\nPorifera ۾ سوراخ، واهن جو نظام ۽ choanocytes هوندا آهن. Cnidaria ۾ شعاعي هم آهنگي ۽ ڊنگ وارا cnidocytes هوندا آهن. Platyhelminthes چپٽا ۽ acoelomate، جڏهن ته nematodes بنا حصن جا pseudocoelomate هوندا آهن.\n\nAnnelida ۾ حصا ۽ حقيقي جسماني خال هوندو آهي. Mollusca ۾ عضلاتي پير، اندروني عضون جو مجموعو ۽ mantle هوندو آهي. Arthropoda ۾ جوڙيل ٽنگون، حصا ۽ ڪائٽن جو ٻاهريون ڍانچو هوندو آهي؛ وڌڻ لاءِ کل لاهين ٿا.\n\nEchinoderms سامونڊي جانور آهن، جن ۾ water vascular system ۽ tube feet هوندا آهن. Chordates ۾ ڪنهن مرحلي تي notochord، پٺيءَ واري کوکلي عصبي نلي، pharyngeal slits ۽ post-anal tail هوندي آهي.",
+              "question": "هن باب جي اهم غير مهرادار گروهن جو سندن سڃاڻپ واري جسماني خاصيتن ۽ تنظيم جي لحاظ کان مقابلو ڪريو. Porifera، Cnidaria، Platyhelminthes، Nematoda، Annelida، Mollusca، Arthropoda ۽ Echinodermata شامل ڪريو ۽ هر هڪ جي گهٽ ۾ گهٽ هڪ مثال يا خاصيت ڏيو.",
+              "modelAnswer": "Porifera يعني اسپنج ۾ سوراخ، واهن جو نظام ۽ choanocytes هوندا آهن؛ گهڻن ۾ حقيقي بافتون ناهن ۽ جسم بي هم آهنگ هوندو آهي. جيلي فش ۽ سامونڊي انيمون جهڙن Cnidaria ۾ شعاعي هم آهنگي، gastrovascular cavity ۽ nematocysts وارا cnidocytes هوندا آهن. Platyhelminthes پٺي ۽ پيٽ جي رخ کان چپٽا acoelomates آهن؛ planarians آزاد رهن ٿا، جڏهن ته ڪيترائي flukes ۽ tapeworms طفيلي آهن. Nematoda بنا حصن جا pseudocoelomates آهن، جن جو هاضمي جو نظام مڪمل هوندو آهي؛ انهن ۾ آزاد رهندڙ مٽيءَ جا nematodes ۽ طفيلي roundworms شامل آهن.\n\nزميني ڪيڙن جهڙا Annelida حصن وارو جسم ۽ حقيقي coelom رکن ٿا؛ ڪيترين جنسن ۾ بند رت جي گردش هوندي آهي. snail، clam ۽ octopus جهڙن Mollusca ۾ عام طور عضلاتي پير، اندروني عضون جو مجموعو ۽ mantle هوندو آهي؛ ڪيترن ۾ خول ۽ radula به هوندي آهي. جيت، ڪوريئڙا ۽ ڪيڪڙا جهڙن Arthropoda ۾ جوڙيل ضمائم، حصن وارو جسم ۽ ڪائٽن وارو ٻاهريون ڍانچو هوندو آهي؛ وڌڻ لاءِ کل لاهڻ ضروري آهي. سامونڊي تاري ۽ sea urchin جهڙا Echinodermata سامونڊي جانور آهن، جن ۾ واٽر ويسڪيولر نظام ۽ ٽيوب فٽ هوندا آهن؛ بالغ عام طور پنج حصن واري شعاعي هم آهنگي رکن ٿا، جڏهن ته لاروا ٻطرفي هم آهنگي وارا هوندا آهن.\n\nاهي خاصيتون جسماني تنظيم، حرڪت، خوراڪ ۽ رهائش جي ڀيٽ ۾ مدد ڪن ٿيون، پر درجابندي هڪ خاصيت بدران ڪيترين خاصيتن ۽ ارتقائي ثبوتن جي بنياد تي ٿيڻ گهرجي۔",
               "rubric": [
-                "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
-                "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
-                "لاڳاپيل مثال ۽ استعمال (2 مارڪون)",
-                "ترتيب ۽ اصطلاحون (1 مارڪ)"
+                "Porifera، Cnidaria، Platyhelminthes ۽ Nematoda (4 مارڪون)",
+                "Annelida، Mollusca ۽ Arthropoda (3 مارڪون)",
+                "Echinodermata ۽ صحيح مثالون (2 مارڪون)",
+                "تقابلي تنظيم ۽ سائنسي وضاحت (1 مارڪ)"
               ]
             }
           }
@@ -682,38 +679,51 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Evaluate the biological importance, applications and limitations of the concepts in Diversity Among Animals.",
-          "modelAnswer": "Porifera (sponges) have pores, a canal system and choanocytes; most are asymmetrical and sessile. Cnidarians have radial symmetry, a gastrovascular cavity and cnidocytes containing nematocysts for prey capture and defence. Platyhelminthes are dorsoventrally flattened acoelomates; many are parasitic. Nematodes are unsegmented pseudocoelomates with a complete digestive tract. These groups illustrate increasing body organisation and specialised tissues.\n\nAnnelids are segmented worms with a true coelom and often a closed circulatory system; earthworms improve soil structure. Molluscs generally have a muscular foot, visceral mass and mantle; many have a shell and a radula. Arthropods have jointed appendages, a segmented body and a chitinous exoskeleton; they grow by moulting. Insects have three pairs of legs, arachnids four pairs, and crustaceans often have two pairs of antennae.\n\nEchinoderms are marine deuterostomes with a water vascular system and tube feet; adults often show pentaradial symmetry, while larvae are bilateral. Chordates possess a notochord, dorsal hollow nerve cord, pharyngeal slits and post-anal tail at some developmental stage. Invertebrate chordates include tunicates and lancelets; vertebrates possess a vertebral column or its developmental precursor and a cranium.\n\nVertebrates include cyclostomes, fishes, amphibians, reptiles, birds and mammals. Fishes are aquatic and use gills; amphibians typically have aquatic larvae and undergo metamorphosis. Reptiles have keratinised scales and amniotic eggs; birds have feathers and are endothermic; mammals have hair and mammary glands. These are broad diagnostic traits, with exceptions and evolutionary transitions. Classification should use shared derived characteristics rather than one superficial feature.",
+          "question": "Explain the major adaptations used to distinguish vertebrate groups: cyclostomes, fishes, amphibians, reptiles, birds and mammals. Relate each group's features to its habitat or way of life, and note why these are broad patterns rather than exception-free rules.",
+          "modelAnswer": "Cyclostomes are jawless vertebrates such as lampreys; they have a simple cartilaginous skeleton and lack paired fins. Most fishes are aquatic vertebrates with gills, fins and streamlined bodies; their gills exchange gases in water. Amphibians such as frogs typically have aquatic larvae with gills and adults that use lungs and skin in gas exchange; metamorphosis links the life stages, and reproduction is often tied to water. Reptiles such as lizards and turtles have keratinised scales and amniotic eggs, allowing reproduction less dependent on open water. Birds have feathers, wings and beaks; feathers provide insulation and, in many species, enable flight, while birds are endothermic. Mammals have hair and mammary glands; most are endothermic and many show specialised teeth and parental care.\n\nThese features are useful diagnostic patterns, not absolute rules for every species. For example, some fishes can breathe air, some mammals have greatly reduced hair, and not all birds fly. Classification should consider combinations of shared characteristics, development and evolutionary relationships.",
           "rubric": [
-            "Scientific accuracy and depth (4 marks)",
-            "Evaluation of significance and limitations (3 marks)",
-            "Examples or real-world applications (2 marks)",
-            "Clear structure (1 mark)"
+            "Cyclostomes and fishes: key features and habitat relation (2 marks)",
+            "Amphibians and reptiles: life cycle/reproductive adaptations (3 marks)",
+            "Birds and mammals: feathers/hair, endothermy and mammary glands (3 marks)",
+            "Exceptions, comparison and scientific clarity (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Animals کے تصورات کی حیاتیاتی اہمیت، اطلاقات اور حدود کا جائزہ لیں۔",
-              "modelAnswer": "Porifera میں سوراخ، نہری نظام اور choanocytes ہوتے ہیں۔ Cnidaria میں شعاعی تقارن اور زہریلے ڈنک والے cnidocytes ہوتے ہیں۔ Platyhelminthes چپٹے اور acoelomate، جبکہ nematodes غیر قطعاتی pseudocoelomate ہوتے ہیں۔\n\nAnnelida میں قطعات اور حقیقی جسمانی گہا ہوتی ہے۔ Mollusca میں عضلاتی پاؤں، اندرونی اعضا کا مجموعہ اور mantle ہوتا ہے۔ Arthropoda میں جوڑ دار ٹانگیں، قطعات اور کائٹن کا بیرونی ڈھانچہ ہوتا ہے؛ بڑھنے کے لیے جلد اتارتے ہیں۔\n\nEchinoderms سمندری جانور ہیں جن میں water vascular system اور tube feet ہوتے ہیں۔ Chordates میں کسی مرحلے پر notochord، پشت کی کھوکھلی عصبی نالی، pharyngeal slits اور post-anal tail ہوتی ہے۔\n\nمہرہ داروں میں سائکلو اسٹومز، مچھلیاں، ایمفیبینز، رینگنے والے، پرندے اور ممالیہ شامل ہیں۔ مچھلیاں گلپھڑوں سے سانس لیتی ہیں، ایمفیبینز میں عموماً آبی لاروا ہوتا ہے، پرندوں کے پر اور ممالیہ میں بال و mammary glands ہوتے ہیں۔",
+              "question": "فقاری گروہوں کی امتیازی موافقتیں بیان کریں: سائکلو اسٹومز، مچھلیاں، ایمفیبینز، رینگنے والے، پرندے اور ممالیہ۔ ہر گروہ کی خصوصیات کو اس کے مسکن یا طرزِ زندگی سے جوڑیں اور بتائیں کہ یہ عمومی رجحانات ہیں، ہر نوع پر لاگو ہونے والے قطعی اصول نہیں۔",
+              "modelAnswer": "سائکلو اسٹومز جیسے لیمپری جبڑے کے بغیر فقاری جانور ہیں؛ ان کا ڈھانچہ سادہ اور غضروفی ہوتا ہے اور جوڑے دار پنکھ نہیں ہوتے۔ زیادہ تر مچھلیاں آبی فقاری جانور ہیں جن میں گلپھڑے، پنکھ اور پانی میں حرکت کے لیے موزوں جسم ہوتا ہے؛ گلپھڑے پانی سے گیسوں کا تبادلہ کرتے ہیں۔ مینڈک جیسے ایمفیبینز کے لاروا عموماً پانی میں گلپھڑوں سے سانس لیتے ہیں جبکہ بالغ پھیپھڑوں اور جلد سے گیسوں کا تبادلہ کرتے ہیں؛ تبدیلیِ شکل زندگی کے مراحل کو جوڑتی ہے اور افزائش اکثر پانی سے وابستہ ہوتی ہے۔ چھپکلی اور کچھوے جیسے رینگنے والے کیراٹین والے چھلکے اور amniotic eggs رکھتے ہیں، اس لیے ان کی افزائش کھلے پانی پر کم منحصر ہوتی ہے۔ پرندوں میں پر، بازو اور چونچ ہوتی ہے؛ پر حرارت برقرار رکھتے ہیں اور کئی انواع میں پرواز ممکن بناتے ہیں، جبکہ پرندے endothermic ہوتے ہیں۔ ممالیہ میں بال اور mammary glands ہوتے ہیں؛ زیادہ تر اندرونی حرارت برقرار رکھتے ہیں اور کئی میں مخصوص دانت اور والدین کی نگہداشت پائی جاتی ہے۔\n\nیہ خصوصیات مفید عمومی شناختی رجحانات ہیں، ہر نوع کے لیے قطعی اصول نہیں۔ مثال کے طور پر بعض مچھلیاں ہوا سے بھی سانس لے سکتی ہیں، بعض ممالیہ میں بال بہت کم ہوتے ہیں اور تمام پرندے پرواز نہیں کرتے۔ درجہ بندی مشترک خصوصیات کے مجموعے، نشوونما اور ارتقائی تعلقات کو دیکھ کر کرنی چاہیے۔",
               "rubric": [
-                "سائنسی درستگی اور گہرائی (4 نمبر)",
-                "اہمیت اور حدود کا جائزہ (3 نمبر)",
-                "مثالیں یا عملی اطلاقات (2 نمبر)",
-                "واضح ترتیب (1 نمبر)"
+                "سائکلو اسٹومز اور مچھلیاں: بنیادی خصوصیات اور مسکن سے تعلق (2 نمبر)",
+                "ایمفیبینز اور رینگنے والے: زندگی کے چکر/تولیدی موافقتیں (3 نمبر)",
+                "پرندے اور ممالیہ: پر/بال، اندرونی حرارت اور ممیری غدود (3 نمبر)",
+                "استثنا، موازنہ اور سائنسی وضاحت (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Animals جي تصورن جي حياتياتي اهميت، استعمالن ۽ حدن جو جائزو وٺو.",
-              "modelAnswer": "Porifera ۾ سوراخ، واهن جو نظام ۽ choanocytes هوندا آهن. Cnidaria ۾ شعاعي هم آهنگي ۽ ڊنگ وارا cnidocytes هوندا آهن. Platyhelminthes چپٽا ۽ acoelomate، جڏهن ته nematodes بنا حصن جا pseudocoelomate هوندا آهن.\n\nAnnelida ۾ حصا ۽ حقيقي جسماني خال هوندو آهي. Mollusca ۾ عضلاتي پير، اندروني عضون جو مجموعو ۽ mantle هوندو آهي. Arthropoda ۾ جوڙيل ٽنگون، حصا ۽ ڪائٽن جو ٻاهريون ڍانچو هوندو آهي؛ وڌڻ لاءِ کل لاهين ٿا.\n\nEchinoderms سامونڊي جانور آهن، جن ۾ water vascular system ۽ tube feet هوندا آهن. Chordates ۾ ڪنهن مرحلي تي notochord، پٺيءَ واري کوکلي عصبي نلي، pharyngeal slits ۽ post-anal tail هوندي آهي.\n\nمهرادارن ۾ سائڪلو اسٽوم، مڇيون، ايمفيبين، رينگندڙ، پکي ۽ ٿڻائتا شامل آهن. مڇيون گلڙن سان ساهه کڻن ٿيون، ايمفيبين ۾ عام طور آبي لاروا هوندو آهي، پکين کي کنڀ ۽ ٿڻائتن کي وار ۽ mammary glands هوندا آهن.",
+              "question": "مهرادارن جي گروهن جون سڃاڻپ واريون موافقتون بيان ڪريو: سائڪلو اسٽوم، مڇيون، ايمفيبين، رينگندڙ، پکي ۽ ٿڻائتا. هر گروهه جي خاصيتن کي ان جي رهائش يا زندگيءَ جي طريقي سان ڳنڍيو ۽ ٻڌايو ته اهي عام رجحان آهن، هر جنس لاءِ بنا استثنا جا اصول ناهن.",
+              "modelAnswer": "ليمپري جهڙا سائڪلو اسٽوم بنا ڄاڙيءَ وارا مهرادار آهن؛ انهن جو ڍانچو سادو ۽ ڪرٽيلج وارو هوندو آهي ۽ جوڙيل کنڀ ناهن. گهڻيون مڇيون آبي مهرادار آهن، جن ۾ گلڙا، کنڀ ۽ پاڻيءَ ۾ هلڻ لاءِ ٺهيل جسم هوندو آهي؛ گلڙا پاڻيءَ مان گيسن جي مٽاسٽا ڪن ٿا. ڏيڏر جهڙن ايمفيبين جا لاروا عام طور پاڻيءَ ۾ گلڙن سان ساهه کڻن ٿا، جڏهن ته بالغ ڦڦڙن ۽ چمڙيءَ وسيلي گيسن جي مٽاسٽا ڪن ٿا؛ metamorphosis زندگيءَ جي مرحلن کي ڳنڍي ٿي ۽ نسل وڌائڻ اڪثر پاڻيءَ سان لاڳاپيل هوندو آهي. ڪرڙي ۽ ڪڇون جهڙا رينگندڙ ڪيريٽن وارا ڇلڪا ۽ amniotic eggs رکن ٿا، تنهنڪري سندن نسل وڌائڻ کليل پاڻيءَ تي گهٽ ڀاڙي ٿو. پکين وٽ کنڀ، پر ۽ چهنب هوندي آهي؛ کنڀ گرمي برقرار رکن ٿا ۽ ڪيترين جنسن ۾ اڏام ممڪن ڪن ٿا، جڏهن ته پکي endothermic آهن. ٿڻائتن وٽ وار ۽ mammary glands هوندا آهن؛ گهڻا اندروني گرمي برقرار رکن ٿا ۽ ڪيترن ۾ خاص ڏند ۽ ٻچن جي سنڀال هوندي آهي.\n\nاهي خاصيتون سڃاڻپ جا مفيد عام رجحان آهن، هر جنس لاءِ قطعي اصول ناهن. مثال طور ڪجهه مڇيون هوا مان به ساهه کڻي سگهن ٿيون، ڪجهه ٿڻائتن جا وار تمام گهٽ هوندا آهن ۽ سڀ پکي اڏامي نٿا سگهن. درجابندي گڏيل خاصيتن، واڌ ۽ ارتقائي لاڳاپن کي گڏ ڏسي ڪرڻ گهرجي۔",
               "rubric": [
-                "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
-                "اهميت ۽ حدن جو جائزو (3 مارڪون)",
-                "مثالون يا عملي استعمال (2 مارڪون)",
-                "واضح ترتيب (1 مارڪ)"
+                "سائڪلو اسٽوم ۽ مڇيون: بنيادي خاصيتون ۽ رهائش سان لاڳاپو (2 مارڪون)",
+                "ايمفيبين ۽ رينگندڙ: زندگيءَ جو چڪر/توليدي موافقتون (3 مارڪون)",
+                "پکي ۽ ٿڻائتا: کنڀ/وار، اندروني گرمي ۽ mammary glands (3 مارڪون)",
+                "استثنا، مقابلو ۽ سائنسي وضاحت (2 مارڪون)"
               ]
             }
           }
         }
       ]
+    }
+  ],
+  "curriculumAlignment": "DCAR Sindh Biology Curriculum 2024, Grade XI, Chapter 9: Diversity Among Animals (20 periods). Coverage in this package includes classification principles; Porifera, Cnidaria, Platyhelminthes and Nematoda; Annelida, Mollusca and Arthropoda; Echinodermata and chordate features; and vertebrate groups and adaptations. Confirm detailed SLO-to-period mapping against the official curriculum before claiming item-level coverage.",
+  "sourceReferences": [
+    {
+      "title": "Curriculum of Biology for Sindh Grades IX–XII (2024), DCAR",
+      "url": "https://www.dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf",
+      "note": "Primary provincial curriculum reference for Grade XI Biology Chapter 9; consult the chapter's stated learning outcomes and period allocation."
+    },
+    {
+      "title": "OpenStax Biology 2e, Chapter 27: Introduction to Animal Diversity",
+      "url": "https://openstax.org/books/biology-2e/pages/27-introduction",
+      "note": "Supplementary scientific cross-check for animal body plans and major invertebrate groups; not a replacement for the Sindh syllabus."
     }
   ]
 }
