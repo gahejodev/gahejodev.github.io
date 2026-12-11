@@ -22,6 +22,14 @@ function applyLanguage(){
 }
 function semesterOf(item){const m=String(item.id).match(/semester-(\d+)/i)||String(item.title).match(/semester\s+(\d+)/i);return m?Number(m[1]):null}
 function groupLabel(item){const n=semesterOf(item),t=current();return n?t.semester+" "+n:item.id.includes("recruitment")||item.id.includes("officer")?t.jobs:t.overview}
+function updateCourseListSchema(){
+ if(!records.length)return;
+ const base="https://gahejoDEV.github.io/zeeroz-academy/";
+ const schema={"@context":"https://schema.org","@type":"ItemList","name":"Public Veterinary Courses | Zeeroz Academy","numberOfItems":records.length,"itemListOrder":"https://schema.org/ItemListOrderAscending","itemListElement":records.map((item,index)=>({"@type":"ListItem","position":index+1,"item":{"@type":"Course","name":item.title,"description":item.description||"Public veterinary learning package.","url":base+"veterinary-course.html?id="+encodeURIComponent(item.id),"provider":{"@type":"Organization","name":"Zeeroz Academy","url":base},"isAccessibleForFree":true}}))};
+ let script=document.getElementById("veterinary-course-list-schema");
+ if(!script){script=document.createElement("script");script.type="application/ld+json";script.id="veterinary-course-list-schema";document.head.append(script)}
+ script.textContent=JSON.stringify(schema).replace(/</g,"\\u003c");
+}
 function draw(){
  const t=current(),q=search.value.trim().toLowerCase(),filtered=records.filter(r=>(r.title+" "+r.description+" "+r.id).toLowerCase().includes(q)),groups=new Map();
  for(const item of filtered){const label=groupLabel(item);if(!groups.has(label))groups.set(label,[]);groups.get(label).push(item)}
@@ -31,7 +39,7 @@ function draw(){
  for(const item of items){const card=document.createElement("article");card.className="course-card";const tag=document.createElement("span");tag.className="tag"+(item.contentTier==="outline"?" outline":"");tag.textContent=item.contentTier==="outline"?t.outline:t.foundation;const title=document.createElement("h4");title.textContent=item.title;const desc=document.createElement("p");desc.textContent=item.description||"Published veterinary learning package.";const link=document.createElement("a");link.className="open";link.href="./veterinary-course.html?id="+encodeURIComponent(item.id);link.textContent=t.open;card.append(tag,title,desc,link);grid.append(card)}
  section.append(grid);host.append(section)}
 }
-async function load(){try{const response=await fetch("./content/courses/index.json",{cache:"no-store"});if(!response.ok)throw new Error("Registry unavailable");const registry=await response.json(),packages=(registry.packages||[]).filter(item=>/^(dvm-|veterinary-)/i.test(item.id));const loaded=await Promise.all(packages.map(async item=>{try{const path=String(item.path||"").replace(/^zeeroz-academy\//,"./"),response=await fetch(path,{cache:"no-store"});if(!response.ok)throw new Error("Package unavailable");const data=await response.json();return {...item,title:data.title||item.title,description:data.description||"",chapters:sortSequence(data.chapters||[])};}catch(error){console.warn("Veterinary package unavailable:",item.id,error);return null}}));records=loaded.filter(Boolean);document.getElementById("courseCount").textContent=String(records.length);draw()}catch(error){host.innerHTML='<p class="notice">'+esc(current().failed)+'</p>';console.error(error)}}
+async function load(){try{const response=await fetch("./content/courses/index.json",{cache:"no-store"});if(!response.ok)throw new Error("Registry unavailable");const registry=await response.json(),packages=(registry.packages||[]).filter(item=>/^(dvm-|veterinary-)/i.test(item.id));const loaded=await Promise.all(packages.map(async item=>{try{const path=String(item.path||"").replace(/^zeeroz-academy\//,"./"),response=await fetch(path,{cache:"no-store"});if(!response.ok)throw new Error("Package unavailable");const data=await response.json();return {...item,title:data.title||item.title,description:data.description||"",chapters:sortSequence(data.chapters||[])};}catch(error){console.warn("Veterinary package unavailable:",item.id,error);return null}}));records=loaded.filter(Boolean);document.getElementById("courseCount").textContent=String(records.length);updateCourseListSchema();draw()}catch(error){host.innerHTML='<p class="notice">'+esc(current().failed)+'</p>';console.error(error)}}
 search.addEventListener("input",draw);language.addEventListener("change",()=>{try{localStorage.setItem(languageKey,language.value)}catch(_){};applyLanguage();draw()});
 try{language.value=localStorage.getItem(languageKey)||"en"}catch(_){}
 applyLanguage();load();
