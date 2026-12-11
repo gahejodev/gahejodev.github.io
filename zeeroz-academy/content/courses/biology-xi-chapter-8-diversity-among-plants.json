@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-8-diversity-among-plants",
   "title": "Biology XI — Chapter 8: Diversity Among Plants",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 8 — Diversity Among Plants (15 periods). Five lessons; 15 chapter-specific MCQs with corrected scientific rationales in English, Urdu and Sindhi; 3 CRQs and 2 ERQs with model answers and rubrics.",
-  "version": "2",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 8 — Diversity Among Plants (15 periods). Five lessons; 15 chapter-specific MCQs with English, Urdu and Sindhi rationales; three chapter-specific CRQs and two ERQs with aligned model answers, mark rubrics and Urdu/Sindhi translations.",
+  "version": "3",
   "chapters": [
     {
       "title": "Chapter 8: Diversity Among Plants",
@@ -555,30 +555,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define the central concept of Diversity Among Plants and explain two important features.",
-          "modelAnswer": "Bryophytes such as mosses and liverworts lack true vascular tissues and do not have true roots, stems and leaves. They absorb water across surfaces and use rhizoids for anchorage. The gametophyte is the dominant generation; the sporophyte remains attached and nutritionally dependent.",
+          "question": "Compare the life cycles of a bryophyte such as Polytrichum and a fern. In your answer, state which generation is dominant in each, how spores are produced, and why water is needed for fertilisation.",
+          "modelAnswer": "In Polytrichum, the leafy gametophyte is the dominant, photosynthetic generation. Its attached sporophyte produces spores in a capsule. A spore germinates into a filamentous protonema, which forms buds that develop into leafy gametophytes. In a fern, the large, independent sporophyte is dominant and produces spores in sporangia, commonly grouped in sori on fronds. A spore develops into a small gametophyte called a prothallus. In both groups, motile sperm need a film of water to reach the egg; neither group uses pollen tubes to deliver sperm.",
           "rubric": [
-            "Correct definition and core concept (2 marks)",
-            "Two accurate features or examples (2 marks)",
-            "Clear scientific terminology (1 mark)"
+            "Bryophyte generation and spore sequence (2 marks)",
+            "Fern generation and spore sequence (2 marks)",
+            "Water requirement for motile sperm explained (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Plants کے بنیادی تصور کی تعریف کریں اور دو اہم خصوصیات بیان کریں۔",
-              "modelAnswer": "برائیوفائٹس جیسے کائی میں حقیقی زائلم اور فلوئم نہیں ہوتے اور حقیقی جڑ، تنا اور پتے بھی نہیں ہوتے۔ گیمیٹوفائٹ غالب نسل ہے جبکہ اسپوروفائٹ اس سے منسلک رہتا ہے۔ Polytrichum میں اسپور سے پروٹونیما بنتا ہے۔",
+              "question": "Polytrichum جیسے برائیوفائٹ اور فرن کے زندگی کے چکر کا موازنہ کریں۔ ہر ایک میں غالب نسل، اسپور بننے کا مقام اور بارآوری کے لیے پانی کی ضرورت بیان کریں۔",
+              "modelAnswer": "Polytrichum میں پتوں والا گیمیٹوفائٹ غالب اور ضیائی تالیف کرنے والی نسل ہے۔ اس سے جڑا اسپوروفائٹ کیپسول میں اسپور بناتا ہے۔ اسپور سے دھاگہ نما پروٹونیما بنتا ہے، جس پر کلیاں بن کر پتوں والے گیمیٹوفائٹ میں تبدیل ہوتی ہیں۔ فرن میں بڑا اور آزاد اسپوروفائٹ غالب ہوتا ہے اور اسپورینجیا میں اسپور بناتا ہے، جو عموماً فرن کے پتوں پر سورائی کی شکل میں جمع ہوتے ہیں۔ اسپور سے چھوٹا گیمیٹوفائٹ، یعنی پروتھالس، بنتا ہے۔ دونوں گروہوں میں متحرک نر گیمیٹس کو انڈے تک پہنچنے کے لیے پانی کی باریک تہہ درکار ہوتی ہے؛ ان میں نر گیمیٹس پولن ٹیوب کے ذریعے منتقل نہیں ہوتے۔",
               "rubric": [
-                "درست تعریف اور بنیادی تصور (2 نمبر)",
-                "دو درست خصوصیات یا مثالیں (2 نمبر)",
-                "درست سائنسی اصطلاحات (1 نمبر)"
+                "برائیوفائٹ کی غالب نسل اور اسپور بننے کی ترتیب (2 نمبر)",
+                "فرن کی غالب نسل اور اسپور بننے کی ترتیب (2 نمبر)",
+                "متحرک نر گیمیٹس کے لیے پانی کی ضرورت (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Plants جي بنيادي تصور جي وصف ڏيو ۽ ٻه اهم خاصيتون بيان ڪريو.",
-              "modelAnswer": "برائيوفائٽس جهڙوڪ ماس ۾ حقيقي زائلم ۽ فلوئم ناهن ۽ حقيقي پاڙ، ٿڙ ۽ پن به ناهن. گيميٽو فائيٽ غالب نسل آهي، جڏهن ته اسپوروفائيٽ ان سان ڳنڍيل رهي ٿو. Polytrichum ۾ اسپور مان پروٽونيما ٺهي ٿو.",
+              "question": "Polytrichum جهڙي برائيوفائيٽ ۽ فرن جي زندگيءَ جي چڪر جو مقابلو ڪريو. ٻنهي ۾ غالب نسل، اسپور ٺهڻ جو هنڌ ۽ بارآوريءَ لاءِ پاڻيءَ جي ضرورت بيان ڪريو.",
+              "modelAnswer": "Polytrichum ۾ پنن وارو گيميٽو فائيٽ غالب ۽ ضيائي ترڪيب ڪندڙ نسل آهي. ان سان ڳنڍيل اسپوروفائيٽ ڪيپسول ۾ اسپور ٺاهي ٿو. اسپور مان ڌاڳي جهڙو پروٽونيما ٺهي ٿو، جنهن تي ڪليون ٺهن ٿيون ۽ اهي پنن وارا گيميٽو فائيٽ بڻجن ٿيون. فرن ۾ وڏو ۽ آزاد اسپوروفائيٽ غالب هوندو آهي ۽ اسپورينجيا ۾ اسپور ٺاهي ٿو؛ اهي اڪثر فرن جي پنن تي سورائي جي صورت ۾ گڏ هوندا آهن. اسپور مان ننڍڙو گيميٽو فائيٽ، جنهن کي پروٿالس چئبو آهي، ٺهي ٿو. ٻنهي گروهن ۾ هلندڙ نر گيميٽ کي آني تائين پهچڻ لاءِ پاڻيءَ جي سنهي تهه گهرجي؛ نر گيميٽ پولن ٽيوب وسيلي منتقل نٿا ٿين.",
               "rubric": [
-                "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
-                "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
-                "صحيح سائنسي اصطلاحون (1 مارڪ)"
+                "برائيوفائيٽ جي غالب نسل ۽ اسپور ٺهڻ جي ترتيب (2 مارڪون)",
+                "فرن جي غالب نسل ۽ اسپور ٺهڻ جي ترتيب (2 مارڪون)",
+                "هلندڙ نر گيميٽ لاءِ پاڻيءَ جي ضرورت (1 مارڪ)"
               ]
             }
           }
@@ -586,30 +586,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Compare two major groups or processes discussed in Diversity Among Plants.",
-          "modelAnswer": "A strong comparison identifies the defining structure or process of each group, explains at least two differences, and includes a relevant example. Vascular plants possess xylem and phloem for transport and generally have true roots, stems and leaves. Seedless vascular groups include lycophytes, horsetails and ferns.",
+          "question": "Describe double fertilisation in an angiosperm from pollination to formation of the zygote and endosperm.",
+          "modelAnswer": "Pollination transfers pollen from anther to stigma. The pollen grain germinates and forms a pollen tube that grows through the style towards an ovule. The tube carries two sperm nuclei into the embryo sac. One sperm fuses with the egg cell to form a diploid zygote. The other fuses with the two polar nuclei (or the secondary nucleus) to form the usually triploid primary endosperm nucleus, which develops into nutritive endosperm.",
           "rubric": [
-            "Accurate description of both groups/processes (2 marks)",
-            "Two valid comparisons (2 marks)",
-            "Relevant example and clarity (1 mark)"
+            "Pollination and pollen germination/tube growth (2 marks)",
+            "First fusion: sperm plus egg forms diploid zygote (1 mark)",
+            "Second fusion: sperm plus polar nuclei forms triploid endosperm nucleus (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Plants میں بیان کردہ دو اہم گروہوں یا عمل کا موازنہ کریں۔",
-              "modelAnswer": "اچھے موازنے میں دونوں گروہوں یا عمل کی بنیادی ساخت/طریقہ بیان کیا جاتا ہے، کم از کم دو فرق لکھے جاتے ہیں اور مثال دی جاتی ہے۔ وعائی پودوں میں زائلم اور فلوئم ہوتے ہیں جو نقل و حمل کرتے ہیں، اور حقیقی جڑ، تنا اور پتے پائے جاتے ہیں۔ فرن میں غالب نسل اسپوروفائٹ ہے جو سورائی میں اسپور بناتا ہے؛ اسپور سے پروتھالس بنتا ہے۔",
+              "question": "کسی این جیوسپرم میں پولینیشن سے لے کر زائیگوٹ اور اینڈوسپرم بننے تک دوہری بارآوری کے مراحل بیان کریں۔",
+              "modelAnswer": "پولینیشن میں پولن دانہ اینتھر سے اسٹگما تک منتقل ہوتا ہے۔ پولن دانہ اگ کر پولن ٹیوب بناتا ہے، جو اسٹائل سے گزرتی ہوئی بیضہ تک پہنچتی ہے۔ ٹیوب دو نر مرکزے ایمبریو سیک میں لے جاتی ہے۔ ایک نر مرکزہ انڈے کے خلیے سے مل کر ڈپلائڈ زائیگوٹ بناتا ہے۔ دوسرا نر مرکزہ دو پولر مرکزوں (یا ثانوی مرکزے) سے مل کر عموماً ٹرپلائڈ بنیادی اینڈوسپرم مرکزہ بناتا ہے، جو غذائی اینڈوسپرم میں نشوونما پاتا ہے۔",
               "rubric": [
-                "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
-                "دو درست موازنے (2 نمبر)",
-                "متعلقہ مثال اور وضاحت (1 نمبر)"
+                "پولینیشن، پولن کے اگنے اور پولن ٹیوب کی بڑھوتری (2 نمبر)",
+                "پہلا ملاپ: نر مرکزہ اور انڈہ، ڈپلائڈ زائیگوٹ (1 نمبر)",
+                "دوسرا ملاپ: نر مرکزہ اور پولر مرکزے، ٹرپلائڈ اینڈوسپرم مرکزہ (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Plants ۾ بيان ڪيل ٻن اهم گروهن يا عملن جو مقابلو ڪريو.",
-              "modelAnswer": "سٺي مقابلي ۾ ٻنهي گروهن يا عمل جي بنيادي بناوت/طريقي جي وضاحت، گهٽ ۾ گهٽ ٻه فرق ۽ هڪ مثال شامل هجي. وعائي ٻوٽن ۾ زائلم ۽ فلوئم هوندا آهن، جيڪي آمدرفت ڪن ٿا، ۽ حقيقي پاڙ، ٿڙ ۽ پن هوندا آهن. فرن ۾ غالب نسل اسپوروفائيٽ آهي، جيڪو سورائي ۾ اسپور ٺاهي ٿو؛ اسپور مان پروٿالس ٺهي ٿو.",
+              "question": "ڪنهن اينجيوسپرم ۾ پولينيشن کان وٺي زائگوٽ ۽ اينڊوسپرم ٺهڻ تائين ٻٽي بارآوريءَ جا مرحلا بيان ڪريو.",
+              "modelAnswer": "پولينيشن ۾ پولن جو داڻو اينٿر کان اسٽيگما تائين پهچي ٿو. پولن جو داڻو ڦٽي پولن ٽيوب ٺاهي ٿو، جيڪا اسٽائل مان گذري اوول تائين وڌي ٿي. ٽيوب ٻه نر مرڪز ايمبريو سيڪ ۾ کڻي وڃي ٿي. هڪ نر مرڪز آني جي خاني سان ملي ڊپلائيڊ زائگوٽ ٺاهي ٿو. ٻيو نر مرڪز ٻن پولر مرڪزن (يا ثانوي مرڪز) سان ملي عام طور ٽرپلائيڊ بنيادي اينڊوسپرم مرڪز ٺاهي ٿو، جيڪو غذائي اينڊوسپرم بڻجي ٿو.",
               "rubric": [
-                "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
-                "ٻه صحيح مقابلا (2 مارڪون)",
-                "لاڳاپيل مثال ۽ وضاحت (1 مارڪ)"
+                "پولينيشن، پولن جي ڦٽڻ ۽ پولن ٽيوب جي واڌ (2 مارڪون)",
+                "پهريون ميلاپ: نر مرڪز ۽ آنو، ڊپلائيڊ زائگوٽ (1 مارڪ)",
+                "ٻيو ميلاپ: نر مرڪز ۽ پولر مرڪز، ٽرپلائيڊ اينڊوسپرم مرڪز (2 مارڪون)"
               ]
             }
           }
@@ -617,30 +617,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain one biological mechanism from Diversity Among Plants in a logical sequence.",
-          "modelAnswer": "Gymnosperms produce seeds that are not enclosed within an ovary; seeds are often borne on cone scales. Pinus is a conifer with separate male and female cones. Pollen carries the male gametophyte and reduces dependence on free water for fertilisation. The sporophyte is dominant, and the female gametophyte develops within the ovule. Seeds protect the embryo, provide stored food and aid dispersal and dormancy.",
+          "question": "Differentiate gymnosperms and angiosperms using the position of ovules/seeds, reproductive structures and one example of each. State one consequence of pollen for fertilisation.",
+          "modelAnswer": "Gymnosperm ovules are not enclosed in an ovary; their seeds are commonly borne on cone scales. Pinus is an example and bears separate male and female cones. Angiosperm ovules are enclosed in an ovary, and after fertilisation the ovary usually develops into a fruit enclosing the seeds; a tomato or wheat plant is an example. Pollen carries the male gametophyte and pollen-tube delivery means fertilisation is not dependent on a film of external water as it is in bryophytes and ferns.",
           "rubric": [
-            "Correct sequence of steps (2 marks)",
-            "Scientific explanation of mechanism (2 marks)",
-            "Correct terminology (1 mark)"
+            "Correct ovule/seed position in both groups (2 marks)",
+            "Reproductive structures and suitable examples (2 marks)",
+            "Pollen's role in reducing dependence on external water (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Plants کے ایک حیاتیاتی طریقۂ کار کو منطقی ترتیب سے بیان کریں۔",
-              "modelAnswer": "جمناسپرم ایسے بیج بناتے ہیں جو بیضہ دانی میں بند نہیں ہوتے، عموماً کونز پر ہوتے ہیں۔ Pinus میں نر اور مادہ کونز ہوتے ہیں۔ پولن نر گیمیٹوفائٹ منتقل کرتا ہے اور بارآوری کو آزاد پانی سے کم وابستہ بناتا ہے۔",
+              "question": "بیضوں/بیجوں کی جگہ، تولیدی ساختوں اور ہر گروہ کی ایک مثال کے ذریعے جمناسپرم اور این جیوسپرم میں فرق بیان کریں۔ پولن کی موجودگی کا بارآوری پر ایک اثر بھی لکھیں۔",
+              "modelAnswer": "جمناسپرم کے بیضے بیضہ دانی میں بند نہیں ہوتے؛ ان کے بیج عموماً کونز کے چھلکوں پر بنتے ہیں۔ Pinus اس کی مثال ہے، جس میں الگ نر اور مادہ کونز ہوتے ہیں۔ این جیوسپرم کے بیضے بیضہ دانی کے اندر ہوتے ہیں اور بارآوری کے بعد بیضہ دانی عموماً پھل بن جاتی ہے جس میں بیج بند ہوتے ہیں؛ ٹماٹر یا گندم اس کی مثال ہیں۔ پولن نر گیمیٹوفائٹ کو منتقل کرتا ہے اور پولن ٹیوب کے ذریعے نر مرکزے پہنچنے سے بارآوری بیرونی پانی کی تہہ پر منحصر نہیں رہتی، جیسا کہ برائیوفائٹس اور فرن میں ہوتا ہے۔",
               "rubric": [
-                "مراحل کی درست ترتیب (2 نمبر)",
-                "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
-                "درست اصطلاحات (1 نمبر)"
+                "دونوں گروہوں میں بیضوں/بیجوں کی جگہ درست بیان کرنا (2 نمبر)",
+                "تولیدی ساختیں اور مناسب مثالیں (2 نمبر)",
+                "پولن کے باعث بیرونی پانی پر انحصار کم ہونا (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Plants جي هڪ حياتياتي طريقي کي منطقي ترتيب سان بيان ڪريو.",
-              "modelAnswer": "جمناسپرم اهڙا ٻج ٺاهين ٿا، جيڪي بيضه داني ۾ بند ناهن، عام طور ڪونز تي هوندا آهن. Pinus ۾ نر ۽ مادي ڪونز هوندا آهن. پولن نر گيميٽو فائيٽ کڻي وڃي ٿو ۽ بارآوري کي آزاد پاڻيءَ کان گهٽ وابسته ڪري ٿو.",
+              "question": "اوول/ٻجن جي جاءِ، توليدي بناوتن ۽ هر گروهه جي هڪ مثال جي مدد سان جمناسپرم ۽ اينجيوسپرم ۾ فرق بيان ڪريو. پولن جو بارآوريءَ تي هڪ اثر به لکو.",
+              "modelAnswer": "جمناسپرم جا اوول بيضه دانيءَ ۾ بند ناهن؛ انهن جا ٻج عام طور ڪونز جي ڇلرن تي ٿين ٿا. Pinus ان جو مثال آهي، جنهن ۾ نر ۽ مادي ڪونز الڳ هوندا آهن. اينجيوسپرم جا اوول بيضه دانيءَ اندر هوندا آهن ۽ بارآوريءَ کان پوءِ بيضه داني عام طور ڦر بڻجي ٿي، جنهن اندر ٻج هوندا آهن؛ ٽماٽو يا ڪڻڪ ان جا مثال آهن. پولن نر گيميٽو فائيٽ کڻي وڃي ٿو ۽ پولن ٽيوب وسيلي نر مرڪز پهچڻ سبب بارآوري ٻاهرين پاڻيءَ جي تهه تي ڀاڙيندي ناهي، جيئن برائيوفائيٽس ۽ فرن ۾ ٿيندي آهي.",
               "rubric": [
-                "مرحلن جي صحيح ترتيب (2 مارڪون)",
-                "طريقي جي سائنسي وضاحت (2 مارڪون)",
-                "صحيح اصطلاحون (1 مارڪ)"
+                "ٻنهي گروهن ۾ اوول/ٻجن جي جاءِ صحيح بيان ڪرڻ (2 مارڪون)",
+                "توليدي بناوتون ۽ مناسب مثال (2 مارڪون)",
+                "پولن سبب ٻاهرين پاڻيءَ تي ڀاڙڻ گهٽجڻ (1 مارڪ)"
               ]
             }
           }
@@ -648,33 +648,36 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the structure, function and significance of the major systems or groups covered in Diversity Among Plants, using examples.",
-          "modelAnswer": "Bryophytes such as mosses and liverworts lack true vascular tissues and do not have true roots, stems and leaves. They absorb water across surfaces and use rhizoids for anchorage. The gametophyte is the dominant generation; the sporophyte remains attached and nutritionally dependent. In mosses such as Polytrichum, spores germinate into protonema, which develops buds and leafy gametophytes. Water is required for motile sperm to reach the egg.\n\nVascular plants possess xylem and phloem for transport and generally have true roots, stems and leaves. Seedless vascular groups include lycophytes, horsetails and ferns. In ferns, the sporophyte is dominant and produces spores in sporangia, often grouped in sori on fronds. Spores grow into a small gametophyte called a prothallus, which produces gametes. Fertilisation usually requires water.\n\nGymnosperms produce seeds that are not enclosed within an ovary; seeds are often borne on cone scales. Pinus is a conifer with separate male and female cones. Pollen carries the male gametophyte and reduces dependence on free water for fertilisation. The sporophyte is dominant, and the female gametophyte develops within the ovule. Seeds protect the embryo, provide stored food and aid dispersal and dormancy.\n\nAngiosperms are flowering plants; ovules are enclosed in an ovary and seeds develop inside fruits. The flower contains reproductive structures: stamens produce pollen and carpels contain ovules. Pollination transfers pollen to a stigma; pollen tubes deliver sperm nuclei to the embryo sac. Double fertilisation produces a diploid zygote and triploid endosperm. The sporophyte is dominant, while male and female gametophytes are highly reduced.",
+          "question": "Explain how plant reproductive adaptations differ across bryophytes, seedless vascular plants, gymnosperms and angiosperms. Compare the dominant generation, transport tissues, reproductive units and dependence on external water, using named examples.",
+          "modelAnswer": "Bryophytes such as Polytrichum lack true xylem and phloem and have no true roots, stems or leaves. The gametophyte is the dominant generation; the attached sporophyte produces spores in a capsule. A spore germinates into protonema and then a leafy gametophyte. Motile sperm require a film of water to reach the egg.\n\nSeedless vascular plants such as ferns possess xylem and phloem and have a dominant, independent sporophyte. Spores form in sporangia, often grouped in sori on fronds. Each spore can develop into a small prothallus gametophyte, which produces gametes. Fertilisation still usually requires external water for motile sperm.\n\nGymnosperms such as Pinus have a dominant sporophyte, vascular tissues and ovules/seeds that are not enclosed in an ovary. Male cones produce pollen, which carries the male gametophyte; a pollen tube delivers sperm to the ovule. This reduces dependence on external water for fertilisation. Seeds protect and nourish the embryo and can aid dormancy and dispersal.\n\nAngiosperms are flowering plants with ovules enclosed in an ovary. Pollen is transferred to a stigma, and a pollen tube grows to the embryo sac. Double fertilisation forms a diploid zygote and usually triploid endosperm. The ovary generally develops into a fruit enclosing the seeds. Thus, across these groups, vascular transport, pollen, seeds, flowers and fruits are associated with increasingly protected and water-independent reproduction, while bryophytes and ferns retain water-dependent fertilisation.",
           "rubric": [
-            "Accurate coverage of core concepts (4 marks)",
-            "Explanation of structure-function relationships (3 marks)",
-            "Relevant examples and applications (2 marks)",
-            "Organisation and terminology (1 mark)"
+            "Bryophytes: dominant gametophyte, spores and water-dependent fertilisation (2 marks)",
+            "Ferns: vascular tissues, dominant sporophyte, sori/prothallus and water dependence (2 marks)",
+            "Gymnosperms: cones, naked seeds, pollen/pollen tube and example (2 marks)",
+            "Angiosperms: flower, enclosed ovules, double fertilisation and fruit (3 marks)",
+            "Clear comparison and scientific terminology (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Plants میں شامل اہم نظاموں یا گروہوں کی ساخت، افعال اور اہمیت مثالوں کے ساتھ بیان کریں۔",
-              "modelAnswer": "برائیوفائٹس جیسے کائی میں حقیقی زائلم اور فلوئم نہیں ہوتے اور حقیقی جڑ، تنا اور پتے بھی نہیں ہوتے۔ گیمیٹوفائٹ غالب نسل ہے جبکہ اسپوروفائٹ اس سے منسلک رہتا ہے۔ Polytrichum میں اسپور سے پروٹونیما بنتا ہے۔\n\nوعائی پودوں میں زائلم اور فلوئم ہوتے ہیں جو نقل و حمل کرتے ہیں، اور حقیقی جڑ، تنا اور پتے پائے جاتے ہیں۔ فرن میں غالب نسل اسپوروفائٹ ہے جو سورائی میں اسپور بناتا ہے؛ اسپور سے پروتھالس بنتا ہے۔\n\nجمناسپرم ایسے بیج بناتے ہیں جو بیضہ دانی میں بند نہیں ہوتے، عموماً کونز پر ہوتے ہیں۔ Pinus میں نر اور مادہ کونز ہوتے ہیں۔ پولن نر گیمیٹوفائٹ منتقل کرتا ہے اور بارآوری کو آزاد پانی سے کم وابستہ بناتا ہے۔\n\nاین جیوسپرم پھول دار پودے ہیں؛ بیضے بیضہ دانی میں بند ہوتے ہیں اور بیج پھل کے اندر بنتے ہیں۔ پولن داغ تک پہنچتا ہے، پولن ٹیوب نر مرکزے منتقل کرتی ہے۔ دوہری بارآوری سے زائیگوٹ اور اینڈوسپرم بنتے ہیں۔",
+              "question": "وضاحت کریں کہ برائیوفائٹس، بیج کے بغیر وعائی پودوں، جمناسپرم اور این جیوسپرم میں تولیدی موافقتیں کس طرح مختلف ہیں۔ غالب نسل، نقل و حمل کی بافتوں، تولیدی اکائیوں اور بیرونی پانی پر انحصار کا موازنہ نامزد مثالوں کے ساتھ کریں۔",
+              "modelAnswer": "Polytrichum جیسے برائیوفائٹس میں حقیقی زائلم اور فلوئم نہیں ہوتے اور حقیقی جڑ، تنا اور پتے بھی نہیں ہوتے۔ گیمیٹوفائٹ غالب نسل ہے؛ اس سے جڑا اسپوروفائٹ کیپسول میں اسپور بناتا ہے۔ اسپور سے پروٹونیما اور پھر پتوں والا گیمیٹوفائٹ بنتا ہے۔ متحرک نر گیمیٹ کو انڈے تک پہنچنے کے لیے پانی کی تہہ درکار ہوتی ہے۔\n\nفرن جیسے بیج کے بغیر وعائی پودوں میں زائلم اور فلوئم ہوتے ہیں اور آزاد اسپوروفائٹ غالب نسل ہے۔ اسپور اسپورینجیا میں بنتے ہیں، جو اکثر پتوں پر سورائی میں جمع ہوتے ہیں۔ ہر اسپور سے چھوٹا پروتھالس گیمیٹوفائٹ بن سکتا ہے، جو گیمیٹس پیدا کرتا ہے۔ متحرک نر گیمیٹس کی وجہ سے بارآوری عموماً اب بھی بیرونی پانی کی محتاج ہوتی ہے۔\n\nPinus جیسے جمناسپرم میں اسپوروفائٹ غالب ہوتا ہے، وعائی بافتیں موجود ہوتی ہیں اور بیضے/بیج بیضہ دانی میں بند نہیں ہوتے۔ نر کونز پولن بناتے ہیں، جو نر گیمیٹوفائٹ لے جاتا ہے؛ پولن ٹیوب نر مرکزے کو بیضے تک پہنچاتی ہے۔ اس سے بارآوری کے لیے بیرونی پانی پر انحصار کم ہو جاتا ہے۔ بیج جنین کی حفاظت کرتے ہیں، اسے غذا دیتے ہیں اور خوابیدگی و پھیلاؤ میں مدد دیتے ہیں۔\n\nاین جیوسپرم پھول دار پودے ہیں جن کے بیضے بیضہ دانی میں بند ہوتے ہیں۔ پولن داغ پر منتقل ہوتا ہے اور پولن ٹیوب ایمبریو سیک تک بڑھتی ہے۔ دوہری بارآوری سے ڈپلائڈ زائیگوٹ اور عموماً ٹرپلائڈ اینڈوسپرم بنتا ہے۔ بیضہ دانی عموماً پھل بن جاتی ہے جس میں بیج محفوظ ہوتے ہیں۔ اس طرح ان گروہوں میں وعائی نقل و حمل، پولن، بیج، پھول اور پھل زیادہ محفوظ اور بیرونی پانی سے کم وابستہ تولید سے جڑے ہیں، جبکہ برائیوفائٹس اور فرن میں بارآوری پانی پر منحصر رہتی ہے۔",
               "rubric": [
-                "بنیادی تصورات کی درست وضاحت (4 نمبر)",
-                "ساخت اور فعل کا تعلق (3 نمبر)",
-                "متعلقہ مثالیں اور اطلاقات (2 نمبر)",
-                "ترتیب اور اصطلاحات (1 نمبر)"
+                "برائیوفائٹس: غالب گیمیٹوفائٹ، اسپور اور پانی پر منحصر بارآوری (2 نمبر)",
+                "فرن: وعائی بافتیں، غالب اسپوروفائٹ، سورائی/پروتھالس اور پانی پر انحصار (2 نمبر)",
+                "جمناسپرم: کونز، کھلے بیج، پولن/پولن ٹیوب اور مثال (2 نمبر)",
+                "این جیوسپرم: پھول، بند بیضے، دوہری بارآوری اور پھل (3 نمبر)",
+                "واضح موازنہ اور سائنسی اصطلاحات (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Plants ۾ شامل اهم نظامن يا گروهن جي بناوت، ڪم ۽ اهميت مثالن سان بيان ڪريو.",
-              "modelAnswer": "برائيوفائٽس جهڙوڪ ماس ۾ حقيقي زائلم ۽ فلوئم ناهن ۽ حقيقي پاڙ، ٿڙ ۽ پن به ناهن. گيميٽو فائيٽ غالب نسل آهي، جڏهن ته اسپوروفائيٽ ان سان ڳنڍيل رهي ٿو. Polytrichum ۾ اسپور مان پروٽونيما ٺهي ٿو.\n\nوعائي ٻوٽن ۾ زائلم ۽ فلوئم هوندا آهن، جيڪي آمدرفت ڪن ٿا، ۽ حقيقي پاڙ، ٿڙ ۽ پن هوندا آهن. فرن ۾ غالب نسل اسپوروفائيٽ آهي، جيڪو سورائي ۾ اسپور ٺاهي ٿو؛ اسپور مان پروٿالس ٺهي ٿو.\n\nجمناسپرم اهڙا ٻج ٺاهين ٿا، جيڪي بيضه داني ۾ بند ناهن، عام طور ڪونز تي هوندا آهن. Pinus ۾ نر ۽ مادي ڪونز هوندا آهن. پولن نر گيميٽو فائيٽ کڻي وڃي ٿو ۽ بارآوري کي آزاد پاڻيءَ کان گهٽ وابسته ڪري ٿو.\n\nاينجيوسپرم گلدار ٻوٽا آهن؛ اوول بيضه داني ۾ بند هوندا آهن ۽ ٻج ڦر اندر ٺهن ٿا. پولن اسٽيگما تائين پهچي ٿو ۽ پولن ٽيوب نر مرڪز کڻي وڃي ٿي. ٻٽي بارآوري سان زائگوٽ ۽ اينڊوسپرم ٺهن ٿا.",
+              "question": "وضاحت ڪريو ته برائيوفائيٽس، ٻج کان سواءِ وعائي ٻوٽن، جمناسپرم ۽ اينجيوسپرم ۾ توليدي موافقتون ڪيئن مختلف آهن. غالب نسل، آمدرفت وارين بافتن، توليدي يونٽن ۽ ٻاهرين پاڻيءَ تي ڀاڙڻ جو نالي وارين مثالن سان مقابلو ڪريو.",
+              "modelAnswer": "Polytrichum جهڙن برائيوفائيٽس ۾ حقيقي زائلم ۽ فلوئم ناهن ۽ حقيقي پاڙ، ٿڙ ۽ پن به ناهن. گيميٽو فائيٽ غالب نسل آهي؛ ان سان ڳنڍيل اسپوروفائيٽ ڪيپسول ۾ اسپور ٺاهي ٿو. اسپور مان پروٽونيما ۽ پوءِ پنن وارو گيميٽو فائيٽ ٺهي ٿو. هلندڙ نر گيميٽ کي آني تائين پهچڻ لاءِ پاڻيءَ جي تهه گهرجي.\n\nفرن جهڙن ٻج کان سواءِ وعائي ٻوٽن ۾ زائلم ۽ فلوئم هوندا آهن ۽ آزاد اسپوروفائيٽ غالب نسل آهي. اسپور اسپورينجيا ۾ ٺهن ٿا، جيڪي اڪثر پنن تي سورائي ۾ گڏ هوندا آهن. هر اسپور مان ننڍڙو پروٿالس گيميٽو فائيٽ ٺهي سگهي ٿو، جيڪو گيميٽ پيدا ڪري ٿو. هلندڙ نر گيميٽ سبب بارآوري عام طور اڃا به ٻاهرين پاڻيءَ جي محتاج هوندي آهي.\n\nPinus جهڙن جمناسپرم ۾ اسپوروفائيٽ غالب، وعائي بافتون موجود ۽ اوول/ٻج بيضه دانيءَ ۾ بند نه هوندا آهن. نر ڪونز پولن ٺاهين ٿا، جيڪو نر گيميٽو فائيٽ کڻي وڃي ٿو؛ پولن ٽيوب نر مرڪز کي اوول تائين پهچائي ٿي. ان سان بارآوريءَ لاءِ ٻاهرين پاڻيءَ تي ڀاڙڻ گهٽجي ٿو. ٻج جنين جي حفاظت ڪن ٿا، خوراڪ ڏين ٿا ۽ آرام واري حالت ۽ پکڙجڻ ۾ مدد ڪن ٿا.\n\nاينجيوسپرم گلدار ٻوٽا آهن، جن جا اوول بيضه دانيءَ اندر بند هوندا آهن. پولن اسٽيگما تي پهچي ٿو ۽ پولن ٽيوب ايمبريو سيڪ تائين وڌي ٿي. ٻٽي بارآوريءَ سان ڊپلائيڊ زائگوٽ ۽ عام طور ٽرپلائيڊ اينڊوسپرم ٺهي ٿو. بيضه داني عام طور ڦر بڻجي ٿي، جنهن اندر ٻج محفوظ ٿين ٿا. اهڙيءَ طرح انهن گروهن ۾ وعائي آمدرفت، پولن، ٻج، گل ۽ ڦر وڌيڪ محفوظ ۽ ٻاهرين پاڻيءَ کان گهٽ وابسته توليد سان لاڳاپيل آهن، جڏهن ته برائيوفائيٽس ۽ فرن ۾ بارآوري پاڻيءَ تي ڀاڙي ٿي.",
               "rubric": [
-                "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
-                "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
-                "لاڳاپيل مثال ۽ استعمال (2 مارڪون)",
-                "ترتيب ۽ اصطلاحون (1 مارڪ)"
+                "برائيوفائيٽس: غالب گيميٽو فائيٽ، اسپور ۽ پاڻيءَ تي ڀاڙيندڙ بارآوري (2 مارڪون)",
+                "فرن: وعائي بافتون، غالب اسپوروفائيٽ، سورائي/پروٿالس ۽ پاڻيءَ تي ڀاڙڻ (2 مارڪون)",
+                "جمناسپرم: ڪونز، کليل ٻج، پولن/پولن ٽيوب ۽ مثال (2 مارڪون)",
+                "اينجيوسپرم: گل، بند اوول، ٻٽي بارآوري ۽ ڦر (3 مارڪون)",
+                "واضح مقابلو ۽ سائنسي اصطلاحون (1 مارڪ)"
               ]
             }
           }
@@ -682,33 +685,36 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Evaluate the biological importance, applications and limitations of the concepts in Diversity Among Plants.",
-          "modelAnswer": "Vascular plants possess xylem and phloem for transport and generally have true roots, stems and leaves. Seedless vascular groups include lycophytes, horsetails and ferns. In ferns, the sporophyte is dominant and produces spores in sporangia, often grouped in sori on fronds. Spores grow into a small gametophyte called a prothallus, which produces gametes. Fertilisation usually requires water.\n\nGymnosperms produce seeds that are not enclosed within an ovary; seeds are often borne on cone scales. Pinus is a conifer with separate male and female cones. Pollen carries the male gametophyte and reduces dependence on free water for fertilisation. The sporophyte is dominant, and the female gametophyte develops within the ovule. Seeds protect the embryo, provide stored food and aid dispersal and dormancy.\n\nAngiosperms are flowering plants; ovules are enclosed in an ovary and seeds develop inside fruits. The flower contains reproductive structures: stamens produce pollen and carpels contain ovules. Pollination transfers pollen to a stigma; pollen tubes deliver sperm nuclei to the embryo sac. Double fertilisation produces a diploid zygote and triploid endosperm. The sporophyte is dominant, while male and female gametophytes are highly reduced.\n\nThe syllabus highlights Brassicaceae, Solanaceae and Poaceae. Brassicaceae often have four petals in a cross, six tetradynamous stamens and siliqua fruits; examples include mustard and cabbage. Solanaceae often have fused petals and five stamens; examples include tomato, potato, chilli and tobacco. Poaceae are grasses with jointed stems, narrow leaves, spikelets and grain fruits; rice, wheat and maize are major crops. Plant diversity supplies food, fibres, medicines, timber and ecosystem services.",
+          "question": "Compare the diagnostic features of Brassicaceae, Solanaceae and Poaceae, naming representative crops from each. Then explain how plant diversity supports human livelihoods and ecosystem functioning, using examples from the chapter.",
+          "modelAnswer": "Brassicaceae commonly have four petals arranged in a cross, six tetradynamous stamens (four long and two short) and a siliqua or silicula fruit. Mustard and cabbage are familiar examples. Solanaceae commonly have five fused petals and five stamens; tomato, potato, chilli and tobacco are examples. Poaceae are grasses with jointed stems, narrow leaves with sheathing bases, small flowers grouped in spikelets and grain (caryopsis) fruits; rice, wheat and maize are major examples.\n\nThese groups support livelihoods in different ways. Poaceae crops provide staple grains and animal feed. Brassicaceae provide oilseeds and vegetables, while Solanaceae include important vegetables and crops. Across plant diversity, plants also provide fibres, timber, medicines and habitats. Photosynthesis captures carbon and releases oxygen; roots help stabilise soil, and vegetation supports food webs, nutrient cycling and water regulation. These benefits depend on conserving species and habitats and using crops and plant resources sustainably; no single family supplies all needs or performs every ecosystem role.",
           "rubric": [
-            "Scientific accuracy and depth (4 marks)",
-            "Evaluation of significance and limitations (3 marks)",
-            "Examples or real-world applications (2 marks)",
-            "Clear structure (1 mark)"
+            "Accurate diagnostic features of Brassicaceae with example (2 marks)",
+            "Accurate diagnostic features of Solanaceae with example (2 marks)",
+            "Accurate diagnostic features of Poaceae with example (2 marks)",
+            "Human uses and livelihood examples (2 marks)",
+            "Ecosystem functions and balanced conclusion (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Diversity Among Plants کے تصورات کی حیاتیاتی اہمیت، اطلاقات اور حدود کا جائزہ لیں۔",
-              "modelAnswer": "وعائی پودوں میں زائلم اور فلوئم ہوتے ہیں جو نقل و حمل کرتے ہیں، اور حقیقی جڑ، تنا اور پتے پائے جاتے ہیں۔ فرن میں غالب نسل اسپوروفائٹ ہے جو سورائی میں اسپور بناتا ہے؛ اسپور سے پروتھالس بنتا ہے۔\n\nجمناسپرم ایسے بیج بناتے ہیں جو بیضہ دانی میں بند نہیں ہوتے، عموماً کونز پر ہوتے ہیں۔ Pinus میں نر اور مادہ کونز ہوتے ہیں۔ پولن نر گیمیٹوفائٹ منتقل کرتا ہے اور بارآوری کو آزاد پانی سے کم وابستہ بناتا ہے۔\n\nاین جیوسپرم پھول دار پودے ہیں؛ بیضے بیضہ دانی میں بند ہوتے ہیں اور بیج پھل کے اندر بنتے ہیں۔ پولن داغ تک پہنچتا ہے، پولن ٹیوب نر مرکزے منتقل کرتی ہے۔ دوہری بارآوری سے زائیگوٹ اور اینڈوسپرم بنتے ہیں۔\n\nنصاب میں Brassicaceae، Solanaceae اور Poaceae اہم خاندان ہیں۔ Brassicaceae میں سرسوں اور گوبھی، Solanaceae میں ٹماٹر، آلو اور مرچ، جبکہ Poaceae میں گندم، چاول اور مکئی شامل ہیں۔ یہ خوراک، ریشہ، ادویات اور لکڑی فراہم کرتے ہیں۔",
+              "question": "Brassicaceae، Solanaceae اور Poaceae کی امتیازی خصوصیات کا موازنہ کریں اور ہر خاندان کی فصلوں کی مثالیں دیں۔ پھر وضاحت کریں کہ پودوں کا تنوع انسانی معاش اور ماحولیاتی نظام کو کس طرح سہارا دیتا ہے۔",
+              "modelAnswer": "Brassicaceae میں عموماً چار پنکھڑیاں صلیب کی شکل میں، چھ اسٹیمن (چار لمبے اور دو چھوٹے) اور سلیکوا یا سلیکولا پھل ہوتا ہے۔ سرسوں اور بند گوبھی اس کی مثالیں ہیں۔ Solanaceae میں عموماً پانچ ملی ہوئی پنکھڑیاں اور پانچ اسٹیمن ہوتے ہیں؛ ٹماٹر، آلو، مرچ اور تمباکو مثالیں ہیں۔ Poaceae گھاسوں کا خاندان ہے؛ اس کے پودوں میں گانٹھوں والا تنا، غلاف بنانے والی بنیاد کے ساتھ تنگ پتے، اسپائیک لیٹس میں چھوٹے پھول اور دانے نما پھل (کیریوپسس) ہوتے ہیں۔ چاول، گندم اور مکئی اہم مثالیں ہیں۔\n\nیہ خاندان مختلف طریقوں سے معاش کو سہارا دیتے ہیں۔ Poaceae کی فصلیں بنیادی اناج اور جانوروں کی خوراک فراہم کرتی ہیں۔ Brassicaceae سے تیل دار بیج اور سبزیاں ملتی ہیں، جبکہ Solanaceae میں اہم سبزیاں اور فصلیں شامل ہیں۔ پودوں کا تنوع ریشہ، لکڑی، ادویات اور جانداروں کے مسکن بھی فراہم کرتا ہے۔ ضیائی تالیف کاربن جذب کرتی اور آکسیجن خارج کرتی ہے؛ جڑیں مٹی کو باندھنے میں مدد دیتی ہیں، جبکہ نباتات غذائی جال، غذائی اجزا کے چکر اور پانی کے نظم کو سہارا دیتی ہیں۔ ان فوائد کے لیے انواع اور مسکن کا تحفظ اور پودوں کے وسائل کا پائیدار استعمال ضروری ہے؛ کوئی ایک خاندان تمام ضروریات پوری نہیں کرتا اور نہ ہی ہر ماحولیاتی کردار ادا کرتا ہے۔",
               "rubric": [
-                "سائنسی درستگی اور گہرائی (4 نمبر)",
-                "اہمیت اور حدود کا جائزہ (3 نمبر)",
-                "مثالیں یا عملی اطلاقات (2 نمبر)",
-                "واضح ترتیب (1 نمبر)"
+                "Brassicaceae کی درست امتیازی خصوصیات اور مثال (2 نمبر)",
+                "Solanaceae کی درست امتیازی خصوصیات اور مثال (2 نمبر)",
+                "Poaceae کی درست امتیازی خصوصیات اور مثال (2 نمبر)",
+                "انسانی استعمالات اور معاشی مثالیں (2 نمبر)",
+                "ماحولیاتی افعال اور متوازن نتیجہ (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Diversity Among Plants جي تصورن جي حياتياتي اهميت، استعمالن ۽ حدن جو جائزو وٺو.",
-              "modelAnswer": "وعائي ٻوٽن ۾ زائلم ۽ فلوئم هوندا آهن، جيڪي آمدرفت ڪن ٿا، ۽ حقيقي پاڙ، ٿڙ ۽ پن هوندا آهن. فرن ۾ غالب نسل اسپوروفائيٽ آهي، جيڪو سورائي ۾ اسپور ٺاهي ٿو؛ اسپور مان پروٿالس ٺهي ٿو.\n\nجمناسپرم اهڙا ٻج ٺاهين ٿا، جيڪي بيضه داني ۾ بند ناهن، عام طور ڪونز تي هوندا آهن. Pinus ۾ نر ۽ مادي ڪونز هوندا آهن. پولن نر گيميٽو فائيٽ کڻي وڃي ٿو ۽ بارآوري کي آزاد پاڻيءَ کان گهٽ وابسته ڪري ٿو.\n\nاينجيوسپرم گلدار ٻوٽا آهن؛ اوول بيضه داني ۾ بند هوندا آهن ۽ ٻج ڦر اندر ٺهن ٿا. پولن اسٽيگما تائين پهچي ٿو ۽ پولن ٽيوب نر مرڪز کڻي وڃي ٿي. ٻٽي بارآوري سان زائگوٽ ۽ اينڊوسپرم ٺهن ٿا.\n\nنصاب ۾ Brassicaceae، Solanaceae ۽ Poaceae اهم خاندان آهن. Brassicaceae ۾ سرنهن ۽ گوبي، Solanaceae ۾ ٽماٽو، آلو ۽ مرچ، جڏهن ته Poaceae ۾ ڪڻڪ، چانور ۽ مڪئي شامل آهن. اهي خوراڪ، فائبر، دوائون ۽ ڪاٺ ڏين ٿا.",
+              "question": "Brassicaceae، Solanaceae ۽ Poaceae جون سڃاڻپ واريون خاصيتون ڀيٽيو ۽ هر خاندان جي فصلن جا مثال ڏيو. پوءِ وضاحت ڪريو ته ٻوٽن جو تنوع انساني روزگار ۽ ماحولياتي نظام کي ڪيئن سهارو ڏئي ٿو.",
+              "modelAnswer": "Brassicaceae ۾ عام طور چار پنکڙيون صليب جي شڪل ۾، ڇهه اسٽيمن (چار ڊگها ۽ ٻه ننڍا) ۽ سليڪوا يا سليڪيولا ڦر هوندو آهي. سرنهن ۽ گوبي ان جا مثال آهن. Solanaceae ۾ عام طور پنج گڏيل پنکڙيون ۽ پنج اسٽيمن هوندا آهن؛ ٽماٽو، آلو، مرچ ۽ تمباڪو مثال آهن. Poaceae گاهن جو خاندان آهي؛ ان جي ٻوٽن ۾ ڳنڍن وارو ٿڙ، ميان جهڙي بنياد وارا سوڙها پن، اسپائڪيليٽن ۾ ننڍڙا گل ۽ داڻي جهڙو ڦر (ڪيريوپسس) هوندو آهي. چانور، ڪڻڪ ۽ مڪئي اهم مثال آهن.\n\nاهي خاندان مختلف طريقن سان روزگار ۽ گذر سفر کي سهارو ڏين ٿا. Poaceae جون فصلون بنيادي اناج ۽ جانورن جي خوراڪ ڏين ٿيون. Brassicaceae مان تيل وارا ٻج ۽ ڀاڄيون ملن ٿيون، جڏهن ته Solanaceae ۾ اهم ڀاڄيون ۽ فصلون شامل آهن. ٻوٽن جو تنوع فائبر، ڪاٺ، دوائون ۽ جاندارن لاءِ رهڻ جون جايون به ڏئي ٿو. ضيائي ترڪيب ڪاربان جذب ڪري ٿي ۽ آڪسيجن خارج ڪري ٿي؛ پاڙون مٽيءَ کي مضبوط ڪرڻ ۾ مدد ڪن ٿيون، جڏهن ته ٻوٽا خوراڪي ڄار، غذائي جزن جي چڪر ۽ پاڻيءَ جي ضابطي کي سهارو ڏين ٿا. انهن فائدن لاءِ نسلن ۽ رهائشن جو تحفظ ۽ ٻوٽن جي وسيلن جو پائيدار استعمال ضروري آهي؛ ڪو هڪ خاندان سڀ ضرورتون پوريون نٿو ڪري ۽ نه ئي هر ماحولياتي ڪم سرانجام ڏئي ٿو.",
               "rubric": [
-                "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
-                "اهميت ۽ حدن جو جائزو (3 مارڪون)",
-                "مثالون يا عملي استعمال (2 مارڪون)",
-                "واضح ترتيب (1 مارڪ)"
+                "Brassicaceae جون صحيح سڃاڻپ واريون خاصيتون ۽ مثال (2 مارڪون)",
+                "Solanaceae جون صحيح سڃاڻپ واريون خاصيتون ۽ مثال (2 مارڪون)",
+                "Poaceae جون صحيح سڃاڻپ واريون خاصيتون ۽ مثال (2 مارڪون)",
+                "انساني استعمال ۽ روزگار جا مثال (2 مارڪون)",
+                "ماحولياتي ڪم ۽ متوازن نتيجو (2 مارڪون)"
               ]
             }
           }
