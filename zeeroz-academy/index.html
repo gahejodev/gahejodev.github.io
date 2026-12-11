@@ -722,7 +722,7 @@ section{scroll-margin-top:78px}
   const message=document.getElementById('feedbackMessage')?.value.trim()||'';
   const email=document.getElementById('feedbackEmail')?.value.trim()||'Not provided';
   const subject='Zeeroz Academy — '+type;
-  const body=['Message type: '+type,'Contact email: '+email,'','Message:',message,'','Page: '+window.location.href].join('\\n');
+  const body=['Message type: '+type,'Contact email: '+email,'','Message:',message,'','Page: '+window.location.href].join('\n');
   const link='mailto:zeerozacademy@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   const status=document.getElementById('feedbackStatus');
   if(status)status.textContent='Your email app should open with the feedback drafted. Please press Send in your email app to submit it.';
