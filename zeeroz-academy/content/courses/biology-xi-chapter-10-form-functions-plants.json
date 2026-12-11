@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-10-form-functions-plants",
   "title": "Biology XI — Chapter 10: Form and Functions of Plants",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 10 — Form and Functions of Plants (20 periods). Five structured lessons, 15 bilingual MCQs, 3 CRQs and 2 ERQs with Urdu and Sindhi explanations, model answers and rubrics.",
-  "version": "1",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 10 — Form and Functions of Plants (20 periods). Five lessons; 15 MCQs with corrected scientific rationales in English, Urdu and Sindhi; three chapter-specific CRQs and two ERQs with aligned model answers, mark rubrics and Urdu/Sindhi translations.",
+  "version": "2",
   "chapters": [
     {
       "title": "Chapter 10: Form and Functions of Plants",
@@ -64,7 +64,7 @@
             "D": "Boron"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Nitrogen is a plant macronutrient because plants require it in relatively large amounts. It is needed to make amino acids, proteins and nucleic acids; micronutrients are required in much smaller quantities.",
           "translations": {
             "ur": {
               "question": "Nitrogen is required in relatively large amounts.",
@@ -74,7 +74,7 @@
                 "C": "نکل",
                 "D": "بوران"
               },
-              "explanation": "درست جواب: نائٹروجن۔ A"
+              "explanation": "نائٹروجن پودوں کا بڑا غذائی عنصر ہے کیونکہ پودوں کو اس کی نسبتاً زیادہ مقدار درکار ہوتی ہے۔ یہ امائنو ایسڈز، پروٹین اور نیوکلیک ایسڈ بنانے کے لیے ضروری ہے؛ خرد عناصر بہت کم مقدار میں درکار ہوتے ہیں۔"
             },
             "sd": {
               "question": "پودوں کا بڑا غذائی عنصر کون سا ہے؟",
@@ -84,7 +84,7 @@
                 "C": "Nickel",
                 "D": "Boron"
               },
-              "explanation": "صحيح جواب: نائٽروجن۔ A"
+              "explanation": "نائٽروجن ٻوٽن جو وڏو غذائي جزو آهي، ڇاڪاڻ⁠تہ ٻوٽن کي ان جي نسبتاً گهڻي مقدار گهرجي. اهو امينو ايسڊ، پروٽين ۽ نيوڪليڪ ايسڊ ٺاهڻ لاءِ ضروري آهي؛ ننڍا غذائي جزا تمام ٿوري مقدار ۾ گهرجن."
             }
           }
         },
@@ -97,7 +97,7 @@
             "D": "Chlorophyll"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Magnesium is the central metal ion in the chlorophyll molecule. Because chlorophyll absorbs light energy for photosynthesis, magnesium deficiency can cause chlorosis and reduce photosynthetic performance.",
           "translations": {
             "ur": {
               "question": "Magnesium sits at the centre of the chlorophyll molecule.",
@@ -107,7 +107,7 @@
                 "C": "خلوی دیوار کا پیکٹن",
                 "D": "کلوروفل"
               },
-              "explanation": "درست جواب: کلوروفل۔ A"
+              "explanation": "میگنیشیم کلوروفل کے سالمے میں مرکزی دھاتی آئن ہے۔ کلوروفل ضیائی تالیف کے لیے روشنی جذب کرتا ہے، اس لیے میگنیشیم کی کمی سے پتوں میں زردی آ سکتی ہے اور ضیائی تالیف کم ہو سکتی ہے۔"
             },
             "sd": {
               "question": "میگنیشیم کس سالمے کا مرکزی حصہ ہے؟",
@@ -117,7 +117,7 @@
                 "C": "Cell wall pectin",
                 "D": "Chlorophyll"
               },
-              "explanation": "صحيح جواب: Chlorophyll۔ A"
+              "explanation": "ميگنيشيم ڪلوروفل جي ماليڪيول ۾ مرڪزي ڌاتي آئن آهي. ڪلوروفل ضيائي ترڪيب لاءِ روشني جذب ڪري ٿو، تنهنڪري ميگنيشيم جي کوٽ سان پن پِيلا ٿي سگهن ٿا ۽ ضيائي ترڪيب گهٽجي سگهي ٿي."
             }
           }
         },
@@ -130,7 +130,7 @@
             "D": "Sunlight"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Carnivorous plants usually grow in nutrient-poor habitats and digest captured prey mainly to obtain mineral nutrients, especially nitrogen and phosphorus. They still photosynthesise for organic carbon.",
           "translations": {
             "ur": {
               "question": "Prey supplies minerals such as nitrogen and phosphorus.",
@@ -140,7 +140,7 @@
                 "C": "معدنی غذائی اجزا",
                 "D": "سورج کی روشنی"
               },
-              "explanation": "درست جواب: معدنی غذائی اجزا۔ A"
+              "explanation": "گوشت خور پودے عموماً غذائی اجزا کی کمی والی جگہوں پر اگتے ہیں اور پکڑے گئے شکار کو بنیادی طور پر معدنی غذائی اجزا، خصوصاً نائٹروجن اور فاسفورس، حاصل کرنے کے لیے ہضم کرتے ہیں۔ نامیاتی کاربن کے لیے وہ ضیائی تالیف بھی کرتے ہیں۔"
             },
             "sd": {
               "question": "گوشت خور پودے شکار کیوں پکڑتے ہیں؟",
@@ -150,7 +150,7 @@
                 "C": "معدني غذائي جزا",
                 "D": "Sunlight"
               },
-              "explanation": "صحيح جواب: معدني غذائي جزا۔ A"
+              "explanation": "گوشت خور ٻوٽا عام طور غذائي جزن جي کوٽ وارن هنڌن تي وڌن ٿا ۽ پڪڙيل شڪار کي خاص طور معدني غذائي جزا، خاص ڪري نائٽروجن ۽ فاسفورس، حاصل ڪرڻ لاءِ هضم ڪن ٿا. نامياتي ڪاربان لاءِ اهي ضيائي ترڪيب به ڪن ٿا."
             }
           }
         },
@@ -163,7 +163,7 @@
             "D": "Root branching only"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Stomata are adjustable pores that allow carbon dioxide to enter and oxygen and water vapour to leave. Guard cells regulate aperture, balancing gas exchange with water loss.",
           "translations": {
             "ur": {
               "question": "Stomata control CO2 entry and transpiration.",
@@ -173,7 +173,7 @@
                 "C": "صرف بیج بننا",
                 "D": "صرف جڑوں کی شاخیں"
               },
-              "explanation": "درست جواب: گیسوں کا تبادلہ اور پانی کا ضیاع۔ A"
+              "explanation": "روزن ایسے قابلِ تنظیم سوراخ ہیں جن سے کاربن ڈائی آکسائیڈ اندر آتی اور آکسیجن و آبی بخارات باہر نکلتے ہیں۔ محافظ خلیے ان کا کھلنا بند ہونا کنٹرول کرتے ہیں تاکہ گیسوں کے تبادلے اور پانی کے ضیاع میں توازن رہے۔"
             },
             "sd": {
               "question": "روزن بنیادی طور کیا کنٹرول کرتے ہیں؟",
@@ -183,7 +183,7 @@
                 "C": "Seed formation only",
                 "D": "Root branching only"
               },
-              "explanation": "صحيح جواب: Gas exchange and water loss۔ A"
+              "explanation": "روزن اهڙا سوراخ آهن، جن مان ڪاربان ڊاءِ آڪسائيڊ اندر اچي ٿي ۽ آڪسيجن ۽ پاڻيءَ جو بخار ٻاهر وڃي ٿو. محافظ خليا انهن جو کلڻ ۽ بند ٿيڻ ڪنٽرول ڪن ٿا، جيئن گئسن جي مٽاسٽا ۽ پاڻيءَ جي نقصان ۾ توازن رهي."
             }
           }
         },
@@ -196,7 +196,7 @@
             "D": "Pollen"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Xylem transports water and dissolved mineral ions from roots towards the shoot. Its vessels and tracheids are adapted for water conduction; phloem transports sugars and other organic solutes.",
           "translations": {
             "ur": {
               "question": "Xylem conducts water and dissolved minerals.",
@@ -206,7 +206,7 @@
                 "C": "صرف ہارمون",
                 "D": "پولن"
               },
-              "explanation": "درست جواب: پانی اور معدنی آئن۔ A"
+              "explanation": "زائلم جڑوں سے اوپر کے حصوں کی طرف پانی اور حل شدہ معدنی آئن منتقل کرتا ہے۔ اس کے vessels اور tracheids پانی کی ترسیل کے لیے موزوں ہیں؛ فلوئم شکر اور دوسرے نامیاتی محلول منتقل کرتا ہے۔"
             },
             "sd": {
               "question": "زائلم بنیادی طور کیا منتقل کرتا ہے؟",
@@ -216,7 +216,7 @@
                 "C": "Hormones only",
                 "D": "Pollen"
               },
-              "explanation": "صحيح جواب: پاڻي ۽ معدني آئن۔ A"
+              "explanation": "زائلم پاڙن کان مٿين حصن ڏانهن پاڻي ۽ حل ٿيل معدني آئن منتقل ڪري ٿو. ان جا vessels ۽ tracheids پاڻي کڻڻ لاءِ ٺهيل آهن؛ فلوئم کنڊ ۽ ٻيا نامياتي محلول منتقل ڪري ٿو."
             }
           }
         },
@@ -229,7 +229,7 @@
             "D": "Sugars and organic solutes"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Phloem transports sucrose and other organic solutes from sources, where sugars are produced or released, to sinks, where they are used or stored. Mature photosynthesising leaves are common sources.",
           "translations": {
             "ur": {
               "question": "Phloem moves assimilates from sources to sinks.",
@@ -239,7 +239,7 @@
                 "C": "سیلولوز ریشے",
                 "D": "شکر اور نامیاتی محلول"
               },
-              "explanation": "درست جواب: شکر اور نامیاتی محلول۔ A"
+              "explanation": "فلوئم سکروز اور دوسرے نامیاتی محلول ان مقامات سے منتقل کرتا ہے جہاں شکر بنتی یا خارج ہوتی ہے (source)، ان مقامات تک جہاں اسے استعمال یا ذخیرہ کیا جاتا ہے (sink)۔ بالغ ضیائی تالیف کرنے والے پتے عام sources ہیں۔"
             },
             "sd": {
               "question": "فلوئم بنیادی طور کیا منتقل کرتا ہے؟",
@@ -249,7 +249,7 @@
                 "C": "Cellulose fibres",
                 "D": "کنڊ ۽ نامياتي محلول"
               },
-              "explanation": "صحيح جواب: کنڊ ۽ نامياتي محلول۔ A"
+              "explanation": "فلوئم سکروز ۽ ٻيا نامياتي محلول انهن هنڌن کان منتقل ڪري ٿو، جتي کنڊ ٺهي يا خارج ٿئي ٿي (source)، انهن هنڌن تائين جتي اها استعمال يا ذخيرو ٿئي ٿي (sink). بالغ ضيائي ترڪيب ڪندڙ پن عام sources آهن."
             }
           }
         },
@@ -262,7 +262,7 @@
             "D": "Chlorophyll content"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Water moves down a water-potential gradient, from a region of higher (less negative) water potential to lower (more negative) water potential. This gradient helps explain osmosis and water movement through plants.",
           "translations": {
             "ur": {
               "question": "Water moves down a water-potential gradient.",
@@ -272,7 +272,7 @@
                 "C": "آبی پوٹینشل",
                 "D": "کلوروفل کی مقدار"
               },
-              "explanation": "درست جواب: آبی پوٹینشل۔ A"
+              "explanation": "پانی زیادہ آبی پوٹینشل (کم منفی قدر) سے کم آبی پوٹینشل (زیادہ منفی قدر) کی طرف حرکت کرتا ہے۔ یہی فرق اوسموسس اور پودے میں پانی کی حرکت سمجھنے میں مدد دیتا ہے۔"
             },
             "sd": {
               "question": "پانی کس فرق کے مطابق حرکت کرتا ہے؟",
@@ -282,7 +282,7 @@
                 "C": "پاڻيءَ جو پوٽينشل",
                 "D": "Chlorophyll content"
               },
-              "explanation": "صحيح جواب: پاڻيءَ جو پوٽينشل۔ A"
+              "explanation": "پاڻي وڌيڪ water potential (گهٽ منفي قدر) کان گهٽ water potential (وڌيڪ منفي قدر) ڏانهن هلي ٿو. اهو فرق اوسموسس ۽ ٻوٽي اندر پاڻيءَ جي حرڪت کي سمجهڻ ۾ مدد ڪري ٿو."
             }
           }
         },
@@ -295,7 +295,7 @@
             "D": "Flower petal"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "The Casparian strip is a waterproof band in the endodermal cell walls of roots. It blocks unrestricted apoplastic flow and helps force water and dissolved ions through selectively controlled membranes before entering the vascular cylinder.",
           "translations": {
             "ur": {
               "question": "The Casparian strip regulates apoplastic entry into the stele.",
@@ -305,7 +305,7 @@
                 "C": "پتے کی کیوٹیکل",
                 "D": "پھول کی پنکھڑی"
               },
-              "explanation": "درست جواب: جڑ کا اینڈوڈرمس۔ A"
+              "explanation": "Casparian strip جڑ کے اینڈوڈرمس کے خلیوں کی دیواروں میں پانی روکنے والی پٹی ہے۔ یہ apoplast کے ذریعے بے قابو گزر کو روکتی ہے اور پانی و آئنز کو وعائی سلنڈر میں داخل ہونے سے پہلے جھلیوں کے منتخب کنٹرول سے گزارنے میں مدد دیتی ہے۔"
             },
             "sd": {
               "question": "کاسپیرین پٹی کہاں پائی جاتی ہے؟",
@@ -315,7 +315,7 @@
                 "C": "Leaf cuticle",
                 "D": "Flower petal"
               },
-              "explanation": "صحيح جواب: پاڙ جو اينڊوڊرمس۔ A"
+              "explanation": "Casparian strip پاڙ جي endodermis خلين جي ڀتين ۾ پاڻي روڪيندڙ پٽي آهي. اها apoplast وسيلي بنا روڪ وهڪري کي روڪي ٿي ۽ پاڻي ۽ آئنن کي vascular cylinder ۾ داخل ٿيڻ کان اڳ چونڊيل جھلين مان گذرڻ تي مجبور ڪري ٿي."
             }
           }
         },
@@ -328,7 +328,7 @@
             "D": "Pollen tube"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "TACT describes the cohesion-tension mechanism that helps pull water upward through xylem. Transpiration creates tension; cohesion keeps water molecules connected, while adhesion helps the water column interact with xylem walls.",
           "translations": {
             "ur": {
               "question": "Cohesion, adhesion and tension generated by transpiration pull water upward.",
@@ -338,7 +338,7 @@
                 "C": "صرف ایپی ڈرمس",
                 "D": "پولن ٹیوب"
               },
-              "explanation": "درست جواب: زائلم۔ A"
+              "explanation": "TACT اس cohesion-tension طریقۂ کار کو بیان کرتا ہے جو زائلم میں پانی کو اوپر کھینچتا ہے۔ ٹرانسپائریشن کھنچاؤ پیدا کرتی ہے، cohesion پانی کے سالمات کو باہم جوڑے رکھتی ہے اور adhesion پانی کے ستون کو زائلم کی دیواروں سے وابستہ رکھتی ہے۔"
             },
             "sd": {
               "question": "TACT کس میں پانی کے اوپر جانے کی وضاحت کرتا ہے؟",
@@ -348,7 +348,7 @@
                 "C": "Epidermis only",
                 "D": "Pollen tube"
               },
-              "explanation": "صحيح جواب: زائلم۔ A"
+              "explanation": "TACT اهو cohesion-tension طريقو بيان ڪري ٿو، جيڪو زائلم ۾ پاڻي مٿي ڇڪي ٿو. ٽرانسپائريشن ڇڪ پيدا ڪري ٿي، cohesion پاڻيءَ جي ماليڪيولن کي پاڻ ۾ ڳنڍي رکي ٿي ۽ adhesion پاڻيءَ جي ٿنڀ کي زائلم جي ڀتين سان لڳل رکي ٿي."
             }
           }
         },
@@ -361,7 +361,7 @@
             "D": "Mature photosynthesising leaf"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "A mature photosynthesising leaf is a common phloem source because it produces sugars that can be loaded into sieve tubes and transported to sinks such as roots, fruits and growing tissues.",
           "translations": {
             "ur": {
               "question": "Mature leaves commonly export sugars.",
@@ -371,7 +371,7 @@
                 "C": "مردہ زائلم نالی",
                 "D": "بالغ ضیائی تالیف کرنے والا پتہ"
               },
-              "explanation": "درست جواب: بالغ ضیائی تالیف کرنے والا پتہ۔ A"
+              "explanation": "بالغ ضیائی تالیف کرنے والا پتہ فلوئم کا عام source ہے کیونکہ وہاں شکر بنتی ہے، جو sieve tubes میں داخل ہو کر جڑوں، پھلوں اور بڑھتے ہوئے حصوں جیسے sinks تک پہنچائی جا سکتی ہے۔"
             },
             "sd": {
               "question": "فلوئم میں source عموماً کیا ہوتا ہے؟",
@@ -381,7 +381,7 @@
                 "C": "Dead xylem vessel",
                 "D": "بالغ ضيائي ترڪيب ڪندڙ پن"
               },
-              "explanation": "صحيح جواب: بالغ ضيائي ترڪيب ڪندڙ پن۔ A"
+              "explanation": "بالغ ضيائي ترڪيب ڪندڙ پن فلوئم جو عام source آهي، ڇاڪاڻ⁠تہ اتي کنڊ ٺهي ٿي، جيڪا sieve tubes ۾ داخل ٿي پاڙن، ڦرن ۽ وڌندڙ حصن جهڙن sinks تائين پهچائي وڃي ٿي."
             }
           }
         },
@@ -394,7 +394,7 @@
             "D": "Strongly hypertonic solution"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "In a hypotonic solution, the surrounding solution has a higher water potential than the cell contents, so water enters by osmosis. The vacuole expands and the cell becomes turgid as the wall resists further expansion.",
           "translations": {
             "ur": {
               "question": "Water enters the cell by osmosis in a hypotonic solution.",
@@ -404,7 +404,7 @@
                 "C": "ہائپوٹونک محلول",
                 "D": "شدید ہائپرٹونک محلول"
               },
-              "explanation": "درست جواب: ہائپوٹونک محلول۔ A"
+              "explanation": "ہائپوٹونک محلول میں باہر کے محلول کا آبی پوٹینشل خلیے کے اندر سے زیادہ ہوتا ہے، اس لیے پانی اوسموسس کے ذریعے اندر آتا ہے۔ ویکیول پھیلتا ہے اور خلوی دیوار کے دباؤ کو روکنے سے خلیہ turgid ہو جاتا ہے۔"
             },
             "sd": {
               "question": "turgid خلیہ عموماً کس محلول میں ہوتا ہے؟",
@@ -414,7 +414,7 @@
                 "C": "هائپوٽونڪ محلول",
                 "D": "Strongly hypertonic solution"
               },
-              "explanation": "صحيح جواب: هائپوٽونڪ محلول۔ A"
+              "explanation": "hypotonic محلول ۾ ٻاهرين محلول جو water potential خليي جي اندر کان وڌيڪ هوندو آهي، تنهنڪري پاڻي اوسموسس وسيلي اندر اچي ٿو. ويڪيول وڌي ٿو ۽ خلوي ڀت جي مزاحمت سبب خليو turgid ٿئي ٿو."
             }
           }
         },
@@ -427,7 +427,7 @@
             "D": "Xylem vessels only"
           },
           "correctOption": "B",
-          "explanation": "A",
+          "explanation": "Collenchyma provides flexible support in young, growing plant organs. Its living cells have unevenly thickened primary walls, allowing tissues to bend without easily breaking.",
           "translations": {
             "ur": {
               "question": "Collenchyma has living cells with unevenly thickened walls.",
@@ -437,7 +437,7 @@
                 "C": "صرف اسکلیرنکائما",
                 "D": "صرف زائلم نالیاں"
               },
-              "explanation": "درست جواب: کولینکائما۔ A"
+              "explanation": "کولینکائما نوجوان اور بڑھتے ہوئے پودوں کے حصوں کو لچک دار سہارا دیتا ہے۔ اس کے زندہ خلیوں کی بنیادی دیواریں غیر یکساں موٹی ہوتی ہیں، جس سے بافتیں آسانی سے ٹوٹے بغیر مڑ سکتی ہیں۔"
             },
             "sd": {
               "question": "نوجوان پودوں میں لچکدار سہارا کون دیتا ہے؟",
@@ -447,7 +447,7 @@
                 "C": "Sclerenchyma only",
                 "D": "Xylem vessels only"
               },
-              "explanation": "صحيح جواب: ڪولينڪائما۔ A"
+              "explanation": "ڪولينڪائما نوجوان ۽ وڌندڙ ٻوٽن جي حصن کي لچڪدار سهارو ڏئي ٿو. ان جي زنده خلين جون بنيادي ڀتيون اڻبرابر ٿلهيون هونديون آهن، جنهن سان بافتون آسانيءَ سان ٽٽڻ کان سواءِ مڙي سگهن ٿيون."
             }
           }
         },
@@ -460,7 +460,7 @@
             "D": "Stomata"
           },
           "correctOption": "A",
-          "explanation": "A",
+          "explanation": "Apical meristems at shoot and root tips divide to produce new cells that elongate and differentiate, increasing the length of roots and shoots. This is primary growth.",
           "translations": {
             "ur": {
               "question": "Apical meristems increase root and shoot length.",
@@ -470,7 +470,7 @@
                 "C": "بالغ زائلم",
                 "D": "روزن"
               },
-              "explanation": "درست جواب: اپیکل میرسٹیمز۔ A"
+              "explanation": "ٽہنیوں اور جڑوں کے سروں پر موجود apical meristems خلیات تقسیم کرتے ہیں؛ نئے خلیے لمبے اور مختلف النوع ہو کر جڑ اور تنے کی لمبائی بڑھاتے ہیں۔ اسے ابتدائی نشوونما کہتے ہیں۔"
             },
             "sd": {
               "question": "ابتدائی نشوونما بنیادی طور کس سے ہوتی ہے؟",
@@ -480,7 +480,7 @@
                 "C": "Mature xylem",
                 "D": "روزن"
               },
-              "explanation": "صحيح جواب: اپيڪل ميرسٽيمز۔ A"
+              "explanation": "ٽارين ۽ پاڙن جي چوٽين تي موجود apical meristems خليا ورهائين ٿا؛ نوان خليا ڊگها ۽ مختلف ڪم وارا ٿي پاڙ ۽ ٽاريءَ جي ڊيگهه وڌائين ٿا. ان کي primary growth چئبو آهي."
             }
           }
         },
@@ -493,7 +493,7 @@
             "D": "Ethylene"
           },
           "correctOption": "D",
-          "explanation": "A",
+          "explanation": "Ethylene is a gaseous plant hormone that promotes fruit ripening in many species. It also participates in responses such as senescence and abscission; auxin, gibberellins and cytokinins have different major roles.",
           "translations": {
             "ur": {
               "question": "Ethylene promotes fruit ripening.",
@@ -503,7 +503,7 @@
                 "C": "ابسائسک ایسڈ",
                 "D": "ایتھیلین"
               },
-              "explanation": "درست جواب: ایتھیلین۔ A"
+              "explanation": "ایتھیلین ایک گیس نما نباتاتی ہارمون ہے جو بہت سی انواع میں پھل پکنے کو فروغ دیتا ہے۔ یہ بڑھاپے اور پتوں/پھلوں کے جھڑنے جیسے ردِعمل میں بھی حصہ لیتا ہے؛ آکسن، جبرلین اور سائٹو کائنن کے اہم کردار مختلف ہیں۔"
             },
             "sd": {
               "question": "کون سا ہارمون پھل پکاتا ہے؟",
@@ -513,7 +513,7 @@
                 "C": "Abscisic acid",
                 "D": "ايٿيلين"
               },
-              "explanation": "صحيح جواب: ايٿيلين۔ A"
+              "explanation": "ايٿيلين هڪ گئس جهڙو ٻوٽن جو هارمون آهي، جيڪو ڪيترين جنسن ۾ ڦر پچڻ کي وڌائي ٿو. اهو پوڙهائپ ۽ پنن/ڦرن جي ڇڻڻ جهڙن عملن ۾ به حصو وٺي ٿو؛ آڪسن، گبريلن ۽ سائٽوڪائنن جا اهم ڪم مختلف آهن."
             }
           }
         },
@@ -526,7 +526,7 @@
             "D": "Gravitropism"
           },
           "correctOption": "C",
-          "explanation": "A",
+          "explanation": "Phototropism is directional growth in response to light. Shoots commonly show positive phototropism by growing towards a light source; this can improve light capture for photosynthesis.",
           "translations": {
             "ur": {
               "question": "Phototropism is directional growth in response to light.",
@@ -536,7 +536,7 @@
                 "C": "فوٹوٹروپزم",
                 "D": "گریویٹروپزم"
               },
-              "explanation": "درست جواب: فوٹوٹروپزم۔ A"
+              "explanation": "فوٹوٹروپزم روشنی کے ردِعمل میں ہونے والی سمت دار نشوونما ہے۔ ٹہنیاں عموماً روشنی کی طرف بڑھ کر مثبت فوٹوٹروپزم دکھاتی ہیں، جس سے ضیائی تالیف کے لیے روشنی حاصل کرنے میں مدد ملتی ہے۔"
             },
             "sd": {
               "question": "روشنی کی طرف نمو کیا کہلاتی ہے؟",
@@ -546,7 +546,7 @@
                 "C": "فوٽوٽروپزم",
                 "D": "گريويٽروپزم"
               },
-              "explanation": "صحيح جواب: فوٽوٽروپزم۔ A"
+              "explanation": "Phototropism روشنيءَ جي جواب ۾ رخ واري واڌ آهي. ٽاريون عام طور روشنيءَ ڏانهن وڌي مثبت phototropism ڏيکارين ٿيون، جنهن سان ضيائي ترڪيب لاءِ روشني حاصل ڪرڻ ۾ مدد ملي ٿي."
             }
           }
         }
@@ -555,30 +555,33 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Define the central concept of Form and Functions of Plants and explain two important features.",
-          "modelAnswer": "Plants require macronutrients such as nitrogen, phosphorus, potassium, calcium, magnesium and sulfur, and micronutrients such as iron, zinc, copper, manganese, boron, molybdenum, chlorine and nickel. Nitrogen supports amino acids and nucleic acids; magnesium is central to chlorophyll. Carnivorous plants supplement mineral nutrition by digesting prey.",
+          "question": "Distinguish between plant macronutrients and micronutrients. Explain the roles of nitrogen and magnesium, and state why a carnivorous plant may capture insects.",
+          "modelAnswer": "Macronutrients are required in relatively large amounts, whereas micronutrients are needed in very small amounts; both are essential for normal growth. Nitrogen is needed to make amino acids, proteins and nucleic acids. Magnesium is the central ion in chlorophyll and is important for photosynthesis. Carnivorous plants often inhabit nutrient-poor soils and digest prey to supplement mineral nutrients, especially nitrogen and phosphorus; they still obtain organic carbon through photosynthesis.",
           "rubric": [
-            "Correct definition and core concept (2 marks)",
-            "Two accurate features or examples (2 marks)",
-            "Clear scientific terminology (1 mark)"
+            "Correct distinction between macro- and micronutrients (1 mark)",
+            "Role of nitrogen (1 mark)",
+            "Role of magnesium in chlorophyll/photosynthesis (1 mark)",
+            "Reason carnivorous plants capture prey (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Form and Functions of Plants کے بنیادی تصور کی تعریف کریں اور دو اہم خصوصیات بیان کریں۔",
-              "modelAnswer": "پودوں کو نائٹروجن، فاسفورس، پوٹاشیم، کیلشیم، میگنیشیم اور سلفر جیسے بڑے غذائی عناصر اور آئرن و زنک جیسے خرد عناصر درکار ہوتے ہیں۔ نائٹروجن پروٹین اور نیوکلیک ایسڈ، میگنیشیم کلوروفل کے لیے ضروری ہے۔ روزن گیسوں کے تبادلے اور پانی کے ضیاع کو کنٹرول کرتے ہیں۔",
+              "question": "پودوں کے بڑے غذائی عناصر اور خرد غذائی عناصر میں فرق کریں۔ نائٹروجن اور میگنیشیم کے افعال بیان کریں اور بتائیں کہ گوشت خور پودا کیڑے کیوں پکڑ سکتا ہے۔",
+              "modelAnswer": "بڑے غذائی عناصر نسبتاً زیادہ مقدار میں درکار ہوتے ہیں جبکہ خرد غذائی عناصر بہت کم مقدار میں درکار ہوتے ہیں؛ دونوں معمول کی نشوونما کے لیے ضروری ہیں۔ نائٹروجن امائنو ایسڈز، پروٹین اور نیوکلیک ایسڈ بنانے کے لیے درکار ہے۔ میگنیشیم کلوروفل کا مرکزی آئن ہے اور ضیائی تالیف کے لیے اہم ہے۔ گوشت خور پودے اکثر غذائی اجزا کی کمی والی مٹی میں اگتے ہیں اور معدنی غذائی اجزا، خصوصاً نائٹروجن اور فاسفورس، حاصل کرنے کے لیے شکار ہضم کرتے ہیں؛ نامیاتی کاربن وہ ضیائی تالیف سے حاصل کرتے ہیں۔",
               "rubric": [
-                "درست تعریف اور بنیادی تصور (2 نمبر)",
-                "دو درست خصوصیات یا مثالیں (2 نمبر)",
-                "درست سائنسی اصطلاحات (1 نمبر)"
+                "بڑے اور خرد غذائی عناصر میں درست فرق (1 نمبر)",
+                "نائٹروجن کا کردار (1 نمبر)",
+                "کلوروفل/ضیائی تالیف میں میگنیشیم کا کردار (1 نمبر)",
+                "گوشت خور پودوں کے شکار پکڑنے کی وجہ (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Form and Functions of Plants جي بنيادي تصور جي وصف ڏيو ۽ ٻه اهم خاصيتون بيان ڪريو.",
-              "modelAnswer": "ٻوٽن کي نائٽروجن، فاسفورس، پوٽاشيم، ڪيلشيم، ميگنيشيم ۽ سلفر جهڙا وڏا غذائي جزا ۽ لوهه ۽ زنڪ جهڙا ننڍا جزا گهرجن. نائٽروجن پروٽين ۽ نيوڪليڪ ايسڊ، ميگنيشيم ڪلوروفل لاءِ ضروري آهي. روزن گئسن جي مٽاسٽا ۽ پاڻيءَ جي نقصان کي ڪنٽرول ڪن ٿا.",
+              "question": "ٻوٽن جي وڏن غذائي جزن ۽ ننڍن غذائي جزن ۾ فرق ڪريو. نائٽروجن ۽ ميگنيشيم جا ڪم بيان ڪريو ۽ ٻڌايو ته گوشت خور ٻوٽو جيت ڇو پڪڙي سگهي ٿو.",
+              "modelAnswer": "وڏا غذائي جزا نسبتاً گهڻي مقدار ۾ گهرجن، جڏهن ته ننڍا غذائي جزا تمام ٿوري مقدار ۾ گهرجن؛ ٻئي عام واڌ لاءِ ضروري آهن. نائٽروجن امينو ايسڊ، پروٽين ۽ نيوڪليڪ ايسڊ ٺاهڻ لاءِ گهرجي. ميگنيشيم ڪلوروفل جو مرڪزي آئن آهي ۽ ضيائي ترڪيب لاءِ اهم آهي. گوشت خور ٻوٽا اڪثر غذائي جزن جي کوٽ واري مٽيءَ ۾ وڌن ٿا ۽ معدني غذائي جزا، خاص ڪري نائٽروجن ۽ فاسفورس، حاصل ڪرڻ لاءِ شڪار هضم ڪن ٿا؛ نامياتي ڪاربان اهي ضيائي ترڪيب سان حاصل ڪن ٿا.",
               "rubric": [
-                "صحيح وصف ۽ بنيادي تصور (2 مارڪون)",
-                "ٻه صحيح خاصيتون يا مثالون (2 مارڪون)",
-                "صحيح سائنسي اصطلاحون (1 مارڪ)"
+                "وڏن ۽ ننڍن غذائي جزن ۾ صحيح فرق (1 مارڪ)",
+                "نائٽروجن جو ڪم (1 مارڪ)",
+                "ڪلوروفل/ضيائي ترڪيب ۾ ميگنيشيم جو ڪم (1 مارڪ)",
+                "گوشت خور ٻوٽن جي شڪار پڪڙڻ جو سبب (2 مارڪون)"
               ]
             }
           }
@@ -586,30 +589,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Compare two major groups or processes discussed in Form and Functions of Plants.",
-          "modelAnswer": "A strong comparison identifies the defining structure or process of each group, explains at least two differences, and includes a relevant example. Xylem vessels and tracheids conduct water and mineral ions; fibres provide support. Phloem sieve-tube elements and companion cells transport sugars and other organic solutes.",
+          "question": "Compare xylem and phloem by the materials they transport, direction or source-sink pattern, and the main conducting cells. Include one function of the root Casparian strip.",
+          "modelAnswer": "Xylem transports water and mineral ions, mainly from roots towards stems and leaves, through vessels and tracheids. Phloem transports sucrose and other organic solutes from sources (such as mature leaves) to sinks (such as roots, fruits and growing tissues) through sieve-tube elements supported by companion cells; flow can occur in different directions in different sieve tubes. The Casparian strip in the root endodermis blocks unrestricted apoplastic flow and helps regulate which water and ions enter the vascular cylinder.",
           "rubric": [
-            "Accurate description of both groups/processes (2 marks)",
-            "Two valid comparisons (2 marks)",
-            "Relevant example and clarity (1 mark)"
+            "Xylem material and conducting elements (1 mark)",
+            "Phloem materials, source-sink pattern and conducting cells (2 marks)",
+            "One correct function of Casparian strip (2 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Form and Functions of Plants میں بیان کردہ دو اہم گروہوں یا عمل کا موازنہ کریں۔",
-              "modelAnswer": "اچھے موازنے میں دونوں گروہوں یا عمل کی بنیادی ساخت/طریقہ بیان کیا جاتا ہے، کم از کم دو فرق لکھے جاتے ہیں اور مثال دی جاتی ہے۔ زائلم کے vessels اور tracheids پانی اور معدنی آئن منتقل کرتے ہیں، جبکہ فلوئم کے sieve tubes اور companion cells شکر منتقل کرتے ہیں۔ پانی water potential کے فرق کے مطابق حرکت کرتا ہے۔ جڑ میں apoplast، symplast اور vacuolar راستے ہوتے ہیں۔",
+              "question": "زائلم اور فلوئم کا موازنہ ان کے منتقل کردہ مادوں، سمت یا source-sink طریقے اور بنیادی ترسیلی خلیوں کے لحاظ سے کریں۔ جڑ کی Casparian strip کا ایک کام بھی بیان کریں۔",
+              "modelAnswer": "زائلم پانی اور معدنی آئن منتقل کرتا ہے، عموماً جڑوں سے تنوں اور پتوں کی طرف، اور اس کے لیے vessels اور tracheids استعمال ہوتے ہیں۔ فلوئم سکروز اور دوسرے نامیاتی محلول sources، مثلاً بالغ پتوں، سے sinks، مثلاً جڑوں، پھلوں اور بڑھتے ہوئے حصوں، تک sieve-tube elements اور companion cells کے ذریعے منتقل کرتا ہے؛ مختلف sieve tubes میں بہاؤ مختلف سمتوں میں ہو سکتا ہے۔ جڑ کے endodermis میں Casparian strip apoplast کے ذریعے بے قابو بہاؤ روکتی اور وعائی سلنڈر میں پانی و آئنز کے داخلے کو منظم کرتی ہے۔",
               "rubric": [
-                "دونوں گروہوں/عمل کی درست وضاحت (2 نمبر)",
-                "دو درست موازنے (2 نمبر)",
-                "متعلقہ مثال اور وضاحت (1 نمبر)"
+                "زائلم کا مادہ اور ترسیلی خلیے (1 نمبر)",
+                "فلوئم کے مادے، source-sink طریقہ اور ترسیلی خلیے (2 نمبر)",
+                "Casparian strip کا ایک درست کام (2 نمبر)"
               ]
             },
             "sd": {
-              "question": "Form and Functions of Plants ۾ بيان ڪيل ٻن اهم گروهن يا عملن جو مقابلو ڪريو.",
-              "modelAnswer": "سٺي مقابلي ۾ ٻنهي گروهن يا عمل جي بنيادي بناوت/طريقي جي وضاحت، گهٽ ۾ گهٽ ٻه فرق ۽ هڪ مثال شامل هجي. زائلم جا vessels ۽ tracheids پاڻي ۽ معدني آئن کڻن ٿا، جڏهن ته فلوئم جا sieve tubes ۽ companion cells کنڊ منتقل ڪن ٿا. پاڻي water potential جي فرق موجب هلي ٿو. پاڙ ۾ apoplast، symplast ۽ vacuolar رستا هوندا آهن.",
+              "question": "زائلم ۽ فلوئم جو مقابلو انهن جي منتقل ڪيل مادن، رخ يا source-sink طريقي ۽ مکيه کڻندڙ خلين جي لحاظ کان ڪريو. پاڙ جي Casparian strip جو هڪ ڪم به بيان ڪريو.",
+              "modelAnswer": "زائلم پاڻي ۽ معدني آئن منتقل ڪري ٿو، عام طور پاڙن کان ٽارين ۽ پنن ڏانهن، ۽ ان لاءِ vessels ۽ tracheids استعمال ٿين ٿا. فلوئم سکروز ۽ ٻيا نامياتي محلول sources، مثال طور بالغ پنن، کان sinks، مثال طور پاڙن، ڦرن ۽ وڌندڙ حصن، تائين sieve-tube elements ۽ companion cells وسيلي منتقل ڪري ٿو؛ مختلف sieve tubes ۾ وهڪرو مختلف رخن ۾ ٿي سگهي ٿو. پاڙ جي endodermis ۾ Casparian strip apoplast وسيلي بنا روڪ وهڪري کي روڪي ٿي ۽ vascular cylinder ۾ پاڻي ۽ آئنن جي داخلا کي منظم ڪري ٿي.",
               "rubric": [
-                "ٻنهي گروهن/عملن جي صحيح وضاحت (2 مارڪون)",
-                "ٻه صحيح مقابلا (2 مارڪون)",
-                "لاڳاپيل مثال ۽ وضاحت (1 مارڪ)"
+                "زائلم جو مادو ۽ کڻندڙ خليا (1 مارڪ)",
+                "فلوئم جا مادا، source-sink طريقو ۽ کڻندڙ خليا (2 مارڪون)",
+                "Casparian strip جو هڪ صحيح ڪم (2 مارڪون)"
               ]
             }
           }
@@ -617,30 +620,30 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain one biological mechanism from Form and Functions of Plants in a logical sequence.",
-          "modelAnswer": "Transpiration is water loss from aerial plant surfaces, mainly through stomata. Evaporation from mesophyll creates tension that pulls a continuous water column upward in xylem: transpiration, adhesion, cohesion and tension (TACT). Stomatal opening depends on guard-cell turgor and ion movement. Sugars move in phloem from sources, such as mature leaves, to sinks, such as roots, fruits and growing tissues, through pressure-flow mechanisms.",
+          "question": "Describe the TACT mechanism in the ascent of water through xylem. Explain the roles of transpiration, cohesion and adhesion.",
+          "modelAnswer": "Water evaporates from moist mesophyll cell walls and diffuses out mainly through stomata; this is transpiration. Evaporation lowers water potential in the leaf and creates tension (negative pressure) in the xylem. Cohesion between water molecules helps maintain a continuous water column, while adhesion between water and xylem walls helps stabilise the column. The tension is transmitted down the column and pulls water upward from the roots. This is the cohesion-tension explanation of TACT.",
           "rubric": [
-            "Correct sequence of steps (2 marks)",
-            "Scientific explanation of mechanism (2 marks)",
-            "Correct terminology (1 mark)"
+            "Transpiration and evaporation from leaves (2 marks)",
+            "Tension and cohesion maintaining the water column (2 marks)",
+            "Role of adhesion/xylem walls (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Form and Functions of Plants کے ایک حیاتیاتی طریقۂ کار کو منطقی ترتیب سے بیان کریں۔",
-              "modelAnswer": "ٹرانسپائریشن پودے کے ہوائی حصوں سے پانی کا ضیاع ہے۔ پتوں سے تبخیر زائلم میں کھنچاؤ پیدا کرتی ہے جو پانی کو اوپر کھینچتا ہے؛ اسے TACT کہتے ہیں۔ فلوئم شکر کو source سے sink تک منتقل کرتا ہے۔",
+              "question": "زائلم میں پانی کے اوپر چڑھنے کے TACT طریقۂ کار کو بیان کریں۔ ٹرانسپائریشن، cohesion اور adhesion کے کردار واضح کریں۔",
+              "modelAnswer": "پانی پتوں کے mesophyll خلیوں کی نم دیواروں سے بخارات بن کر نکلتا اور زیادہ تر روزنوں کے ذریعے باہر پھیلتا ہے؛ اسے ٹرانسپائریشن کہتے ہیں۔ تبخیر پتے کا آبی پوٹینشل کم کرتی اور زائلم میں کھنچاؤ (منفی دباؤ) پیدا کرتی ہے۔ پانی کے سالمات کے درمیان cohesion مسلسل آبی ستون برقرار رکھتی ہے، جبکہ پانی اور زائلم کی دیواروں کے درمیان adhesion اس ستون کو مستحکم کرتی ہے۔ یہ کھنچاؤ ستون کے ساتھ نیچے تک منتقل ہو کر جڑوں سے پانی اوپر کھینچتا ہے۔ یہی TACT کی cohesion-tension وضاحت ہے۔",
               "rubric": [
-                "مراحل کی درست ترتیب (2 نمبر)",
-                "طریقۂ کار کی سائنسی وضاحت (2 نمبر)",
-                "درست اصطلاحات (1 نمبر)"
+                "پتوں سے ٹرانسپائریشن اور تبخیر (2 نمبر)",
+                "کھنچاؤ اور cohesion سے آبی ستون برقرار رہنا (2 نمبر)",
+                "adhesion/زائلم کی دیواروں کا کردار (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Form and Functions of Plants جي هڪ حياتياتي طريقي کي منطقي ترتيب سان بيان ڪريو.",
-              "modelAnswer": "ٽرانسپائريشن ٻوٽي جي هوائي حصن مان پاڻيءَ جو نقصان آهي. پنن مان بخار ٿيڻ زائلم ۾ ڇڪ پيدا ڪري ٿو، جيڪو پاڻي مٿي کڻي ٿو؛ ان کي TACT چئبو آهي. فلوئم کنڊ کي source کان sink تائين منتقل ڪري ٿو.",
+              "question": "زائلم ۾ پاڻي مٿي چڙهڻ واري TACT طريقي کي بيان ڪريو. ٽرانسپائريشن، cohesion ۽ adhesion جا ڪم واضح ڪريو.",
+              "modelAnswer": "پاڻي پنن جي mesophyll خلين جي آلن ڀتين مان بخار بڻجي نڪري ٿو ۽ گهڻو ڪري روزن وسيلي ٻاهر پکڙجي ٿو؛ ان کي ٽرانسپائريشن چئبو آهي. بخارجڻ سان پن جو water potential گهٽجي ٿو ۽ زائلم ۾ ڇڪ (منفي دٻاءُ) پيدا ٿئي ٿي. پاڻيءَ جي ماليڪيولن جي وچ ۾ cohesion مسلسل پاڻيءَ جو ٿنڀ برقرار رکي ٿي، جڏهن ته پاڻي ۽ زائلم جي ڀتين جي وچ ۾ adhesion ان ٿنڀ کي مضبوط ڪري ٿي. اها ڇڪ ٿنڀ وسيلي هيٺ منتقل ٿي پاڙن مان پاڻي مٿي ڇڪي ٿي. اها TACT جي cohesion-tension وضاحت آهي.",
               "rubric": [
-                "مرحلن جي صحيح ترتيب (2 مارڪون)",
-                "طريقي جي سائنسي وضاحت (2 مارڪون)",
-                "صحيح اصطلاحون (1 مارڪ)"
+                "پنن مان ٽرانسپائريشن ۽ بخارجڻ (2 مارڪون)",
+                "ڇڪ ۽ cohesion سان پاڻيءَ جو ٿنڀ برقرار رهڻ (2 مارڪون)",
+                "adhesion/زائلم جي ڀتين جو ڪم (1 مارڪ)"
               ]
             }
           }
@@ -648,33 +651,33 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the structure, function and significance of the major systems or groups covered in Form and Functions of Plants, using examples.",
-          "modelAnswer": "Plants require macronutrients such as nitrogen, phosphorus, potassium, calcium, magnesium and sulfur, and micronutrients such as iron, zinc, copper, manganese, boron, molybdenum, chlorine and nickel. Nitrogen supports amino acids and nucleic acids; magnesium is central to chlorophyll. Carnivorous plants supplement mineral nutrition by digesting prey. Stomata regulate gas exchange and water loss; palisade mesophyll is rich in chloroplasts and is a major photosynthetic tissue.\n\nXylem vessels and tracheids conduct water and mineral ions; fibres provide support. Phloem sieve-tube elements and companion cells transport sugars and other organic solutes. Water moves down a water-potential gradient. Root uptake involves osmosis and pathways through cell walls (apoplast), cytoplasm (symplast) or vacuoles. The Casparian strip in the endodermis helps regulate entry into the vascular cylinder.\n\nTranspiration is water loss from aerial plant surfaces, mainly through stomata. Evaporation from mesophyll creates tension that pulls a continuous water column upward in xylem: transpiration, adhesion, cohesion and tension (TACT). Stomatal opening depends on guard-cell turgor and ion movement. Sugars move in phloem from sources, such as mature leaves, to sinks, such as roots, fruits and growing tissues, through pressure-flow mechanisms.\n\nOsmotic adjustment helps plant cells maintain water balance. In hypotonic surroundings cells gain water and become turgid; in hypertonic surroundings they lose water and may plasmolyse. Hydrophytes, mesophytes and xerophytes show different adaptations to water availability; halophytes tolerate high salinity. Turgor supports herbaceous plants. Collenchyma provides flexible support; sclerenchyma provides strong support. Plants also respond to heat and cold through structural and physiological adjustments.",
+          "question": "Explain the movement of water from soil into a leaf and the movement of sugars from a source to a sink. Include root absorption pathways, the Casparian strip, TACT and the pressure-flow explanation of phloem transport.",
+          "modelAnswer": "Water enters root hair cells by osmosis when the soil solution has a higher water potential than the cell sap. It can move across the root through the apoplast (cell walls), symplast (cytoplasm connected by plasmodesmata) or vacuolar pathway. At the endodermis, the Casparian strip blocks the apoplastic route and forces water and ions to cross selectively controlled membranes before entering the vascular cylinder. Xylem vessels and tracheids then conduct water upward. Transpiration from leaf surfaces creates tension; cohesion between water molecules and adhesion to xylem walls help maintain a continuous column, which is pulled upward by the cohesion-tension mechanism (TACT).\n\nIn phloem transport, sugars are loaded into sieve tubes at sources such as mature leaves. Loading lowers water potential, so water enters from adjacent xylem by osmosis and increases hydrostatic pressure. At sinks such as roots, fruits and growing tissues, sugars are unloaded or used/stored; water potential rises and water can leave the phloem. This pressure difference drives mass flow from source to sink. Different sieve tubes may carry materials in different directions at the same time.",
           "rubric": [
-            "Accurate coverage of core concepts (4 marks)",
-            "Explanation of structure-function relationships (3 marks)",
-            "Relevant examples and applications (2 marks)",
-            "Organisation and terminology (1 mark)"
+            "Root hair uptake and water-potential/osmosis principle (2 marks)",
+            "Apoplast, symplast/vacuolar pathways and Casparian strip (2 marks)",
+            "Xylem ascent by transpiration, cohesion and adhesion (3 marks)",
+            "Phloem source-sink loading, pressure difference and mass flow (3 marks)"
           ],
           "translations": {
             "ur": {
-              "question": "Form and Functions of Plants میں شامل اہم نظاموں یا گروہوں کی ساخت، افعال اور اہمیت مثالوں کے ساتھ بیان کریں۔",
-              "modelAnswer": "پودوں کو نائٹروجن، فاسفورس، پوٹاشیم، کیلشیم، میگنیشیم اور سلفر جیسے بڑے غذائی عناصر اور آئرن و زنک جیسے خرد عناصر درکار ہوتے ہیں۔ نائٹروجن پروٹین اور نیوکلیک ایسڈ، میگنیشیم کلوروفل کے لیے ضروری ہے۔ روزن گیسوں کے تبادلے اور پانی کے ضیاع کو کنٹرول کرتے ہیں۔\n\nزائلم کے vessels اور tracheids پانی اور معدنی آئن منتقل کرتے ہیں، جبکہ فلوئم کے sieve tubes اور companion cells شکر منتقل کرتے ہیں۔ پانی water potential کے فرق کے مطابق حرکت کرتا ہے۔ جڑ میں apoplast، symplast اور vacuolar راستے ہوتے ہیں۔\n\nٹرانسپائریشن پودے کے ہوائی حصوں سے پانی کا ضیاع ہے۔ پتوں سے تبخیر زائلم میں کھنچاؤ پیدا کرتی ہے جو پانی کو اوپر کھینچتا ہے؛ اسے TACT کہتے ہیں۔ فلوئم شکر کو source سے sink تک منتقل کرتا ہے۔\n\nاوسموٹک ایڈجسٹمنٹ پودوں کے خلیوں میں پانی کا توازن برقرار رکھتی ہے۔ hypotonic ماحول میں خلیہ پانی لے کر turgid ہوتا ہے جبکہ hypertonic ماحول میں پانی کھو سکتا ہے۔ hydrophytes، mesophytes، xerophytes اور halophytes مختلف ماحول سے مطابقت رکھتے ہیں۔",
+              "question": "مٹی سے پتے تک پانی کی حرکت اور source سے sink تک شکر کی منتقلی بیان کریں۔ جڑ میں جذب کے راستے، Casparian strip، TACT اور فلوئم کی pressure-flow وضاحت شامل کریں۔",
+              "modelAnswer": "جب مٹی کے محلول کا آبی پوٹینشل جڑ کے بال دار خلیے کے رس سے زیادہ ہو تو پانی اوسموسس کے ذریعے اندر داخل ہوتا ہے۔ جڑ میں پانی apoplast (خلوی دیواروں)، symplast (پلازم ڈیسماٹا سے جڑے سائٹوپلازم) یا vacuolar راستے سے حرکت کر سکتا ہے۔ endodermis میں Casparian strip apoplast کا راستہ روکتی ہے اور پانی و آئنز کو وعائی سلنڈر میں داخل ہونے سے پہلے منتخب جھلیوں سے گزارتی ہے۔ اس کے بعد زائلم کے vessels اور tracheids پانی کو اوپر لے جاتے ہیں۔ پتوں سے ٹرانسپائریشن کھنچاؤ پیدا کرتی ہے؛ پانی کے سالمات کی cohesion اور زائلم کی دیواروں سے adhesion مسلسل آبی ستون برقرار رکھتی ہیں، جسے cohesion-tension یا TACT طریقہ بیان کرتا ہے۔\n\nفلوئم میں شکر بالغ پتوں جیسے sources پر sieve tubes میں داخل کی جاتی ہے۔ شکر کی loading سے آبی پوٹینشل کم ہوتا ہے، اس لیے ملحقہ زائلم سے پانی اوسموسس کے ذریعے فلوئم میں آتا ہے اور ہائیڈروسٹیٹک دباؤ بڑھاتا ہے۔ جڑوں، پھلوں اور بڑھتے ہوئے حصوں جیسے sinks پر شکر خارج، استعمال یا ذخیرہ ہوتی ہے؛ آبی پوٹینشل بڑھتا ہے اور پانی فلوئم سے باہر جا سکتا ہے۔ دباؤ کا یہ فرق source سے sink تک بڑے پیمانے پر بہاؤ چلاتا ہے۔ مختلف sieve tubes ایک ہی وقت میں مختلف سمتوں میں مواد لے جا سکتی ہیں۔",
               "rubric": [
-                "بنیادی تصورات کی درست وضاحت (4 نمبر)",
-                "ساخت اور فعل کا تعلق (3 نمبر)",
-                "متعلقہ مثالیں اور اطلاقات (2 نمبر)",
-                "ترتیب اور اصطلاحات (1 نمبر)"
+                "جڑ کے بال دار خلیے میں جذب اور آبی پوٹینشل/اوسموسس (2 نمبر)",
+                "apoplast، symplast/vacuolar راستے اور Casparian strip (2 نمبر)",
+                "ٹرانسپائریشن، cohesion اور adhesion سے زائلم میں پانی کا اوپر جانا (3 نمبر)",
+                "فلوئم میں source-sink loading، دباؤ کا فرق اور mass flow (3 نمبر)"
               ]
             },
             "sd": {
-              "question": "Form and Functions of Plants ۾ شامل اهم نظامن يا گروهن جي بناوت، ڪم ۽ اهميت مثالن سان بيان ڪريو.",
-              "modelAnswer": "ٻوٽن کي نائٽروجن، فاسفورس، پوٽاشيم، ڪيلشيم، ميگنيشيم ۽ سلفر جهڙا وڏا غذائي جزا ۽ لوهه ۽ زنڪ جهڙا ننڍا جزا گهرجن. نائٽروجن پروٽين ۽ نيوڪليڪ ايسڊ، ميگنيشيم ڪلوروفل لاءِ ضروري آهي. روزن گئسن جي مٽاسٽا ۽ پاڻيءَ جي نقصان کي ڪنٽرول ڪن ٿا.\n\nزائلم جا vessels ۽ tracheids پاڻي ۽ معدني آئن کڻن ٿا، جڏهن ته فلوئم جا sieve tubes ۽ companion cells کنڊ منتقل ڪن ٿا. پاڻي water potential جي فرق موجب هلي ٿو. پاڙ ۾ apoplast، symplast ۽ vacuolar رستا هوندا آهن.\n\nٽرانسپائريشن ٻوٽي جي هوائي حصن مان پاڻيءَ جو نقصان آهي. پنن مان بخار ٿيڻ زائلم ۾ ڇڪ پيدا ڪري ٿو، جيڪو پاڻي مٿي کڻي ٿو؛ ان کي TACT چئبو آهي. فلوئم کنڊ کي source کان sink تائين منتقل ڪري ٿو.\n\nاوسموٽڪ ايڊجسٽمينٽ ٻوٽن جي خلين ۾ پاڻيءَ جو توازن برقرار رکي ٿي. hypotonic ماحول ۾ خليو پاڻي وٺي turgid ٿئي ٿو، جڏهن ته hypertonic ماحول ۾ پاڻي وڃائي سگهي ٿو. hydrophytes، mesophytes، xerophytes ۽ halophytes مختلف ماحول سان ٺهڪندڙ آهن.",
+              "question": "مٽيءَ مان پن تائين پاڻيءَ جي حرڪت ۽ source کان sink تائين کنڊ جي منتقلي بيان ڪريو. پاڙ ۾ جذب جا رستا، Casparian strip، TACT ۽ فلوئم جي pressure-flow وضاحت شامل ڪريو.",
+              "modelAnswer": "جڏهن مٽيءَ جي محلول جو water potential پاڙ جي وار واري خليي جي رس کان وڌيڪ هوندو آهي ته پاڻي اوسموسس وسيلي اندر اچي ٿو. پاڙ ۾ پاڻي apoplast (خلوي ڀتيون)، symplast (plasmodesmata سان ڳنڍيل cytoplasm) يا vacuolar رستي سان هلي سگهي ٿو. endodermis ۾ Casparian strip apoplast وارو رستو روڪي ٿي ۽ پاڻي ۽ آئنن کي vascular cylinder ۾ داخل ٿيڻ کان اڳ چونڊيل جھلين مان گذرڻ تي مجبور ڪري ٿي. پوءِ زائلم جا vessels ۽ tracheids پاڻي مٿي کڻن ٿا. پنن مان ٽرانسپائريشن ڇڪ پيدا ڪري ٿي؛ پاڻيءَ جي ماليڪيولن جي cohesion ۽ زائلم جي ڀتين سان adhesion مسلسل پاڻيءَ جو ٿنڀ برقرار رکن ٿيون، جنهن کي cohesion-tension يا TACT طريقو بيان ڪري ٿو.\n\nفلوئم ۾ کنڊ بالغ پنن جهڙن sources تي sieve tubes ۾ داخل ڪئي وڃي ٿي. کنڊ جي loading سان water potential گهٽجي ٿو، تنهنڪري ڀر واري زائلم مان پاڻي اوسموسس وسيلي فلوئم ۾ اچي ٿو ۽ hydrostatic pressure وڌائي ٿو. پاڙن، ڦرن ۽ وڌندڙ حصن جهڙن sinks تي کنڊ لاٿي، استعمال يا ذخيرو ڪئي وڃي ٿي؛ water potential وڌي ٿو ۽ پاڻي فلوئم مان ٻاهر وڃي سگهي ٿو. دٻاءَ جو اهو فرق source کان sink تائين mass flow هلائي ٿو. مختلف sieve tubes هڪ ئي وقت مختلف رخن ۾ مادا کڻي سگهن ٿيون.",
               "rubric": [
-                "بنيادي تصورن جي صحيح وضاحت (4 مارڪون)",
-                "بناوت ۽ ڪم جو لاڳاپو (3 مارڪون)",
-                "لاڳاپيل مثال ۽ استعمال (2 مارڪون)",
-                "ترتيب ۽ اصطلاحون (1 مارڪ)"
+                "پاڙ جي وار واري خليي ۾ جذب ۽ water potential/اوسموسس (2 مارڪون)",
+                "apoplast، symplast/vacuolar رستا ۽ Casparian strip (2 مارڪون)",
+                "ٽرانسپائريشن، cohesion ۽ adhesion سان زائلم ۾ پاڻي مٿي وڃڻ (3 مارڪون)",
+                "فلوئم ۾ source-sink loading، دٻاءَ جو فرق ۽ mass flow (3 مارڪون)"
               ]
             }
           }
@@ -682,38 +685,49 @@
         {
           "type": "erq",
           "marks": 10,
-          "question": "Evaluate the biological importance, applications and limitations of the concepts in Form and Functions of Plants.",
-          "modelAnswer": "Xylem vessels and tracheids conduct water and mineral ions; fibres provide support. Phloem sieve-tube elements and companion cells transport sugars and other organic solutes. Water moves down a water-potential gradient. Root uptake involves osmosis and pathways through cell walls (apoplast), cytoplasm (symplast) or vacuoles. The Casparian strip in the endodermis helps regulate entry into the vascular cylinder.\n\nTranspiration is water loss from aerial plant surfaces, mainly through stomata. Evaporation from mesophyll creates tension that pulls a continuous water column upward in xylem: transpiration, adhesion, cohesion and tension (TACT). Stomatal opening depends on guard-cell turgor and ion movement. Sugars move in phloem from sources, such as mature leaves, to sinks, such as roots, fruits and growing tissues, through pressure-flow mechanisms.\n\nOsmotic adjustment helps plant cells maintain water balance. In hypotonic surroundings cells gain water and become turgid; in hypertonic surroundings they lose water and may plasmolyse. Hydrophytes, mesophytes and xerophytes show different adaptations to water availability; halophytes tolerate high salinity. Turgor supports herbaceous plants. Collenchyma provides flexible support; sclerenchyma provides strong support. Plants also respond to heat and cold through structural and physiological adjustments.\n\nPrimary growth increases length through apical meristems; secondary growth increases girth through vascular and cork cambia. Annual rings reflect seasonal differences in secondary xylem. Auxin promotes cell elongation and apical dominance; gibberellins promote stem elongation and seed germination; cytokinins promote cell division; abscisic acid supports stress responses and dormancy; ethylene promotes fruit ripening. Tropisms are directional growth responses: phototropism to light, gravitropism to gravity, thigmotropism to touch and chemotropism to chemicals.",
+          "question": "Discuss how plants maintain water balance, provide mechanical support and regulate growth. In your answer, compare water-potential effects in hypotonic and hypertonic conditions, relate plant forms to water availability, distinguish collenchyma from sclerenchyma, and explain the roles of major plant hormones and tropisms.",
+          "modelAnswer": "Water moves by osmosis down a water-potential gradient. In a hypotonic environment, water enters a plant cell and the vacuole expands; turgor pressure develops as the cell wall resists expansion. In a hypertonic environment, water leaves the cell and the protoplast may shrink away from the wall (plasmolysis). Hydrophytes are adapted to abundant water, mesophytes to moderate water availability, xerophytes to dry conditions (for example, reduced leaf area or thick cuticles), and halophytes tolerate high salinity. Turgor supports soft plant organs. Collenchyma has living cells with unevenly thickened walls and provides flexible support in growing organs; sclerenchyma has thick, usually lignified walls and provides stronger rigid support.\n\nApical meristems drive primary growth in length, while vascular and cork cambia contribute to secondary growth in girth. Auxin promotes cell elongation and apical dominance; gibberellins promote stem elongation and seed germination; cytokinins promote cell division; abscisic acid contributes to stomatal closure during water stress and seed dormancy; ethylene promotes fruit ripening and participates in senescence. Tropisms are directional growth responses: shoots commonly show positive phototropism towards light, roots often show positive gravitropism towards gravity, tendrils show thigmotropism in response to touch, and pollen tubes can show chemotropic growth towards ovules.",
           "rubric": [
-            "Scientific accuracy and depth (4 marks)",
-            "Evaluation of significance and limitations (3 marks)",
-            "Examples or real-world applications (2 marks)",
-            "Clear structure (1 mark)"
+            "Water potential, turgor and plasmolysis in hypotonic/hypertonic conditions (2 marks)",
+            "Hydrophyte, mesophyte, xerophyte and halophyte adaptations (2 marks)",
+            "Collenchyma vs sclerenchyma and support (2 marks)",
+            "Growth meristems and major hormone functions (3 marks)",
+            "One or more correct tropism examples (1 mark)"
           ],
           "translations": {
             "ur": {
-              "question": "Form and Functions of Plants کے تصورات کی حیاتیاتی اہمیت، اطلاقات اور حدود کا جائزہ لیں۔",
-              "modelAnswer": "زائلم کے vessels اور tracheids پانی اور معدنی آئن منتقل کرتے ہیں، جبکہ فلوئم کے sieve tubes اور companion cells شکر منتقل کرتے ہیں۔ پانی water potential کے فرق کے مطابق حرکت کرتا ہے۔ جڑ میں apoplast، symplast اور vacuolar راستے ہوتے ہیں۔\n\nٹرانسپائریشن پودے کے ہوائی حصوں سے پانی کا ضیاع ہے۔ پتوں سے تبخیر زائلم میں کھنچاؤ پیدا کرتی ہے جو پانی کو اوپر کھینچتا ہے؛ اسے TACT کہتے ہیں۔ فلوئم شکر کو source سے sink تک منتقل کرتا ہے۔\n\nاوسموٹک ایڈجسٹمنٹ پودوں کے خلیوں میں پانی کا توازن برقرار رکھتی ہے۔ hypotonic ماحول میں خلیہ پانی لے کر turgid ہوتا ہے جبکہ hypertonic ماحول میں پانی کھو سکتا ہے۔ hydrophytes، mesophytes، xerophytes اور halophytes مختلف ماحول سے مطابقت رکھتے ہیں۔\n\nابتدائی نشوونما apical meristem سے لمبائی بڑھاتی ہے، جبکہ ثانوی نشوونما cambium سے موٹائی بڑھاتی ہے۔ آکسن خلیاتی لمبائی اور apical dominance، gibberellin بیج کے اگاؤ، cytokinin تقسیم، ABA دباؤ اور ethylene پھل پکنے میں مدد دیتا ہے۔",
+              "question": "وضاحت کریں کہ پودے پانی کا توازن کیسے برقرار رکھتے، میکانی سہارا کیسے حاصل کرتے اور نشوونما کو کیسے منظم کرتے ہیں۔ ہائپوٹونک اور ہائپرٹونک حالات میں آبی پوٹینشل کے اثرات، پانی کی دستیابی کے مطابق پودوں کی اقسام، کولینکائما اور اسکلیرنکائما کا فرق، اور اہم ہارمونز و ٹروپزم کے کردار بیان کریں۔",
+              "modelAnswer": "پانی آبی پوٹینشل کے فرق کے مطابق اوسموسس سے حرکت کرتا ہے۔ ہائپوٹونک ماحول میں پانی پودے کے خلیے میں داخل ہوتا ہے اور ویکیول پھیلتا ہے؛ خلوی دیوار کے پھیلاؤ کو روکنے سے turgor pressure پیدا ہوتا ہے۔ ہائپرٹونک ماحول میں پانی خلیے سے باہر نکلتا ہے اور پروٹوپلاسٹ دیوار سے سکڑ کر الگ ہو سکتا ہے، جسے plasmolysis کہتے ہیں۔ Hydrophytes زیادہ پانی، mesophytes معتدل پانی، xerophytes خشک حالات (مثلاً کم پتوں کا رقبہ یا موٹی cuticle) اور halophytes زیادہ نمکیات کے مطابق ڈھلے ہوتے ہیں۔ turgor نرم پودوں کے حصوں کو سہارا دیتا ہے۔ کولینکائما کے زندہ خلیوں کی دیواریں غیر یکساں موٹی ہوتی ہیں اور بڑھتے ہوئے حصوں کو لچک دار سہارا دیتی ہیں؛ اسکلیرنکائما کی دیواریں موٹی اور عموماً lignin والی ہوتی ہیں اور مضبوط سخت سہارا دیتی ہیں۔\n\nApical meristems لمبائی میں ابتدائی نشوونما کرتے ہیں، جبکہ vascular اور cork cambia موٹائی میں ثانوی نشوونما میں حصہ لیتے ہیں۔ آکسن خلیاتی لمبائی اور apical dominance، gibberellins تنے کی لمبائی اور بیج کے اگاؤ، cytokinins خلوی تقسیم، abscisic acid پانی کی کمی میں روزن بند کرنے اور بیج کی dormancy، جبکہ ethylene پھل پکنے اور بڑھاپے کے عمل میں مدد دیتا ہے۔ Tropisms سمت دار نشوونما کے ردِعمل ہیں: ٹہنیاں عموماً روشنی کی طرف مثبت phototropism، جڑیں کششِ ثقل کی طرف مثبت gravitropism، بیلیں چھونے پر thigmotropism اور pollen tubes بیضوں کی طرف chemotropic نشوونما دکھا سکتی ہیں۔",
               "rubric": [
-                "سائنسی درستگی اور گہرائی (4 نمبر)",
-                "اہمیت اور حدود کا جائزہ (3 نمبر)",
-                "مثالیں یا عملی اطلاقات (2 نمبر)",
-                "واضح ترتیب (1 نمبر)"
+                "ہائپوٹونک/ہائپرٹونک حالات میں آبی پوٹینشل، turgor اور plasmolysis (2 نمبر)",
+                "Hydrophytes، mesophytes، xerophytes اور halophytes کی موافقتیں (2 نمبر)",
+                "کولینکائما اور اسکلیرنکائما کا فرق اور سہارا (2 نمبر)",
+                "meristems اور اہم ہارمونز کے افعال (3 نمبر)",
+                "ٹروپزم کی ایک یا زیادہ درست مثالیں (1 نمبر)"
               ]
             },
             "sd": {
-              "question": "Form and Functions of Plants جي تصورن جي حياتياتي اهميت، استعمالن ۽ حدن جو جائزو وٺو.",
-              "modelAnswer": "زائلم جا vessels ۽ tracheids پاڻي ۽ معدني آئن کڻن ٿا، جڏهن ته فلوئم جا sieve tubes ۽ companion cells کنڊ منتقل ڪن ٿا. پاڻي water potential جي فرق موجب هلي ٿو. پاڙ ۾ apoplast، symplast ۽ vacuolar رستا هوندا آهن.\n\nٽرانسپائريشن ٻوٽي جي هوائي حصن مان پاڻيءَ جو نقصان آهي. پنن مان بخار ٿيڻ زائلم ۾ ڇڪ پيدا ڪري ٿو، جيڪو پاڻي مٿي کڻي ٿو؛ ان کي TACT چئبو آهي. فلوئم کنڊ کي source کان sink تائين منتقل ڪري ٿو.\n\nاوسموٽڪ ايڊجسٽمينٽ ٻوٽن جي خلين ۾ پاڻيءَ جو توازن برقرار رکي ٿي. hypotonic ماحول ۾ خليو پاڻي وٺي turgid ٿئي ٿو، جڏهن ته hypertonic ماحول ۾ پاڻي وڃائي سگهي ٿو. hydrophytes، mesophytes، xerophytes ۽ halophytes مختلف ماحول سان ٺهڪندڙ آهن.\n\nابتدائي واڌ apical meristem سان ڊيگهه وڌائي ٿي، جڏهن ته ثانوي واڌ cambium سان ٿولهه وڌائي ٿي. آڪسن خلوي ڊيگهه ۽ apical dominance، gibberellin ٻج جي اڀرڻ، cytokinin ورهاست، ABA دٻاءَ ۽ ethylene ڦر پچڻ ۾ مدد ڪري ٿو.",
+              "question": "وضاحت ڪريو ته ٻوٽا پاڻيءَ جو توازن ڪيئن برقرار رکن ٿا، مشيني سهارو ڪيئن حاصل ڪن ٿا ۽ واڌ کي ڪيئن ڪنٽرول ڪن ٿا. hypotonic ۽ hypertonic حالتن ۾ water potential جا اثر، پاڻيءَ جي دستيابي موجب ٻوٽن جا قسم، ڪولينڪائما ۽ اسڪليرنڪائما جو فرق، ۽ اهم هارمونن ۽ tropisms جا ڪم بيان ڪريو.",
+              "modelAnswer": "پاڻي water potential جي فرق موجب اوسموسس وسيلي هلي ٿو. hypotonic ماحول ۾ پاڻي ٻوٽي جي خليي اندر اچي ٿو ۽ ويڪيول وڌي ٿو؛ خلوي ڀت جي مزاحمت سبب turgor pressure پيدا ٿئي ٿو. hypertonic ماحول ۾ پاڻي خليي مان ٻاهر نڪري ٿو ۽ protoplast ڀت کان سُڪي الڳ ٿي سگهي ٿو، جنهن کي plasmolysis چئبو آهي. Hydrophytes گهڻي پاڻي، mesophytes وچولي پاڻي، xerophytes خشڪ حالتن (مثال طور گهٽ پنن وارو ايراضي يا ٿلهي cuticle) ۽ halophytes گهڻي لوڻ سان ٺهڪندڙ آهن. turgor نرم ٻوٽن جي حصن کي سهارو ڏئي ٿو. ڪولينڪائما جي زنده خلين جون ڀتيون اڻبرابر ٿلهيون هونديون آهن ۽ وڌندڙ حصن کي لچڪدار سهارو ڏين ٿيون؛ اسڪليرنڪائما جون ڀتيون ٿلهيون ۽ عام طور lignin واريون هونديون آهن ۽ مضبوط سخت سهارو ڏين ٿيون.\n\nApical meristems ڊيگهه ۾ primary growth ڪن ٿا، جڏهن ته vascular ۽ cork cambia ٿولهه ۾ secondary growth ۾ حصو وٺن ٿا. آڪسن خلوي ڊيگهه ۽ apical dominance، gibberellins ٽاريءَ جي ڊيگهه ۽ ٻج جي اڀرڻ، cytokinins خلوي ورهاست، abscisic acid پاڻيءَ جي کوٽ ۾ روزن بند ڪرڻ ۽ ٻج جي dormancy، جڏهن ته ethylene ڦر پچڻ ۽ پوڙهائپ ۾ مدد ڪري ٿو. Tropisms رخ واري واڌ جا ردعمل آهن: ٽاريون عام طور روشنيءَ ڏانهن مثبت phototropism، پاڙون ڪشش ثقل ڏانهن مثبت gravitropism، ولون ڇهڻ جي جواب ۾ thigmotropism ۽ pollen tubes اوول ڏانهن chemotropic واڌ ڏيکاري سگهن ٿيون.",
               "rubric": [
-                "سائنسي درستگي ۽ گهرائي (4 مارڪون)",
-                "اهميت ۽ حدن جو جائزو (3 مارڪون)",
-                "مثالون يا عملي استعمال (2 مارڪون)",
-                "واضح ترتيب (1 مارڪ)"
+                "hypotonic/hypertonic حالتن ۾ water potential، turgor ۽ plasmolysis (2 مارڪون)",
+                "Hydrophytes، mesophytes، xerophytes ۽ halophytes جون موافقتون (2 مارڪون)",
+                "ڪولينڪائما ۽ اسڪليرنڪائما جو فرق ۽ سهارو (2 مارڪون)",
+                "meristems ۽ اهم هارمونن جا ڪم (3 مارڪون)",
+                "tropism جون هڪ يا وڌيڪ صحيح مثالون (1 مارڪ)"
               ]
             }
           }
         }
       ]
+    }
+  ],
+  "curriculumAlignment": "DCAR Sindh Biology Curriculum 2024, Grade XI, Chapter 10: Form and Functions of Plants (20 periods). Package coverage includes mineral nutrition and stomatal gas exchange; xylem, phloem and water potential; transpiration, TACT and translocation; plant water balance, support and adaptation; growth, hormones and tropisms. Detailed item-to-SLO mapping and lesson-depth review remain pending.",
+  "sourceReferences": [
+    {
+      "title": "Curriculum of Biology for Sindh Grades IX–XII (2024), DCAR",
+      "url": "https://www.dcar.gos.pk/Sindh-Curriculum/Biology_Curriculum_19_August_2024_with_Notification%5B2%5D.pdf",
+      "note": "Primary provincial curriculum reference for Grade XI Chapter 10: Form and Functions of Plants; use the official chapter outcomes and period allocation for future item-level alignment."
     }
   ]
 }
