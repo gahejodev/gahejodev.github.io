@@ -73,3 +73,15 @@
 - **Files changed:** `zeeroz-academy/index.html`, `home-language.js`, `catalog.html`, `student-dashboard.html`, `student-dashboard.js`, `video-library.html`, `video-library.js`, and `scripts/validate_catalog_accessibility.cjs`.
 
 - **Final publication verification:** Validation and deployment both passed in [GitHub Actions run 46232917561](https://github.com/gahejodev/zeeroz-academy-source/actions/runs/46232917561). The public Pages mirror was checked for all seven changed Academy UI / language files plus this log; every compared source/public blob SHA matched. This confirms publication to the public Pages repository; interactive browser and physical Android testing are still pending.
+
+
+## 2026-12-12 — Public chapter SEO and Video Studio audit
+
+- **Product:** Zeeroz Academy website + ZEEROZ AI STUDIO.
+- **Opportunity:** Continue Phase 4–6 SEO/chapter-preview work while checking the real Studio project and protecting existing media workflows.
+- **Evidence inspected:** `chapter.html`, `catalog.html`, `public-preview.js`, `scripts/validate_seo_public_pages.cjs`, root and Academy sitemap/robots files, homepage visual modules, `zeeroz-ai-studio/index.html` and `zeeroz-ai-studio/video-studio.js`.
+- **Findings:** Dynamic chapter overview has language switching, catalogue navigation, generated title/description/canonical/OG URL, lesson-topic and assessment counts, and a student-login route while describing the public page as an outline. SEO validator covers 12 curated public pages, 14 private/noindex pages, sitemap structure, schema and catalogue links. Current Academy sitemap contains 104 URLs, including 78 chapter query routes. Full browser HTTP/crawl and mobile-device verification remain unavailable in this run.
+- **Studio architecture:** Standalone static HTML/CSS/JS application in `zeeroz-ai-studio/`; local browser media handling with Firebase modules for authenticated publishing. Existing voice preview URL cleanup and export cancellation/performance validation remain in place. No new Studio code change was justified by this source-only audit.
+- **Free-resource check:** Existing browser-native HTML/CSS/JS/SVG and GitHub Actions workflows are used; no new library or hosted API integrated. No licence/quota/card/billing dependency introduced.
+- **Tests/deployment:** Latest prior public deployment run 48928828474 succeeded, including the SEO validation and Studio export/performance steps. New Biology XI Chapter 8 v4 commit batch is now running its own validation/deploy/sync workflows; verify those separately. Public Pages URL fetch failed in the available browser tool, so no real rendered-page claim is made.
+- **Next:** Verify the v4 curriculum deployment/sync; finish chapter overview sitemap completeness and test actual chapter query routes in a browser; then run a real low-end Android pass through Studio preview/export and the Academy hero demos.
