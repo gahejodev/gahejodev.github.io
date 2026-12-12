@@ -2,7 +2,7 @@
   "id": "veterinary-recruitment-exam-bank-pakistan",
   "title": "Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank",
   "description": "An 81-question original practice bank with separate SPSC and FPSC test-pattern guidance, professional veterinary science, livestock and One Health, English, arithmetic and interview practice. Not an official past-paper collection.",
-  "version": "8",
+  "version": "9",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "SPSC and FPSC official published recruitment syllabi",
@@ -71,24 +71,24 @@
           "explanation": "The cited SPSC notice assigns 60% to professional/academic knowledge; this figure is specific to the stated 2025 posts. Correct option: A — 60%.",
           "translations": {
             "ur": {
-              "question": "The SPSC 2025 syllabus specifies Professional/Academic 60%.",
+              "question": "مذکورہ SPSC 2025 کے ویٹرنری آفیسر/ریسرچ آفیسر نصاب میں پیشہ ورانہ/تعلیمی حصے کا تناسب کتنا ہے؟",
               "options": {
-                "A": "60%",
-                "B": "40%",
-                "C": "80%",
-                "D": "100%"
+                "A": "60 فیصد",
+                "B": "40 فیصد",
+                "C": "80 فیصد",
+                "D": "100 فیصد"
               },
-              "explanation": "مذکورہ SPSC نوٹس میں پیشہ ورانہ/تعلیمی علم کے لیے 60 فیصد مقرر ہے؛ یہ شرح انہی 2025 کی آسامیوں سے متعلق ہے۔ درست جواب: A — 60%۔"
+              "explanation": "مذکورہ SPSC نوٹس میں پیشہ ورانہ/تعلیمی علم کے لیے 60 فیصد مقرر ہے۔ یہ شرح صرف بیان کردہ 2025 کی آسامیوں سے متعلق ہے۔ درست جواب: A — 60 فیصد۔"
             },
             "sd": {
-              "question": "SPSC کے 2025 ویٹرنری آفیسر نصاب میں Professional/Academic کا حصہ کتنا ہے؟",
+              "question": "ذڪر ڪيل SPSC 2025 جي ويٽرنري آفيسر/ريسرچ آفيسر نصاب ۾ پيشورانه/تعليمي حصي جو تناسب ڪيترو آهي؟",
               "options": {
-                "A": "60%",
-                "B": "40%",
-                "C": "80%",
-                "D": "100%"
+                "A": "60 سيڪڙو",
+                "B": "40 سيڪڙو",
+                "C": "80 سيڪڙو",
+                "D": "100 سيڪڙو"
               },
-              "explanation": "ذڪر ڪيل SPSC نوٽيس ۾ پيشورانه/تعليمي ڄاڻ لاءِ 60 سيڪڙو مقرر آهي؛ اها شرح انهن 2025 وارين آسامين لاءِ آهي۔ صحيح جواب: A — 60%۔"
+              "explanation": "ذڪر ڪيل SPSC نوٽيس ۾ پيشورانه/تعليمي ڄاڻ لاءِ 60 سيڪڙو مقرر آهي. اها شرح رڳو ڄاڻايل 2025 وارين آسامين لاءِ آهي. صحيح جواب: A — 60 سيڪڙو۔"
             }
           },
           "topic": "1 Syllabus and subject knowledge"
@@ -105,24 +105,24 @@
           "explanation": "English carries 20% in the cited SPSC breakdown, so 20%—not the other listed values—is correct. Correct option: B — 20%.",
           "translations": {
             "ur": {
-              "question": "The published SPSC breakdown assigns 20% to English.",
+              "question": "مذکورہ SPSC 2025 اسکیم میں انگریزی کے لیے کتنے فیصد نمبر مختص ہیں؟",
               "options": {
-                "A": "40%",
-                "B": "20%",
-                "C": "10%",
-                "D": "30%"
+                "A": "40 فیصد",
+                "B": "20 فیصد",
+                "C": "10 فیصد",
+                "D": "30 فیصد"
               },
-              "explanation": "مذکورہ SPSC تقسیم میں English کا حصہ 20 فیصد ہے، اس لیے یہی درست انتخاب ہے۔ درست جواب: B — 20%۔"
+              "explanation": "مذکورہ SPSC تقسیم میں انگریزی کا حصہ 20 فیصد ہے۔ درست جواب: B — 20 فیصد۔"
             },
             "sd": {
-              "question": "SPSC 2025 کے شائع شدہ خاکے میں English کا حصہ کتنا ہے؟",
+              "question": "ذڪر ڪيل SPSC 2025 اسڪيم ۾ انگريزي لاءِ ڪيترو سيڪڙو حصو رکيل آهي؟",
               "options": {
-                "A": "40%",
-                "B": "20%",
-                "C": "10%",
-                "D": "30%"
+                "A": "40 سيڪڙو",
+                "B": "20 سيڪڙو",
+                "C": "10 سيڪڙو",
+                "D": "30 سيڪڙو"
               },
-              "explanation": "ذڪر ڪيل SPSC ورهاست ۾ English جو حصو 20 سيڪڙو آهي، تنهنڪري اهو ئي صحيح جواب آهي۔ صحيح جواب: B — 20%۔"
+              "explanation": "ذڪر ڪيل SPSC ورهاست ۾ انگريزي جو حصو 20 سيڪڙو آهي. صحيح جواب: B — 20 سيڪڙو۔"
             }
           },
           "topic": "1 Syllabus and subject knowledge"
@@ -139,24 +139,24 @@
           "explanation": "The cited general section is weighted at 20%; the question refers to that published scheme. Correct option: C — 20%.",
           "translations": {
             "ur": {
-              "question": "The general knowledge and related section carries 20%.",
+              "question": "مذکورہ SPSC 2025 اسکیم میں عمومی معلومات اور متعلقہ حصے کا تناسب کتنا ہے؟",
               "options": {
-                "A": "25%",
-                "B": "40%",
-                "C": "20%",
-                "D": "15%"
+                "A": "25 فیصد",
+                "B": "40 فیصد",
+                "C": "20 فیصد",
+                "D": "15 فیصد"
               },
-              "explanation": "مذکورہ اسکیم میں عمومی حصے کا وزن 20 فیصد ہے؛ سوال اسی شائع شدہ تقسیم کے بارے میں ہے۔ درست جواب: C — 20%۔"
+              "explanation": "مذکورہ اسکیم میں عمومی حصے کا وزن 20 فیصد ہے۔ درست جواب: C — 20 فیصد۔"
             },
             "sd": {
-              "question": "SPSC 2025 میں عمومی معلومات اور متعلقہ حصے کا وزن کتنا ہے؟",
+              "question": "ذڪر ڪيل SPSC 2025 اسڪيم ۾ عام ڄاڻ ۽ لاڳاپيل حصي جو تناسب ڪيترو آهي؟",
               "options": {
-                "A": "25%",
-                "B": "40%",
-                "C": "20%",
-                "D": "15%"
+                "A": "25 سيڪڙو",
+                "B": "40 سيڪڙو",
+                "C": "20 سيڪڙو",
+                "D": "15 سيڪڙو"
               },
-              "explanation": "ذڪر ڪيل اسڪيم ۾ عام حصي جو وزن 20 سيڪڙو آهي؛ سوال انهيءَ شايع ٿيل ورهاست بابت آهي۔ صحيح جواب: C — 20%۔"
+              "explanation": "ذڪر ڪيل اسڪيم ۾ عام حصي جو وزن 20 سيڪڙو آهي. صحيح جواب: C — 20 سيڪڙو۔"
             }
           },
           "topic": "2 Preparation method and professional judgement"
@@ -173,24 +173,24 @@
           "explanation": "Only the current official notice and its post-specific syllabus define the requirements; older or unofficial material may not match. Correct option: D — The latest official post-specific advertisement and syllabus.",
           "translations": {
             "ur": {
-              "question": "The current official notice is authoritative for that vacancy.",
+              "question": "نئی مشتہر کردہ آسامی کے لیے نصاب کا تعین کس دستاویز سے ہونا چاہیے؟",
               "options": {
-                "A": "An old guide for a different post",
-                "B": "A social-media guess",
-                "C": "A coaching-centre poster alone",
-                "D": "The latest official post-specific advertisement and syllabus"
+                "A": "کسی دوسری آسامی کی پرانی رہنما کتاب",
+                "B": "سوشل میڈیا پر قیاس آرائی",
+                "C": "صرف کوچنگ سینٹر کا اشتہار",
+                "D": "تازہ سرکاری اشتہار اور اسی آسامی کا مخصوص نصاب"
               },
-              "explanation": "شرائط کا تعین صرف موجودہ سرکاری اشتہار اور اسی آسامی کے نصاب سے ہوتا ہے؛ پرانا یا غیر سرکاری مواد مختلف ہو سکتا ہے۔ درست جواب: D — The latest official post-specific advertisement and syllabus۔"
+              "explanation": "صرف موجودہ سرکاری نوٹس اور اسی آسامی کا مخصوص نصاب تقاضے طے کرتے ہیں؛ پرانا یا غیر سرکاری مواد مختلف ہو سکتا ہے۔ درست جواب: D — تازہ سرکاری اشتہار اور اسی آسامی کا مخصوص نصاب۔"
             },
             "sd": {
-              "question": "نئی آسامی کے لیے نصاب کس چیز سے طے ہونا چاہیے؟",
+              "question": "نئين اشتهار ڏنل آسامي لاءِ نصاب ڪهڙي دستاويز موجب طئي ڪرڻ گهرجي؟",
               "options": {
-                "A": "An old guide for a different post",
-                "B": "A social-media guess",
-                "C": "A coaching-centre poster alone",
-                "D": "The latest official post-specific advertisement and syllabus"
+                "A": "ڪنهن ٻي آسامي جي پراڻي رهنمائي واري ڪتاب",
+                "B": "سوشل ميڊيا تي اندازو",
+                "C": "رڳو ڪوچنگ سينٽر جو اشتهار",
+                "D": "تازو سرڪاري اشتهار ۽ انهيءَ آسامي جو مخصوص نصاب"
               },
-              "explanation": "شرطن جو تعين رڳو موجوده سرڪاري اشتهار ۽ انهيءَ آسامي جي نصاب سان ٿيندو؛ پراڻو يا غير سرڪاري مواد مختلف ٿي سگهي ٿو۔ صحيح جواب: D — The latest official post-specific advertisement and syllabus۔"
+              "explanation": "رڳو موجوده سرڪاري نوٽيس ۽ انهيءَ آسامي جو مخصوص نصاب گهرجون طئي ڪن ٿا؛ پراڻو يا غير سرڪاري مواد مختلف ٿي سگهي ٿو. صحيح جواب: D — تازو سرڪاري اشتهار ۽ انهيءَ آسامي جو مخصوص نصاب۔"
             }
           },
           "topic": "2 Preparation method and professional judgement"
@@ -207,24 +207,24 @@
           "explanation": "The cited FPSC notice specifies 20 marks for English and 80 for professional knowledge; this is not a universal pattern for every vacancy. Correct option: A — English 20 marks and Professional 80 marks.",
           "translations": {
             "ur": {
-              "question": "FPSC Combined Advertisement 1/2025 specifies English 20 and Professional 80.",
+              "question": "FPSC کے اشتہار 1/2025 میں ویٹرنری آفیسر کے ٹیسٹ کے نمبر کس طرح تقسیم تھے؟",
               "options": {
-                "A": "English 20 marks and Professional 80 marks",
-                "B": "English 50 and Professional 50",
-                "C": "English 20 and General Knowledge 80",
-                "D": "Professional 100 only"
+                "A": "انگریزی 20 نمبر، پیشہ ورانہ علم 80 نمبر",
+                "B": "انگریزی 50، پیشہ ورانہ علم 50",
+                "C": "انگریزی 20، عمومی معلومات 80",
+                "D": "صرف پیشہ ورانہ علم 100 نمبر"
               },
-              "explanation": "مذکورہ FPSC اشتہار میں English کے 20 اور پیشہ ورانہ علم کے 80 نمبر ہیں؛ یہ ہر آسامی کا مستقل اصول نہیں۔ درست جواب: A — English 20 marks and Professional 80 marks۔"
+              "explanation": "مذکورہ FPSC اشتہار میں انگریزی کے 20 اور پیشہ ورانہ علم کے 80 نمبر مقرر تھے۔ یہ ہر آسامی کے لیے مستقل اصول نہیں۔ درست جواب: A — انگریزی 20، پیشہ ورانہ علم 80۔"
             },
             "sd": {
-              "question": "FPSC اشتہار 1/2025 میں ویٹرنری آفیسر کے ٹیسٹ کی تقسیم کیا تھی؟",
+              "question": "FPSC جي اشتهار 1/2025 ۾ ويٽرنري آفيسر جي ٽيسٽ جا نمبر ڪيئن ورهايل هئا؟",
               "options": {
-                "A": "English 20 marks and Professional 80 marks",
-                "B": "English 50 and Professional 50",
-                "C": "English 20 and General Knowledge 80",
-                "D": "Professional 100 only"
+                "A": "انگريزي 20 نمبر، پيشورانه ڄاڻ 80 نمبر",
+                "B": "انگريزي 50، پيشورانه ڄاڻ 50",
+                "C": "انگريزي 20، عام ڄاڻ 80",
+                "D": "رڳو پيشورانه ڄاڻ جا 100 نمبر"
               },
-              "explanation": "ذڪر ڪيل FPSC اشتهار ۾ English جا 20 ۽ پيشورانه ڄاڻ جا 80 نمبر آهن؛ اهو هر آسامي لاءِ مستقل اصول ناهي۔ صحيح جواب: A — English 20 marks and Professional 80 marks۔"
+              "explanation": "ذڪر ڪيل FPSC اشتهار ۾ انگريزي جا 20 ۽ پيشورانه ڄاڻ جا 80 نمبر مقرر هئا. اهو هر آسامي لاءِ مستقل اصول ناهي. صحيح جواب: A — انگريزي 20، پيشورانه ڄاڻ 80۔"
             }
           },
           "topic": "2 Preparation method and professional judgement"
