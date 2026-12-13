@@ -7,8 +7,8 @@ const STORAGE_KEY = "zeerozCourseLanguage";
 let activeLanguage = "en";
 const copy = {
   en: {
-    language:"Language", nav:["Explore Learning","Video Lessons","Interactive Lab","Study Desk","Student Login","Install App"],
-    heroEyebrow:"Your learning journey starts here", heroIntro:"One growing platform for school education, competitive exam preparation and practical digital learning resources.",
+    language:"Language", nav:["Learning","Testing Services","Student Login","Install App"],
+    heroEyebrow:"A smarter way to learn", heroIntro:"School learning, competitive-test preparation and future-ready skills — all in one growing academy.", learningTitle:"Your next big idea starts here.", learningIntro:"Choose your class, build strong concepts and learn by exploring.", testingTitle:"Prepare for the opportunity you want.", testingIntro:"Recruitment, competitive and admission-test pathways — organised by testing body.",
     discoveryEyebrow:"A real-world question", discoveryTitle:"How does sunlight become electricity?", discoveryIntro:"Explore the science inside a solar panel. Start with a simple question, then uncover the idea behind the technology.", discoveryTags:["Light energy","Silicon cells","Electric current"], discoveryAction:"Reveal the science", discoveryHide:"Hide the science", discoveryReveal:"Sunlight carries energy in photons. In a solar cell, light can free charge carriers in a semiconductor such as silicon; the cell's internal electric field helps drive charge through an external circuit. This is a simplified introduction, not a full engineering design.",
     labTitle:"Visual Learning Lab", labIntro:"Real, interactive science models that let you change a variable, observe the result and connect it with the lesson.",
     projectile:"Projectile Motion", projectileIntro:"Change the launch speed and angle. Follow the path of an ideal projectile under constant gravity.",
@@ -38,8 +38,8 @@ const copy = {
     ]
   },
   ur: {
-    language:"زبان", nav:["سیکھنے کے مواقع","ویڈیو اسباق","انٹرایکٹو لیب","اسٹڈی ڈیسک","طالب علم لاگ اِن","ایپ انسٹال کریں"],
-    heroEyebrow:"آپ کے تعلیمی سفر کا آغاز یہاں سے", heroIntro:"اسکول کی تعلیم، مسابقتی امتحانات اور عملی ڈیجیٹل سیکھنے کے وسائل کے لیے ایک پلیٹ فارم۔",
+    language:"زبان", nav:["سیکھیں","ٹیسٹنگ سروسز","طالب علم لاگ اِن","ایپ انسٹال کریں"],
+    heroEyebrow:"آپ کے تعلیمی سفر کا آغاز یہاں سے", heroIntro:"اسکول کی تعلیم، مسابقتی امتحانات اور مستقبل کی مہارتیں — ایک ہی پلیٹ فارم پر۔", learningTitle:"آپ کا اگلا بڑا تعلیمی قدم یہاں سے شروع ہوتا ہے۔", learningIntro:"اپنی جماعت منتخب کریں، تصورات مضبوط بنائیں اور دریافت کے ذریعے سیکھیں۔", testingTitle:"اپنے مطلوبہ موقع کی تیاری کریں۔", testingIntro:"بھرتی، مسابقتی اور داخلہ ٹیسٹ کی تیاری — ادارے کے لحاظ سے۔",
     discoveryEyebrow:"حقیقی دنیا کا ایک سوال", discoveryTitle:"سورج کی روشنی بجلی میں کیسے بدلتی ہے؟", discoveryIntro:"سولر پینل کے اندر موجود سائنس کو دریافت کریں۔ ایک آسان سوال سے آغاز کریں اور ٹیکنالوجی کے بنیادی اصول کو سمجھیں۔", discoveryTags:["روشنی کی توانائی","سلیکان سیلز","برقی رو"], discoveryAction:"سائنس سمجھیں", discoveryHide:"سائنس چھپائیں", discoveryReveal:"سورج کی روشنی فوٹونز کی صورت میں توانائی لاتی ہے۔ سولر سیل میں روشنی سلیکان جیسے نیم موصل مادّے میں برقی بار رکھنے والے ذرات کو آزاد کر سکتی ہے۔ سیل کا اندرونی برقی میدان ان باربردار ذرات کو بیرونی سرکٹ میں حرکت دینے میں مدد کرتا ہے۔ یہ بنیادی تعارف ہے، مکمل انجینئرنگ ڈیزائن نہیں۔",
     labTitle:"بصری تعلیمی لیب", labIntro:"انٹرایکٹو سائنسی ماڈلز میں متغیر بدلیں، نتیجہ دیکھیں اور اسے سبق سے جوڑیں۔",
     projectile:"پروجیکٹائل حرکت", projectileIntro:"ابتدائی رفتار اور زاویہ بدلیں اور مستقل کششِ ثقل میں جسم کا راستہ دیکھیں۔",
@@ -69,8 +69,8 @@ const copy = {
     ]
   },
   sd: {
-    language:"ٻولي", nav:["سکيا جا رستا","وڊيو سبق","انٽرايڪٽو ليب","اسٽڊي ڊيسڪ","شاگرد لاگ اِن","ايپ انسٽال ڪريو"],
-    heroEyebrow:"توهان جي سکيا جو سفر هتان شروع ٿئي ٿو", heroIntro:"اسڪولي تعليم، مقابلي وارن امتحانن ۽ عملي ڊجيٽل سکيا لاءِ هڪ پليٽفارم.",
+    language:"ٻولي", nav:["سکيا","ٽيسٽنگ سروسز","شاگرد لاگ اِن","ايپ انسٽال ڪريو"],
+    heroEyebrow:"توهان جي سکيا جو سفر هتان شروع ٿئي ٿو", heroIntro:"اسڪول جي تعليم، مقابلي جي امتحانن ۽ مستقبل جي مهارتن لاءِ هڪ ئي پليٽ فارم۔", learningTitle:"توهان جو ايندڙ وڏو تعليمي قدم هتان شروع ٿئي ٿو.", learningIntro:"پنهنجو ڪلاس چونڊيو، بنيادي تصورن کي مضبوط ڪريو ۽ ڳولا ذريعي سکيو.", testingTitle:"پنهنجي گهربل موقعي لاءِ تياري ڪريو.", testingIntro:"ڀرتي، مقابلي ۽ داخلا ٽيسٽن جي تياري — اداري موجب ترتيب ڏنل.",
     discoveryEyebrow:"حقيقي دنيا جو هڪ سوال", discoveryTitle:"سج جي روشني بجلي ۾ ڪيئن بدلجي ٿي؟", discoveryIntro:"سولر پينل اندر موجود سائنس کي ڳوليو. هڪ سادي سوال کان شروع ڪري هن ٽيڪنالاجي جو بنيادي اصول سمجهو.", discoveryTags:["روشني جي توانائي","سلڪان سيل","برقي وهڪرو"], discoveryAction:"سائنس ڏسو", discoveryHide:"سائنس لڪايو", discoveryReveal:"سج جي روشني فوٽانن جي صورت ۾ توانائي کڻي اچي ٿي. سولر سيل ۾ روشني سلڪان جهڙي نيم موصل مادي اندر برقي بار وارن ذرڙن کي آزاد ڪري سگهي ٿي. سيل جو اندروني برقي ميدان انهن ذرڙن کي ٻاهرين سرڪٽ ۾ هلڻ ۾ مدد ڪري ٿو. هي بنيادي تعارف آهي، مڪمل انجنيئرنگ ڊيزائن نه آهي۔",
     labTitle:"بصري سکيا ليب", labIntro:"انٽرايڪٽو سائنس ماڊلز ۾ تبديلي آڻيو، نتيجو ڏسو ۽ ان کي سبق سان ڳنڍيو.",
     projectile:"پروجیکٽائل حرڪت", projectileIntro:"شروعاتي رفتار ۽ زاويه بدلايو ۽ مستقل ڪششِ ثقل ۾ جسم جو رستو ڏسو.",
@@ -119,7 +119,7 @@ function applyLanguage(language) {
   activeLanguage = lang;
   try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+  document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
   const select = $("homeLanguage");
   if (select) select.value = lang;
   const nav = [...document.querySelectorAll("#primaryNav a")];
@@ -130,6 +130,8 @@ function applyLanguage(language) {
   const setSelector = (selector, value) => { const el = document.querySelector(selector); if (el) el.textContent = value; };
   setSelector(".hero .eyebrow", t.heroEyebrow);
   setSelector(".hero p", t.heroIntro);
+  set("learningTitle",t.learningTitle);set("testingTitle",t.testingTitle);
+  setSelector(".learning-section .academy-section-heading p",t.learningIntro);setSelector(".testing-section .academy-section-heading p",t.testingIntro);
   set("discoveryEyebrow", t.discoveryEyebrow);
   set("discoveryTitle", t.discoveryTitle);
   set("discoveryIntro", t.discoveryIntro);
