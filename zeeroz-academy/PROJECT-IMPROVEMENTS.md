@@ -85,3 +85,13 @@
 - **Free-resource check:** Existing browser-native HTML/CSS/JS/SVG and GitHub Actions workflows are used; no new library or hosted API integrated. No licence/quota/card/billing dependency introduced.
 - **Tests/deployment:** Latest prior public deployment run 48928828474 succeeded, including the SEO validation and Studio export/performance steps. New Biology XI Chapter 8 v4 commit batch is now running its own validation/deploy/sync workflows; verify those separately. Public Pages URL fetch failed in the available browser tool, so no real rendered-page claim is made.
 - **Next:** Verify the v4 curriculum deployment/sync; finish chapter overview sitemap completeness and test actual chapter query routes in a browser; then run a real low-end Android pass through Studio preview/export and the Academy hero demos.
+
+
+## 2026-12-13 — Homepage preparation-card restructure
+
+- **Request:** Make the homepage focus on an IX–XII preparation card and move Visual Learning out of the standalone homepage/hero presentation into that card.
+- **Implementation:** Added a prominent Classes IX, X, XI and XII preparation card with direct catalogue links. The existing interactive Visual Learning Lab (Physics, Biology and Chemistry examples, controls and lesson links) is retained inside an expandable section within this card. Removed the duplicate live science showcase from the hero and removed the standalone Interactive Lab primary-nav link; the brand animation, class catalogue cards, student flows and public practice preview remain.
+- **Files changed:** `zeeroz-academy/index.html`, `scripts/validate_homepage_experience.cjs`.
+- **Validation:** Homepage validator updated to assert the new hierarchy, all four class routes, visual lab nested under the preparation card, no separate hero showcase/nav item, public MCQ preview, responsive card layout and existing PWA assets. Awaiting Actions result and public Pages verification.
+- **Free-resource/security check:** Existing browser-native SVG/HTML/CSS/JavaScript only. No new dependencies, APIs, paid services, Firebase changes or security-rule changes.
+- **Next:** Verify deployment and confirm the nested demos render and remain keyboard/mobile accessible after opening the preparation card.
