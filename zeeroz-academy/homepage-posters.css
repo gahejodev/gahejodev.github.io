@@ -114,3 +114,5 @@ html[dir="rtl"] .service-track span{direction:rtl}
 .sample-lesson-link{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 18px;border:1px dashed #cbd7ed;border-radius:16px;background:#ffffffb8;color:#18264a}.sample-lesson-link span{padding:6px 9px;border-radius:8px;background:#fff4d8;color:#936516;font-size:9px;font-weight:950;letter-spacing:1px}.sample-lesson-link strong{font-size:13px}.sample-lesson-link b{margin-left:auto;color:#3157d5;font-size:11px}.sample-lesson-link:hover{border-style:solid;border-color:#8fa8e5;background:#fff}
 html[data-theme="dark"] .sample-lesson-link{background:#18233c;border-color:#40506e;color:#edf2ff}html[data-theme="dark"] .sample-lesson-link b{color:#a9c1ff}
 @media(max-width:520px){.sample-lesson-link{flex-wrap:wrap;gap:8px}.sample-lesson-link b{margin-left:0;width:100%}}
+
+.install-nav{border:0;cursor:pointer;font:inherit;font-size:12px;letter-spacing:.1px}.install-nav:hover{filter:brightness(1.04);transform:translateY(-1px)}.install-nav:focus-visible{outline:3px solid #3157d5;outline-offset:3px}
