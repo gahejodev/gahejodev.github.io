@@ -167,3 +167,30 @@ html[data-theme="dark"] .testing-note{background:#16372f;border-color:#285c4d;co
 @media(max-width:800px){.jobs-cover-grid{grid-template-columns:1fr;gap:28px}.jobs-cover-brand>img{width:68px;height:68px;margin-bottom:15px}.jobs-cover-brand h1{font-size:clamp(40px,10vw,56px)}.jobs-drawer-window,.jobs-drawer-card{min-height:270px}}
 @media(max-width:480px){.jobs-cover{padding:34px 0 40px}.jobs-cover-meta{gap:6px}.jobs-cover-meta span{font-size:9px}.jobs-drawer{padding:12px;border-radius:21px}.jobs-drawer-window,.jobs-drawer-card{min-height:285px}.jobs-drawer-card{padding:19px;border-radius:17px}.jobs-drawer-card h2{font-size:25px}.jobs-drawer-top{font-size:9px}.jobs-drawer-controls button{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){.jobs-drawer-card{animation:none}}
+
+/* Restore the Zeeroz animated identity beside the live jobs poster drawer */
+.jobs-cover-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(20px,3.4vw,46px)}
+.jobs-brand-panel{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.jobs-brand-kicker{color:#d5faff;font-size:10px;font-weight:950;letter-spacing:2.5px}
+.jobs-brand-panel .hero-art.brand-stage{width:100%;min-height:370px;margin-top:8px;padding:12px;border:1px solid #ffffff35;border-radius:30px;background:linear-gradient(145deg,#ffffff18,#ffffff06);box-shadow:0 25px 60px #020a2345}
+.jobs-brand-panel .interactive-brand{max-width:330px}
+.jobs-brand-caption{display:grid;gap:2px;margin-top:12px}
+.jobs-brand-caption strong{color:#fff;font-size:17px;letter-spacing:.2px}
+.jobs-brand-caption span{color:#d4e6ff;font-size:11px}
+.jobs-cover-brand{min-width:0}
+.jobs-cover-brand .jobs-drawer{margin-top:20px}
+.jobs-cover-brand .jobs-drawer-window,.jobs-cover-brand .jobs-drawer-card{min-height:245px}
+.jobs-cover-brand .jobs-drawer-card{padding:22px}
+.jobs-cover-brand .jobs-drawer-card h2{font-size:clamp(22px,2.5vw,30px)}
+@media(max-width:800px){
+ .jobs-cover-grid{grid-template-columns:1fr;gap:25px}
+ .jobs-brand-panel{max-width:560px;width:100%;margin:0 auto}
+ .jobs-brand-panel .hero-art.brand-stage{min-height:300px}
+ .jobs-cover-brand .jobs-drawer-window,.jobs-cover-brand .jobs-drawer-card{min-height:260px}
+}
+@media(max-width:480px){
+ .jobs-brand-panel .hero-art.brand-stage{min-height:260px}
+ .jobs-brand-panel .interactive-brand{width:245px}
+ .jobs-cover-brand .jobs-drawer{margin-top:16px}
+}
+@media(prefers-reduced-motion:reduce){.jobs-brand-panel .brand-halo,.jobs-brand-panel .orbit-letters{animation:none}}
