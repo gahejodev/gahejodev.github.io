@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {"id":"njp","name":"National Jobs Portal","url":"https://njp.gov.pk/","domains":["njp.gov.pk"],"category":"Federal","enabled":true},
+    {"id":"fpsc","name":"Federal Public Service Commission","url":"https://www.fpsc.gov.pk/","domains":["fpsc.gov.pk"],"category":"Federal","enabled":true},
+    {"id":"spsc","name":"Sindh Public Service Commission","url":"https://spsc.gov.pk/","domains":["spsc.gov.pk"],"category":"Sindh","enabled":true},
+    {"id":"ppsc","name":"Punjab Public Service Commission","url":"https://www.ppsc.gop.pk/","domains":["ppsc.gop.pk"],"category":"Punjab","enabled":true},
+    {"id":"kppsc","name":"Khyber Pakhtunkhwa Public Service Commission","url":"https://www.kppsc.gov.pk/","domains":["kppsc.gov.pk"],"category":"Khyber Pakhtunkhwa","enabled":true},
+    {"id":"bpsc","name":"Balochistan Public Service Commission","url":"https://bpsc.gob.pk/","domains":["bpsc.gob.pk"],"category":"Balochistan","enabled":true},
+    {"id":"nts","name":"National Testing Service","url":"https://www.nts.org.pk/","domains":["nts.org.pk"],"category":"Testing Services","enabled":true},
+    {"id":"iba-sts","name":"IBA Sukkur Testing Services","url":"https://apply.sts.net.pk/","domains":["apply.sts.net.pk","sts.net.pk"],"category":"Testing Services","enabled":true},
+    {"id":"hec","name":"Higher Education Commission","url":"https://www.hec.gov.pk/","domains":["hec.gov.pk"],"category":"Education","enabled":true},
+    {"id":"sindh-education","name":"Sindh School Education & Literacy Department","url":"https://sindheducation.gov.pk/","domains":["sindheducation.gov.pk"],"category":"Education","enabled":true},
+    {"id":"fbr","name":"Federal Board of Revenue","url":"https://www.fbr.gov.pk/","domains":["fbr.gov.pk"],"category":"Federal","enabled":true},
+    {"id":"pseb","name":"Pakistan Software Export Board","url":"https://pseb.org.pk/","domains":["pseb.org.pk"],"category":"IT","enabled":true}
+  ]
+}
