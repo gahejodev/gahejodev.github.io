@@ -42,3 +42,8 @@ Each published job should include: `id`, `title`, `employer`, `category`, `provi
 - Added 21 separate catalogue entries so applicants can distinguish each role and its qualification requirements. The ad includes a Planning Officer — Livestock & Fisheries role for which DVM is one of the listed eligible qualifications; this is not a veterinary-only post.
 - Official PDF: https://spsc.gov.pk/advertisement/2026/adv-09-2026.pdf ; official index: https://spsc.gov.pk/advertisement.php ; application portal: https://spsc.gov.pk/candidate_portal/login .
 - The public catalogue now has 24 entries from SPSC Advertisements 09/2026 and 10/2026 (21 + 3). All entries retain the official PDF, official application route, publication/verification dates and closing date. No unverified search-result or aggregator data was used to populate the records.
+## Publication safeguards added — 2026-12-15
+- The jobs directory now displays an entry as active only when status is active, verified is true, both original-ad and application links are HTTPS, and the closing date is valid and not past. The homepage poster applies the same deadline rule.
+- Active entries are sorted newest publication date first. Pending-review candidates are not placed in the expired archive.
+- Added scripts/validate_jobs_catalogue.cjs to CI. It checks unique IDs, required metadata, allowed statuses, date formats, positive post counts, verified flags, unexpired active deadlines, and HTTPS links on registered official domains.
+- The daily monitor now archives active records after their official closing date, records archivedAt/archiveReason, and retains the record rather than deleting it. jobs-data.json is committed with source-status/candidate changes only when changed.
