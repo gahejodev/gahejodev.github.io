@@ -20,5 +20,7 @@ This is best-effort monitoring, not a guarantee that every vacancy across Pakist
 ## Data fields
 Each published job should include: `id`, `title`, `employer`, `category`, `province`, `location`, `eligibility`, `closingDate` (YYYY-MM-DD), `advertisementUrl`, `applyUrl`, `sourceName`, `verifiedAt`, `verified: true`, and `status` (`active`, `archived`, `cancelled`, or `pending_review`).
 
-## First milestone
-The public jobs directory, official-source registry, candidate discovery workflow and empty verified-vacancy catalogue are being introduced first. No sample or fabricated vacancy is shown as real. Expand source-specific extraction only after reliability and terms are checked.
+## Monitoring reliability record — 2026-12-15
+- The first workflow check on 2026-12-14 reached 8 of 12 official source landing pages and discovered 34 candidate links. Candidates were not auto-published. The run then failed while pushing its generated status/candidate files because another main-branch commit had landed after checkout (non-fast-forward). The generated runner data was not committed, so it is not treated as a persisted successful run.
+- The workflow now rebases its metadata-only commit onto the latest origin/main before pushing. It never force-pushes. This addresses concurrent repository updates while preserving both sets of changes.
+- A successful workflow must still be interpreted as page reachability, not complete vacancy coverage. Source-specific failures remain visible and require follow-up; candidate URLs remain pending review.
