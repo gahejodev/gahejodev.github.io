@@ -7,9 +7,10 @@ function validOfficialUrl(value){try{const u=new URL(value);return u.protocol===
 function card(job,archived=false){
  const tags=[job.category,job.province,job.employer].filter(Boolean).map(x=>'<span class="job-tag">'+safe(x)+'</span>').join("");
  const deadline=job.closingDate?"Closing date: "+safe(job.closingDate):"Closing date: Not specified";
+ const extra=[Number.isFinite(Number(job.posts))&&Number(job.posts)>0?Number(job.posts)+" posts":null,job.publicationDate?"Published: "+safe(job.publicationDate):null].filter(Boolean).map(x=>"<span class=\"job-tag\">"+safe(x)+"</span>").join("");
  const ad=validOfficialUrl(job.advertisementUrl)?'<a class="secondary" href="'+safe(job.advertisementUrl)+'" target="_blank" rel="noopener noreferrer">Original advertisement ↗</a>':"";
  const apply=validOfficialUrl(job.applyUrl)?'<a href="'+safe(job.applyUrl)+'" target="_blank" rel="noopener noreferrer">Official apply link ↗</a>':"";
- return '<article class="job-card"><div class="job-meta">'+tags+(job.verified?'<span class="job-tag">Verified from official source</span>':'')+'</div><h3>'+safe(job.title)+'</h3><p><strong>'+safe(job.employer||"Employer not specified")+'</strong> · '+safe(job.location||"Location not specified")+'</p><p>'+safe(job.eligibility||"Eligibility: Not specified")+'</p><p>'+deadline+(archived?" · Archived":"")+'</p><p>Source: '+safe(job.sourceName||"Official source")+' · Checked: '+safe(job.verifiedAt||"Not recorded")+'</p><div class="job-actions">'+ad+apply+'</div></article>';
+ return '<article class="job-card"><div class="job-meta">'+tags+extra+(job.verified?'<span class="job-tag">Verified from official source</span>':'')+'</div><h3>'+safe(job.title)+'</h3><p><strong>'+safe(job.employer||"Employer not specified")+'</strong> · '+safe(job.location||"Location not specified")+'</p><p>'+safe(job.eligibility||"Eligibility: Not specified")+'</p><p>'+deadline+(archived?" · Archived":"")+'</p><p>Source: '+safe(job.sourceName||"Official source")+' · Checked: '+safe(job.verifiedAt||"Not recorded")+'</p><div class="job-actions">'+ad+apply+'</div></article>';
 }
 function render(){
  const q=($("#jobSearch").value||"").trim().toLowerCase(),cat=$("#jobCategory").value,prov=$("#jobProvince").value;

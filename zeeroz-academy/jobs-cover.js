@@ -15,7 +15,7 @@ function render(){
   dotsEl.replaceChildren();return;
  }
  if(index>=jobs.length)index=0;
- const j=jobs[index],details=[j.location||j.province,j.category,j.closingDate?"Closes "+j.closingDate:"Deadline not specified"].filter(Boolean);
+ const j=jobs[index],details=[j.location||j.province,j.category,Number(j.posts)>0?j.posts+" posts":null,j.closingDate?"Closes "+j.closingDate:"Deadline not specified"].filter(Boolean);
  const ad=validUrl(j.advertisementUrl)?'<a class="secondary" href="'+esc(j.advertisementUrl)+'" target="_blank" rel="noopener noreferrer">Original ad ↗</a>':"";
  const apply=validUrl(j.applyUrl)?'<a href="'+esc(j.applyUrl)+'" target="_blank" rel="noopener noreferrer">Apply officially →</a>':"";
  windowEl.innerHTML='<article class="jobs-drawer-card"><span class="jobs-drawer-label">VERIFIED JOB POSTER · '+esc(j.province||"PAKISTAN")+'</span><div><h2>'+esc(j.title||"Available opportunity")+'</h2><p class="jobs-drawer-employer">'+esc(j.employer||"Official employer")+'</p><div class="jobs-drawer-details">'+details.map(x=>'<span>'+esc(x)+'</span>').join("")+'</div></div><div class="jobs-drawer-actions">'+ad+apply+'<a class="secondary" href="./jobs.html">All jobs</a></div></article>';
