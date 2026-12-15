@@ -7,7 +7,7 @@ let jobs=[],index=0,timer=null;
 const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const validUrl=v=>{try{return new URL(v).protocol==="https:"}catch(_){return false}};
-function active(j){const today=new Date();today.setHours(0,0,0,0);return j.status==="active"&&(!j.closingDate||new Date(j.closingDate+"T23:59:59")>=today)&&j.verified===true&&validUrl(j.advertisementUrl)&&validUrl(j.applyUrl)}
+function active(j){const today=new Date();today.setHours(0,0,0,0);const deadline=String(j.closingDate||"");const parsed=new Date(deadline+"T23:59:59");return j.status==="active"&&j.verified===true&&/^\d{4}-\d{2}-\d{2}$/.test(deadline)&&Number.isFinite(parsed.getTime())&&parsed.toISOString().slice(0,10)===deadline&&parsed>=today&&validUrl(j.advertisementUrl)&&validUrl(j.applyUrl)}
 function render(){
  if(!jobs.length){
   countEl.textContent="No verified active vacancies";

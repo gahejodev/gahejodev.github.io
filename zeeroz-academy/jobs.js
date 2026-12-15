@@ -4,7 +4,7 @@ const $=s=>document.querySelector(s),safe=(v)=>String(v??"").replace(/[&<>"']/g,
 const today=new Date();today.setHours(0,0,0,0);
 let jobs=[];
 function validOfficialUrl(value){try{const u=new URL(value);return u.protocol==="https:"}catch(_){return false}}
-function validClosingDate(value){if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(String(value||"")))return false;const d=new Date(value+"T23:59:59");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===value&&d>=today}
+function validClosingDate(value){if(!/^\d{4}-\d{2}-\d{2}$/.test(String(value||"")))return false;const d=new Date(value+"T23:59:59");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===value&&d>=today}
 function card(job,archived=false){
  const tags=[job.category,job.province,job.employer].filter(Boolean).map(x=>'<span class="job-tag">'+safe(x)+'</span>').join("");
  const deadline=job.closingDate?"Closing date: "+safe(job.closingDate):"Closing date: Not specified";
