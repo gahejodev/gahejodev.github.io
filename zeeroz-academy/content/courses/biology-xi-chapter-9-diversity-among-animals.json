@@ -1,8 +1,8 @@
 {
   "id": "biology-xi-chapter-9-diversity-among-animals",
   "title": "Biology XI — Chapter 9: Diversity Among Animals",
-  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 9 — Diversity Among Animals. Five structured lessons; 15 MCQs with corrected scientific rationales in English, Urdu and Sindhi; three chapter-specific CRQs and two ERQs with aligned model answers, mark rubrics and Urdu/Sindhi translations.",
-  "version": "2",
+  "description": "DCAR Sindh Biology Curriculum 2024, Grade XI Chapter 9 — Diversity Among Animals. Five expanded lessons cover animal classification, the eight syllabus-listed invertebrate phyla and chordate/vertebrate groups. Assessment: 20 chapter-specific MCQs with scientific rationales and Urdu/Sindhi question translations; 3 CRQs and 2 ERQs with model answers and mark rubrics. Urdu/Sindhi lesson explanations are concise study summaries rather than full line-by-line translations; tier remains developing pending a full translation and further practice.",
+  "version": "3",
   "chapters": [
     {
       "title": "Chapter 9: Diversity Among Animals",
@@ -11,46 +11,46 @@
         {
           "title": "9.1 Principles of Animal Classification",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Principles of Animal Classification.\n\nAnimals are classified using body symmetry, number of germ layers, body cavity, segmentation, embryonic development and evolutionary relationships. Asymmetrical animals lack a regular body plan; radial symmetry suits many sessile or drifting animals; bilateral symmetry is associated with directional movement and cephalisation. Diploblastic animals develop two germ layers, while triploblastic animals develop three. Acoelomates lack a body cavity; pseudocoelomates and coelomates have different cavity linings.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Use symmetry, germ layers, body cavity and segmentation to compare animal body plans.\n- Distinguish acoelomate, pseudocoelomate and coelomate conditions.\n- Relate bilateral symmetry to directional movement and cephalisation.\n\n### Classification criteria\nAnimal groups are compared using several features together. Asymmetrical animals lack a regular plane of symmetry. Radial animals, such as sea anemones, are organised around a central axis. Bilateral animals have right and left sides and usually a distinct anterior end. Bilateral organisation often supports forward movement and concentration of sensory structures near the head, called cephalisation.\n\nDiploblastic animals form ectoderm and endoderm; triploblastic animals also form mesoderm, which contributes to muscles and many internal tissues. A coelom is a fluid-filled body cavity completely lined by mesoderm. Flatworms are acoelomate, nematodes are pseudocoelomate, and annelids are coelomate. The coelom is not the same as the lumen of the digestive tract.\n\nSegmentation is the repetition of body units. It can support flexible movement and regional specialisation, as in annelids and arthropods. Embryonic development and evolutionary relationships provide further evidence; no single feature alone identifies every animal phylum.\n\n### Applied comparison\nA flattened worm without a body cavity is consistent with an acoelomate plan. A cylindrical, unsegmented worm with a pseudocoelom and complete digestive tract is consistent with a nematode plan. A segmented earthworm with a true coelom is an annelid. A final identification uses additional diagnostic features.\n\n### Case study\nCompare a sponge, sea anemone and earthworm. Record symmetry and segmentation before assigning a group. Explain why symmetry alone cannot identify the phylum.\n\n### Key terms\nSymmetry; radial; bilateral; cephalisation; germ layer; diploblastic; triploblastic; acoelomate; pseudocoelom; coelom; segmentation.\n\n### Revision summary\nUse several structural and developmental features together. A true coelom is completely lined by mesoderm; the gut lumen is a separate space.\n\n### Check your understanding\nPrepare a table comparing a flatworm, nematode and earthworm by segmentation, body cavity and digestive tract.",
           "explanations": {
-            "ur": "جانوروں کی درجہ بندی جسمانی تقارن، جنینی تہوں، جسمانی گہا، قطعات، جنینی نشوونما اور ارتقائی تعلقات سے ہوتی ہے۔ شعاعی تقارن عموماً ساکن یا تیرنے والے جانوروں میں، جبکہ دو طرفہ تقارن سمت دار حرکت میں مدد دیتا ہے۔",
-            "sd": "جانورن جي درجابندي جسماني هم آهنگي، جنيني تہن، جسماني خال، حصن، جنيني واڌ ۽ ارتقائي لاڳاپن سان ٿئي ٿي. شعاعي هم آهنگي عام طور بيٺل يا ترندڙ جانورن ۾، جڏهن ته ٻطرفي هم آهنگي رخ واري حرڪت ۾ مدد ڪري ٿي."
+            "ur": "جانوروں کی درجہ بندی میں تقارن، جنینی تہوں، جسمانی گہا اور قطعات کا باہمی موازنہ کیا جاتا ہے۔ شعاعی تقارن میں جسم مرکزی محور کے گرد ہوتا ہے، جبکہ دو طرفہ تقارن میں دایاں اور بایاں رخ واضح ہوتے ہیں۔ ڈپلوبلاسٹک جانوروں میں ایکٹوڈرم اور اینڈوڈرم، جبکہ ٹرپلوبلاسٹک جانوروں میں میزوڈرم بھی بنتا ہے۔ فلیٹ ورمز acoelomate، نیماٹوڈز pseudocoelomate اور اینیلیڈز حقیقی coelom رکھتے ہیں۔ Coelom کو نظامِ ہاضمہ کی نالی نہ سمجھیں؛ یہ الگ ساخت ہے۔",
+            "sd": "جانورن جي درجابنديءَ ۾ هم آهنگي، جنيني تهن، جسماني خال ۽ حصن جو مقابلو ڪيو وڃي ٿو. شعاعي هم آهنگيءَ ۾ جسم مرڪزي محور جي چوڌاري هوندو آهي، جڏهن ته ٻطرفي هم آهنگيءَ ۾ ساڄو ۽ کاٻو پاسو واضح هوندو آهي. ڊپلوبلاسٽڪ جانورن ۾ ايڪٽوڊرم ۽ اينڊوڊرم، جڏهن ته ٽرپلوبلاسٽڪ جانورن ۾ ميزوڊرم به ٺهي ٿو. فليٽ ورم acoelomate، نيماٽوڊ pseudocoelomate ۽ اينيلڊ حقيقي coelom رکن ٿا. Coelom کي هاضمي واري نلي نه سمجهو؛ اها الڳ بناوت آهي."
           }
         },
         {
           "title": "9.2 Porifera, Cnidaria and Simple Invertebrates",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Porifera, Cnidaria and Simple Invertebrates.\n\nPorifera (sponges) have pores, a canal system and choanocytes; most are asymmetrical and sessile. Cnidarians have radial symmetry, a gastrovascular cavity and cnidocytes containing nematocysts for prey capture and defence. Platyhelminthes are dorsoventrally flattened acoelomates; many are parasitic. Nematodes are unsegmented pseudocoelomates with a complete digestive tract. These groups illustrate increasing body organisation and specialised tissues.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Describe the body organisation and feeding features of Porifera, Cnidaria, Platyhelminthes and Nematoda.\n- Relate specialised structures to feeding and defence.\n- Give examples of ecological or human importance.\n\n### Four invertebrate phyla\n**Porifera (sponges)** are mostly aquatic and commonly asymmetrical. Water enters through pores, passes through a canal system and leaves through an opening. Collar cells called choanocytes help move water and trap food particles. Sponges lack true tissues and organs. They filter suspended material and provide habitat for small organisms.\n\n**Cnidaria** include hydras, jellyfish, corals and sea anemones. They generally show radial symmetry and have a gastrovascular cavity with one main opening. Cnidocytes contain nematocysts that help capture prey and defend the animal. Coral reefs provide habitat but are sensitive to environmental change.\n\n**Platyhelminthes** are flattened, triploblastic acoelomates. Some are free-living; others are parasites, such as tapeworms and liver flukes. Parasitic forms may have attachment structures and reduced digestive systems.\n\n**Nematoda** (called Aschelminthes in some older school classifications) are unsegmented cylindrical worms with a pseudocoelom and a complete digestive tract with separate mouth and anus. Some are free-living decomposers; others are parasites of plants and animals.\n\n### Case study\nA water organism has many pores and a continuous current through its body. Collar cells trap suspended food. These observations support Porifera. State two observations and one ecological role.\n\n### Key terms\nPorifera; canal system; choanocyte; Cnidaria; cnidocyte; nematocyst; gastrovascular cavity; Platyhelminthes; parasite; Nematoda; pseudocoelom.\n\n### Revision summary\nSponges filter-feed; cnidarians use cnidocytes; flatworms are flattened acoelomates; nematodes are unsegmented pseudocoelomates with a complete digestive tract.\n\n### Check your understanding\nCompare symmetry, body cavity, feeding structure and one example for each phylum.",
           "explanations": {
-            "ur": "Porifera میں سوراخ، نہری نظام اور choanocytes ہوتے ہیں۔ Cnidaria میں شعاعی تقارن اور زہریلے ڈنک والے cnidocytes ہوتے ہیں۔ Platyhelminthes چپٹے اور acoelomate، جبکہ nematodes غیر قطعاتی pseudocoelomate ہوتے ہیں۔",
-            "sd": "Porifera ۾ سوراخ، واهن جو نظام ۽ choanocytes هوندا آهن. Cnidaria ۾ شعاعي هم آهنگي ۽ ڊنگ وارا cnidocytes هوندا آهن. Platyhelminthes چپٽا ۽ acoelomate، جڏهن ته nematodes بنا حصن جا pseudocoelomate هوندا آهن."
+            "ur": "Porifera یعنی اسفنجوں میں سوراخوں اور نہری نظام سے پانی گزرتا ہے۔ Choanocytes پانی کی روانی اور خوراک کے ذرات روکنے میں مدد دیتے ہیں؛ اسفنجوں میں حقیقی بافتیں اور اعضا نہیں ہوتے۔ Cnidaria میں شعاعی تقارن اور cnidocytes ہوتے ہیں جن کے nematocysts شکار پکڑنے اور دفاع میں مدد دیتے ہیں۔ Platyhelminthes چپٹے اور acoelomate ہیں؛ کچھ آزاد اور کچھ طفیلی ہوتے ہیں۔ Nematoda غیر قطعاتی pseudocoelomate کیڑے ہیں جن میں منہ اور مقعد الگ ہوتے ہیں۔",
+            "sd": "Porifera يعني اسفنجن ۾ سوراخن ۽ واهن واري نظام مان پاڻي گذري ٿو. Choanocytes پاڻيءَ جي وهڪري ۽ خوراڪ جا ذرڙا روڪڻ ۾ مدد ڪن ٿا. Cnidaria ۾ شعاعي هم آهنگي ۽ cnidocytes هوندا آهن، جن جا nematocysts شڪار ۽ بچاءَ ۾ ڪم اچن ٿا. Platyhelminthes چپٽا acoelomate آهن؛ ڪي آزاد ۽ ڪي پرازي آهن. Nematoda بنا حصن جا pseudocoelomate ڪيڙا آهن، جن ۾ وات ۽ مقعد الڳ هوندا آهن."
           }
         },
         {
           "title": "9.3 Annelida, Mollusca and Arthropoda",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Annelida, Mollusca and Arthropoda.\n\nAnnelids are segmented worms with a true coelom and often a closed circulatory system; earthworms improve soil structure. Molluscs generally have a muscular foot, visceral mass and mantle; many have a shell and a radula. Arthropods have jointed appendages, a segmented body and a chitinous exoskeleton; they grow by moulting. Insects have three pairs of legs, arachnids four pairs, and crustaceans often have two pairs of antennae.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Identify the diagnostic features of annelids, molluscs and arthropods.\n- Explain how segmentation, mantle, muscular foot, jointed appendages and exoskeleton support different lifestyles.\n- Compare examples and ecological roles.\n\n### Annelida\nAnnelids have repeated body segments and a true coelom. Earthworms move through coordinated muscle contraction and small bristles called setae; burrowing aerates and mixes soil. Leeches are another familiar example. Many annelids have a closed circulatory system, but classification uses the overall body plan rather than one feature alone.\n\n### Mollusca\nThe typical molluscan body has a muscular foot, visceral mass and mantle. The mantle may secrete a shell. Snails and clams are molluscs; octopuses are also molluscs although they lack an external shell. Many molluscs use a radula to scrape food, but bivalves such as clams lack a radula and filter-feed. This shows variation within a phylum.\n\n### Arthropoda\nArthropods have a segmented body, paired jointed appendages and a chitin-containing exoskeleton. The exoskeleton protects and supports the body but does not expand continuously. Growth therefore requires moulting (ecdysis), when the old covering is shed and a new one hardens. Insects have three pairs of legs; arachnids have four pairs; crustaceans commonly have two pairs of antennae. Arthropods include pollinators, decomposers, predators and disease vectors.\n\n### Application\nAn animal has jointed legs and sheds a hard outer covering as it grows. This combination supports Arthropoda. Explain why a snail with a shell is not an arthropod.\n\n### Key terms\nAnnelida; segmentation; setae; coelom; Mollusca; muscular foot; visceral mass; mantle; radula; Arthropoda; jointed appendage; chitin; exoskeleton; ecdysis.\n\n### Revision summary\nAnnelids are segmented coelomates; molluscs have a muscular foot, visceral mass and mantle; arthropods have jointed appendages and a chitin-containing exoskeleton.\n\n### Check your understanding\nCompare an earthworm, snail and insect by one diagnostic feature and one ecological role.",
           "explanations": {
-            "ur": "Annelida میں قطعات اور حقیقی جسمانی گہا ہوتی ہے۔ Mollusca میں عضلاتی پاؤں، اندرونی اعضا کا مجموعہ اور mantle ہوتا ہے۔ Arthropoda میں جوڑ دار ٹانگیں، قطعات اور کائٹن کا بیرونی ڈھانچہ ہوتا ہے؛ بڑھنے کے لیے جلد اتارتے ہیں۔",
-            "sd": "Annelida ۾ حصا ۽ حقيقي جسماني خال هوندو آهي. Mollusca ۾ عضلاتي پير، اندروني عضون جو مجموعو ۽ mantle هوندو آهي. Arthropoda ۾ جوڙيل ٽنگون، حصا ۽ ڪائٽن جو ٻاهريون ڍانچو هوندو آهي؛ وڌڻ لاءِ کل لاهين ٿا."
+            "ur": "Annelida میں جسم قطعات پر مشتمل اور حقیقی coelom موجود ہوتا ہے۔ کیچوا عضلات اور setae کی مدد سے حرکت کرتا ہے اور مٹی کو ہوا دار بناتا ہے۔ Mollusca کا جسم عموماً muscular foot، visceral mass اور mantle پر مشتمل ہوتا ہے؛ mantle خول بنا سکتا ہے۔ کئی molluscs میں radula ہوتا ہے، مگر clams جیسے bivalves فلٹر کے ذریعے خوراک لیتے ہیں۔ Arthropoda میں جوڑ دار appendages اور chitin والا exoskeleton ہوتا ہے۔ بڑھنے کے لیے جانور moulting یا ecdysis کے ذریعے پرانا ڈھانچا اتارتا ہے۔",
+            "sd": "Annelida ۾ جسم حصن وارو ۽ حقيقي coelom هوندو آهي. زميني ڪيڙو عضلن ۽ setae سان هلندو آهي ۽ مٽيءَ ۾ هوا پهچائيندو آهي. Mollusca جو جسم عام طور muscular foot، visceral mass ۽ mantle تي ٻڌل هوندو آهي؛ mantle خول ٺاهي سگهي ٿو. ڪيترن molluscs ۾ radula هوندو آهي، پر clams جهڙا bivalves فلٽر سان خوراڪ وٺن ٿا. Arthropoda ۾ جوڙيل appendages ۽ chitin وارو exoskeleton هوندو آهي. وڌڻ لاءِ جانور moulting يا ecdysis سان پراڻو ڍانچو لاهي ٿو."
           }
         },
         {
           "title": "9.4 Echinodermata and Chordate Features",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Echinodermata and Chordate Features.\n\nEchinoderms are marine deuterostomes with a water vascular system and tube feet; adults often show pentaradial symmetry, while larvae are bilateral. Chordates possess a notochord, dorsal hollow nerve cord, pharyngeal slits and post-anal tail at some developmental stage. Invertebrate chordates include tunicates and lancelets; vertebrates possess a vertebral column or its developmental precursor and a cranium.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Describe the echinoderm water vascular system and tube feet.\n- State the four principal chordate features.\n- Distinguish invertebrate chordates from vertebrates.\n\n### Echinodermata\nEchinoderms are marine deuterostomes that include sea stars, brittle stars, sea urchins and sea cucumbers. Adults commonly show five-part radial symmetry, while larvae are bilateral. Their water vascular system is a fluid-filled network that operates tube feet. Hydraulic pressure helps tube feet attach, move and handle food. Echinoderms have a calcareous internal skeleton and species-specific regenerative abilities.\n\n### Chordate features\nChordates share four diagnostic features at least at one developmental stage: a notochord (flexible supporting rod), a dorsal hollow nerve cord, pharyngeal slits or pouches, and a post-anal tail. These features need not remain equally obvious in every adult.\n\nTunicates show several chordate features in their larval stage; adults are often attached and may lose or modify some features. Lancelets retain the basic chordate plan but lack a vertebral column and cranium. They are invertebrate chordates. Vertebrates have a cranium and a vertebral column or its developmental precursor. Thus all vertebrates are chordates, but not all chordates are vertebrates.\n\n### Case study\nA larva has a notochord, dorsal hollow nerve cord, pharyngeal slits and post-anal tail. Its adult becomes attached and no longer shows all four features clearly. Explain why developmental evidence still supports chordate classification.\n\n### Key terms\nEchinodermata; deuterostome; water vascular system; tube feet; pentaradial symmetry; notochord; dorsal hollow nerve cord; pharyngeal slits; post-anal tail; tunicate; lancelet; cranium.\n\n### Revision summary\nTube feet are operated by the echinoderm water vascular system. Chordates are identified by four developmental features; invertebrate chordates lack the vertebrate cranium and vertebral column.\n\n### Check your understanding\nList the four chordate features and draw a labelled flow from water vascular pressure to tube-foot movement.",
           "explanations": {
-            "ur": "Echinoderms سمندری جانور ہیں جن میں water vascular system اور tube feet ہوتے ہیں۔ Chordates میں کسی مرحلے پر notochord، پشت کی کھوکھلی عصبی نالی، pharyngeal slits اور post-anal tail ہوتی ہے۔",
-            "sd": "Echinoderms سامونڊي جانور آهن، جن ۾ water vascular system ۽ tube feet هوندا آهن. Chordates ۾ ڪنهن مرحلي تي notochord، پٺيءَ واري کوکلي عصبي نلي، pharyngeal slits ۽ post-anal tail هوندي آهي."
+            "ur": "Echinodermata سمندری جانور ہیں، مثلاً sea stars اور sea urchins۔ بالغ جانوروں میں عموماً پانچ حصوں والا شعاعی تقارن ہوتا ہے جبکہ لاروا دو طرفہ تقارن رکھتے ہیں۔ Water vascular system سیال سے بھرا نظام ہے جو tube feet چلاتا ہے؛ دباؤ سے یہ پاؤں چپکنے، حرکت اور خوراک پکڑنے میں مدد دیتے ہیں۔ Chordates میں کسی جنینی مرحلے پر notochord، dorsal hollow nerve cord، pharyngeal slits یا pouches اور post-anal tail پائی جاتی ہیں۔ Tunicates اور lancelets invertebrate chordates ہیں کیونکہ ان میں vertebrates جیسا cranium اور vertebral column نہیں ہوتا۔",
+            "sd": "Echinodermata سامونڊي جانور آهن، مثال طور sea stars ۽ sea urchins. بالغ جانورن ۾ عام طور پنج حصن واري شعاعي هم آهنگي هوندي آهي، جڏهن ته لاروا ٻطرفي هم آهنگي رکن ٿا. Water vascular system پاڻياٺ وارو نظام آهي جيڪو tube feet هلائي ٿو؛ دٻاءَ سان اهي پير چنبڙڻ، هلڻ ۽ خوراڪ سنڀالڻ ۾ مدد ڪن ٿا. Chordates ۾ ڪنهن جنيني مرحلي تي notochord، dorsal hollow nerve cord، pharyngeal slits يا pouches ۽ post-anal tail هونديون آهن. Tunicates ۽ lancelets invertebrate chordates آهن، ڇاڪاڻ ته انهن ۾ vertebrates جهڙو cranium ۽ vertebral column نه هوندو."
           }
         },
         {
           "title": "9.5 Vertebrate Groups and Their Adaptations",
           "type": "text",
-          "content": "## Learning outcomes\nExplain the key concepts and mechanisms in Vertebrate Groups and Their Adaptations.\n\nVertebrates include cyclostomes, fishes, amphibians, reptiles, birds and mammals. Fishes are aquatic and use gills; amphibians typically have aquatic larvae and undergo metamorphosis. Reptiles have keratinised scales and amniotic eggs; birds have feathers and are endothermic; mammals have hair and mammary glands. These are broad diagnostic traits, with exceptions and evolutionary transitions. Classification should use shared derived characteristics rather than one superficial feature.\n\n**Key terms:** Review the scientific terms introduced in this lesson and connect structure with function.\n\n**Check your understanding:** Explain one mechanism from this lesson using a labelled sequence or comparison.",
+          "content": "## Learning outcomes\n- Describe the broad features of cyclostomes, fishes, amphibians, reptiles, birds and mammals.\n- Relate respiratory, reproductive and body-covering adaptations to habitat.\n- Explain why classification uses combinations of shared features and recognises exceptions.\n\n### Major vertebrate groups\nCyclostomes are jawless vertebrates such as lampreys. Fishes are aquatic vertebrates that usually use gills and fins; body form and buoyancy adaptations vary. Amphibians such as frogs commonly have aquatic larvae and undergo metamorphosis. Adults may use lungs and moist skin for gas exchange, so many remain dependent on moist environments.\n\nReptiles have keratinised scales and an amniotic developmental system; most are ectothermic. Internal fertilisation and amniotic development reduce dependence on free-standing water for reproduction. Birds have feathers, beaks and forelimbs modified as wings. They are endothermic and have efficient lungs with air sacs. Mammals have hair at some stage and mammary glands that produce milk. Mammals include egg-laying monotremes, marsupials and placental mammals.\n\n### Adaptation is not a single-character test\nA feature such as a beak, shell or aquatic habitat should not be used alone. Whales are mammals even though they live in water; bats are mammals even though they fly. Classification relies on combinations of shared characteristics and evolutionary relationships. Broad group traits are useful guides, not exception-free rules.\n\n### Application\nA vertebrate has feathers, a beak and forelimbs modified as wings. These combined features identify a bird. A whale has flippers and lives in water, but breathes air and feeds its young with milk; mammary glands identify it as a mammal rather than a fish.\n\n### Key terms\nCyclostome; jawless vertebrate; gill; fin; amphibian; metamorphosis; ectothermy; reptile; amniotic egg; keratinised scale; Aves; feather; endothermy; mammary gland; monotreme; marsupial; placental mammal.\n\n### Revision summary\nCompare vertebrates using body covering, respiration, reproduction, locomotion and temperature regulation. Feathers identify birds; mammary glands identify mammals; amniotic development is shared by reptiles, birds and mammals.\n\n### Check your understanding\nPrepare a six-row table for vertebrate groups, with one example, respiratory feature and reproductive or body-covering adaptation.",
           "explanations": {
-            "ur": "مہرہ داروں میں سائکلو اسٹومز، مچھلیاں، ایمفیبینز، رینگنے والے، پرندے اور ممالیہ شامل ہیں۔ مچھلیاں گلپھڑوں سے سانس لیتی ہیں، ایمفیبینز میں عموماً آبی لاروا ہوتا ہے، پرندوں کے پر اور ممالیہ میں بال و mammary glands ہوتے ہیں۔",
-            "sd": "مهرادارن ۾ سائڪلو اسٽوم، مڇيون، ايمفيبين، رينگندڙ، پکي ۽ ٿڻائتا شامل آهن. مڇيون گلڙن سان ساهه کڻن ٿيون، ايمفيبين ۾ عام طور آبي لاروا هوندو آهي، پکين کي کنڀ ۽ ٿڻائتن کي وار ۽ mammary glands هوندا آهن."
+            "ur": "مہرہ داروں میں cyclostomes، fishes، amphibians، reptiles، birds اور mammals شامل ہیں۔ Cyclostomes جبڑوں کے بغیر vertebrates ہیں، مثلاً lamprey۔ مچھلیاں عموماً گلپھڑوں اور fins سے پانی میں زندگی گزارتی ہیں۔ Amphibians میں اکثر آبی لاروا اور metamorphosis ہوتا ہے۔ Reptiles میں keratinised scales اور amniotic development ہوتا ہے۔ Birds کے پر اور چونچ نمایاں ہیں۔ Mammals میں mammary glands دودھ بناتے ہیں اور بال کسی نہ کسی مرحلے پر موجود ہوتے ہیں۔ درجہ بندی ایک خصوصیت سے نہیں ہوتی: whale پانی میں رہتا ہے مگر mammal ہے، جبکہ bat اڑتا ہے مگر mammal ہی ہے۔",
+            "sd": "مهرادارن ۾ cyclostomes، fishes، amphibians، reptiles، birds ۽ mammals شامل آهن. Cyclostomes بنا ڄاڙيءَ وارا vertebrates آهن، مثال lamprey. مڇيون عام طور گلڙن ۽ fins سان پاڻيءَ ۾ رهن ٿيون. Amphibians ۾ اڪثر آبي لاروا ۽ metamorphosis هوندو آهي. Reptiles ۾ keratinised scales ۽ amniotic development هوندو آهي. Birds جا کنڀ ۽ چونچ نمايان آهن. Mammals ۾ mammary glands کير ٺاهين ٿيون ۽ زندگيءَ جي ڪنهن مرحلي تي وار هوندا آهن. درجابندي هڪ خاصيت سان نه ڪجي: whale پاڻيءَ ۾ رهي ٿو پر mammal آهي، جڏهن ته bat اڏامي ٿو پر mammal ئي آهي."
           }
         }
       ],
@@ -549,6 +549,171 @@
               "explanation": "ٿڻن جا غدود ٻچن جي خوراڪ لاءِ کير ٺاهين ٿا ۽ وار ٿڻائتن جي نمايان خاصيت آهن. ڪجهه ٿڻائتن ۾ وار گهٽ ٿي سگهن ٿا، پر ٿڻن جا غدود هن گروهه جي بنيادي گڏيل خاصيت آهن."
             }
           }
+        },
+        {
+          "question": "A cylindrical, unsegmented worm has a pseudocoelom and a complete digestive tract. Which group best fits these observations?",
+          "options": {
+            "A": "Porifera",
+            "B": "Nematoda",
+            "C": "Annelida",
+            "D": "Echinodermata"
+          },
+          "correctOption": "B",
+          "explanation": "Nematodes are unsegmented pseudocoelomates with a complete digestive tract and separate mouth and anus. Annelids are segmented coelomates; poriferans have a canal system; echinoderms are marine deuterostomes.",
+          "translations": {
+            "ur": {
+              "question": "ایک بیلناکار، غیر قطعاتی کیڑے میں pseudocoelom اور مکمل نظامِ ہاضمہ ہے۔ یہ کس گروہ سے تعلق رکھتا ہے؟",
+              "options": {
+                "A": "Porifera",
+                "B": "Nematoda",
+                "C": "Annelida",
+                "D": "Echinodermata"
+              },
+              "explanation": "Nematoda غیر قطعاتی pseudocoelomate جانور ہیں جن میں منہ اور مقعد الگ ہوتے ہیں۔ Annelida قطعاتی coelomate ہیں؛ Porifera میں نہری نظام اور Echinodermata میں سمندری deuterostome خصوصیات ہوتی ہیں۔"
+            },
+            "sd": {
+              "question": "هڪ cylindrical، بنا حصن واري ڪيڙي ۾ pseudocoelom ۽ مڪمل هاضمي جو نظام آهي. اهو ڪهڙي گروهه سان ٺهڪي اچي ٿو؟",
+              "options": {
+                "A": "Porifera",
+                "B": "Nematoda",
+                "C": "Annelida",
+                "D": "Echinodermata"
+              },
+              "explanation": "Nematoda بنا حصن جا pseudocoelomate جانور آهن، جن ۾ وات ۽ مقعد الڳ هوندا آهن. Annelida حصن وارا coelomate آهن؛ Porifera ۾ واهن جو نظام ۽ Echinodermata ۾ سامونڊي deuterostome خاصيتون هونديون آهن۔"
+            }
+          }
+        },
+        {
+          "question": "Which statement correctly distinguishes an invertebrate chordate from a vertebrate?",
+          "options": {
+            "A": "It never has a notochord",
+            "B": "It lacks a dorsal hollow nerve cord",
+            "C": "Tunicates and lancelets have chordate features but lack a vertebral column and cranium",
+            "D": "All chordates have a bony skeleton"
+          },
+          "correctOption": "C",
+          "explanation": "Tunicates and lancelets show the chordate body plan but lack the vertebral column and cranium characteristic of vertebrates. Chordates are defined by developmental features, not a bony skeleton.",
+          "translations": {
+            "ur": {
+              "question": "کون سا بیان invertebrate chordate اور vertebrate میں درست فرق بیان کرتا ہے؟",
+              "options": {
+                "A": "It never has a notochord",
+                "B": "It lacks a dorsal hollow nerve cord",
+                "C": "Tunicates and lancelets have chordate features but lack a vertebral column and cranium",
+                "D": "All chordates have a bony skeleton"
+              },
+              "explanation": "Tunicates اور lancelets میں chordate body plan کی خصوصیات ہوتی ہیں، مگر vertebrates جیسا vertebral column اور cranium نہیں ہوتا۔ Chordates کی شناخت جنینی خصوصیات سے ہوتی ہے، صرف ہڈیوں سے نہیں۔"
+            },
+            "sd": {
+              "question": "ڪهڙو بيان invertebrate chordate ۽ vertebrate ۾ صحيح فرق ٻڌائي ٿو؟",
+              "options": {
+                "A": "It never has a notochord",
+                "B": "It lacks a dorsal hollow nerve cord",
+                "C": "Tunicates and lancelets have chordate features but lack a vertebral column and cranium",
+                "D": "All chordates have a bony skeleton"
+              },
+              "explanation": "Tunicates ۽ lancelets ۾ chordate body plan جون خاصيتون هونديون آهن، پر vertebrates جهڙو vertebral column ۽ cranium نه هوندو. Chordates جي سڃاڻپ جنيني خاصيتن سان ٿيندي آهي، رڳو هڏن سان نه۔"
+            }
+          }
+        },
+        {
+          "question": "The tube feet of a sea star are operated mainly by:",
+          "options": {
+            "A": "Air sacs",
+            "B": "A tracheal system",
+            "C": "A water vascular system using hydraulic pressure",
+            "D": "A radula"
+          },
+          "correctOption": "C",
+          "explanation": "Fluid pressure in the echinoderm water vascular system operates tube feet used in attachment, movement and food handling. Air sacs occur in birds; tracheae in many arthropods; a radula in many molluscs.",
+          "translations": {
+            "ur": {
+              "question": "سمندری ستارے کے tube feet بنیادی طور پر کس نظام سے چلتے ہیں؟",
+              "options": {
+                "A": "Air sacs",
+                "B": "A tracheal system",
+                "C": "A water vascular system using hydraulic pressure",
+                "D": "A radula"
+              },
+              "explanation": "Sea star ایک echinoderm ہے۔ Water vascular system میں سیال کا دباؤ tube feet کو چلاتا ہے، جو چپکنے، حرکت اور خوراک پکڑنے میں مدد دیتے ہیں۔ Air sacs پرندوں، tracheae کئی arthropods اور radula کئی molluscs میں پایا جاتا ہے۔"
+            },
+            "sd": {
+              "question": "سامونڊي تاري جا tube feet بنيادي طور ڪهڙي نظام سان هلن ٿا؟",
+              "options": {
+                "A": "Air sacs",
+                "B": "A tracheal system",
+                "C": "A water vascular system using hydraulic pressure",
+                "D": "A radula"
+              },
+              "explanation": "Sea star هڪ echinoderm آهي. Water vascular system ۾ پاڻياٺ جو دٻاءُ tube feet هلائي ٿو، جيڪي چنبڙڻ، حرڪت ۽ خوراڪ سنڀالڻ ۾ مدد ڪن ٿا. Air sacs پکين، tracheae ڪيترن arthropods ۽ radula ڪيترن molluscs ۾ هوندو آهي۔"
+            }
+          }
+        },
+        {
+          "question": "Which group is characterised by keratinised scales and an amniotic developmental system?",
+          "options": {
+            "A": "Reptiles",
+            "B": "Cnidarians",
+            "C": "Sponges",
+            "D": "Annelids"
+          },
+          "correctOption": "A",
+          "explanation": "Reptiles have keratinised scales and amniotic development, reducing dependence on free-standing water for embryonic development. Birds and mammals are also amniotes, but scales are a broad reptilian body-covering feature.",
+          "translations": {
+            "ur": {
+              "question": "کس گروہ میں keratinised scales اور amniotic development نمایاں ہیں؟",
+              "options": {
+                "A": "Reptiles",
+                "B": "Cnidarians",
+                "C": "Sponges",
+                "D": "Annelids"
+              },
+              "explanation": "Reptiles میں keratinised scales اور amniotic development ہوتا ہے، جو جنین کی نشوونما کے لیے کھلے پانی پر انحصار کم کرتا ہے۔ Birds اور mammals بھی amniotes ہیں، مگر scales رینگنے والے جانوروں کی عمومی خصوصیت ہیں۔"
+            },
+            "sd": {
+              "question": "ڪهڙي گروهه ۾ keratinised scales ۽ amniotic development نمايان آهن؟",
+              "options": {
+                "A": "Reptiles",
+                "B": "Cnidarians",
+                "C": "Sponges",
+                "D": "Annelids"
+              },
+              "explanation": "Reptiles ۾ keratinised scales ۽ amniotic development هوندو آهي، جيڪو جنين جي واڌ لاءِ کليل پاڻيءَ تي ڀاڙڻ گهٽائي ٿو. Birds ۽ mammals به amniotes آهن، پر scales رينگندڙ جانورن جي عام خاصيت آهي۔"
+            }
+          }
+        },
+        {
+          "question": "Which set lists the four principal chordate features present at least during one developmental stage?",
+          "options": {
+            "A": "Jointed legs, chitinous exoskeleton, moulting and antennae",
+            "B": "Notochord, dorsal hollow nerve cord, pharyngeal slits or pouches, and post-anal tail",
+            "C": "Pores, choanocytes, canal system and spicules",
+            "D": "Muscular foot, mantle, visceral mass and radula"
+          },
+          "correctOption": "B",
+          "explanation": "The chordate features are a notochord, dorsal hollow nerve cord, pharyngeal slits or pouches and a post-anal tail. They may be temporary or modified in some adults, so developmental stages matter.",
+          "translations": {
+            "ur": {
+              "question": "کون سا مجموعہ chordates کی چار بنیادی خصوصیات بتاتا ہے جو کم از کم ایک جنینی مرحلے میں موجود ہوتی ہیں؟",
+              "options": {
+                "A": "Jointed legs, chitinous exoskeleton, moulting and antennae",
+                "B": "Notochord, dorsal hollow nerve cord, pharyngeal slits or pouches, and post-anal tail",
+                "C": "Pores, choanocytes, canal system and spicules",
+                "D": "Muscular foot, mantle, visceral mass and radula"
+              },
+              "explanation": "Chordates کی بنیادی خصوصیات notochord، dorsal hollow nerve cord، pharyngeal slits یا pouches اور post-anal tail ہیں۔ بعض بالغ جانوروں میں یہ عارضی یا تبدیل شدہ ہو سکتی ہیں، اس لیے جنینی مراحل بھی دیکھنا ضروری ہے۔"
+            },
+            "sd": {
+              "question": "ڪهڙو مجموعو chordates جون چار بنيادي خاصيتون ٻڌائي ٿو، جيڪي گهٽ ۾ گهٽ هڪ جنيني مرحلي ۾ موجود هونديون آهن؟",
+              "options": {
+                "A": "Jointed legs, chitinous exoskeleton, moulting and antennae",
+                "B": "Notochord, dorsal hollow nerve cord, pharyngeal slits or pouches, and post-anal tail",
+                "C": "Pores, choanocytes, canal system and spicules",
+                "D": "Muscular foot, mantle, visceral mass and radula"
+              },
+              "explanation": "Chordates جون بنيادي خاصيتون notochord، dorsal hollow nerve cord، pharyngeal slits يا pouches ۽ post-anal tail آهن. ڪي بالغ جانورن ۾ اهي عارضي يا تبديل ٿيل ٿي سگهن ٿيون، تنهنڪري جنيني مرحلا به ڏسڻ گهرجن۔"
+            }
+          }
         }
       ],
       "writtenQuestions": [
@@ -724,6 +889,17 @@
       "title": "OpenStax Biology 2e, Chapter 27: Introduction to Animal Diversity",
       "url": "https://openstax.org/books/biology-2e/pages/27-introduction",
       "note": "Supplementary scientific cross-check for animal body plans and major invertebrate groups; not a replacement for the Sindh syllabus."
+    }
+  ],
+  "contentTier": "developing",
+  "curriculumSources": [
+    {
+      "title": "Curriculum of Biology for Sindh Grades IX–XII",
+      "publisher": "Directorate of Curriculum, Assessment and Research (DCAR), Sindh",
+      "year": 2024,
+      "url": "https://dcar.gos.pk/Sindh-Curriculum/Biology%20Curriculum%2019%20August%202024%20with%20Notification.pdf",
+      "location": "Grade XI, Chapter 09 — Diversity Among Animals; printed pages 141–142; learning outcomes 9.1–9.3",
+      "verifiedOn": "2026-12-15"
     }
   ]
 }
