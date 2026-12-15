@@ -47,3 +47,7 @@ Each published job should include: `id`, `title`, `employer`, `category`, `provi
 - Active entries are sorted newest publication date first. Pending-review candidates are not placed in the expired archive.
 - Added scripts/validate_jobs_catalogue.cjs to CI. It checks unique IDs, required metadata, allowed statuses, date formats, positive post counts, verified flags, unexpired active deadlines, and HTTPS links on registered official domains.
 - The daily monitor now archives active records after their official closing date, records archivedAt/archiveReason, and retains the record rather than deleting it. jobs-data.json is committed with source-status/candidate changes only when changed.
+## Workflow branch-safety correction — 2026-12-15
+- A later monitor attempt was triggered from a Dependabot branch because the workflow push trigger did not restrict branches. Its metadata push attempted to rebase the Dependabot commit onto main and encountered add/add conflicts across unrelated files. No force-push occurred and no candidate/job data was lost.
+- Both the jobs monitor and weekly official-education source refresh workflows are now restricted to pushes on main and have an explicit job-level refs/heads/main guard for manual dispatch. Their metadata-only commits use bounded fetch/rebase/push retries. This prevents automation from trying to publish from Dependabot or other non-main refs.
+- The next main-branch monitor run is the required verification of the guard and retry behaviour.
