@@ -4,6 +4,7 @@ const $=s=>document.querySelector(s),safe=(v)=>String(v??"").replace(/[&<>"']/g,
 const today=new Date();today.setHours(0,0,0,0);
 let jobs=[];
 function validOfficialUrl(value){try{const u=new URL(value);return u.protocol==="https:"}catch(_){return false}}
+function validClosingDate(value){if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(String(value||"")))return false;const d=new Date(value+"T23:59:59");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===value&&d>=today}
 function card(job,archived=false){
  const tags=[job.category,job.province,job.employer].filter(Boolean).map(x=>'<span class="job-tag">'+safe(x)+'</span>').join("");
  const deadline=job.closingDate?"Closing date: "+safe(job.closingDate):"Closing date: Not specified";
@@ -14,8 +15,8 @@ function card(job,archived=false){
 }
 function render(){
  const q=($("#jobSearch").value||"").trim().toLowerCase(),cat=$("#jobCategory").value,prov=$("#jobProvince").value;
- const active=jobs.filter(j=>j.status==="active"&&(!j.closingDate||new Date(j.closingDate+"T23:59:59")>=today)&&(!cat||j.category===cat)&&(!prov||j.province===prov)&&(!q||[j.title,j.employer,j.location,j.category,j.eligibility].join(" ").toLowerCase().includes(q)));
- const archived=jobs.filter(j=>j.status!=="active"||(j.closingDate&&new Date(j.closingDate+"T23:59:59")<today));
+ const active=jobs.filter(j=>j.status==="active"&&j.verified===true&&validOfficialUrl(j.advertisementUrl)&&validOfficialUrl(j.applyUrl)&&validClosingDate(j.closingDate)&&(!cat||j.category===cat)&&(!prov||j.province===prov)&&(!q||[j.title,j.employer,j.location,j.category,j.eligibility].join(" ").toLowerCase().includes(q)));
+ const archived=jobs.filter(j=>["archived","cancelled","expired"].includes(j.status)||(j.status==="active"&&j.closingDate&&new Date(j.closingDate+"T23:59:59")<today));
  $("#jobCount").textContent=active.length+" verified active "+(active.length===1?"vacancy":"vacancies");
  $("#activeJobs").innerHTML=active.length?active.map(j=>card(j)).join(""):'<div class="jobs-empty"><strong>Abhi koi verified active vacancy listed nahi hai.</strong><br>Hum official sources monitor kar rahe hain. Nayi vacancy sirf original official advertisement aur apply link verify hone ke baad yahan publish hogi. Aap official portals ke links neeche dekh sakte hain.</div>';
  $("#archivedJobs").innerHTML=archived.length?archived.map(j=>card(j,true)).join(""):'<p class="jobs-empty">No archived advertisements yet.</p>';
@@ -23,7 +24,7 @@ function render(){
 async function init(){
  try{
   const [jr,sr]=await Promise.all([fetch("./jobs-data.json?"+Date.now(),{cache:"no-store"}),fetch("./jobs-source-status.json?"+Date.now(),{cache:"no-store"})]);
-  if(!jr.ok)throw Error("Jobs catalogue unavailable");const data=await jr.json();jobs=Array.isArray(data.jobs)?data.jobs:[];
+  if(!jr.ok)throw Error("Jobs catalogue unavailable");const data=await jr.json();jobs=Array.isArray(data.jobs)?data.jobs:[];jobs.sort((a,b)=>String(b.publicationDate||b.verifiedAt||"").localeCompare(String(a.publicationDate||a.verifiedAt||"")));
   if(sr.ok){const status=await sr.json();const rows=Array.isArray(status.sources)?status.sources:[];$("#sourceStatus").innerHTML=rows.map(s=>'<span class="source-pill">'+safe(s.name)+'<small>'+safe(s.status||"Not checked")+'</small></span>').join("")||"Source status will appear after the first monitor run.";$("#jobsUpdated").textContent="Last monitoring run: "+(status.generatedAt||"Not yet run")+" · "+(status.successfulChecks||0)+" of "+rows.length+" sources checked successfully."}
   render();
  }catch(error){$("#activeJobs").innerHTML='<div class="jobs-empty">Jobs catalogue is temporarily unavailable. Please try again later.</div>';$("#jobCount").textContent="Temporarily unavailable";$("#sourceStatus").textContent="Source status unavailable."}
