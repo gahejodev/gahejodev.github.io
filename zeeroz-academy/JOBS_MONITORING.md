@@ -31,3 +31,14 @@ Each published job should include: `id`, `title`, `employer`, `category`, `provi
 - Official notice: https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf ; official index: https://spsc.gov.pk/advertisement.php ; official application portal: https://spsc.gov.pk/candidate_portal/login .
 - The catalogue contains three separate entries to preserve post-specific qualification/age details. Place of posting and employment type are not stated, so the public directory must not infer them. Applicants must check quota/domicile/PRC requirements in the original notice and confirm the live portal before applying.
 - Total advertised posts across these three entries: 39. These are source-verified entries, not independently verified appointment outcomes. The SPSC portal requires candidate registration/login.
+## Official-source monitoring result — 2026-12-15
+- Monitor workflow [49466648327](https://github.com/gahejoDEV/zeeroz-academy-source/actions/runs/49466648327) completed successfully and persisted its status/candidate files after the bounded retry fix.
+- **7/12 sources reachable:** SPSC (18 candidate links), KPPSC (8), BPSC (3), NTS (0), IBA-STS (0), FBR (2), PSEB (0). Total: 31 pending-review candidate links; none were automatically promoted.
+- **5/12 source failures:** NJP and FPSC TLS certificate verification errors; PPSC and HEC timed out; Sindh Education returned HTTP 403. No TLS bypass, anti-bot bypass or credentialed access was attempted. These sources remain visible as failed in the status JSON.
+- Source success is only a page-reachability signal. Candidate links remain pending review and may include notices/results/forms, not necessarily current vacancies.
+
+## Additional verified listing — SPSC Advertisement 09/2026
+- Official index lists Advertisement 09/26 with closing date 28.12.2026. The original five-page SPSC PDF was inspected directly. It contains 21 serialised role entries across multiple Government of Sindh departments, with distinct post counts, qualifications and age limits.
+- Added 21 separate catalogue entries so applicants can distinguish each role and its qualification requirements. The ad includes a Planning Officer — Livestock & Fisheries role for which DVM is one of the listed eligible qualifications; this is not a veterinary-only post.
+- Official PDF: https://spsc.gov.pk/advertisement/2026/adv-09-2026.pdf ; official index: https://spsc.gov.pk/advertisement.php ; application portal: https://spsc.gov.pk/candidate_portal/login .
+- The public catalogue now has 24 entries from SPSC Advertisements 09/2026 and 10/2026 (21 + 3). All entries retain the official PDF, official application route, publication/verification dates and closing date. No unverified search-result or aggregator data was used to populate the records.
