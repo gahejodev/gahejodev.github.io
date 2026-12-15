@@ -21,8 +21,8 @@ This is best-effort monitoring, not a guarantee that every vacancy across Pakist
 Each published job should include: `id`, `title`, `employer`, `category`, `province`, `location`, `eligibility`, `closingDate` (YYYY-MM-DD), `advertisementUrl`, `applyUrl`, `sourceName`, `verifiedAt`, `verified: true`, and `status` (`active`, `archived`, `cancelled`, or `pending_review`).
 
 ## Monitoring reliability record — 2026-12-15
-- The first workflow check on 2026-12-14 reached 8 of 12 official source landing pages and discovered 34 candidate links. Candidates were not auto-published. The run then failed while pushing its generated status/candidate files because another main-branch commit had landed after checkout (non-fast-forward). The generated runner data was not committed, so it is not treated as a persisted successful run.
-- The workflow now rebases its metadata-only commit onto the latest origin/main before pushing. It never force-pushes. This addresses concurrent repository updates while preserving both sets of changes.
+- Workflow checks on 2026-12-14 and 2026-12-15 reached 8/12 and 7/12 official source landing pages and discovered 34 and 31 candidate links respectively. Candidates were not auto-published. Both runs failed while pushing generated status/candidate files because main changed concurrently (first non-fast-forward; second ref-lock race after rebase). Runner data was not persisted, so neither is treated as a successful published monitoring record.
+- The first retry implementation rebased successfully, but another main commit landed between rebase and push; the remote rejected the update with a ref-lock race. The workflow now retries a fresh fetch/rebase/push up to five times with bounded backoff and never force-pushes. This is designed to tolerate brief concurrent writes; the next scheduled run must verify it.
 - A successful workflow must still be interpreted as page reachability, not complete vacancy coverage. Source-specific failures remain visible and require follow-up; candidate URLs remain pending review.
 
 ## Verified listing added — 2026-12-15
