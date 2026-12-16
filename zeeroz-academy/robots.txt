@@ -1,17 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Disallow: /student-login.html
-Disallow: /student-dashboard.html
-Disallow: /course.html
-Disallow: /exam.html
-Disallow: /exams.html
-Disallow: /quiz.html
-Disallow: /creator-hub.html
-Disallow: /social-automation.html
-Disallow: /avatar-studio.html
-Disallow: /certificate.html
-Disallow: /exam-review.html
-Disallow: /research.html
-Disallow: /video-library.html
 Sitemap: https://gahejodev.github.io/zeeroz-academy/sitemap.xml
