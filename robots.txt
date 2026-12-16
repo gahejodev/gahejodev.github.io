@@ -1,5 +1,18 @@
 User-agent: *
 Allow: /
 Disallow: /zeeroz-academy/admin.html
+Disallow: /zeeroz-academy/student-login.html
+Disallow: /zeeroz-academy/student-dashboard.html
 
+Disallow: /zeeroz-academy/course.html
+Disallow: /zeeroz-academy/exam.html
+Disallow: /zeeroz-academy/exams.html
+Disallow: /zeeroz-academy/quiz.html
+Disallow: /zeeroz-academy/creator-hub.html
+Disallow: /zeeroz-academy/social-automation.html
+Disallow: /zeeroz-academy/avatar-studio.html
+Disallow: /zeeroz-academy/certificate.html
+Disallow: /zeeroz-academy/exam-review.html
+Disallow: /zeeroz-academy/research.html
+Disallow: /zeeroz-academy/video-library.html
 Sitemap: https://gahejodev.github.io/sitemap.xml

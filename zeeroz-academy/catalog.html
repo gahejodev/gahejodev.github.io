@@ -8,8 +8,8 @@
 <meta property="og:title" content="Published Courses and Learning Packages | Zeeroz Academy">
 <meta property="og:description" content="Browse published learning packages by class, subject and learning pathway.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://gahejoDEV.github.io/zeeroz-academy/catalog.html">
-<link rel="canonical" href="https://gahejodev.github.io/zeeroz-academy/catalog.html">
+<meta property="og:url" content="https://gahejodev.github.io/zeeroz-academy/catalog.html">
+<link rel="canonical" href="https://gahejodev.github.io/zeeroz-academy/catalog.html"><meta property="og:image" content="https://gahejodev.github.io/zeeroz-academy/og-zeeroz-academy.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Zeeroz Academy — free Class IX–XII learning and test preparation in Pakistan">
 <style>
 :root{--navy:#101b3d;--blue:#3157d5;--teal:#147b78;--ink:#17213b;--muted:#65718a;--paper:#f5f7fc;--line:#e5eaf4}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1050px,92%);margin:auto}
@@ -175,7 +175,7 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
      [[chapters.length,'chapters'],[lessons,'lessons'],[mcqs,'MCQs'],[written,'written questions']].forEach(([n,label])=>{const badge=document.createElement('span');badge.textContent=n+' '+label;meta.append(badge)});
      const link=document.createElement('a');const isVet=/^(dvm-|veterinary-)/i.test(item.id);link.href=isVet?'./veterinary-course.html?id='+encodeURIComponent(item.id):'./student-login.html';link.textContent=isVet?'Open public course →':'Open in Student Portal →';
      card.append(tag,title,desc,meta,link);
-     if(item.id==='sindh-teaching-licence-elementary-prep'){const external=document.createElement('a');external.href='https://gahejoDEV.github.io/sindh-teaching-licence-prep/';external.target='_blank';external.rel='noopener noreferrer';external.textContent='Open Teaching Licence study portal ↗';card.append(external)}
+     if(item.id==='sindh-teaching-licence-elementary-prep'){const external=document.createElement('a');external.href='https://gahejodev.github.io/sindh-teaching-licence-prep/';external.target='_blank';external.rel='noopener noreferrer';external.textContent='Open Teaching Licence study portal ↗';card.append(external)}
      publishedHost.append(card);publishedCards.push(card);
     });
     if(!publishedCards.length)publishedHost.innerHTML='<p class="published-course-empty">No additional professional course packages are currently listed.</p>';
@@ -257,7 +257,7 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
    const structured=document.getElementById('course-catalog-structured-data')||document.createElement('script');
    structured.id='course-catalog-structured-data';
    structured.type='application/ld+json';
-   const provider={"@type":"EducationalOrganization","name":"Zeeroz Academy","url":"https://gahejoDEV.github.io/zeeroz-academy/"};
+   const provider={"@type":"EducationalOrganization","name":"Zeeroz Academy","url":"https://gahejodev.github.io/zeeroz-academy/"};
    const items=records.map((record,index)=>({
     "@type":"ListItem",
     "position":index+1,
