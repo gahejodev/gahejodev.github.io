@@ -1,7 +1,7 @@
 {
   "id": "dvm-anatomy-i-semester-1",
   "title": "DVM Semester 1 — Veterinary Anatomy-I",
-  "version": "4",
+  "version": "5",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "Pakistan Veterinary Medical Council / HEC National Curriculum Revision Committee",
@@ -408,26 +408,70 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain two core principles of Veterinary Anatomy-I and relate each to veterinary practice.",
-          "modelAnswer": "Define two relevant concepts accurately, explain their mechanism or structure, and connect each to species-aware animal health, welfare or laboratory interpretation.",
+          "question": "A labelled bovine forelimb model shows the shoulder, elbow and carpal regions. Explain how proximal/distal and flexion/extension are used to describe the position and movement of the limb.",
+          "modelAnswer": "Proximal describes a structure nearer the limb's point of attachment to the trunk; distal describes one farther from that attachment. Flexion decreases the angle between bones at a joint, whereas extension increases it, generally returning the joint toward a straighter position. The terms must be applied to the named species, limb and joint. A model demonstrates terminology only; it does not establish a clinical finding in a live animal.",
           "rubric": [
-            "Accurate concepts and terminology (2)",
-            "Explanation of mechanisms or structures (2)",
-            "Veterinary relevance and clarity (1)"
-          ]
+            "Correct proximal and distal definitions (2)",
+            "Correct flexion and extension definitions (2)",
+            "Species/region context and model limitation (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "گائے کے اگلے پاؤں کے ایک لیبل والے ماڈل میں کندھا، کہنی اور کارپس کے حصے دکھائے گئے ہیں۔ واضح کریں کہ عضو کی جگہ اور حرکت بیان کرنے کے لیے proximal/distal اور flexion/extension کیسے استعمال ہوتے ہیں۔",
+              "modelAnswer": "Proximal سے مراد عضو کے دھڑ سے اتصال کے مقام کے قریب ہونا ہے، جبکہ distal اس مقام سے دور ہونے کو کہتے ہیں۔ Flexion جوڑ پر ہڈیوں کے درمیان زاویہ کم کرتا ہے، جبکہ extension زاویہ بڑھاتا ہے اور عموماً جوڑ کو زیادہ سیدھی حالت کی طرف لاتا ہے۔ اصطلاحات استعمال کرتے وقت نوع، عضو اور جوڑ واضح کرنا ضروری ہے۔ ماڈل صرف اصطلاحات سمجھاتا ہے؛ یہ زندہ جانور میں طبی تشخیص نہیں کرتا۔",
+              "rubric": [
+                "Proximal اور distal کی درست تعریفیں (2)",
+                "Flexion اور extension کی درست تعریفیں (2)",
+                "نوع/حصے کا سیاق اور ماڈل کی حد (1)"
+              ]
+            },
+            "sd": {
+              "question": "ڳئون جي اڳئين ٽنگ جي ليبل ٿيل ماڊل ۾ ڪلهو، ڪُهڻي ۽ ڪارپس جا حصا ڏيکاريل آهن. وضاحت ڪريو ته ٽنگ جي جاءِ ۽ حرڪت بيان ڪرڻ لاءِ proximal/distal ۽ flexion/extension ڪيئن استعمال ٿين ٿا.",
+              "modelAnswer": "Proximal جو مطلب ٽنگ جي ڌڙ سان ڳانڍاپي واري هنڌ جي ويجهو، جڏهن ته distal جو مطلب ان هنڌ کان پري آهي. Flexion جوڙ تي هڏن وچ ۾ زاويه گهٽائي ٿو، جڏهن ته extension زاويه وڌائي ٿو ۽ عام طور جوڙ کي وڌيڪ سڌي حالت ڏانهن آڻي ٿو. اصطلاح استعمال ڪندي نوع، ٽنگ ۽ جوڙ واضح ڪريو. ماڊل رڳو اصطلاح سمجهائي ٿو؛ اهو جيئري جانور جي طبي تشخيص نٿو ڪري.",
+              "rubric": [
+                "Proximal ۽ distal جون صحيح وصفون (2)",
+                "Flexion ۽ extension جون صحيح وصفون (2)",
+                "نوع/حصي جو حوالو ۽ ماڊل جي حد (1)"
+              ]
+            }
+          }
         },
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss how Veterinary Anatomy-I supports veterinary diagnosis and professional practice. Include theory, supervised practical learning and limitations.",
-          "modelAnswer": "Organise the core concepts, explain relevant structures or mechanisms, connect them to animal health or production, describe supervised practical learning and accurate records, and recognise that findings must be interpreted with history, examination and further tests.",
+          "question": "Compare a synovial joint with a fibrous joint. Describe the main structures of a typical synovial joint, explain how these structures support movement, and outline how a student should document a comparison using approved anatomical models or prepared specimens.",
+          "modelAnswer": "A fibrous joint connects bones with dense connective tissue and permits little or no movement, depending on the joint. A typical synovial joint has articular cartilage covering bone ends, a joint cavity containing synovial fluid, a synovial membrane and an outer fibrous capsule; supporting ligaments may reinforce it. Cartilage provides a smooth low-friction surface and distributes load, synovial fluid lubricates and supports cartilage nutrition, and the capsule encloses and stabilises the joint while permitting movement. In a supervised class, the student records species, model/specimen identity, named bones, visible structures and observed differences, distinguishes observation from interpretation, follows PPE and handling rules, and asks the instructor to verify uncertain labels. A model comparison is educational and is not a diagnosis of an animal.",
           "rubric": [
-            "Core concepts (2)",
-            "Mechanisms or structures (2)",
-            "Veterinary relevance (2)",
-            "Practical method and record quality (2)",
-            "Limitations, welfare and supervision (2)"
-          ]
+            "Accurate comparison of fibrous and synovial joints (2)",
+            "Identification of synovial structures (3)",
+            "Functional explanation (2)",
+            "Species-aware observation record and supervised method (2)",
+            "Recognition of model/specimen limitations (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "Synovial joint اور fibrous joint کا موازنہ کریں۔ ایک عام synovial joint کی بنیادی ساختیں بیان کریں، وضاحت کریں کہ یہ ساختیں حرکت میں کیسے مدد دیتی ہیں، اور بتائیں کہ طالب علم منظور شدہ anatomical models یا تیار شدہ specimens کے ذریعے موازنہ کیسے درج کرے۔",
+              "modelAnswer": "Fibrous joint ہڈیوں کو مضبوط ریشے دار بافت سے جوڑتا ہے اور جوڑ کے لحاظ سے حرکت بہت کم یا بالکل نہیں ہوتی۔ عام synovial joint میں ہڈیوں کے سروں پر articular cartilage، synovial fluid والی joint cavity، synovial membrane اور بیرونی fibrous capsule شامل ہوتے ہیں؛ ligaments اسے مزید سہارا دے سکتے ہیں۔ Cartilage رگڑ کم کرتی اور دباؤ تقسیم کرتی ہے، synovial fluid چکناہٹ اور cartilage کی غذائیت میں مدد دیتا ہے، جبکہ capsule جوڑ کو گھیر کر استحکام دیتا اور حرکت کی اجازت دیتا ہے۔ زیرِ نگرانی کلاس میں طالب علم نوع، ماڈل یا specimen کی شناخت، متعلقہ ہڈیوں، نظر آنے والی ساختوں اور فرق کو درج کرے؛ مشاہدے اور تشریح میں فرق رکھے، PPE اور ہینڈلنگ کے اصول اپنائے اور غیر یقینی لیبل استاد سے تصدیق کرائے۔ ماڈل کا موازنہ تعلیمی سرگرمی ہے، جانور کی تشخیص نہیں۔",
+              "rubric": [
+                "Fibrous اور synovial جوڑ کا درست موازنہ (2)",
+                "Synovial جوڑ کی ساختوں کی شناخت (3)",
+                "ساخت اور فعل کی وضاحت (2)",
+                "نوع کے مطابق مشاہداتی ریکارڈ اور زیرِ نگرانی طریقہ (2)",
+                "ماڈل/specimen کی حدود کی نشاندہی (1)"
+              ]
+            },
+            "sd": {
+              "question": "Synovial joint ۽ fibrous joint جو مقابلو ڪريو. عام synovial joint جون بنيادي بناوتون بيان ڪريو، وضاحت ڪريو ته اهي حرڪت ۾ ڪيئن مدد ڪن ٿيون، ۽ ٻڌايو ته شاگرد منظور ٿيل anatomical models يا تيار specimens وسيلي مقابلو ڪيئن لکي.",
+              "modelAnswer": "Fibrous joint هڏن کي مضبوط ريشيدار بافت سان ڳنڍي ٿو ۽ جوڙ موجب حرڪت تمام گهٽ يا بلڪل نه هوندي آهي. عام synovial joint ۾ هڏن جي ڇيڙن تي articular cartilage، synovial fluid واري joint cavity، synovial membrane ۽ ٻاهريون fibrous capsule هوندا آهن؛ ligaments وڌيڪ سهارو ڏئي سگهن ٿا. Cartilage رگڙ گهٽائي ۽ بار ورهائي ٿي، synovial fluid چرپر ۽ cartilage جي غذائيت ۾ مدد ڪري ٿو، جڏهن ته capsule جوڙ کي گهيري استحڪام ۽ حرڪت ڏئي ٿو. نگراني هيٺ ڪلاس ۾ شاگرد نوع، ماڊل يا specimen جي سڃاڻپ، هڏن جا نالا، نظر ايندڙ بناوتون ۽ فرق لکي؛ مشاهدي ۽ تشريح ۾ فرق رکي، PPE ۽ سنڀال جا اصول مڃي ۽ اڻپڪين ليبلن جي استاد کان تصديق ڪرائي. ماڊل جو مقابلو تعليمي ڪم آهي، جانور جي تشخيص نه.",
+              "rubric": [
+                "Fibrous ۽ synovial جوڙ جو صحيح مقابلو (2)",
+                "Synovial جوڙ جي بناوتن جي سڃاڻپ (3)",
+                "بناوت ۽ ڪم جي وضاحت (2)",
+                "نوع موجب مشاهدي جو رڪارڊ ۽ نگراني هيٺ طريقو (2)",
+                "ماڊل/specimen جي حدن جي سڃاڻپ (1)"
+              ]
+            }
+          }
         }
       ]
     }
