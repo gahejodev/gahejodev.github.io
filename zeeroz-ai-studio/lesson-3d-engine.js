@@ -12,6 +12,10 @@ export async function createLesson3D(container){
  renderer.setClearColor(0x101b3d,0);
  container.replaceChildren(renderer.domElement);
  renderer.domElement.style.cssText="width:100%;height:100%;display:block;touch-action:none";
+ renderer.domElement.setAttribute("role","img");
+ renderer.domElement.setAttribute("aria-label","Interactive 3D science model. Drag to rotate the model; use the visible controls to change the lesson scene.");
+ const stageDescription=container.parentElement?.querySelector("#scene3DLabel");
+ if(stageDescription?.id)renderer.domElement.setAttribute("aria-describedby",stageDescription.id);
  const scene=new THREE.Scene();
  const camera=new THREE.PerspectiveCamera(38,(container.clientWidth||640)/(container.clientHeight||360),.1,100);
  camera.position.set(0,0,8);
