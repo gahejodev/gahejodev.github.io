@@ -77,22 +77,22 @@
             "ur": {
               "question": "کون سا مستوی جسم کو برابر دائیں اور بائیں حصوں میں تقسیم کرتا ہے؟",
               "options": {
-                "A": "Median plane",
-                "B": "Transverse plane",
-                "C": "Dorsal plane",
-                "D": "Oblique plane"
+                "A": "Median plane (درمیانی مستوی)",
+                "B": "Transverse plane (عرضی مستوی)",
+                "C": "Dorsal plane (پشتی مستوی)",
+                "D": "Oblique plane (ترچھا مستوی)"
               },
-              "explanation": "A median plane divides equal right and left halves."
+              "explanation": "درمیانی مستوی جسم کو برابر دائیں اور بائیں حصوں میں تقسیم کرتا ہے۔"
             },
             "sd": {
               "question": "ڪهڙي سطح جسم کي برابر ساڄي ۽ کاٻي حصن ۾ ورهائي ٿي؟",
               "options": {
-                "A": "Median plane",
-                "B": "Transverse plane",
-                "C": "Dorsal plane",
-                "D": "Oblique plane"
+                "A": "Median plane (وچون مستوي)",
+                "B": "Transverse plane (آڏو-پٺيان ڪٽ وارو مستوي)",
+                "C": "Dorsal plane (پٺي وارو مستوي)",
+                "D": "Oblique plane (ترڇو مستوي)"
               },
-              "explanation": "A median plane divides equal right and left halves."
+              "explanation": "وچون مستوي جسم کي برابر ساڄي ۽ کاٻي حصن ۾ ورهائي ٿو."
             }
           },
           "topic": "Anatomical terminology and planes"
@@ -111,22 +111,22 @@
             "ur": {
               "question": "Proximal کا مطلب عضو کے اتصال کے مقام کے قریب ہے۔",
               "options": {
-                "A": "Midline only",
-                "B": "Point of attachment or origin",
-                "C": "Skin surface",
-                "D": "Tail in every species"
+                "A": "صرف درمیانی خط",
+                "B": "اتصال یا آغاز کے مقام کے قریب",
+                "C": "جلد کی سطح کے قریب",
+                "D": "ہر نوع میں دم کے قریب"
               },
-              "explanation": "Proximal means nearer the limb's point of attachment."
+              "explanation": "Proximal سے مراد عضو کے اتصال یا آغاز کے مقام کے قریب ہونا ہے۔"
             },
             "sd": {
               "question": "Proximal جو مطلب عضوي جي ڳانڍاپي واري هنڌ جي ويجهو آهي.",
               "options": {
-                "A": "Midline only",
-                "B": "Point of attachment or origin",
-                "C": "Skin surface",
-                "D": "Tail in every species"
+                "A": "صرف وچين ليڪ",
+                "B": "ڳانڍاپي يا شروعات واري هنڌ جي ويجهو",
+                "C": "چمڙي جي سطح جي ويجهو",
+                "D": "هر نسل ۾ پڇ جي ويجهو"
               },
-              "explanation": "Proximal means nearer the limb's point of attachment."
+              "explanation": "Proximal جو مطلب عضوي جي ڳانڍاپي يا شروعات واري هنڌ جي ويجهو هجڻ آهي."
             }
           },
           "topic": "Anatomical terminology and planes"
@@ -145,22 +145,22 @@
             "ur": {
               "question": "کون سی ساخت پٹھے کو ہڈی سے جوڑتی ہے؟",
               "options": {
-                "A": "Articular cartilage",
-                "B": "Synovial membrane",
-                "C": "Tendon",
-                "D": "Ligament"
+                "A": "مفصلی غضروف",
+                "B": "زلالی جھلی",
+                "C": "وتر",
+                "D": "رباط"
               },
-              "explanation": "Tendons connect muscle to bone; ligaments connect bone to bone."
+              "explanation": "وتر (tendon) ڈھانچوی عضلے کو ہڈی سے جوڑتا ہے، جبکہ رباط (ligament) ایک ہڈی کو دوسری ہڈی سے ملاتا ہے۔"
             },
             "sd": {
               "question": "ڪهڙي بناوت عضلي کي هڏي سان ڳنڍي ٿي؟",
               "options": {
-                "A": "Articular cartilage",
-                "B": "Synovial membrane",
-                "C": "Tendon",
-                "D": "Ligament"
+                "A": "مفصلي غضروف",
+                "B": "زلالي جھلي",
+                "C": "وتر",
+                "D": "رباط"
               },
-              "explanation": "Tendons connect muscle to bone; ligaments connect bone to bone."
+              "explanation": "وتر (tendon) هڏي کي ڍانچائي عضلي سان ڳنڍي ٿو، جڏهن ته رباط (ligament) هڪ هڏي کي ٻي هڏي سان ڳنڍي ٿو."
             }
           },
           "topic": "Bones and joints"
@@ -179,22 +179,22 @@
             "ur": {
               "question": "Synovial جوڑ میں cavity، fluid، cartilage اور capsule ہوتے ہیں۔",
               "options": {
-                "A": "Direct fusion of bones",
-                "B": "No articular cartilage",
-                "C": "A continuous bony bridge",
-                "D": "A cavity containing synovial fluid"
+                "A": "ہڈیوں کا براہِ راست جڑ جانا",
+                "B": "مفصلی غضروف کا نہ ہونا",
+                "C": "ہڈیوں کا مسلسل پل",
+                "D": "زلالی سیال پر مشتمل جوف"
               },
-              "explanation": "Synovial joints have a cavity, fluid, cartilage and capsule."
+              "explanation": "زلالی جوڑ میں مفصلی غضروف سے ڈھکی سطحوں کے درمیان ایک جوف ہوتا ہے جس میں زلالی سیال موجود ہوتا ہے؛ اس کے ساتھ مفصل کا غلاف بھی ہوتا ہے۔"
             },
             "sd": {
               "question": "Synovial جوڙ ۾ cavity، fluid، cartilage ۽ capsule هوندا آهن.",
               "options": {
-                "A": "Direct fusion of bones",
-                "B": "No articular cartilage",
-                "C": "A continuous bony bridge",
-                "D": "A cavity containing synovial fluid"
+                "A": "هڏن جو سڌو ڳنڍجڻ",
+                "B": "مفصلي غضروف جو نه هجڻ",
+                "C": "هڏن جو لڳاتار پل",
+                "D": "زلالي سيال وارو خال"
               },
-              "explanation": "Synovial joints have a cavity, fluid, cartilage and capsule."
+              "explanation": "زلالي جوڙ ۾ مفصلي غضروف سان ڍڪيل سطحن جي وچ ۾ خال هوندو آهي، جنهن ۾ زلالي سيال هوندو آهي؛ ان سان گڏ جوڙ جو غلاف به هوندو آهي."
             }
           },
           "topic": "Bones and joints"
@@ -213,22 +213,22 @@
             "ur": {
               "question": "لمبی ہڈی کا shaft کیا کہلاتا ہے؟",
               "options": {
-                "A": "Diaphysis",
-                "B": "Epiphysis",
-                "C": "Periosteum",
-                "D": "Articular surface"
+                "A": "ہڈی کا جسم (ڈایافائسز)",
+                "B": "ہڈی کا سرا (ایپی فائسز)",
+                "C": "ہڈی کی بیرونی جھلی",
+                "D": "مفصلی سطح"
               },
-              "explanation": "Diaphysis is the shaft; epiphyses are the ends."
+              "explanation": "ڈایافائسز لمبی ہڈی کا درمیانی جسم ہے، جبکہ ایپی فائسز اس کے سرے ہوتے ہیں۔"
             },
             "sd": {
               "question": "ڊگهي هڏي جي shaft کي ڇا چئبو آهي؟",
               "options": {
-                "A": "Diaphysis",
-                "B": "Epiphysis",
-                "C": "Periosteum",
-                "D": "Articular surface"
+                "A": "ڊگهي هڏي جو وچيون جسم (ڊائيفائسس)",
+                "B": "هڏي جو ڇيڙو (ايپيفائسس)",
+                "C": "هڏي جي ٻاهرين جھلي",
+                "D": "مفصلي سطح"
               },
-              "explanation": "Diaphysis is the shaft; epiphyses are the ends."
+              "explanation": "ڊائيفائسس ڊگهي هڏي جو وچيون جسم آهي، جڏهن ته ايپيفائسس ان جا ڇيڙا آهن."
             }
           },
           "topic": "Muscles, vessels and nerves"
@@ -247,22 +247,22 @@
             "ur": {
               "question": "کون سی نالی خون کو دل سے دور لے جاتی ہے؟",
               "options": {
-                "A": "Lymphatic vessel",
-                "B": "Artery",
-                "C": "Vein",
-                "D": "Capillary"
+                "A": "لمفی نالی",
+                "B": "شریان",
+                "C": "ورید",
+                "D": "شعریہ"
               },
-              "explanation": "Arteries carry blood away from the heart regardless of oxygen content."
+              "explanation": "شریانیں خون کو دل سے باہر لے جاتی ہیں، چاہے خون میں آکسیجن کی مقدار کچھ بھی ہو۔"
             },
             "sd": {
               "question": "ڪهڙي نلي رت کي دل کان پري کڻي وڃي ٿي؟",
               "options": {
-                "A": "Lymphatic vessel",
-                "B": "Artery",
-                "C": "Vein",
-                "D": "Capillary"
+                "A": "لمفي نلي",
+                "B": "شريان",
+                "C": "وريد",
+                "D": "ڪيپلري نلي"
               },
-              "explanation": "Arteries carry blood away from the heart regardless of oxygen content."
+              "explanation": "شريانون رت کي دل کان ٻاهر کڻي وڃن ٿيون، رت ۾ آڪسيجن هجي يا نه هجي."
             }
           },
           "topic": "Muscles, vessels and nerves"
@@ -281,22 +281,22 @@
             "ur": {
               "question": "دل کی دیوار کون سا عضلہ بناتا ہے؟",
               "options": {
-                "A": "Skeletal muscle",
-                "B": "Dense connective tissue",
-                "C": "Cardiac muscle",
-                "D": "Smooth muscle"
+                "A": "اسکلِیٹل عضلہ",
+                "B": "گھنا رابطی بافت",
+                "C": "قلبی عضلہ",
+                "D": "ہموار عضلہ"
               },
-              "explanation": "Cardiac muscle forms the myocardium."
+              "explanation": "قلبی عضلہ دل کی دیوار کا عضلاتی حصہ، یعنی مایوکارڈیم، بناتا ہے۔"
             },
             "sd": {
               "question": "دل جي ڀت ڪهڙو عضلو ٺاهي ٿو؟",
               "options": {
-                "A": "Skeletal muscle",
-                "B": "Dense connective tissue",
-                "C": "Cardiac muscle",
-                "D": "Smooth muscle"
+                "A": "اسڪيليٽل عضلو",
+                "B": "گهاٽو ڳنڍيندڙ بافتو",
+                "C": "دل جو عضلو",
+                "D": "هموار عضلو"
               },
-              "explanation": "Cardiac muscle forms the myocardium."
+              "explanation": "دل جو عضلو دل جي ڀت جو عضلاتي حصو، يعني مائيوڪارڊيم، ٺاهي ٿو."
             }
           },
           "topic": "Integument, lymphatic and endocrine systems"
@@ -315,22 +315,22 @@
             "ur": {
               "question": "Lymph nodes لمف کو فلٹر اور مدافعتی عمل میں مدد دیتے ہیں۔",
               "options": {
-                "A": "Produce bile",
-                "B": "Store urine",
-                "C": "Generate adult red cells",
-                "D": "Filter lymph and support immune responses"
+                "A": "صفرا بنانا",
+                "B": "پیشاب ذخیرہ کرنا",
+                "C": "بالغ سرخ خلیے بنانا",
+                "D": "لمف کو چھاننا اور مدافعتی ردعمل میں مدد دینا"
               },
-              "explanation": "Lymph nodes filter lymph and support immune-cell interactions."
+              "explanation": "لمف نوڈز لمف کو چھانتے ہیں اور مدافعتی خلیوں کے باہمی عمل میں مدد دیتے ہیں۔"
             },
             "sd": {
               "question": "Lymph nodes لمف فلٽر ڪري مدافعتي عمل ۾ مدد ڪن ٿا.",
               "options": {
-                "A": "Produce bile",
-                "B": "Store urine",
-                "C": "Generate adult red cells",
-                "D": "Filter lymph and support immune responses"
+                "A": "صفرا ٺاهڻ",
+                "B": "پيشاب گڏ ڪرڻ",
+                "C": "بالغ ڳاڙها رت جا خليا ٺاهڻ",
+                "D": "لمف کي ڇاڻڻ ۽ مدافعتي عمل ۾ مدد ڪرڻ"
               },
-              "explanation": "Lymph nodes filter lymph and support immune-cell interactions."
+              "explanation": "لمف نوڊز لمف کي ڇاڻين ٿا ۽ مدافعتي خلين جي گڏيل عمل ۾ مدد ڪن ٿا."
             }
           },
           "topic": "Integument, lymphatic and endocrine systems"
@@ -349,22 +349,22 @@
             "ur": {
               "question": "کون سا مستوی پشتی اور شکمی حصے جدا کرتا ہے؟",
               "options": {
-                "A": "Dorsal plane",
-                "B": "Median plane",
-                "C": "Sagittal plane",
-                "D": "Transverse plane"
+                "A": "پشتی مستوی",
+                "B": "درمیانی مستوی",
+                "C": "سجیٹل مستوی",
+                "D": "عرضی مستوی"
               },
-              "explanation": "A dorsal plane separates dorsal and ventral portions."
+              "explanation": "پشتی مستوی جسم کو پشتی اور شکمی حصوں میں تقسیم کرتا ہے۔"
             },
             "sd": {
               "question": "ڪهڙي سطح پٺي ۽ پيٽ وارا حصا جدا ڪري ٿي؟",
               "options": {
-                "A": "Dorsal plane",
-                "B": "Median plane",
-                "C": "Sagittal plane",
-                "D": "Transverse plane"
+                "A": "پٺي وارو مستوي",
+                "B": "وچون مستوي",
+                "C": "سجيٽل مستوي",
+                "D": "ٽرانسورس مستوي"
               },
-              "explanation": "A dorsal plane separates dorsal and ventral portions."
+              "explanation": "پٺي وارو مستوي جسم کي پٺي ۽ پيٽ وارن حصن ۾ ورهائي ٿو."
             }
           },
           "topic": "Comparative practical study and welfare"
@@ -383,22 +383,22 @@
             "ur": {
               "question": "Distal کا مطلب اتصال کے مقام سے دور ہے۔",
               "options": {
-                "A": "Cranial",
-                "B": "Distal",
-                "C": "Proximal",
-                "D": "Medial"
+                "A": "سر کی سمت",
+                "B": "ڈسٹل (اتصال کے مقام سے دور)",
+                "C": "پروگزمل (اتصال کے مقام کے قریب)",
+                "D": "درمیانی سمت"
               },
-              "explanation": "Distal means farther from the point of attachment."
+              "explanation": "Distal کا مطلب عضو کے اتصال کے مقام سے زیادہ دور ہونا ہے۔"
             },
             "sd": {
               "question": "Distal جو مطلب ڳانڍاپي واري هنڌ کان پري آهي.",
               "options": {
-                "A": "Cranial",
-                "B": "Distal",
-                "C": "Proximal",
-                "D": "Medial"
+                "A": "مٿي ڏانهن",
+                "B": "ڊسٽل (ڳانڍاپي واري هنڌ کان پري)",
+                "C": "پروگزمل (ڳانڍاپي واري هنڌ جي ويجهو)",
+                "D": "وچين پاسي ڏانهن"
               },
-              "explanation": "Distal means farther from the point of attachment."
+              "explanation": "Distal جو مطلب عضوي جي ڳانڍاپي واري هنڌ کان وڌيڪ پري هجڻ آهي."
             }
           },
           "topic": "Comparative practical study and welfare"
