@@ -2,8 +2,8 @@
   "id": "dvm-veterinary-anatomy-ii-semester-2",
   "title": "DVM Semester 2 — Veterinary Anatomy-II",
   "description": "Comparative systemic anatomy, body cavities, digestive, respiratory, cardiovascular, urinary and reproductive systems.",
-  "version": "3",
-  "contentTier": "foundation",
+  "version": 7,
+  "contentTier": "developing",
   "curriculumAlignment": {
     "authority": "Pakistan Veterinary Medical Council / HEC National Curriculum Revision Committee",
     "document": "PVMC Approved Revised DVM Curriculum 2020",
@@ -79,22 +79,22 @@
             "ur": {
               "question": "Rumen کس جانور میں ہوتا ہے؟",
               "options": {
-                "A": "Ruminants",
-                "B": "Dogs",
-                "C": "Cats",
-                "D": "Horses only"
+                "A": "جگالی کرنے والے جانور",
+                "B": "کتے",
+                "C": "بلیاں",
+                "D": "صرف گھوڑے"
               },
-              "explanation": "Ruminants have a forestomach including rumen, reticulum and omasum."
+              "explanation": "جگالی کرنے والے جانوروں کے اگلے معدے میں rumen، reticulum اور omasum شامل ہوتے ہیں۔"
             },
             "sd": {
               "question": "Rumen ڪهڙي جانور ۾ هوندو آهي؟",
               "options": {
-                "A": "Ruminants",
-                "B": "Dogs",
-                "C": "Cats",
-                "D": "Horses only"
+                "A": "جگالي ڪندڙ جانور",
+                "B": "ڪتا",
+                "C": "ٻليون",
+                "D": "صرف گهوڙا"
               },
-              "explanation": "Ruminants have a forestomach including rumen, reticulum and omasum."
+              "explanation": "جگالي ڪندڙ جانورن جي اڳئين معدي ۾ rumen، reticulum ۽ omasum شامل آهن."
             }
           },
           "topic": "Body cavities and anatomical organisation"
@@ -107,28 +107,28 @@
             "C": "Lung",
             "D": "Kidney"
           },
-          "correctOption": "B",
+          "correctOption": "C",
           "explanation": "Lungs contain the respiratory surfaces for gas exchange.",
           "translations": {
             "ur": {
               "question": "گیسوں کے تبادلے کا بنیادی عضو کون سا ہے؟",
               "options": {
-                "A": "Spleen",
-                "B": "Pancreas",
-                "C": "Lung",
-                "D": "Kidney"
+                "A": "تلی",
+                "B": "لبلبہ",
+                "C": "پھیپھڑا",
+                "D": "گردہ"
               },
-              "explanation": "Lungs contain the respiratory surfaces for gas exchange."
+              "explanation": "پھیپھڑوں میں گیسوں کے تبادلے کے لیے تنفسی سطحیں موجود ہوتی ہیں۔"
             },
             "sd": {
               "question": "گيسن جي مٽاسٽا جو بنيادي عضو ڪهڙو آهي؟",
               "options": {
-                "A": "Spleen",
-                "B": "Pancreas",
-                "C": "Lung",
-                "D": "Kidney"
+                "A": "تلي",
+                "B": "لبلبو",
+                "C": "ڦڦڙ",
+                "D": "بڪيون"
               },
-              "explanation": "Lungs contain the respiratory surfaces for gas exchange."
+              "explanation": "ڦڦڙن ۾ گيسن جي مٽاسٽا لاءِ ساهه کڻڻ جون سطحون هونديون آهن."
             }
           },
           "topic": "Body cavities and anatomical organisation"
@@ -141,18 +141,18 @@
             "C": "Pericardium",
             "D": "Synovium"
           },
-          "correctOption": "C",
+          "correctOption": "A",
           "explanation": "Pleura is the serous membrane associated with the lungs.",
           "translations": {
             "ur": {
               "question": "پھیپھڑوں کے گرد رگڑ کم کرنے والی جھلی کون سی ہے؟",
               "options": {
-                "A": "Pleura",
-                "B": "Peritoneum",
-                "C": "Pericardium",
-                "D": "Synovium"
+                "A": "پلورا",
+                "B": "پیٹ کی جھلی",
+                "C": "دل کی جھلی",
+                "D": "جوڑ کی جھلی"
               },
-              "explanation": "Pleura is the serous membrane associated with the lungs."
+              "explanation": "Pleura پھیپھڑوں سے متعلق serous membrane ہے۔"
             },
             "sd": {
               "question": "ڦڦڙن جي چوڌاري رگڙ گهٽائيندڙ جھلي ڪهڙي آهي؟",
@@ -162,7 +162,7 @@
                 "C": "Pericardium",
                 "D": "Synovium"
               },
-              "explanation": "Pleura is the serous membrane associated with the lungs."
+              "explanation": "Pleura ڦڦڙن سان لاڳاپيل serous membrane آهي."
             }
           },
           "topic": "Digestive and respiratory systems"
@@ -175,28 +175,28 @@
             "C": "Kidney",
             "D": "Urinary bladder"
           },
-          "correctOption": "D",
+          "correctOption": "C",
           "explanation": "Kidneys filter plasma and form urine.",
           "translations": {
             "ur": {
               "question": "کون سا عضو خون فلٹر کرکے پیشاب بناتا ہے؟",
               "options": {
-                "A": "Ureter",
-                "B": "Urethra",
-                "C": "Kidney",
-                "D": "Urinary bladder"
+                "A": "حالب",
+                "B": "پیشاب کی نالی",
+                "C": "گردہ",
+                "D": "مثانہ"
               },
-              "explanation": "Kidneys filter plasma and form urine."
+              "explanation": "گردے خون کو فلٹر کرکے پیشاب بناتے ہیں۔"
             },
             "sd": {
               "question": "ڪهڙو عضو رت فلٽر ڪري پيشاب ٺاهي ٿو؟",
               "options": {
                 "A": "Ureter",
                 "B": "Urethra",
-                "C": "Kidney",
-                "D": "Urinary bladder"
+                "C": "بڪيون",
+                "D": "مثانو"
               },
-              "explanation": "Kidneys filter plasma and form urine."
+              "explanation": "بڪيون رت کي فلٽر ڪري پيشاب ٺاهين ٿيون."
             }
           },
           "topic": "Digestive and respiratory systems"
@@ -215,22 +215,22 @@
             "ur": {
               "question": "Ureter پیشاب کہاں لے جاتا ہے؟",
               "options": {
-                "A": "Kidney to urinary bladder",
-                "B": "Bladder to outside",
-                "C": "Liver to kidney",
-                "D": "Urethra to kidney"
+                "A": "گردے سے مثانے تک",
+                "B": "مثانے سے باہر",
+                "C": "جگر سے گردے تک",
+                "D": "پیشاب کی نالی سے گردے تک"
               },
-              "explanation": "Ureters transport urine from kidneys to the bladder."
+              "explanation": "Ureters پیشاب کو گردوں سے مثانے تک لے جاتے ہیں۔"
             },
             "sd": {
               "question": "Ureter پيشاب ڪٿي کڻي وڃي ٿو؟",
               "options": {
-                "A": "Kidney to urinary bladder",
-                "B": "Bladder to outside",
-                "C": "Liver to kidney",
-                "D": "Urethra to kidney"
+                "A": "بڪين کان مثاني تائين",
+                "B": "مثاني کان ٻاهر",
+                "C": "جگر کان بڪين تائين",
+                "D": "Urethra کان بڪين تائين"
               },
-              "explanation": "Ureters transport urine from kidneys to the bladder."
+              "explanation": "Ureters پيشاب کي بڪين کان مثاني تائين کڻي وڃن ٿا."
             }
           },
           "topic": "Cardiovascular and urinary systems"
@@ -243,18 +243,18 @@
             "C": "Bronchi",
             "D": "Oesophagus"
           },
-          "correctOption": "B",
+          "correctOption": "C",
           "explanation": "The trachea divides into right and left main bronchi.",
           "translations": {
             "ur": {
               "question": "Trachea سے ہوا پھیپھڑوں میں کون لے جاتا ہے؟",
               "options": {
-                "A": "Ureters",
-                "B": "Pulmonary veins",
-                "C": "Bronchi",
-                "D": "Oesophagus"
+                "A": "حالب",
+                "B": "پلمونری وریدیں",
+                "C": "برونکائی",
+                "D": "غذائی نالی"
               },
-              "explanation": "The trachea divides into right and left main bronchi."
+              "explanation": "Trachea دو بڑی bronchi میں تقسیم ہوتی ہے۔"
             },
             "sd": {
               "question": "Trachea مان هوا ڦڦڙن ۾ ڪير کڻي وڃي ٿو؟",
@@ -264,7 +264,7 @@
                 "C": "Bronchi",
                 "D": "Oesophagus"
               },
-              "explanation": "The trachea divides into right and left main bronchi."
+              "explanation": "Trachea ٻن مکيه bronchi ۾ ورهائجي ٿي."
             }
           },
           "topic": "Cardiovascular and urinary systems"
@@ -277,28 +277,28 @@
             "C": "Lymphatic system",
             "D": "Endocrine pancreas only"
           },
-          "correctOption": "C",
+          "correctOption": "A",
           "explanation": "Ovaries and uterus are female reproductive organs.",
           "translations": {
             "ur": {
               "question": "Ovaries اور uterus کس نظام کا حصہ ہیں؟",
               "options": {
-                "A": "Reproductive system",
-                "B": "Urinary system",
-                "C": "Lymphatic system",
-                "D": "Endocrine pancreas only"
+                "A": "تولیدی نظام",
+                "B": "پیشابی نظام",
+                "C": "لمفی نظام",
+                "D": "صرف لبلبے کا اینڈوکرائن نظام"
               },
-              "explanation": "Ovaries and uterus are female reproductive organs."
+              "explanation": "Ovaries اور uterus مادہ جانوروں کے تولیدی اعضا ہیں۔"
             },
             "sd": {
               "question": "Ovaries ۽ uterus ڪهڙي نظام جو حصو آهن؟",
               "options": {
-                "A": "Reproductive system",
-                "B": "Urinary system",
-                "C": "Lymphatic system",
-                "D": "Endocrine pancreas only"
+                "A": "توليدي نظام",
+                "B": "پيشاب وارو نظام",
+                "C": "لمفي نظام",
+                "D": "صرف لبلبي جو اينڊوڪرائن نظام"
               },
-              "explanation": "Ovaries and uterus are female reproductive organs."
+              "explanation": "Ovaries ۽ uterus مادي جانورن جا توليدي عضوا آهن."
             }
           },
           "topic": "Reproductive systems and development"
@@ -311,28 +311,28 @@
             "C": "Thoracic cavity",
             "D": "Pelvic cavity"
           },
-          "correctOption": "D",
+          "correctOption": "C",
           "explanation": "The thoracic cavity contains the heart and lungs.",
           "translations": {
             "ur": {
               "question": "دل اور پھیپھڑے کس cavity میں ہوتے ہیں؟",
               "options": {
-                "A": "Cranial cavity",
-                "B": "Vertebral canal",
-                "C": "Thoracic cavity",
-                "D": "Pelvic cavity"
+                "A": "کھوپڑی کی گہا",
+                "B": "ریڑھ کی نالی",
+                "C": "سینے کی گہا",
+                "D": "حوض کی گہا"
               },
-              "explanation": "The thoracic cavity contains the heart and lungs."
+              "explanation": "Thoracic cavity میں دل اور پھیپھڑے ہوتے ہیں۔"
             },
             "sd": {
               "question": "دل ۽ ڦڦڙ ڪهڙي cavity ۾ هوندا آهن؟",
               "options": {
-                "A": "Cranial cavity",
-                "B": "Vertebral canal",
-                "C": "Thoracic cavity",
-                "D": "Pelvic cavity"
+                "A": "کوپڙي جو خال",
+                "B": "ريڙهه جي نالي",
+                "C": "ڇاتيءَ جو خال",
+                "D": "پيٽ جي هيٺئين حصي جو خال"
               },
-              "explanation": "The thoracic cavity contains the heart and lungs."
+              "explanation": "Thoracic cavity ۾ دل ۽ ڦڦڙ هوندا آهن."
             }
           },
           "topic": "Reproductive systems and development"
@@ -351,22 +351,22 @@
             "ur": {
               "question": "Abomasum کیا ہے؟",
               "options": {
-                "A": "Glandular stomach compartment of ruminants",
-                "B": "First forestomach compartment",
-                "C": "Main hindgut fermentation chamber of horses",
-                "D": "Urinary reservoir"
+                "A": "جگالی کرنے والے جانوروں کے معدے کا غدودی حصہ",
+                "B": "معدے کا پہلا جنگلی حصہ",
+                "C": "گھوڑوں میں پچھلی آنت کا بنیادی تخمیری خانہ",
+                "D": "پیشاب ذخیرہ کرنے کی جگہ"
               },
-              "explanation": "The abomasum is the glandular stomach of ruminants."
+              "explanation": "Abomasum جگالی کرنے والے جانوروں کے معدے کا غدودی حصہ ہے۔"
             },
             "sd": {
               "question": "Abomasum ڇا آهي؟",
               "options": {
-                "A": "Glandular stomach compartment of ruminants",
-                "B": "First forestomach compartment",
-                "C": "Main hindgut fermentation chamber of horses",
-                "D": "Urinary reservoir"
+                "A": "جگالي ڪندڙ جانورن جي معدي جو غدودي حصو",
+                "B": "ٻيلن واري معدي جو پهريون حصو",
+                "C": "گهوڙن ۾ پوئين آنڊي جو مکيه خمير وارو حصو",
+                "D": "پيشاب رکڻ جي جاءِ"
               },
-              "explanation": "The abomasum is the glandular stomach of ruminants."
+              "explanation": "Abomasum جگالي ڪندڙ جانورن جي معدي جو غدودي حصو آهي."
             }
           },
           "topic": "Comparative anatomy practical"
@@ -379,57 +379,374 @@
             "C": "Organ positions and structures can differ among species",
             "D": "All domestic species are anatomically identical"
           },
-          "correctOption": "B",
+          "correctOption": "C",
           "explanation": "Species differences affect examination, interpretation and procedures.",
           "translations": {
             "ur": {
               "question": "نوع کے مطابق anatomy کیوں ضروری ہے؟",
               "options": {
-                "A": "Only coat colour differs",
-                "B": "It removes the need for imaging",
-                "C": "Organ positions and structures can differ among species",
-                "D": "All domestic species are anatomically identical"
+                "A": "صرف جسم کے رنگ میں فرق ہوتا ہے",
+                "B": "اس سے امیجنگ کی ضرورت ختم ہو جاتی ہے",
+                "C": "اعضاء کی جگہ اور ساخت انواع کے درمیان مختلف ہو سکتی ہے",
+                "D": "تمام گھریلو انواع کی ساخت ایک جیسی ہوتی ہے"
               },
-              "explanation": "Species differences affect examination, interpretation and procedures."
+              "explanation": "انواع کے فرق سے اعضاء کی جگہ، جسامت اور جسمانی نشانات بدل سکتے ہیں؛ اس لیے درست نوع کا حوالہ ضروری ہے۔"
             },
             "sd": {
               "question": "نوع موجب anatomy ڇو ضروري آهي؟",
               "options": {
-                "A": "Only coat colour differs",
-                "B": "It removes the need for imaging",
-                "C": "Organ positions and structures can differ among species",
-                "D": "All domestic species are anatomically identical"
+                "A": "صرف جسم جي رنگ ۾ فرق هوندو آهي",
+                "B": "ان سان تصويري جاچ جي ضرورت ختم ٿئي ٿي",
+                "C": "عضون جي جاءِ ۽ بناوت نسلن ۾ مختلف ٿي سگهي ٿي",
+                "D": "سڀ گهريلو نسل جسماني بناوت ۾ هڪجهڙا آهن"
               },
-              "explanation": "Species differences affect examination, interpretation and procedures."
+              "explanation": "نسلن جي فرق سبب عضون جي جاءِ، ماپ ۽ جسماني نشان بدلجي سگهن ٿا؛ تنهنڪري صحيح نسل جو حوالو ضروري آهي."
             }
           },
           "topic": "Comparative anatomy practical"
+        },
+        {
+          "question": "Which serous membrane lines the abdominal cavity and covers many abdominal organs?",
+          "options": {
+            "A": "Pleura",
+            "B": "Peritoneum",
+            "C": "Pericardium",
+            "D": "Meninges"
+          },
+          "correctOption": "B",
+          "explanation": "The peritoneum is the serous membrane associated with the abdominal cavity and many of its organs; pleura is associated with the lungs and pericardium with the heart.",
+          "translations": {
+            "ur": {
+              "question": "پیٹ کی گہا اور اس کے کئی اعضاء سے متعلق serous membrane کون سی ہے؟",
+              "options": {
+                "A": "Pleura",
+                "B": "Peritoneum",
+                "C": "Pericardium",
+                "D": "Meninges"
+              },
+              "explanation": "Peritoneum پیٹ کی گہا اور اس کے کئی اعضاء سے متعلق serous membrane ہے؛ pleura پھیپھڑوں اور pericardium دل سے متعلق ہے۔"
+            },
+            "sd": {
+              "question": "پيٽ جي خال ۽ ان جي ڪيترن عضون سان لاڳاپيل serous membrane ڪهڙي آهي؟",
+              "options": {
+                "A": "Pleura",
+                "B": "Peritoneum",
+                "C": "Pericardium",
+                "D": "Meninges"
+              },
+              "explanation": "Peritoneum پيٽ جي خال ۽ ان جي ڪيترن عضون سان لاڳاپيل serous membrane آهي؛ pleura ڦڦڙن ۽ pericardium دل سان لاڳاپيل آهي."
+            }
+          }
+        },
+        {
+          "question": "In the normal pathway of blood leaving the right ventricle, it next enters the:",
+          "options": {
+            "A": "Aorta",
+            "B": "Pulmonary trunk",
+            "C": "Pulmonary veins",
+            "D": "Left atrium"
+          },
+          "correctOption": "B",
+          "explanation": "The right ventricle ejects deoxygenated blood into the pulmonary trunk, which divides into pulmonary arteries supplying the lungs.",
+          "translations": {
+            "ur": {
+              "question": "دائیں ventricle سے نکلنے والا خون معمول کے راستے میں اگلے کس حصے میں جاتا ہے؟",
+              "options": {
+                "A": "Aorta",
+                "B": "Pulmonary trunk",
+                "C": "Pulmonary veins",
+                "D": "Left atrium"
+              },
+              "explanation": "دائیں ventricle سے غیر آکسیجن یافتہ خون pulmonary trunk میں جاتا ہے، جو پھیپھڑوں کو خون دینے والی pulmonary arteries میں تقسیم ہوتی ہے۔"
+            },
+            "sd": {
+              "question": "ساڄي ventricle مان نڪرندڙ رت عام رستي ۾ اڳتي ڪهڙي حصي ۾ داخل ٿئي ٿو؟",
+              "options": {
+                "A": "Aorta",
+                "B": "Pulmonary trunk",
+                "C": "Pulmonary veins",
+                "D": "Left atrium"
+              },
+              "explanation": "ساڄي ventricle مان آڪسيجن گهٽ رت pulmonary trunk ۾ وڃي ٿو، جيڪو ڦڦڙن ڏانهن رت کڻي ويندڙ pulmonary arteries ۾ ورهائجي ٿو."
+            }
+          }
+        },
+        {
+          "question": "Which structure is the functional unit responsible for filtration and urine formation in the kidney?",
+          "options": {
+            "A": "Alveolus",
+            "B": "Nephron",
+            "C": "Villus",
+            "D": "Osteon"
+          },
+          "correctOption": "B",
+          "explanation": "Each nephron contains a renal corpuscle and tubule segments that filter plasma and modify the filtrate to form urine.",
+          "translations": {
+            "ur": {
+              "question": "گردے میں فلٹریشن اور پیشاب بنانے کی بنیادی فعالی اکائی کون سی ہے؟",
+              "options": {
+                "A": "Alveolus",
+                "B": "Nephron",
+                "C": "Villus",
+                "D": "Osteon"
+              },
+              "explanation": "ہر nephron میں renal corpuscle اور نلکی کے حصے ہوتے ہیں جو پلازما کو فلٹر کرتے اور filtrate میں تبدیلی کر کے پیشاب بناتے ہیں۔"
+            },
+            "sd": {
+              "question": "بڪِي ۾ فلٽريشن ۽ پيشاب ٺاهڻ جي بنيادي فعالي اکائي ڪهڙي آهي؟",
+              "options": {
+                "A": "Alveolus",
+                "B": "Nephron",
+                "C": "Villus",
+                "D": "Osteon"
+              },
+              "explanation": "هر nephron ۾ renal corpuscle ۽ نلڪي جا حصا هوندا آهن، جيڪي پلازما کي فلٽر ڪري filtrate ۾ تبديلي آڻي پيشاب ٺاهين ٿا."
+            }
+          }
+        },
+        {
+          "question": "The diaphragm is important in domestic mammals because it:",
+          "options": {
+            "A": "Separates thoracic and abdominal cavities and contributes to ventilation",
+            "B": "Separates the right and left kidneys",
+            "C": "Forms the wall of the urinary bladder",
+            "D": "Connects the trachea to the oesophagus"
+          },
+          "correctOption": "A",
+          "explanation": "The muscular diaphragm is the major partition between thoracic and abdominal cavities and its contraction changes thoracic volume during inspiration.",
+          "translations": {
+            "ur": {
+              "question": "گھریلو ممالیہ جانوروں میں diaphragm اہم ہے کیونکہ یہ:",
+              "options": {
+                "A": "سینے اور پیٹ کی گہا کو جدا کرتا اور سانس لینے میں حصہ لیتا ہے",
+                "B": "دائیں اور بائیں گردے کو جدا کرتا ہے",
+                "C": "مثانے کی دیوار بناتا ہے",
+                "D": "نرخرے کو غذائی نالی سے جوڑتا ہے"
+              },
+              "explanation": "عضلاتی diaphragm سینے اور پیٹ کی گہا کے درمیان بنیادی حد ہے؛ اس کا سکڑاؤ سانس اندر لیتے وقت سینے کے حجم میں تبدیلی پیدا کرتا ہے۔"
+            },
+            "sd": {
+              "question": "گهريلو ٿڻائتن جانورن ۾ diaphragm اهم آهي، ڇاڪاڻ⁠تہ اهو:",
+              "options": {
+                "A": "ڇاتي ۽ پيٽ جي خال کي جدا ڪري ۽ ساهه کڻڻ ۾ حصو وٺي ٿو",
+                "B": "ساڄي ۽ کاٻي بڪي کي جدا ڪري ٿو",
+                "C": "مثاني جي ڀت ٺاهي ٿو",
+                "D": "trachea کي oesophagus سان ڳنڍي ٿو"
+              },
+              "explanation": "عضلاتي diaphragm ڇاتي ۽ پيٽ جي خال جي وچ ۾ بنيادي حد آهي؛ ان جو سُڪڙجڻ ساهه اندر کڻڻ وقت ڇاتي جي مقدار ۾ تبديلي آڻي ٿو."
+            }
+          }
+        },
+        {
+          "question": "A model shows a horse stomach and a cattle stomach. Which comparison is anatomically correct?",
+          "options": {
+            "A": "Both have four ruminant compartments",
+            "B": "The horse has a simple stomach; cattle have a four-compartment stomach",
+            "C": "Cattle have no abomasum",
+            "D": "The horse has a rumen but cattle do not"
+          },
+          "correctOption": "B",
+          "explanation": "Horses are monogastric hindgut fermenters with a relatively simple stomach, whereas cattle are ruminants with rumen, reticulum, omasum and abomasum.",
+          "translations": {
+            "ur": {
+              "question": "گھوڑے اور گائے کے معدوں کے بارے میں کون سا تقابل درست ہے؟",
+              "options": {
+                "A": "دونوں کے معدے میں جگالی کرنے والے جانوروں جیسے چار خانے ہوتے ہیں",
+                "B": "گھوڑے کا معدہ سادہ ہوتا ہے؛ گائے کا معدہ چار خانوں پر مشتمل ہوتا ہے",
+                "C": "گائے میں abomasum نہیں ہوتا",
+                "D": "گھوڑے میں rumen ہوتا ہے مگر گائے میں نہیں"
+              },
+              "explanation": "گھوڑا یک معدی اور hindgut fermenter ہے، اس کا معدہ نسبتاً سادہ ہوتا ہے؛ گائے جگالی کرنے والا جانور ہے جس کے rumen، reticulum، omasum اور abomasum ہوتے ہیں۔"
+            },
+            "sd": {
+              "question": "گهوڙي ۽ ڳئون جي معدن بابت ڪهڙو ڀيٽ صحيح آهي؟",
+              "options": {
+                "A": "ٻنهي ۾ جگالي ڪندڙ جانورن وانگر چار خانا آهن",
+                "B": "گهوڙي جو معدو سادو آهي؛ ڳئون جو معدو چار خانن وارو آهي",
+                "C": "ڳئون ۾ abomasum ناهي",
+                "D": "گهوڙي ۾ rumen آهي پر ڳئون ۾ ناهي"
+              },
+              "explanation": "گهوڙو هڪ معدي وارو hindgut fermenter آهي، جنهن جو معدو نسبتاً سادو آهي؛ ڳئون جگالي ڪندڙ جانور آهي، جنهن ۾ rumen، reticulum، omasum ۽ abomasum هوندا آهن."
+            }
+          }
         }
       ],
       "writtenQuestions": [
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain two important concepts in Veterinary Anatomy-II and relate them to animal health or production.",
-          "modelAnswer": "Define two accurate concepts, explain the relevant mechanism and connect each to veterinary diagnosis, prevention, welfare or production. Include species context and the need for appropriate evidence.",
+          "question": "A labelled domestic-animal model shows the thoracic and abdominal cavities. Identify the major partition between them, name the serous membrane associated with the lungs, and state two reasons why species identification matters when locating organs.",
+          "modelAnswer": "The diaphragm is the major muscular partition between the thoracic and abdominal cavities. The pleura is the serous membrane associated with the lungs. Species identification matters because organ position, size, compartmentation and anatomical landmarks can vary; the correct species-specific atlas must guide interpretation.",
           "rubric": [
-            "Correct definitions (2)",
-            "Mechanistic explanation (2)",
-            "Applied veterinary relevance (1)"
-          ]
+            "Diaphragm correctly identified (1)",
+            "Pleura correctly identified (1)",
+            "Two valid species-related reasons (2)",
+            "Clear, accurate anatomical terminology (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "گھریلو جانور کے ایک لیبل شدہ ماڈل میں thoracic اور abdominal cavities دکھائی گئی ہیں۔ ان کے درمیان بنیادی حد کی شناخت کریں، پھیپھڑوں سے متعلق serous membrane کا نام لکھیں، اور بتائیں کہ اعضاء کی جگہ معلوم کرتے وقت نوع کی شناخت کیوں اہم ہے۔",
+              "modelAnswer": "Diaphragm سینے اور پیٹ کی گہا کے درمیان بنیادی عضلاتی حد ہے۔ Pleura پھیپھڑوں سے متعلق serous membrane ہے۔ نوع کی شناخت اس لیے ضروری ہے کہ اعضاء کی جگہ، جسامت، تقسیم اور جسمانی نشانات مختلف انواع میں بدل سکتے ہیں؛ اس لیے درست نوع کا atlas استعمال کرنا چاہیے۔",
+              "rubric": [
+                "Diaphragm کی درست شناخت (1)",
+                "Pleura کی درست شناخت (1)",
+                "نوع سے متعلق دو درست وجوہ (2)",
+                "درست تشریحی اصطلاحات (1)"
+              ]
+            },
+            "sd": {
+              "question": "گهريلو جانور جي ليبل ٿيل ماڊل ۾ thoracic ۽ abdominal cavities ڏيکاريل آهن. انهن جي وچ واري بنيادي حد سڃاڻو، ڦڦڙن سان لاڳاپيل serous membrane جو نالو لکو، ۽ ٻڌايو ته عضون جي جاءِ معلوم ڪرڻ وقت نسل جي سڃاڻپ ڇو اهم آهي.",
+              "modelAnswer": "Diaphragm ڇاتي ۽ پيٽ جي خال جي وچ ۾ بنيادي عضلاتي حد آهي. Pleura ڦڦڙن سان لاڳاپيل serous membrane آهي. نسل جي سڃاڻپ ضروري آهي، ڇاڪاڻ⁠تہ عضون جي جاءِ، ماپ، ورهاست ۽ جسماني نشان مختلف نسلن ۾ بدلجي سگهن ٿا؛ تنهنڪري لاڳاپيل نسل جو atlas استعمال ڪرڻ گهرجي.",
+              "rubric": [
+                "Diaphragm جي صحيح سڃاڻپ (1)",
+                "Pleura جي صحيح سڃاڻپ (1)",
+                "نسل بابت ٻه صحيح سبب (2)",
+                "صحيح تشريحي اصطلاح (1)"
+              ]
+            }
+          }
         },
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss the role of Veterinary Anatomy-II in veterinary professional practice, including practical learning, evidence and safety.",
-          "modelAnswer": "A strong response explains the core subject principles, connects them to animal health or production, describes suitable supervised practical learning, identifies relevant records and quality controls, and explains why interpretation must use species context, history and other evidence. It recognises professional limits and biosafety.",
+          "question": "Compare the digestive and respiratory systems of domestic animals. Explain the pathway and role of the main structures, include one valid ruminant–monogastric comparison, and describe how a supervised model-based practical should be documented safely.",
+          "modelAnswer": "A strong answer describes the digestive tract from ingestion through digestion, absorption and elimination, and the respiratory pathway from nasal passages through larynx, trachea and bronchi to pulmonary gas-exchange surfaces. It explains that ruminants have rumen, reticulum, omasum and abomasum, whereas monogastric species have a simpler stomach arrangement. It describes a model-based practical using a confirmed species, labelled structures, an approved atlas, objective observations, supervisor feedback and PPE/hygiene. It avoids extrapolating one species' anatomy to another or treating a model exercise as clinical authorisation.",
           "rubric": [
-            "Core subject principles (2)",
-            "Application to veterinary practice (2)",
-            "Practical learning and records (2)",
-            "Evidence and interpretation (2)",
-            "Safety and professional limits (2)"
-          ]
+            "Digestive structures and functions (2)",
+            "Respiratory pathway and gas exchange (2)",
+            "Accurate ruminant–monogastric comparison (2)",
+            "Practical record and supervisor review (2)",
+            "Species awareness, welfare and safety (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "گھریلو جانوروں کے نظامِ ہضم اور نظامِ تنفس کا تقابل کریں۔ اہم ساختوں کے راستے اور افعال بیان کریں، جگالی کرنے والے اور یک معدی جانوروں کے درمیان ایک درست فرق شامل کریں، اور بتائیں کہ نگرانی میں ماڈل پر مبنی عملی سرگرمی کو محفوظ طریقے سے کیسے ریکارڈ کیا جائے۔",
+              "modelAnswer": "اچھا جواب خوراک کے داخل ہونے سے ہضم، جذب اور اخراج تک نظامِ ہضم کی وضاحت کرتا ہے، اور ناک کے راستوں سے حنجرہ، نرخرہ اور برونکائی کے ذریعے پھیپھڑوں کی گیسوں کے تبادلے والی سطحوں تک نظامِ تنفس کا راستہ بیان کرتا ہے۔ جگالی کرنے والے جانوروں میں rumen، reticulum، omasum اور abomasum ہوتے ہیں، جبکہ یک معدی جانوروں کا معدہ نسبتاً سادہ ہوتا ہے۔ ماڈل پر عملی سرگرمی میں نوع کی تصدیق، لیبل شدہ ساختیں، منظور شدہ atlas، غیر جانب دار مشاہدات، supervisor کی رائے اور PPE و صفائی شامل ہونی چاہیے۔ ایک نوع کی ساخت کو دوسری نوع پر لاگو نہیں کرنا چاہیے اور ماڈل کی مشق کو clinical اجازت نہیں سمجھنا چاہیے۔",
+              "rubric": [
+                "نظامِ ہضم کی ساختیں اور افعال (2)",
+                "نظامِ تنفس کا راستہ اور گیسوں کا تبادلہ (2)",
+                "جگالی کرنے والے اور یک معدی جانوروں کا درست تقابل (2)",
+                "عملی ریکارڈ اور supervisor کا جائزہ (2)",
+                "نوع، حیوانی بہبود اور حفاظت کا لحاظ (2)"
+              ]
+            },
+            "sd": {
+              "question": "گهريلو جانورن جي هاضمي ۽ ساهه کڻڻ وارن نظامن جو ڀيٽ ڪريو. اهم بناوتن جو رستو ۽ ڪم بيان ڪريو، جگالي ڪندڙ ۽ هڪ معدي وارن جانورن جو هڪ صحيح فرق ڏيو، ۽ ٻڌايو ته نگراني هيٺ ماڊل واري عملي سرگرمي کي محفوظ نموني ڪيئن لکجي.",
+              "modelAnswer": "سٺو جواب کاڌي جي داخل ٿيڻ کان هضم، جذب ۽ خارج ٿيڻ تائين هاضمي جي نظام جي وضاحت ڪري ٿو، ۽ نڪ جي رستن کان larynx، trachea ۽ bronchi وسيلي ڦڦڙن جي گيسن جي مٽاسٽا واري سطح تائين ساهه کڻڻ جو رستو بيان ڪري ٿو. جگالي ڪندڙ جانورن ۾ rumen، reticulum، omasum ۽ abomasum هوندا آهن، جڏهن ته هڪ معدي وارن جانورن جو معدو وڌيڪ سادو هوندو آهي. ماڊل واري عملي ڪم ۾ نسل جي تصديق، ليبل ٿيل بناوتون، منظور ٿيل atlas، غيرجانبدار مشاهدا، supervisor جي راءِ ۽ PPE/صفائي شامل هئڻ گهرجن. هڪ نسل جي بناوت کي ٻي نسل تي لاڳو نه ڪيو وڃي ۽ ماڊل واري مشق کي clinical اجازت نه سمجهيو وڃي.",
+              "rubric": [
+                "هاضمي جون بناوتون ۽ ڪم (2)",
+                "ساهه کڻڻ جو رستو ۽ گيسن جي مٽاسٽا (2)",
+                "جگالي ڪندڙ ۽ هڪ معدي وارن جو صحيح ڀيٽ (2)",
+                "عملي رڪارڊ ۽ supervisor جو جائزو (2)",
+                "نسل، جانورن جي ڀلائي ۽ حفاظت (2)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "A labelled model shows the trachea dividing into two main bronchi. Trace the route of inspired air from the trachea to the gas-exchange region and state where diffusion of oxygen and carbon dioxide occurs.",
+          "modelAnswer": "The trachea divides into right and left main bronchi. These branch into smaller bronchi and bronchioles, which lead to respiratory bronchioles and alveolar ducts/sacs. Gas exchange occurs across the thin respiratory membrane between alveolar air and pulmonary capillary blood; oxygen diffuses into blood and carbon dioxide diffuses into alveoli.",
+          "rubric": [
+            "Main bronchi identified after trachea (1)",
+            "Correct branching sequence through bronchioles (2)",
+            "Alveoli/alveolar sacs identified (1)",
+            "Diffusion across respiratory membrane explained (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک لیبل شدہ ماڈل میں نرخرہ دو بنیادی bronchi میں تقسیم ہوتا دکھایا گیا ہے۔ نرخرے سے گیسوں کے تبادلے کے مقام تک اندر لی جانے والی ہوا کا راستہ بیان کریں اور بتائیں کہ آکسیجن اور کاربن ڈائی آکسائیڈ کا انتشار کہاں ہوتا ہے۔",
+              "modelAnswer": "نرخرہ دائیں اور بائیں بنیادی bronchi میں تقسیم ہوتا ہے۔ یہ مزید چھوٹی bronchi اور bronchioles میں شاخ دار ہوتے ہیں، جو respiratory bronchioles اور alveolar ducts/sacs تک پہنچتے ہیں۔ گیسوں کا تبادلہ alveolar ہوا اور پھیپھڑوں کی باریک خون کی نالیوں کے خون کے درمیان respiratory membrane پر ہوتا ہے؛ آکسیجن خون میں اور کاربن ڈائی آکسائیڈ alveoli میں منتقل ہوتی ہے۔",
+              "rubric": [
+                "نرخرے کے بعد بنیادی bronchi کی شناخت (1)",
+                "bronchioles تک درست شاخ دار ترتیب (2)",
+                "alveoli/alveolar sacs کی شناخت (1)",
+                "respiratory membrane پر انتشار کی وضاحت (1)"
+              ]
+            },
+            "sd": {
+              "question": "ليبل ٿيل ماڊل ۾ trachea ٻن مکيه bronchi ۾ ورهائجي ٿي. trachea کان گيسن جي مٽاسٽا واري هنڌ تائين اندر ويندڙ هوا جو رستو بيان ڪريو ۽ ٻڌايو ته آڪسيجن ۽ ڪاربان ڊاءِ آڪسائيڊ جو انتشار ڪٿي ٿئي ٿو.",
+              "modelAnswer": "Trachea ساڄي ۽ کاٻي مکيه bronchi ۾ ورهائجي ٿي. اهي ننڍين bronchi ۽ bronchioles ۾ ورهائجن ٿيون، جيڪي respiratory bronchioles ۽ alveolar ducts/sacs تائين وڃن ٿيون. گيسن جي مٽاسٽا alveoli جي هوا ۽ ڦڦڙن جي ننڍين رت وارين نالين جي رت جي وچ ۾ سنهي respiratory membrane تي ٿئي ٿي؛ آڪسيجن رت ۾ ۽ ڪاربان ڊاءِ آڪسائيڊ alveoli ۾ پکڙجي ٿي.",
+              "rubric": [
+                "Trachea کان پوءِ مکيه bronchi جي سڃاڻپ (1)",
+                "bronchioles تائين صحيح شاخن جو رستو (2)",
+                "alveoli/alveolar sacs جي سڃاڻپ (1)",
+                "respiratory membrane تي انتشار جي وضاحت (1)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "crq",
+          "marks": 5,
+          "question": "A veterinary student is comparing a cattle kidney model with a dog kidney model. State two observations that should be recorded before comparing the organs, and explain why the student must not assume that all domestic mammals have identical external kidney features.",
+          "modelAnswer": "The student should record the confirmed species and model/source identity, then describe the visible external features objectively (for example, shape, surface lobulation, size and orientation) using a suitable species-specific atlas. Kidney form differs among domestic mammals; cattle kidneys are externally lobulated, while dog kidneys are smooth externally. A comparison must therefore be species-specific and based on the actual model or reliable atlas rather than generalisation.",
+          "rubric": [
+            "Confirmed species and model/source identity (1)",
+            "Two objective external observations (2)",
+            "Accurate cattle–dog external comparison (1)",
+            "Species-specific atlas/evidence rationale (1)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک ویٹرنری طالب علم گائے اور کتے کے گردے کے ماڈل کا تقابل کر رہا ہے۔ اعضاء کا تقابل کرنے سے پہلے درج کی جانے والی دو باتیں لکھیں اور وضاحت کریں کہ تمام گھریلو ممالیہ کے گردوں کی بیرونی ساخت یکساں فرض کیوں نہیں کرنی چاہیے۔",
+              "modelAnswer": "طالب علم پہلے نوع اور ماڈل/ماخذ کی شناخت درج کرے، پھر مناسب نوع کے atlas کی مدد سے بیرونی خصوصیات مثلاً شکل، سطح کی lobulation، جسامت اور رخ کو غیر جانب دار انداز میں بیان کرے۔ گھریلو ممالیہ میں گردے کی شکل مختلف ہو سکتی ہے؛ گائے کے گردے کی بیرونی سطح lobulated ہوتی ہے جبکہ کتے کا گردہ باہر سے ہموار ہوتا ہے۔ اس لیے تقابل اصل ماڈل یا معتبر نوع مخصوص atlas کی بنیاد پر ہونا چاہیے۔",
+              "rubric": [
+                "نوع اور ماڈل/ماخذ کی تصدیق (1)",
+                "دو غیر جانب دار بیرونی مشاہدات (2)",
+                "گائے اور کتے کے گردے کا درست بیرونی فرق (1)",
+                "نوع مخصوص atlas/ثبوت کی وجہ (1)"
+              ]
+            },
+            "sd": {
+              "question": "هڪ ويٽرنري شاگرد ڳئون ۽ ڪتي جي بڪي جي ماڊل جو ڀيٽ ڪري رهيو آهي. عضون جو ڀيٽ ڪرڻ کان اڳ لکڻ لاءِ ٻه مشاهدا ٻڌايو ۽ وضاحت ڪريو ته سڀني گهريلو ٿڻائتن جا بڪيا ٻاهران هڪجهڙا ڇو نه سمجهڻ گهرجن.",
+              "modelAnswer": "شاگرد پهرين نسل ۽ ماڊل/ذريعي جي سڃاڻپ لکي، پوءِ لاڳاپيل نسل جي atlas سان ٻاهرين خاصيتون جهڙوڪ شڪل، مٿاڇري جا lobules، ماپ ۽ رخ غيرجانبداري سان بيان ڪري. گهريلو ٿڻائتن ۾ بڪي جي شڪل مختلف ٿي سگهي ٿي؛ ڳئون جي بڪي جي ٻاهرين سطح lobulated هوندي آهي، جڏهن ته ڪتي جو بڪيو ٻاهران هموار هوندو آهي. تنهنڪري ڀيٽ اصل ماڊل يا معتبر نسل-مخصوص atlas جي بنياد تي ٿيڻ گهرجي.",
+              "rubric": [
+                "نسل ۽ ماڊل/ذريعي جي تصديق (1)",
+                "ٻه غيرجانبدار ٻاهريان مشاهدا (2)",
+                "ڳئون ۽ ڪتي جي بڪي جو صحيح ٻاهريون فرق (1)",
+                "نسل-مخصوص atlas/ثبوت جو سبب (1)"
+              ]
+            }
+          }
+        },
+        {
+          "type": "erq",
+          "marks": 10,
+          "question": "Explain the organisation of the urinary system in a domestic mammal. Trace urine from its formation to its exit, describe the main function of each structure, and explain two ways in which species-specific anatomy and supervised practical records improve veterinary interpretation.",
+          "modelAnswer": "The kidneys contain nephrons that filter blood plasma and modify filtrate through filtration, reabsorption and secretion to form urine. Urine passes from collecting ducts into the renal pelvis (where present), then through the ureters to the urinary bladder for temporary storage. During urination it leaves through the urethra; urethral length and course differ between sexes and species. Species-specific anatomy matters because kidney shape, position, collecting-system arrangement and urethral features vary. A sound practical record identifies the species and model/specimen source, orientation, labelled structures, observations and atlas reference; any specimen work requires institutional approval, PPE, biosafety and qualified supervision.",
+          "rubric": [
+            "Kidney/nephron and urine formation (2)",
+            "Collecting system and ureter pathway (2)",
+            "Bladder and urethra functions (2)",
+            "Two relevant species-specific considerations (2)",
+            "Accurate supervised practical documentation and safety (2)"
+          ],
+          "translations": {
+            "ur": {
+              "question": "گھریلو ممالیہ کے نظامِ بول کی تنظیم بیان کریں۔ پیشاب بننے سے خارج ہونے تک اس کا راستہ لکھیں، ہر اہم ساخت کا کام بیان کریں، اور وضاحت کریں کہ نوع مخصوص تشریح اور زیرِ نگرانی عملی ریکارڈ ویٹرنری تشریح کو دو طریقوں سے کیسے بہتر بناتے ہیں۔",
+              "modelAnswer": "گردوں میں nephrons خون کے پلازما کو فلٹر کرتے اور filtration، reabsorption اور secretion کے ذریعے filtrate میں تبدیلی کر کے پیشاب بناتے ہیں۔ پیشاب collecting ducts سے renal pelvis (جہاں موجود ہو) میں جاتا ہے، پھر ureters کے ذریعے urinary bladder میں عارضی طور پر جمع ہوتا ہے۔ پیشاب کے وقت یہ urethra سے خارج ہوتا ہے؛ urethra کی لمبائی اور راستہ جنس اور نوع کے لحاظ سے مختلف ہو سکتا ہے۔ نوع مخصوص تشریح اہم ہے کیونکہ گردے کی شکل، مقام، collecting system اور urethra کی خصوصیات بدلتی ہیں۔ درست عملی ریکارڈ میں نوع، ماڈل/نمونے کا ماخذ، سمت، لیبل شدہ ساختیں، مشاہدات اور atlas کا حوالہ شامل ہوتا ہے؛ specimen پر کام کے لیے ادارہ جاتی منظوری، PPE، biosafety اور مستند نگرانی ضروری ہے۔",
+              "rubric": [
+                "گردہ/nephron اور پیشاب کی تشکیل (2)",
+                "collecting system اور ureter کا راستہ (2)",
+                "مثانے اور urethra کے افعال (2)",
+                "نوع سے متعلق دو اہم پہلو (2)",
+                "درست زیرِ نگرانی عملی ریکارڈ اور حفاظت (2)"
+              ]
+            },
+            "sd": {
+              "question": "گهريلو ٿڻائتي جانور جي پيشاب واري نظام جي تنظيم بيان ڪريو. پيشاب ٺهڻ کان خارج ٿيڻ تائين ان جو رستو لکو، هر اهم بناوت جو ڪم بيان ڪريو، ۽ ٻڌايو ته نسل-مخصوص تشريح ۽ نگراني هيٺ عملي رڪارڊ ويٽرنري سمجهه کي ٻن طريقن سان ڪيئن بهتر ڪن ٿا.",
+              "modelAnswer": "بڪين ۾ nephrons رت جي پلازما کي فلٽر ڪن ٿا ۽ filtration، reabsorption ۽ secretion وسيلي filtrate ۾ تبديلي آڻي پيشاب ٺاهين ٿا. پيشاب collecting ducts مان renal pelvis (جتي موجود هجي) ڏانهن وڃي ٿو، پوءِ ureters وسيلي urinary bladder ۾ عارضي طور گڏ ٿئي ٿو. پيشاب ڪرڻ وقت اهو urethra مان ٻاهر نڪري ٿو؛ urethra جي ڊيگهه ۽ رستو جنس ۽ نسل موجب مختلف ٿي سگهي ٿو. نسل-مخصوص تشريح اهم آهي، ڇاڪاڻ⁠تہ بڪي جي شڪل، جاءِ، collecting system ۽ urethra جون خاصيتون بدلجن ٿيون. صحيح عملي رڪارڊ ۾ نسل، ماڊل/نموني جو ذريعو، رخ، ليبل ٿيل بناوتون، مشاهدا ۽ atlas جو حوالو شامل هوندو؛ specimen تي ڪم لاءِ اداري جي منظوري، PPE، biosafety ۽ قابل نگراني ضروري آهي.",
+              "rubric": [
+                "بڪي/nephron ۽ پيشاب جي ٺهڻ (2)",
+                "collecting system ۽ ureter جو رستو (2)",
+                "مثاني ۽ urethra جا ڪم (2)",
+                "نسل سان لاڳاپيل ٻه اهم پهلو (2)",
+                "درست نگراني هيٺ عملي رڪارڊ ۽ حفاظت (2)"
+              ]
+            }
+          }
         }
       ]
     }
