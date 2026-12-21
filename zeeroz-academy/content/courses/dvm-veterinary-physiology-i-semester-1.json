@@ -1,7 +1,7 @@
 {
   "id": "dvm-veterinary-physiology-i-semester-1",
   "title": "DVM Semester 1 — Veterinary Physiology-I",
-  "version": "4",
+  "version": "5",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "Pakistan Veterinary Medical Council / HEC National Curriculum Revision Committee",
@@ -75,24 +75,24 @@
           "explanation": "Negative feedback counteracts change and supports stability.",
           "translations": {
             "ur": {
-              "question": "کون سا feedback تبدیلی کی مخالفت کرتا ہے؟",
+              "question": "کون سا فیڈبیک مقررہ حد سے انحراف کو عموماً کم کرتا ہے؟",
               "options": {
-                "A": "Negative feedback",
-                "B": "Positive feedback",
-                "C": "Feed-forward only",
-                "D": "No feedback"
+                "A": "منفی فیڈبیک",
+                "B": "مثبت فیڈبیک",
+                "C": "صرف پیشگی کنٹرول",
+                "D": "کوئی فیڈبیک نہیں"
               },
-              "explanation": "Negative feedback counteracts change and supports stability."
+              "explanation": "منفی فیڈبیک تبدیلی کی مخالفت کرتا اور جسمانی متغیرات کو قابلِ قبول حدود میں برقرار رکھنے میں مدد دیتا ہے۔"
             },
             "sd": {
-              "question": "ڪهڙو feedback تبديلي جي مخالفت ڪري ٿو؟",
+              "question": "ڪهڙو feedback مقرر حد کان ڦيرڦار کي عام طور گهٽائي ٿو؟",
               "options": {
-                "A": "Negative feedback",
-                "B": "Positive feedback",
-                "C": "Feed-forward only",
-                "D": "No feedback"
+                "A": "منفي feedback",
+                "B": "مثبت feedback",
+                "C": "صرف اڳواٽ ڪنٽرول",
+                "D": "ڪو به feedback نه"
               },
-              "explanation": "Negative feedback counteracts change and supports stability."
+              "explanation": "منفي feedback تبديليءَ جي مخالفت ڪري ٿو ۽ جسماني متغيرن کي مناسب حدن ۾ برقرار رکڻ ۾ مدد ڪري ٿو۔"
             }
           },
           "topic": "Physiology and homeostasis"
@@ -109,24 +109,24 @@
           "explanation": "Osmosis is net water movement across a selectively permeable membrane.",
           "translations": {
             "ur": {
-              "question": "Osmosis کیا ہے؟",
+              "question": "اوسموسس میں خالص حرکت کس چیز کی ہوتی ہے؟",
               "options": {
-                "A": "Ions only through pumps",
-                "B": "Water across a selectively permeable membrane",
-                "C": "Protein using ATP",
-                "D": "Red cells through arteries"
+                "A": "صرف آئنوں کی، پمپوں کے ذریعے",
+                "B": "پانی کی، انتخابی نفوذ پذیر جھلی کے پار",
+                "C": "پروٹین کی، اے ٹی پی استعمال کرتے ہوئے",
+                "D": "سرخ خلیات کی، شریانوں میں"
               },
-              "explanation": "Osmosis is net water movement across a selectively permeable membrane."
+              "explanation": "اوسموسس پانی کی خالص حرکت ہے جو انتخابی نفوذ پذیر جھلی کے پار ہوتی ہے۔"
             },
             "sd": {
-              "question": "Osmosis ڇا آهي؟",
+              "question": "Osmosis ۾ خالص حرڪت ڪهڙي شيءِ جي ٿيندي آهي؟",
               "options": {
-                "A": "Ions only through pumps",
-                "B": "Water across a selectively permeable membrane",
-                "C": "Protein using ATP",
-                "D": "Red cells through arteries"
+                "A": "صرف آئنن جي، پمپن وسيلي",
+                "B": "پاڻيءَ جي، چونڊيندڙ نفوذ پذير جھليءَ جي پار",
+                "C": "پروٽين جي، ATP استعمال ڪندي",
+                "D": "ڳاڙهن خلين جي، شريانن اندر"
               },
-              "explanation": "Osmosis is net water movement across a selectively permeable membrane."
+              "explanation": "Osmosis پاڻيءَ جي خالص حرڪت آهي، جيڪا چونڊيندڙ نفوذ پذير جھليءَ جي پار ٿئي ٿي۔"
             }
           },
           "topic": "Physiology and homeostasis"
@@ -143,24 +143,24 @@
           "explanation": "Haemoglobin in red cells binds and transports most oxygen.",
           "translations": {
             "ur": {
-              "question": "ممالیہ میں زیادہ آکسیجن کون لے جاتا ہے؟",
+              "question": "ممالیہ میں زیادہ تر آکسیجن کون سا جزو منتقل کرتا ہے؟",
               "options": {
-                "A": "Platelets",
-                "B": "Fibrinogen",
-                "C": "Haemoglobin in erythrocytes",
-                "D": "Albumin in plasma"
+                "A": "پلیٹ لیٹس",
+                "B": "فائبرینوجن",
+                "C": "سرخ خلیات میں ہیموگلوبن",
+                "D": "پلازما میں البیومن"
               },
-              "explanation": "Haemoglobin in red cells binds and transports most oxygen."
+              "explanation": "سرخ خلیات میں ہیموگلوبن آکسیجن سے منسلک ہو کر اس کا زیادہ تر حصہ منتقل کرتا ہے۔"
             },
             "sd": {
-              "question": "مماليه ۾ گهڻي آڪسيجن ڪير کڻي ٿو؟",
+              "question": "مماليه ۾ گهڻي آڪسيجن رت جو ڪهڙو جزو کڻي ٿو؟",
               "options": {
-                "A": "Platelets",
-                "B": "Fibrinogen",
-                "C": "Haemoglobin in erythrocytes",
-                "D": "Albumin in plasma"
+                "A": "پليٽليٽس",
+                "B": "فائبرينوجن",
+                "C": "ڳاڙهن خلين ۾ هيموگلوبن",
+                "D": "پلازما ۾ البيومن"
               },
-              "explanation": "Haemoglobin in red cells binds and transports most oxygen."
+              "explanation": "ڳاڙهن خلين ۾ هيموگلوبن آڪسيجن سان ڳنڍجي ان جو وڏو حصو منتقل ڪري ٿو۔"
             }
           },
           "topic": "Membrane transport"
@@ -177,24 +177,24 @@
           "explanation": "Cardiac output is heart rate multiplied by stroke volume.",
           "translations": {
             "ur": {
-              "question": "Cardiac output کس کے برابر ہے؟",
+              "question": "قلبی اخراج (Cardiac output) کس کے برابر ہے؟",
               "options": {
-                "A": "Blood pressure multiplied by body mass",
-                "B": "Respiratory rate multiplied by tidal volume",
-                "C": "Haematocrit multiplied by plasma volume",
-                "D": "Heart rate multiplied by stroke volume"
+                "A": "بلڈ پریشر × جسمانی وزن",
+                "B": "سانس کی رفتار × ہر سانس کا حجم",
+                "C": "ہیمیٹوکرٹ × پلازما کا حجم",
+                "D": "دل کی دھڑکن کی رفتار × ہر دھڑکن کا اخراجی حجم"
               },
-              "explanation": "Cardiac output is heart rate multiplied by stroke volume."
+              "explanation": "قلبی اخراج دل کی دھڑکن کی رفتار کو ہر دھڑکن کے اخراجی حجم سے ضرب دے کر حاصل ہوتا ہے۔"
             },
             "sd": {
               "question": "Cardiac output ڪهڙي برابر آهي؟",
               "options": {
-                "A": "Blood pressure multiplied by body mass",
-                "B": "Respiratory rate multiplied by tidal volume",
-                "C": "Haematocrit multiplied by plasma volume",
-                "D": "Heart rate multiplied by stroke volume"
+                "A": "بلڊ پريشر × جسم جو وزن",
+                "B": "ساهه جي رفتار × هر ساهه جو مقدار",
+                "C": "هيميٽوڪرٽ × پلازما جو مقدار",
+                "D": "دل جي ڌڙڪن جي رفتار × هر ڌڙڪن جو اخراجي مقدار"
               },
-              "explanation": "Cardiac output is heart rate multiplied by stroke volume."
+              "explanation": "Cardiac output دل جي ڌڙڪن جي رفتار کي هر ڌڙڪن جي اخراجي مقدار (stroke volume) سان ضرب ڏئي حاصل ٿئي ٿو۔"
             }
           },
           "topic": "Membrane transport"
@@ -211,24 +211,24 @@
           "explanation": "B and T lymphocytes mediate key adaptive immune functions.",
           "translations": {
             "ur": {
-              "question": "Adaptive immunity میں کون سے خلیات اہم ہیں؟",
+              "question": "حاصل شدہ مدافعت میں کون سے خلیات بنیادی کردار ادا کرتے ہیں؟",
               "options": {
-                "A": "B and T lymphocytes",
-                "B": "Erythrocytes",
-                "C": "Platelets",
-                "D": "Reticulocytes"
+                "A": "B اور T لمفوسائٹس",
+                "B": "سرخ خلیات",
+                "C": "پلیٹ لیٹس",
+                "D": "ریٹیکولوسائٹس"
               },
-              "explanation": "B and T lymphocytes mediate key adaptive immune functions."
+              "explanation": "B اور T لمفوسائٹس حاصل شدہ مدافعت کے اہم افعال انجام دیتے ہیں۔"
             },
             "sd": {
-              "question": "Adaptive immunity ۾ ڪهڙا خليا اهم آهن؟",
+              "question": "Adaptive immunity ۾ ڪهڙا خليا بنيادي ڪردار ادا ڪن ٿا؟",
               "options": {
-                "A": "B and T lymphocytes",
-                "B": "Erythrocytes",
-                "C": "Platelets",
-                "D": "Reticulocytes"
+                "A": "B ۽ T لمفوسائٽس",
+                "B": "ڳاڙها رت جا خليا",
+                "C": "پليٽليٽس",
+                "D": "ريٽيڪولوسائٽس"
               },
-              "explanation": "B and T lymphocytes mediate key adaptive immune functions."
+              "explanation": "B ۽ T لمفوسائٽس حاصل ڪيل مدافعت جا اهم ڪم ڪن ٿا۔"
             }
           },
           "topic": "Blood and formed elements"
@@ -245,24 +245,24 @@
           "explanation": "The bicarbonate buffer system is important in extracellular pH regulation.",
           "translations": {
             "ur": {
-              "question": "اہم extracellular buffer کون سا ہے؟",
+              "question": "خارجِ خلوی مائع میں اہم بفر نظام کون سا ہے؟",
               "options": {
-                "A": "Keratin",
-                "B": "Bicarbonate system",
-                "C": "DNA",
-                "D": "Cholesterol"
+                "A": "کیراٹِن",
+                "B": "بائی کاربونیٹ بفر نظام",
+                "C": "ڈی این اے",
+                "D": "کولیسٹرول"
               },
-              "explanation": "The bicarbonate buffer system is important in extracellular pH regulation."
+              "explanation": "بائی کاربونیٹ بفر نظام خارجِ خلوی مائع کے pH کو منظم رکھنے میں اہم ہے۔"
             },
             "sd": {
-              "question": "اهم extracellular buffer ڪهڙو آهي؟",
+              "question": "خلين کان ٻاهر موجود مائع ۾ اهم buffer نظام ڪهڙو آهي؟",
               "options": {
-                "A": "Keratin",
-                "B": "Bicarbonate system",
+                "A": "ڪيريٽن",
+                "B": "بائي ڪاربونيٽ buffer نظام",
                 "C": "DNA",
-                "D": "Cholesterol"
+                "D": "ڪوليسٽرول"
               },
-              "explanation": "The bicarbonate buffer system is important in extracellular pH regulation."
+              "explanation": "بائي ڪاربونيٽ buffer نظام خلين کان ٻاهر موجود مائع جي pH کي ضابطي ۾ رکڻ ۾ اهم آهي۔"
             }
           },
           "topic": "Blood and formed elements"
@@ -279,24 +279,24 @@
           "explanation": "Osmosis describes water movement across a selectively permeable membrane.",
           "translations": {
             "ur": {
-              "question": "نیم نفوذ پذیر جھلی سے پانی کی حرکت کیا ہے؟",
+              "question": "انتخابی نفوذ پذیر جھلی کے پار پانی کی خالص حرکت کو کیا کہتے ہیں؟",
               "options": {
-                "A": "Transcription",
-                "B": "Exocytosis",
-                "C": "Osmosis",
-                "D": "Active transport"
+                "A": "ٹرانسکرپشن",
+                "B": "ایگزو سائٹوسس",
+                "C": "اوسموسس",
+                "D": "فعال نقل و حمل"
               },
-              "explanation": "Osmosis describes water movement across a selectively permeable membrane."
+              "explanation": "اوسموسس میں پانی انتخابی نفوذ پذیر جھلی کے پار خالص حرکت کرتا ہے؛ یہ فعال نقل و حمل سے مختلف ہے۔"
             },
             "sd": {
-              "question": "چونڊيندڙ جھلي مان پاڻي جي حرڪت ڇا آهي؟",
+              "question": "چونڊيندڙ نفوذ پذير جھليءَ جي پار پاڻيءَ جي خالص حرڪت کي ڇا چئبو آهي؟",
               "options": {
-                "A": "Transcription",
-                "B": "Exocytosis",
+                "A": "ٽرانسڪرپشن",
+                "B": "ايگزوسائٽوسس",
                 "C": "Osmosis",
-                "D": "Active transport"
+                "D": "فعال منتقلي"
               },
-              "explanation": "Osmosis describes water movement across a selectively permeable membrane."
+              "explanation": "Osmosis ۾ پاڻي چونڊيندڙ نفوذ پذير جھليءَ جي پار خالص حرڪت ڪري ٿو؛ اهو فعال منتقليءَ کان مختلف آهي۔"
             }
           },
           "topic": "Cardiovascular function"
@@ -313,24 +313,24 @@
           "explanation": "Haematocrit is the proportion of blood volume made up by erythrocytes.",
           "translations": {
             "ur": {
-              "question": "Haematocrit کیا ظاہر کرتا ہے؟",
+              "question": "ہیمیٹوکرٹ کس چیز کی نمائندگی کرتا ہے؟",
               "options": {
-                "A": "Total plasma protein only",
-                "B": "Platelet count",
-                "C": "White-cell percentage",
-                "D": "Fraction of blood volume occupied by red cells"
+                "A": "صرف پلازما پروٹین",
+                "B": "پلیٹ لیٹس کی تعداد",
+                "C": "سفید خلیات کا تناسب",
+                "D": "خون کے حجم کا سرخ خلیات پر مشتمل حصہ"
               },
-              "explanation": "Haematocrit is the proportion of blood volume made up by erythrocytes."
+              "explanation": "ہیمیٹوکرٹ خون کے کل حجم میں سرخ خلیات کے حجم کا تناسب ظاہر کرتا ہے۔"
             },
             "sd": {
               "question": "Haematocrit ڇا ظاهر ڪري ٿو؟",
               "options": {
-                "A": "Total plasma protein only",
-                "B": "Platelet count",
-                "C": "White-cell percentage",
-                "D": "Fraction of blood volume occupied by red cells"
+                "A": "صرف پلازما پروٽين جو مقدار",
+                "B": "پليٽليٽس جو انگ",
+                "C": "اڇن خلين جو سيڪڙو",
+                "D": "رت جي مقدار جو ڳاڙهن خلين تي مشتمل حصو"
               },
-              "explanation": "Haematocrit is the proportion of blood volume made up by erythrocytes."
+              "explanation": "Haematocrit رت جي ڪل مقدار مان ڳاڙهن خلين جي مقدار جو تناسب ظاهر ڪري ٿو۔"
             }
           },
           "topic": "Cardiovascular function"
@@ -347,24 +347,24 @@
           "explanation": "Pulmonary circulation moves blood between heart and lungs.",
           "translations": {
             "ur": {
-              "question": "کون سی گردش دل اور پھیپھڑوں کے درمیان خون لے جاتی ہے؟",
+              "question": "کون سا دورانِ خون دل اور پھیپھڑوں کے درمیان خون لے جاتا ہے؟",
               "options": {
-                "A": "Pulmonary circulation",
-                "B": "Systemic circulation",
-                "C": "Portal circulation only",
-                "D": "Coronary sinus only"
+                "A": "پلمونری دورانِ خون",
+                "B": "سسٹمک دورانِ خون",
+                "C": "صرف پورٹل دورانِ خون",
+                "D": "صرف کورونری سائنس"
               },
-              "explanation": "Pulmonary circulation moves blood between heart and lungs."
+              "explanation": "پلمونری دورانِ خون خون کو دل سے پھیپھڑوں اور واپس دل تک لے جاتا ہے۔"
             },
             "sd": {
-              "question": "ڪهڙي گردش دل ۽ ڦڦڙن جي وچ ۾ رت کڻي وڃي ٿي؟",
+              "question": "ڪهڙو دورانِ خون دل ۽ ڦڦڙن جي وچ ۾ رت کڻي وڃي ٿو؟",
               "options": {
                 "A": "Pulmonary circulation",
                 "B": "Systemic circulation",
-                "C": "Portal circulation only",
-                "D": "Coronary sinus only"
+                "C": "صرف Portal circulation",
+                "D": "صرف Coronary sinus"
               },
-              "explanation": "Pulmonary circulation moves blood between heart and lungs."
+              "explanation": "Pulmonary circulation رت کي دل کان ڦڦڙن ۽ وري دل ڏانهن کڻي وڃي ٿي، جتي گئسن جي مٽاسٽا ٿئي ٿي۔"
             }
           },
           "topic": "Practical data and animal welfare"
@@ -381,24 +381,24 @@
           "explanation": "Species, age, condition and method influence reference intervals.",
           "translations": {
             "ur": {
-              "question": "فزیالوجی reference values نوع کے مطابق کیوں ہونے چاہئیں؟",
+              "question": "فزیالوجی کی حوالہ جاتی قدریں نوع کے مطابق کیوں ہونی چاہئیں؟",
               "options": {
-                "A": "Laboratory method never matters",
-                "B": "Normal ranges differ among animal species",
-                "C": "All animals have identical values",
-                "D": "Species affects only coat colour"
+                "A": "لیبارٹری کا طریقہ کبھی اہم نہیں",
+                "B": "معمول کی حدود انواع میں مختلف ہو سکتی ہیں",
+                "C": "تمام جانوروں کی قدریں یکساں ہیں",
+                "D": "نوع کا اثر صرف بالوں کے رنگ پر ہے"
               },
-              "explanation": "Species, age, condition and method influence reference intervals."
+              "explanation": "حوالہ جاتی حدود نوع، عمر، جسمانی حالت اور لیبارٹری کے طریقے سے متاثر ہوتی ہیں؛ ایک نوع کی حد دوسری پر بلا تصدیق لاگو نہ کریں۔"
             },
             "sd": {
-              "question": "Physiology reference values نوع موجب ڇو هجڻ گهرجن؟",
+              "question": "Physiology جون reference values نوع مطابق ڇو ڏسڻ گهرجن؟",
               "options": {
-                "A": "Laboratory method never matters",
-                "B": "Normal ranges differ among animal species",
-                "C": "All animals have identical values",
-                "D": "Species affects only coat colour"
+                "A": "ليبارٽري جو طريقو ڪڏهن اهم نه آهي",
+                "B": "عام حدون مختلف نوعن ۾ مختلف ٿي سگهن ٿيون",
+                "C": "سڀني جانورن جون قيمتون ساڳيون آهن",
+                "D": "نوع جو اثر رڳو وارن جي رنگ تي آهي"
               },
-              "explanation": "Species, age, condition and method influence reference intervals."
+              "explanation": "Reference intervals تي نوع، عمر، جسماني حالت ۽ ليبارٽري جو طريقو اثرانداز ٿين ٿا؛ هڪ نوع جون حدون ٻيءَ تي بنا تصديق لاڳو نه ڪريو۔"
             }
           },
           "topic": "Practical data and animal welfare"
