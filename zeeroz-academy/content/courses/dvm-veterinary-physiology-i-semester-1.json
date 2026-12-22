@@ -1,7 +1,7 @@
 {
   "id": "dvm-veterinary-physiology-i-semester-1",
   "title": "DVM Semester 1 — Veterinary Physiology-I",
-  "version": "5",
+  "version": "6",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "Pakistan Veterinary Medical Council / HEC National Curriculum Revision Committee",
@@ -408,26 +408,102 @@
         {
           "type": "crq",
           "marks": 5,
-          "question": "Explain two core principles of Veterinary Physiology-I and relate each to veterinary practice.",
-          "modelAnswer": "Define two relevant concepts accurately, explain their mechanism or structure, and connect each to species-aware animal health, welfare or laboratory interpretation.",
+          "question": "A young goat is examined in a teaching case after mild dehydration is described in its supplied case notes. Define homeostasis and negative feedback, then explain how thirst and renal water conservation help defend body-fluid balance. Do not diagnose the animal from this information alone.",
+          "translations": {
+            "ur": {
+              "question": "ایک تعلیمی کیس کے نوٹس میں ایک کم عمر بکری کے ہلکے پانی کی کمی کا ذکر ہے۔ Homeostasis اور negative feedback کی تعریف کریں، پھر وضاحت کریں کہ پیاس اور گردوں میں پانی کے تحفظ سے جسمانی سیالات کا توازن کیسے برقرار رکھنے میں مدد ملتی ہے۔ صرف اس معلومات کی بنیاد پر جانور کی تشخیص نہ کریں۔"
+            },
+            "sd": {
+              "question": "هڪ تدريسي ڪيس جي نوٽس ۾ ننڍي ٻڪريءَ جي هلڪي پاڻيءَ جي کوٽ جو ذڪر آهي. Homeostasis ۽ negative feedback جي وصف ڏيو، پوءِ سمجهايو ته اڃ ۽ بڪين ۾ پاڻي بچائڻ سان جسماني سيالن جو توازن ڪيئن برقرار رکڻ ۾ مدد ملي ٿي. رڳو هن ڄاڻ جي بنياد تي جانور جي تشخيص نه ڪريو."
+            }
+          },
+          "modelAnswer": "Homeostasis keeps internal conditions within viable limits. Negative feedback detects a deviation and produces responses that oppose it. Increased thirst encourages water intake; renal conservation reduces water loss, helping restore fluid balance. Actual assessment requires supervised examination, history and appropriate tests.",
+          "modelAnswerTranslations": {
+            "ur": "Homeostasis جسم کے اندرونی حالات کو قابلِ برداشت حدود میں برقرار رکھتا ہے۔ Negative feedback انحراف کو محسوس کرکے ایسے ردِعمل پیدا کرتا ہے جو اس تبدیلی کی مخالفت کرتے ہیں۔ پیاس بڑھنے سے پانی پینے کی ترغیب ملتی ہے، جبکہ گردے پانی کے ضیاع کو کم کرتے ہیں۔ حقیقی تشخیص کے لیے زیرِ نگرانی معائنہ، تاریخ اور مناسب ٹیسٹ ضروری ہیں۔",
+            "sd": "Homeostasis جسم جي اندروني حالتن کي مناسب حدن ۾ برقرار رکي ٿو. Negative feedback تبديلي محسوس ڪري اهڙو ردعمل پيدا ڪري ٿو جيڪو ان تبديليءَ جي مخالفت ڪري. اڃ وڌڻ سان پاڻي پيئڻ جي خواهش ٿئي ٿي، جڏهن ته بڪيون پاڻيءَ جو ضايع ٿيڻ گهٽائين ٿيون. حقيقي جائزي لاءِ نگراني هيٺ معائنو، تاريخ ۽ مناسب ٽيسٽ ضروري آهن."
+          },
           "rubric": [
-            "Accurate concepts and terminology (2)",
-            "Explanation of mechanisms or structures (2)",
-            "Veterinary relevance and clarity (1)"
-          ]
+            {
+              "criterion": "Accurate definitions of homeostasis and negative feedback",
+              "marks": 2
+            },
+            {
+              "criterion": "Correct explanation of thirst and renal water conservation",
+              "marks": 2
+            },
+            {
+              "criterion": "Recognises limits of case information and need for supervision",
+              "marks": 1
+            }
+          ],
+          "rubricTranslations": {
+            "ur": [
+              "Homeostasis اور negative feedback کی درست تعریف (2)",
+              "پیاس اور گردوں میں پانی کے تحفظ کی درست وضاحت (2)",
+              "کیس کی معلومات کی حدود اور نگرانی کی ضرورت کو تسلیم کرنا (1)"
+            ],
+            "sd": [
+              "Homeostasis ۽ negative feedback جون صحيح وصفون (2)",
+              "اڃ ۽ بڪين ۾ پاڻي بچائڻ جي صحيح وضاحت (2)",
+              "ڪيس جي ڄاڻ جون حدون ۽ نگرانيءَ جي ضرورت مڃڻ (1)"
+            ]
+          }
         },
         {
           "type": "erq",
           "marks": 10,
-          "question": "Discuss how Veterinary Physiology-I supports veterinary diagnosis and professional practice. Include theory, supervised practical learning and limitations.",
-          "modelAnswer": "Organise the core concepts, explain relevant structures or mechanisms, connect them to animal health or production, describe supervised practical learning and accurate records, and recognise that findings must be interpreted with history, examination and further tests.",
+          "question": "Explain the functions of erythrocytes, leukocytes and platelets. Define haematocrit, describe what a prepared blood-smear teaching slide can and cannot show, and explain why blood reference intervals must be interpreted for the relevant species, age and laboratory.",
+          "translations": {
+            "ur": {
+              "question": "Erythrocytes، leukocytes اور platelets کے افعال بیان کریں۔ Haematocrit کی تعریف کریں، وضاحت کریں کہ تیار شدہ تدریسی blood-smear سلائیڈ کیا دکھا سکتی ہے اور کیا نہیں، اور یہ بھی بتائیں کہ خون کے reference intervals کو متعلقہ نوع، عمر اور لیبارٹری کے مطابق کیوں سمجھنا ضروری ہے۔"
+            },
+            "sd": {
+              "question": "Erythrocytes، leukocytes ۽ platelets جا ڪم بيان ڪريو. Haematocrit جي وصف ڏيو، سمجهايو ته تيار ڪيل تدريسي blood-smear سلائيڊ ڇا ڏيکاري سگهي ٿي ۽ ڇا نٿي ڏيکاري سگهي، ۽ رت جي reference intervals کي لاڳاپيل نوع، عمر ۽ ليبارٽري مطابق ڇو سمجهڻ ضروري آهي."
+            }
+          },
+          "modelAnswer": "Erythrocytes transport oxygen using haemoglobin; leukocytes participate in immune defence; platelets contribute to haemostasis. Haematocrit is the proportion of blood volume occupied by erythrocytes. A prepared smear permits supervised observation of cell morphology and relative features, but by itself does not establish a complete blood count, clinical status or diagnosis. Reference intervals depend on species, age, method and laboratory; interpretation needs the case history and qualified professional review.",
+          "modelAnswerTranslations": {
+            "ur": "Erythrocytes ہیموگلوبن کے ذریعے آکسیجن منتقل کرتے ہیں؛ leukocytes مدافعتی دفاع میں حصہ لیتے ہیں؛ platelets خون روکنے کے عمل میں مدد دیتے ہیں۔ Haematocrit خون کے حجم میں سرخ خلیات کے حصے کو کہتے ہیں۔ تیار شدہ smear پر نگرانی میں خلیات کی ساخت دیکھی جا سکتی ہے، مگر صرف اس سے مکمل blood count، طبی حالت یا تشخیص ثابت نہیں ہوتی۔ Reference intervals نوع، عمر، طریقۂ کار اور لیبارٹری کے لحاظ سے بدلتے ہیں؛ تشریح کے لیے کیس کی تاریخ اور اہل ماہر کا جائزہ ضروری ہے۔",
+            "sd": "Erythrocytes، haemoglobin وسيلي آڪسيجن منتقل ڪن ٿا؛ leukocytes مدافعتي بچاءَ ۾ حصو وٺن ٿا؛ platelets رت وهڻ روڪڻ ۾ مدد ڪن ٿا. Haematocrit رت جي مقدار ۾ ڳاڙهن خلين جو حصو آهي. تيار ڪيل smear تي نگراني هيٺ خلين جي بناوت ڏسي سگهجي ٿي، پر ان مان اڪيلي سر مڪمل blood count، طبي حالت يا تشخيص ثابت نٿي ٿئي. Reference intervals نوع، عمر، طريقي ۽ ليبارٽري مطابق بدلجن ٿا؛ تشريح لاءِ ڪيس جي تاريخ ۽ اهل ماهر جو جائزو ضروري آهي."
+          },
           "rubric": [
-            "Core concepts (2)",
-            "Mechanisms or structures (2)",
-            "Veterinary relevance (2)",
-            "Practical method and record quality (2)",
-            "Limitations, welfare and supervision (2)"
-          ]
+            {
+              "criterion": "Functions of all three formed elements",
+              "marks": 3
+            },
+            {
+              "criterion": "Correct definition of haematocrit",
+              "marks": 2
+            },
+            {
+              "criterion": "Appropriate scope and limitations of a prepared smear",
+              "marks": 2
+            },
+            {
+              "criterion": "Species-, age-, method- and laboratory-aware interpretation",
+              "marks": 2
+            },
+            {
+              "criterion": "Clear organisation and professional caution",
+              "marks": 1
+            }
+          ],
+          "rubricTranslations": {
+            "ur": [
+              "تینوں formed elements کے افعال (3)",
+              "Haematocrit کی درست تعریف (2)",
+              "تیار شدہ smear کے مناسب استعمال اور حدود (2)",
+              "نوع، عمر، طریقۂ کار اور لیبارٹری کے مطابق تشریح (2)",
+              "واضح ترتیب اور پیشہ ورانہ احتیاط (1)"
+            ],
+            "sd": [
+              "ٽنهي formed elements جا ڪم (3)",
+              "Haematocrit جي صحيح وصف (2)",
+              "تيار smear جي مناسب استعمال ۽ حدن جي وضاحت (2)",
+              "نوع، عمر، طريقي ۽ ليبارٽري مطابق تشريح (2)",
+              "واضح ترتيب ۽ پيشاورانه احتياط (1)"
+            ]
+          }
         }
       ]
     }
