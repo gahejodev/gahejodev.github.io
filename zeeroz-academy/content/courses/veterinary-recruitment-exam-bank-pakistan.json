@@ -2,7 +2,7 @@
   "id": "veterinary-recruitment-exam-bank-pakistan",
   "title": "Veterinary Recruitment Exams — Pakistan: SPSC, FPSC and Provincial Practice Bank",
   "description": "An 81-question original practice bank with separate SPSC and FPSC test-pattern guidance, professional veterinary science, livestock and One Health, English, arithmetic and interview practice. Not an official past-paper collection.",
-  "version": "10",
+  "version": "11",
   "contentTier": "foundation",
   "curriculumAlignment": {
     "authority": "SPSC and FPSC official published recruitment syllabi",
@@ -12,9 +12,28 @@
       "https://www.fpsc.gov.pk/assets/media/2025-11-13-06-42-53-Syllabus-Combined-Adv-No-05.pdf"
     ],
     "officialAnswerKey": "https://www.fpsc.gov.pk/assets/media/2026-01-17-11-35-59-SOFT-KEY-F.4-147-2025-R%2C-Veterinary-officer-%28BS-17%29.pdf",
-    "sourceChecked": "2026-12-06",
+    "sourceChecked": "2026-12-23",
     "patternNote": "SPSC Adv. 04/2025 Animal Husbandry Veterinary Officer/Research Officer: Professional/Academic 60%, general section 20%, English 20%. FPSC Adv. 1/2025 Veterinary Officer and Adv. 5/2025 case F.4-147/2025: English 20 marks, Professional 80 marks. Never merge these distinct post-specific patterns. STS and other provincial testing-service patterns must be checked in each current advertisement; no universal pattern is assumed.",
-    "authorshipNote": "All questions in this package are original Zeeroz practice questions, not copied or represented as official past papers."
+    "authorshipNote": "All questions in this package are original Zeeroz practice questions, not copied or represented as official past papers.",
+    "currentOfficialNoticeCheck": {
+      "checkedOn": "2026-12-23",
+      "authority": "Sindh Public Service Commission",
+      "notices": [
+        {
+          "advertisement": "09/2026",
+          "advertisementDate": "2026-12-11",
+          "closingDate": "2026-12-28",
+          "officialUrl": "https://spsc.gov.pk/advertisement/2026/adv-09-2026.pdf"
+        },
+        {
+          "advertisement": "10/2026",
+          "advertisementDate": "2026-12-12",
+          "closingDate": "2026-12-31",
+          "officialUrl": "https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf"
+        }
+      ],
+      "qualificationCaveat": "The official announcements listing confirms advertisement numbers and closing dates only. Verify each post's qualification and test scheme in its own PDF; do not infer DVM eligibility from the department or section name."
+    }
   },
   "chapters": [
     {
@@ -55,6 +74,15 @@
           "explanations": {
             "ur": "SIBA Testing Services (STS)، NTS اور صوبائی کمیشن مختلف بھرتی منصوبوں کے لیے الگ اہلیت، ٹیسٹ، تاریخیں اور نصاب دے سکتے ہیں۔ STS کا ایک مستقل عمومی pattern فرض نہ کریں۔ ہر منصوبے کے لیے سرکاری اشتہار، syllabus، candidate portal، test slip، ہدایات اور شائع شدہ answer key کی تصدیق کریں۔",
             "sd": "SIBA Testing Services (STS)، NTS ۽ صوبائي ڪميشن مختلف ڀرتي منصوبن لاءِ الڳ اهليت، test، تاريخون ۽ syllabus ڏئي سگهن ٿا. STS جو هڪ مستقل عام pattern فرض نه ڪريو. هر منصوبي لاءِ سرڪاري اشتهار، syllabus، candidate portal، test slip، هدايتون ۽ شايع ٿيل answer key چيڪ ڪريو."
+          }
+        },
+        {
+          "title": "1.5 Current SPSC notice check — 23 December 2026",
+          "type": "text",
+          "content": "## Official notice check — 23 December 2026\nThe SPSC official announcements page, checked on 23 December 2026, lists Advertisement 09/26 dated 11 December 2026 with a closing date of 28 December 2026, and Advertisement 10/26 dated 12 December 2026 with a closing date of 31 December 2026. Open each official advertisement before deciding whether a post is relevant to a DVM graduate. The announcement listing alone does not establish the qualification, professional registration, quota, age, experience or test scheme for an individual post.\n\n## Important distinction\nA post mentioning a Livestock & Fisheries section is not automatically a Veterinary Officer post. Do not transfer the SPSC Veterinary Officer/Research Officer 2025 test split (60% professional, 20% general, 20% English) to a different designation unless its own official syllabus explicitly says so.\n\n## Candidate verification checklist\n1. Open the exact advertisement PDF and note the serial number and designation.\n2. Confirm that DVM is explicitly listed as an accepted qualification and check any division/CGPA requirement.\n3. Check PVMC registration only where the notice requires it.\n4. Confirm domicile/PRC, quota, age, experience, fee and closing time from the notice.\n5. Open the post-specific syllabus or candidate instructions; if none is published, do not invent a paper pattern.\n6. Save the notice date and recheck the SPSC portal for corrigenda or extensions before applying.\n\nOfficial sources: https://spsc.gov.pk/advertisement.php ; Advertisement 09/26 https://spsc.gov.pk/advertisement/2026/adv-09-2026.pdf ; Advertisement 10/26 https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf ; dated Veterinary Officer/Research Officer syllabus for Adv. 04/2025 https://spsc.gov.pk/Syllabus/March2025/variousposts_livestock%26fisheries.pdf",
+          "explanations": {
+            "ur": "## سرکاری اشتہارات کی جانچ — 23 دسمبر 2026\nSPSC کے سرکاری اعلانات کے صفحے پر 23 دسمبر 2026 کو دیکھنے پر اشتہار 09/26 (11 دسمبر 2026) کی آخری تاریخ 28 دسمبر 2026 اور اشتہار 10/26 (12 دسمبر 2026) کی آخری تاریخ 31 دسمبر 2026 درج ہے۔ یہ فیصلہ کرنے سے پہلے کہ کوئی آسامی DVM گریجویٹ کے لیے موزوں ہے یا نہیں، متعلقہ سرکاری PDF کھولیں۔ صرف اعلانات کی فہرست سے کسی مخصوص آسامی کی اہلیت، رجسٹریشن، کوٹہ، عمر، تجربہ یا ٹیسٹ اسکیم ثابت نہیں ہوتی۔\n\n## اہم فرق\nLivestock & Fisheries سیکشن کا ذکر ہونے کا مطلب یہ نہیں کہ آسامی لازماً Veterinary Officer کی ہے۔ SPSC کے 2025 Veterinary Officer/Research Officer کا 60/20/20 ٹیسٹ تناسب کسی دوسری designation پر لاگو نہ کریں، جب تک اس آسامی کا اپنا سرکاری نصاب یہی نہ کہے۔\n\n## امیدوار کے لیے تصدیقی فہرست\n1. اصل اشتہار PDF کھول کر سیریل نمبر اور عہدہ نوٹ کریں۔\n2. تصدیق کریں کہ DVM واضح طور پر قابلِ قبول qualification ہے اور division/CGPA کی شرط دیکھیں۔\n3. PVMC رجسٹریشن صرف وہاں لازم سمجھیں جہاں اشتہار میں شرط دی گئی ہو۔\n4. ڈومیسائل/PRC، کوٹہ، عمر، تجربہ، فیس اور آخری وقت اشتہار سے دیکھیں۔\n5. متعلقہ عہدے کا مخصوص نصاب یا امیدوار کی ہدایات کھولیں؛ اگر شائع نہ ہوں تو ٹیسٹ کا pattern خود سے نہ بنائیں۔\n6. اشتہار کی تاریخ محفوظ کریں اور درخواست سے پہلے SPSC پورٹل پر corrigendum یا توسیع دوبارہ دیکھیں۔\n\nسرکاری روابط: https://spsc.gov.pk/advertisement.php ؛ اشتہار 09/26 https://spsc.gov.pk/advertisement/2026/adv-09-2026.pdf ؛ اشتہار 10/26 https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf ؛ اشتہار 04/2025 کا Veterinary Officer/Research Officer نصاب https://spsc.gov.pk/Syllabus/March2025/variousposts_livestock%26fisheries.pdf",
+            "sd": "## سرڪاري اشتهارن جي جاچ — 23 ڊسمبر 2026\nSPSC جي سرڪاري اعلانن واري صفحي تي 23 ڊسمبر 2026 تي ڏسڻ سان اشتهار 09/26 (11 ڊسمبر 2026) جي آخري تاريخ 28 ڊسمبر 2026 ۽ اشتهار 10/26 (12 ڊسمبر 2026) جي آخري تاريخ 31 ڊسمبر 2026 ڏنل آهي. ڪنهن آسامي کي DVM گريجوئيٽ لاءِ مناسب سمجهڻ کان اڳ لاڳاپيل سرڪاري PDF کوليو. رڳو اعلانن جي فهرست مان ڪنهن خاص آسامي جي اهليت، رجسٽريشن، ڪوٽا، عمر، تجربي يا ٽيسٽ اسڪيم ثابت نٿي ٿئي.\n\n## اهم فرق\nLivestock & Fisheries سيڪشن جو ذڪر ٿيڻ جو مطلب اهو ناهي ته آسامي لازمي طور Veterinary Officer جي آهي. SPSC جي 2025 Veterinary Officer/Research Officer واري 60/20/20 ٽيسٽ ورهاست ڪنهن ٻي عهدي تي لاڳو نه ڪريو، جيستائين ان عهدي جو پنهنجو سرڪاري نصاب ائين نه چوي.\n\n## اميدوار لاءِ تصديقي فهرست\n1. اصل اشتهار PDF کوليو ۽ سيريل نمبر ۽ عهدي جو نالو نوٽ ڪريو.\n2. پڪ ڪريو ته DVM واضح طور قبول ٿيل qualification آهي ۽ division/CGPA جي شرط ڏسو.\n3. PVMC رجسٽريشن رڳو اتي لازمي سمجهو جتي اشتهار ۾ شرط ڏنل هجي.\n4. ڊوميسائل/PRC، ڪوٽا، عمر، تجربو، فيس ۽ آخري وقت اشتهار مان ڏسو.\n5. لاڳاپيل عهدي جو مخصوص نصاب يا اميدوارن جون هدايتون کوليو؛ جيڪڏهن شايع ٿيل نه هجن ته ٽيسٽ جو pattern پاڻ نه ٺاهيو.\n6. اشتهار جي تاريخ محفوظ ڪريو ۽ درخواست کان اڳ SPSC پورٽل تي corrigendum يا مدي ۾ واڌ ٻيهر ڏسو.\n\nسرڪاري لنڪس: https://spsc.gov.pk/advertisement.php ؛ اشتهار 09/26 https://spsc.gov.pk/advertisement/2026/adv-09-2026.pdf ؛ اشتهار 10/26 https://spsc.gov.pk/advertisement/2026/adv-10-2026.pdf ؛ اشتهار 04/2025 جو Veterinary Officer/Research Officer نصاب https://spsc.gov.pk/Syllabus/March2025/variousposts_livestock%26fisheries.pdf"
           }
         }
       ],
