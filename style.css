@@ -6,7 +6,7 @@
 .search-wrap input{width:100%;background:transparent;border:0;outline:0;color:#edf2ff;padding:14px 0;font:inherit;font-size:13px}
 .search-wrap input::placeholder{color:#8090ae}
 .filter-row{display:flex;gap:8px;flex-wrap:wrap}
-.filter-btn{border:1px solid #34415e;background:#152139;color:#b8c7e4;padding:9px 12px;border-radius:8px;font:700 11px inherit;cursor:pointer}
+.filter-btn{border:1px solid #34415e;background:#152139;color:#b8c7e4;padding:9px 12px;border-radius:8px;font:700 11px system-ui,sans-serif;cursor:pointer}
 .filter-btn span{opacity:.65;margin-left:4px}
 .filter-btn:hover,.filter-btn.active{background:#34477c;border-color:#7187d7;color:#fff}
 .project-card[hidden]{display:none}
