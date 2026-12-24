@@ -139,3 +139,11 @@ No project is marked Complete in this initial tracker. A commit is evidence of a
 - Confirmed the public Pages repository contains the deployed Academy homepage file. This verifies repository publication, not live Firebase data read-back or manual browser/device behaviour.
 - Current Academy status: **Verified live** for the website deployment and checked static validations; Firebase access, content quality/coverage, Android release behaviour and real-device UX remain separate QA gates.
 - Evidence: https://github.com/gahejodev/zeeroz-academy-source/actions/runs/51543298455
+
+
+### Batch 7 — StarHub Arcade Pages deployment recovery
+- Investigated failed workflow run `48477787249`. Android APK compilation and artifact upload succeeded; deployment stopped because the repository had no GitHub Pages site configured (`Get Pages site failed: Not Found`).
+- Updated `.github/workflows/build-apk-and-pages.yml` to use the supported `enablement: true` option in `actions/configure-pages@v5`, allowing the workflow to enable Pages during deployment where GitHub permits it.
+- Commit: `0bc61a3940aeff93180a151e7455366c090939b7`.
+- New workflow run: https://github.com/gahejodev/star-arcade-game/actions/runs/51627921920 (queued at last check; deployment not yet verified).
+- Status remains **In progress / QA pending** until the new workflow finishes and the public site is checked.
