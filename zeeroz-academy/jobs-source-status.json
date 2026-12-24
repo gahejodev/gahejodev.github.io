@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T10:41:29.568223+00:00",
-  "successfulChecks": 7,
+  "generatedAt": "2026-12-23T10:45:07.341305+00:00",
+  "successfulChecks": 6,
   "sources": [
     {
       "id": "njp",
       "name": "National Jobs Portal",
       "url": "https://njp.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-22T10:40:19.800679+00:00",
+      "checkedAt": "2026-12-23T10:44:00.644014+00:00",
       "candidateCount": 0,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
@@ -17,7 +17,7 @@
       "name": "Federal Public Service Commission",
       "url": "https://www.fpsc.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-22T10:40:22.070108+00:00",
+      "checkedAt": "2026-12-23T10:44:02.624895+00:00",
       "candidateCount": 0,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
@@ -25,16 +25,17 @@
       "id": "spsc",
       "name": "Sindh Public Service Commission",
       "url": "https://spsc.gov.pk/",
-      "status": "ok",
-      "checkedAt": "2026-12-22T10:40:24.442047+00:00",
-      "candidateCount": 18
+      "status": "failed",
+      "checkedAt": "2026-12-23T10:44:04.634262+00:00",
+      "candidateCount": 0,
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "id": "ppsc",
       "name": "Punjab Public Service Commission",
       "url": "https://www.ppsc.gop.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-22T10:40:28.248019+00:00",
+      "checkedAt": "2026-12-23T10:44:08.889961+00:00",
       "candidateCount": 0,
       "error": "<urlopen error timed out>"
     },
@@ -43,7 +44,7 @@
       "name": "Khyber Pakhtunkhwa Public Service Commission",
       "url": "https://www.kppsc.gov.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-22T10:40:51.706553+00:00",
+      "checkedAt": "2026-12-23T10:44:30.266358+00:00",
       "candidateCount": 9
     },
     {
@@ -51,7 +52,7 @@
       "name": "Balochistan Public Service Commission",
       "url": "https://bpsc.gob.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-22T10:40:53.966460+00:00",
+      "checkedAt": "2026-12-23T10:44:32.602455+00:00",
       "candidateCount": 3
     },
     {
@@ -59,7 +60,7 @@
       "name": "National Testing Service",
       "url": "https://www.nts.org.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-22T10:40:57.201868+00:00",
+      "checkedAt": "2026-12-23T10:44:35.973609+00:00",
       "candidateCount": 0
     },
     {
@@ -67,7 +68,7 @@
       "name": "IBA Sukkur Testing Services",
       "url": "https://apply.sts.net.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-22T10:40:59.810252+00:00",
+      "checkedAt": "2026-12-23T10:44:38.195435+00:00",
       "candidateCount": 0
     },
     {
@@ -75,7 +76,7 @@
       "name": "Higher Education Commission",
       "url": "https://www.hec.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-22T10:41:01.452121+00:00",
+      "checkedAt": "2026-12-23T10:44:39.889194+00:00",
       "candidateCount": 0,
       "error": "<urlopen error timed out>"
     },
@@ -84,7 +85,7 @@
       "name": "Sindh School Education & Literacy Department",
       "url": "https://sindheducation.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-22T10:41:22.871177+00:00",
+      "checkedAt": "2026-12-23T10:45:01.194972+00:00",
       "candidateCount": 0,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -93,7 +94,7 @@
       "name": "Federal Board of Revenue",
       "url": "https://www.fbr.gov.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-22T10:41:23.970158+00:00",
+      "checkedAt": "2026-12-23T10:45:02.419409+00:00",
       "candidateCount": 2
     },
     {
@@ -101,7 +102,7 @@
       "name": "Pakistan Software Export Board",
       "url": "https://pseb.org.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-22T10:41:27.155434+00:00",
+      "checkedAt": "2026-12-23T10:45:04.971334+00:00",
       "candidateCount": 0
     }
   ],
