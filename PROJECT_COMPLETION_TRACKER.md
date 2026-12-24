@@ -73,6 +73,22 @@ External account setup, API credentials, legal approvals, payment onboarding, an
   - `c4ece59fc97ac2e167a63608e67cca79a5f2ff95` — CI workflow integration.
 - Status: **QA pending** until GitHub Actions passes and Worker is deployed/configured. Owner must add the `GEMINI_API_KEY` secret, deploy the Worker, and replace `AI_API_URL` in `app/build.gradle.kts` with the actual endpoint. The configured rate limit is per Cloudflare location/IP, not a global spending cap.
   
+
+### Batch 3 — Kachehri prototype security corrections
+- Replaced the encryption inspector's false "AES-256-GCM / Double Ratchet", "End-to-End Encrypted" and "Zero Server Knowledge" claims with an accurate warning: the prototype derives its AES key from a public chat identifier, so anyone who knows the identifier can reproduce it; there is no authenticated key exchange, device identity verification or Double Ratchet.
+- Updated the identity-code screen to call its QR-like matrix and number decorative demo data. Removed the simulated "QR matched" success flow and made clear that identity verification is not available.
+- Updated seeded demo contacts and call records so they no longer start with fake verified/E2EE states. Corrected demo chat copy that previously claimed conversations were fully secure.
+- Added `SECURITY_ARCHITECTURE_DECISION.md` with a safe target architecture and staged plan: maintained reviewed protocol library, per-device identity keys, Android Keystore, authenticated sessions, Firestore membership authorization, two-device security tests and independent review.
+- Updated README and Play Store release checklist. Firestore rules remain deny-all; they were deliberately not weakened.
+- Commits:
+  - `594518bea53de69a63b2cd5b6ad52b1c87ef0329` — accurate security inspector.
+  - `3e1f8b8e55079fab51db7ae83587aebb6a29b93d` — demo identity UI warning and removal of fake success.
+  - `82b67d76b0612064904cb15dbeee09ce4293b7d2` — architecture decision.
+  - `a9bbfa0c6807142e340cebb11da8b310a4ef636d` — seed data no longer claims verified identities/calls.
+  - `4aa97caf8a1ebfa4f134e8fd4f75fd6874030535` — README correction.
+  - `1c1b62e016253446ce7f91d4002ed9acd03892cb` — Play release gates.
+- Status: **QA pending**. This repository currently has no checked-in GitHub Actions workflow and no verified successful Android build/device test. Do not publish or use for private communications. The actual protocol implementation remains a major future engineering task; this batch intentionally did not invent cryptography.
+
 ## Workstreams and order
 
 1. **Security and foundations:** Kachehri cryptography redesign; Rezeh shared backend and identity; Sindhi AI Worker deployment/configuration; Academy access and deployment checks.
