@@ -99,7 +99,7 @@ External account setup, API credentials, legal approvals, payment onboarding, an
 - Commits:
   - `4ba089e69636d0dafede93502ec41476671447ee` — fail-closed demo login.
   - `f114dca36f4d347dcddcf7e3468333a00802b2a0` — recovery audit status.
-- Status: **In progress / QA pending**. Full source restoration is not complete; customer checkout still uses a hard-coded Windows JSON file and can show a success screen without a verified server-side order. Firebase project, Auth, Security Rules, payment and settlement integrations are not configured. No production order processing claim.
+- Status: **In progress / QA pending**. Full source restoration is not complete. The customer checkout service has since been changed to fail closed: it no longer writes pretend orders to the hard-coded Windows JSON path and throws an explicit unsupported-backend error. The recovered checkout UI still needs verification to ensure it catches this error without clearing the cart or showing a success screen. Firebase project, Auth, Security Rules, payment and settlement integrations are not configured. No production order processing claim.
 
 ## Workstreams and order
 
@@ -121,3 +121,12 @@ External account setup, API credentials, legal approvals, payment onboarding, an
 Use only these labels: **Not audited**, **Audited**, **In progress**, **Blocked by owner dependency**, **QA pending**, **Verified live**, **Complete**.
 
 No project is marked Complete in this initial tracker. A commit is evidence of a code change, not proof of successful deployment or end-to-end operation.
+
+
+### Batch 5 — Rezeh checkout safety stop
+- Replaced the customer DataRepository's Windows-file order writer with a fail-closed method. Empty carts are rejected; non-empty checkout raises an explicit unsupported-backend error until a trusted shared backend exists. The previous implementation swallowed file-write errors and could misrepresent a local file write as a marketplace order.
+- Updated `RECOVERY_STATUS.md` with the safeguard and the remaining UI verification requirement.
+- Commits: 
+  - `bce6d0181704c35769752068f1eb7990b3238978` — fail-closed checkout service.
+  - `40f9180a17b955de6ac08e8bb6546d5e66e09561` — recovery status update.
+- Status remains **In progress / QA pending**. The original missing source files still need restoring; a shared cloud order backend is not implemented.
