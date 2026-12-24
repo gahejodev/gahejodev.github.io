@@ -147,3 +147,12 @@ No project is marked Complete in this initial tracker. A commit is evidence of a
 - Commit: `0bc61a3940aeff93180a151e7455366c090939b7`.
 - New workflow run: https://github.com/gahejodev/star-arcade-game/actions/runs/51627921920 (queued at last check; deployment not yet verified).
 - Status remains **In progress / QA pending** until the new workflow finishes and the public site is checked.
+
+
+### Batch 8 — StarHub Arcade APK reliability and ShopDesk CI
+- Confirmed StarHub Arcade workflow run `51627921920`: Android debug APK compiled successfully and artifact `StarHub-Arcade-Android-APK` uploaded (3,395,303 bytes). Pages configuration then failed with GitHub API `Resource not accessible by integration`; the APK itself is available independently.
+- Updated the workflow so Pages configuration is non-blocking and site upload/deployment only run when Pages setup succeeds. If repository administration permission is unavailable, the workflow reports the required owner action rather than failing the APK build.
+- Workflow fix commit: `d306a6844491ee50af10475595a08f2056c29b22`. A new CI run will validate this change.
+- ShopDesk workflow run `51557254424` completed successfully; JavaScript syntax check passed. This is not browser or data-integrity QA.
+- Evidence: https://github.com/gahejodev/star-arcade-game/actions/runs/51627921920 and https://github.com/gahejodev/shop-management-system/actions/runs/51557254424
+- Status remains **In progress / QA pending** for StarHub Arcade and **QA pending** for ShopDesk.
