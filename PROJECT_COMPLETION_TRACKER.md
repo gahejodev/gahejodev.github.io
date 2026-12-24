@@ -71,7 +71,8 @@ External account setup, API credentials, legal approvals, payment onboarding, an
   - `34d5faee83d54800376e651e4f19fd046cbc47ea` — rate-limit binding.
   - `fa9418dae15ce4133f9a2ab92fdfca10d157f78f` — Worker tests.
   - `c4ece59fc97ac2e167a63608e67cca79a5f2ff95` — CI workflow integration.
-- Status: **QA pending** until GitHub Actions passes and Worker is deployed/configured. Owner must add the `GEMINI_API_KEY` secret, deploy the Worker, and replace `AI_API_URL` in `app/build.gradle.kts` with the actual endpoint. The configured rate limit is per Cloudflare location/IP, not a global spending cap.
+- CI verification: GitHub Actions run #51557727960 passed both **Test Cloudflare Worker** and **Build debug APK**; the debug APK artifact was uploaded successfully. This verifies mocked Worker tests and compilation, not live Gemini connectivity.
+- Status: **Blocked by owner dependency** for live use. Owner must add the `GEMINI_API_KEY` secret, deploy the Worker, and replace `AI_API_URL` in `app/build.gradle.kts` with the actual endpoint. The configured rate limit is per Cloudflare location/IP, not a global spending cap.
   
 
 ### Batch 3 — Kachehri prototype security corrections
