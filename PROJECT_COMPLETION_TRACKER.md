@@ -26,7 +26,7 @@ External account setup, API credentials, legal approvals, payment onboarding, an
 | `zeeroz-academy-source` | Zeeroz Academy | Private source with deployment workflow; needs full curriculum, feature, security and deployment audit. | Education |
 | `star-arcade-game` | StarHub Arcade | PWA/game and APK workflow require build, offline and device verification. | Consumer apps |
 | `my-tool-site` | Zeeroz AI Studio | Browser-based lesson-video workflow documented; Sindhi neural voice, MP4 export and publishing remain limitations. | AI products |
-| `Sindhi-AI-Agent` | Sindhi AI Agent | Android app points to placeholder Worker URL; backend secret and deployment are external dependencies. | AI products |
+| `Sindhi-AI-Agent` | Sindhi AI Agent | Worker code hardened and automated tests added; Cloudflare deployment/secret and Android endpoint remain owner dependencies. | AI products |
 | `HAQS` | SEO & writing tools | Static browser tools; monetization and live keyword research are not implemented. | Business tools |
 | `launchforge-ai` | LaunchForge AI | Minimal scaffold; no complete application, configured dependencies or AI integration. | AI products |
 | `everyday-hub` | Everyday Hub | Local browser utility prototype; no cloud sync. | Consumer apps |
@@ -55,8 +55,24 @@ External account setup, API credentials, legal approvals, payment onboarding, an
 - Confirmed that the UI and JavaScript already implement JSON backup import with schema checks and rollback if localStorage cannot save.
 - Corrected README wording that incorrectly claimed backup import was unavailable.
 - Commit: `49a6f5d482318c673b4323e25cfcf342b67db354`.
-- GitHub Actions syntax workflow was queued at last check; its result is not yet verified.
+- GitHub Actions run #51557254424 passed; the JavaScript syntax check completed successfully.
+- Browser workflow QA remains pending.
 
+### Batch 2 — Sindhi AI Agent Worker hardening
+- Hardened the Cloudflare Worker to enforce `POST /chat`, JSON content type, bounded body size, 12-message history, per-message and aggregate text limits, valid roles and alternating conversation turns.
+- Added exact-origin browser handling; wildcard CORS is no longer enabled. Native Android requests without an Origin header remain supported.
+- Added a Cloudflare per-IP rate-limit binding in `wrangler.toml` (20 requests per minute) and fail-closed behavior if the binding is missing.
+- Added provider timeout handling, safe provider error messages and empty-response handling. Gemini credentials remain server-side.
+- Added Node.js automated tests for success, methods/paths, browser origins, rate limiting, input validation and provider-error sanitization.
+- Updated the Android build workflow to run Worker tests before building the APK.
+- Updated deployment instructions and repository README.
+- Commits:
+  - `fda4808bead86135faddfbe82a99efbb01adece1` — Worker request and provider hardening.
+  - `34d5faee83d54800376e651e4f19fd046cbc47ea` — rate-limit binding.
+  - `fa9418dae15ce4133f9a2ab92fdfca10d157f78f` — Worker tests.
+  - `c4ece59fc97ac2e167a63608e67cca79a5f2ff95` — CI workflow integration.
+- Status: **QA pending** until GitHub Actions passes and Worker is deployed/configured. Owner must add the `GEMINI_API_KEY` secret, deploy the Worker, and replace `AI_API_URL` in `app/build.gradle.kts` with the actual endpoint. The configured rate limit is per Cloudflare location/IP, not a global spending cap.
+  
 ## Workstreams and order
 
 1. **Security and foundations:** Kachehri cryptography redesign; Rezeh shared backend and identity; Sindhi AI Worker deployment/configuration; Academy access and deployment checks.
