@@ -89,6 +89,17 @@ External account setup, API credentials, legal approvals, payment onboarding, an
   - `1c1b62e016253446ce7f91d4002ed9acd03892cb` — Play release gates.
 - Status: **QA pending**. This repository currently has no checked-in GitHub Actions workflow and no verified successful Android build/device test. Do not publish or use for private communications. The actual protocol implementation remains a major future engineering task; this batch intentionally did not invent cryptography.
 
+
+### Batch 4 — Rezeh recovery and authentication safety
+- Re-checked the original Library archive `Rezeh.zip` (359,760,488 bytes; 1,384 entries). Compared its original source tree against the GitHub repository.
+- Confirmed 19 original Dart files are still absent from the GitHub repository (17 customer-app files and 2 admin-app files). Generated Flutter build/cache/plugin files remain excluded from recovery.
+- Changed the checked-in customer auth screen so arbitrary non-empty email/password values no longer authenticate or enter the app. Explicit guest/demo browsing remains available.
+- Updated `RECOVERY_STATUS.md` with the archive comparison and remaining blockers.
+- Commits:
+  - `4ba089e69636d0dafede93502ec41476671447ee` — fail-closed demo login.
+  - `f114dca36f4d347dcddcf7e3468333a00802b2a0` — recovery audit status.
+- Status: **In progress / QA pending**. Full source restoration is not complete; customer checkout still uses a hard-coded Windows JSON file and can show a success screen without a verified server-side order. Firebase project, Auth, Security Rules, payment and settlement integrations are not configured. No production order processing claim.
+
 ## Workstreams and order
 
 1. **Security and foundations:** Kachehri cryptography redesign; Rezeh shared backend and identity; Sindhi AI Worker deployment/configuration; Academy access and deployment checks.
