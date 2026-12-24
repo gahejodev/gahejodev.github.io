@@ -48,7 +48,14 @@ External account setup, API credentials, legal approvals, payment onboarding, an
 - Commits:
   - `56f17ddc2c103b09140bd16929556385d8eae179` — app data-safety changes.
   - `1e931d427bc2a6d58dff4f538380e9b9b0523e68` — README correction.
+- CI verification: GitHub Actions run #4 passed; Node.js syntax check completed successfully.
 - Verification still required: browser tests for normal saves, quota/storage failure, import validation and reload persistence. This does not make ClassTrack production-ready or secure for real student data.
+
+### Batch 1B — ShopDesk documentation correction
+- Confirmed that the UI and JavaScript already implement JSON backup import with schema checks and rollback if localStorage cannot save.
+- Corrected README wording that incorrectly claimed backup import was unavailable.
+- Commit: `49a6f5d482318c673b4323e25cfcf342b67db354`.
+- GitHub Actions syntax workflow was queued at last check; its result is not yet verified.
 
 ## Workstreams and order
 
