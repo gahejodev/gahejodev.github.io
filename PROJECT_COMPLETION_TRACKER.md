@@ -130,3 +130,12 @@ No project is marked Complete in this initial tracker. A commit is evidence of a
   - `bce6d0181704c35769752068f1eb7990b3238978` — fail-closed checkout service.
   - `40f9180a17b955de6ac08e8bb6546d5e66e09561` — recovery status update.
 - Status remains **In progress / QA pending**. The original missing source files still need restoring; a shared cloud order backend is not implemented.
+
+
+### Batch 6 — Zeeroz Academy deployment verification
+- Inspected the private Academy homepage, Firestore/Storage rules, course registry, PWA manifest/service worker and deployment workflow.
+- Confirmed the homepage implementation includes the rotating Available Jobs cover, separate learning and Testing Services pathways, four IX–XII class posters, and Visual Learning nested inside the preparation card. The automated homepage validator asserts these requirements and provider cards.
+- Verified GitHub Actions deployment run `51543298455` completed successfully on 24 December 2026. Both validation and deploy jobs passed; the validation job included curriculum/package, ordering, accessibility, homepage hierarchy, public learning, official jobs, SEO, Veterinary Doctor, visualisation and video workflow checks.
+- Confirmed the public Pages repository contains the deployed Academy homepage file. This verifies repository publication, not live Firebase data read-back or manual browser/device behaviour.
+- Current Academy status: **Verified live** for the website deployment and checked static validations; Firebase access, content quality/coverage, Android release behaviour and real-device UX remain separate QA gates.
+- Evidence: https://github.com/gahejodev/zeeroz-academy-source/actions/runs/51543298455
