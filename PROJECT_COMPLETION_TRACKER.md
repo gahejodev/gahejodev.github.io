@@ -1,0 +1,72 @@
+# Zeeroz Developers — Project Completion Tracker
+
+This tracker records repository-level audits and verified implementation work. A project is not marked complete merely because it has a README, a prototype, or a successful build.
+
+## Completion standard
+
+A project is complete only when:
+- Core user journeys work end to end.
+- Data is persisted safely and validated.
+- Authentication, authorization, secrets, and privacy are appropriate to the product.
+- Automated checks/builds pass and important flows receive manual device/browser testing.
+- Deployment and the public demo are verified.
+- Documentation accurately describes current capabilities and limitations.
+
+External account setup, API credentials, legal approvals, payment onboarding, and private signing keys are tracked as dependencies. They must never be fabricated or committed to source.
+
+## Repository inventory
+
+| Repository | Product | Initial audit finding | Workstream |
+|---|---|---|---|
+| `rezeh-marketplace` | Rezeh customer marketplace | Source recovery incomplete; README documents non-portable Windows JSON bridge and demo authentication/order stubs. | Core commerce |
+| `rezeh-merchant-portal` | Merchant operations | Browser/localStorage preview; not connected to customer app or production backend. | Core commerce |
+| `shop-management-system` | ShopDesk | Browser-only inventory and sales demo; local data and backup workflows need full QA. | Business tools |
+| `bussiness-analytics-dashboard` | InsightBoard | Fictional sample data; requires a real data source and access controls for production. | Business tools |
+| `student-management-system` | ClassTrack | Local-only school record demo. Storage mutations made transactional in first hardening batch; still not suitable for real student records. | Education |
+| `zeeroz-academy-source` | Zeeroz Academy | Private source with deployment workflow; needs full curriculum, feature, security and deployment audit. | Education |
+| `star-arcade-game` | StarHub Arcade | PWA/game and APK workflow require build, offline and device verification. | Consumer apps |
+| `my-tool-site` | Zeeroz AI Studio | Browser-based lesson-video workflow documented; Sindhi neural voice, MP4 export and publishing remain limitations. | AI products |
+| `Sindhi-AI-Agent` | Sindhi AI Agent | Android app points to placeholder Worker URL; backend secret and deployment are external dependencies. | AI products |
+| `HAQS` | SEO & writing tools | Static browser tools; monetization and live keyword research are not implemented. | Business tools |
+| `launchforge-ai` | LaunchForge AI | Minimal scaffold; no complete application, configured dependencies or AI integration. | AI products |
+| `everyday-hub` | Everyday Hub | Local browser utility prototype; no cloud sync. | Consumer apps |
+| `Zeeroz_Tube` | Zeeroz Tube | Direct-media downloader exists; advanced source extraction is not included; signed release and device QA remain. | Android |
+| `kachehri` | Kachehri Messenger | Prototype only; current key derivation is not genuine secure E2EE. Do not use for private communication. | Android |
+| `smart-expense-tracker` | Smart Expense Tracker | Debug CI build reported passing; real-device QA, backup/export and release readiness remain. | Android |
+| `radiant-earth-solar` | Radiant Earth Solar | Business-plan document only, not an operating software product/business. | Business |
+| `bidbrief-pakistan` | BidBrief Pakistan | Tender prototype with illustrative listings; verified official feed and expiry handling absent. | Data products |
+| `gahejodev.github.io` | Zeeroz Developers | Portfolio site and project directory; must reflect verified project status and demos. | Platform |
+
+## Verified implementation log
+
+### Batch 1 — ClassTrack data safety
+- Replaced direct localStorage writes with a transactional update helper.
+- Each mutation is applied to a cloned dataset and persisted before replacing the in-memory state.
+- If storage is unavailable or full, the prior dataset remains active and the user receives an error message.
+- Applied this flow to student deletion/addition, attendance, marks, mark deletion and backup import.
+- Updated README to document backup import and safer storage writes.
+- Commits:
+  - `56f17ddc2c103b09140bd16929556385d8eae179` — app data-safety changes.
+  - `1e931d427bc2a6d58dff4f538380e9b9b0523e68` — README correction.
+- Verification still required: browser tests for normal saves, quota/storage failure, import validation and reload persistence. This does not make ClassTrack production-ready or secure for real student data.
+
+## Workstreams and order
+
+1. **Security and foundations:** Kachehri cryptography redesign; Rezeh shared backend and identity; Sindhi AI Worker deployment/configuration; Academy access and deployment checks.
+2. **Core products:** Rezeh customer/admin/merchant integration; Academy; AI Studio; Sindhi AI Agent; LaunchForge.
+3. **Independent products:** Zeeroz Tube, Smart Expense Tracker, StarHub Arcade, ClassTrack, ShopDesk, InsightBoard, HAQS, Everyday Hub, BidBrief.
+4. **Business and launch readiness:** Radiant Earth Solar business validation; portfolio status refresh; accessibility, mobile QA, privacy, documentation and deployment verification.
+
+## External dependencies requiring owner action
+
+- Rezeh: confirm/create the Firebase project, configure approved merchant commercial terms, payment provider and payout account.
+- Sindhi AI Agent: deploy Cloudflare Worker and add `GEMINI_API_KEY` as a Worker secret; set the real Worker URL in the Android build.
+- Kachehri: choose a reviewed E2EE protocol and complete independent security review before any private messaging launch.
+- Android releases: private signing keys and Play Console actions must remain with the owner.
+- Any paid APIs or services: confirm budget and provider account before activation.
+
+## Status policy
+
+Use only these labels: **Not audited**, **Audited**, **In progress**, **Blocked by owner dependency**, **QA pending**, **Verified live**, **Complete**.
+
+No project is marked Complete in this initial tracker. A commit is evidence of a code change, not proof of successful deployment or end-to-end operation.
