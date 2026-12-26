@@ -343,3 +343,75 @@ section{padding-block:clamp(42px,5.5vw,72px)}
 @media(prefers-reduced-motion:reduce){
   .interactive-brand,.orbit-letters,.brand-halo,.science-electron{animation:none!important;transition:none!important}
 }
+
+
+/* ZEEROZ ACADEMY — white and champagne-gold learning surfaces.
+   Dark mode remains available only when explicitly selected by the learner. */
+:root:not([data-theme="dark"]){
+ --za-bg:#fffdf9;--za-surface:#fff;--za-surface-2:#faf7f0;--za-ink:#292929;
+ --za-muted:#6e6a62;--za-line:#e7dfd0;--za-navy:#292929;--za-blue:#ad8d56;
+ --za-cyan:#c5a875;--za-violet:#9a8259;--za-good:#16845f;--za-warn:#8a672d;
+ --za-shadow:0 5px 18px rgba(83,65,34,.07);--za-shadow-lg:0 12px 28px rgba(83,65,34,.12);
+ --za-accent:#ad8d56;--za-accent-soft:#f5efe4;color-scheme:light;
+}
+:root[data-theme="dark"]{--za-blue:#c5a875;--za-cyan:#d8bd8b;--za-accent:#d8bd8b;--za-accent-soft:#493d29}
+body{background:var(--za-bg)!important;color:var(--za-ink)!important}
+header{background:var(--za-surface)!important;border-bottom:1px solid var(--za-line)!important;box-shadow:0 3px 14px rgba(83,65,34,.06)!important}
+.brand{color:var(--za-ink)!important}
+.mark{background:linear-gradient(145deg,#d8bd8b,#ad8d56)!important;color:#fff!important}
+.hero{
+ background:linear-gradient(180deg,#fff 0%,#fffdf9 100%)!important;
+ color:#292929!important;border-bottom:1px solid var(--za-line);
+}
+.hero h1,.hero h2{color:#292929!important}
+.hero h1 span{color:#ad8d56!important}
+.hero p{color:#625e56!important}
+.hero-art{background:linear-gradient(145deg,#fff,#faf7f0)!important;border:1px solid #e3d5ba!important;box-shadow:0 8px 24px rgba(83,65,34,.08)!important}
+.path-card,.card,.tool-card,.dashboard-card,.visual-card,.course,.grade-group,.job-card{
+ background:var(--za-surface)!important;border-color:var(--za-line)!important;color:var(--za-ink)!important;
+ box-shadow:var(--za-shadow)!important;
+}
+.path-card h3,.card h3,.tool-card h3,.path-card p,.card p,.tool-card p{color:var(--za-ink)!important}
+.path-card .ico{background:#f5efe4!important;color:#8c7040!important}
+.btn.primary,.btn,.tool-action,.platform-icon-button,.action,.open{
+ background:#b69762!important;color:#fff!important;border-color:#a98954!important;
+}
+.btn.secondary{background:#fff!important;color:#6d5733!important;border:1px solid #d8c8a9!important}
+.course-item,.course-select-card,.lesson-panel,.preview-card{
+ background:#fff!important;border-color:var(--za-line)!important;color:var(--za-ink)!important;
+}
+input,select,textarea,.site-search,.search{
+ background:#fff!important;color:#292929!important;border-color:#d8c8a9!important;
+}
+.question-option:has(input:checked),.filter.active,.selected,.active-option{
+ background:#f3ead8!important;border-color:#c5a875!important;color:#49391f!important;
+}
+.correct,.feedback.success,.answer-correct{color:#16845f!important}
+footer{background:#292929!important;color:#fff!important}
+:root[dir="rtl"] body{direction:rtl}
+@media(max-width:760px){
+ .hero{padding:42px 0 36px!important}
+ .path-card,.card,.tool-card,.dashboard-card{box-shadow:0 3px 12px rgba(83,65,34,.06)!important}
+}
+
+
+/* Lesson preview — screenshot-inspired two-column learning surface and gold progress accents. */
+body:has(.preview-wrap){background:#fffdf9!important;color:#292929!important}
+body:has(.preview-wrap) .learning-page-top{background:#fff!important;border-bottom:1px solid #e7dfd0!important;color:#292929!important}
+body:has(.preview-wrap) .preview-hero{
+ background:linear-gradient(145deg,#fff,#faf7f0)!important;color:#292929!important;
+ border:1px solid #e7dfd0!important;box-shadow:0 5px 18px rgba(83,65,34,.06)!important;
+}
+body:has(.preview-wrap) .preview-hero h1{color:#292929!important}
+body:has(.preview-wrap) .preview-hero p{color:#625e56!important}
+body:has(.preview-wrap) .preview-meta span,body:has(.preview-wrap) .tier{
+ color:#6d5733!important;border-color:#d8c8a9!important;background:#fff!important;
+}
+body:has(.preview-wrap) .preview-card{background:#fff!important;border:1px solid #e7dfd0!important;box-shadow:0 4px 15px rgba(83,65,34,.045)!important}
+body:has(.preview-wrap) .preview-card h2{color:#292929!important}
+body:has(.preview-wrap) .question-option{border-color:#e7dfd0!important;background:#fff!important}
+body:has(.preview-wrap) .question-option:has(input:checked){background:#f3ead8!important;border-color:#c5a875!important;color:#49391f!important}
+body:has(.preview-wrap) .action{background:#b69762!important;color:#fff!important;border:1px solid #a98954!important}
+body:has(.preview-wrap) .signin{background:#faf7f0!important;border:1px solid #e7dfd0!important}
+body:has(.preview-wrap) .feedback{color:#16845f!important}
+@media(max-width:720px){body:has(.preview-wrap) .preview-wrap{margin:16px auto 92px}}
