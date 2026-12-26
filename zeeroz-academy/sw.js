@@ -1,5 +1,5 @@
-const CACHE="zeeroz-academy-v9";
-const SHELL=["./","./index.html","./platform.css","./platform.js","./hero-redesign.css","./homepage-posters.css","./hero-redesign.js","./learning-tools.css","./vocabulary-doctor.html","./vocabulary-doctor.js","./public-preview.html","./public-preview.js","./manifest.webmanifest","./offline.html","./icons/icon-192.svg","./icons/icon-512.svg","./jobs.html","./jobs.css","./jobs.js","./jobs-data.json","./jobs-cover.js"];
+const CACHE="zeeroz-academy-v10";
+const SHELL=["./","./index.html","./platform.css","./platform.js","./hero-redesign.css","./homepage-posters.css","./hero-redesign.js","./learning-tools.css","./vocabulary-doctor.html","./vocabulary-doctor.js","./public-preview.html","./public-preview.js","./public-course-preview.html","./public-course-preview.js","./manifest.webmanifest","./offline.html","./icons/icon-192.svg","./icons/icon-512.svg","./jobs.html","./jobs.css","./jobs.js","./jobs-data.json","./jobs-cover.js"];
 
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).catch(()=>{}));

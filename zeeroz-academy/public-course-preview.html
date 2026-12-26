@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b3d">
+<title>Free course preview | Zeeroz Academy</title>
+<meta name="description" content="Explore a free public lesson and practice question from a Zeeroz Academy learning package. No sign-in is required for this preview.">
+<link rel="canonical" href="https://gahejodev.github.io/zeeroz-academy/public-course-preview.html"><meta property="og:image" content="https://gahejodev.github.io/zeeroz-academy/og-zeeroz-academy.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Zeeroz Academy — free Class IX–XII learning and test preparation in Pakistan">
+<link rel="stylesheet" href="./platform.css?v=20261205-mobile-ui2">
+<style>
+.preview-wrap{width:min(1050px,92%);margin:30px auto 64px}.preview-hero{background:linear-gradient(120deg,#101b3d,#254b9e 72%,#147b91);color:#fff;border-radius:22px;padding:clamp(22px,5vw,42px)}.preview-hero h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:10px 0}.preview-hero p{color:#e0e9ff;max-width:760px}.preview-meta{display:flex;gap:9px;flex-wrap:wrap}.preview-meta span,.tier{border:1px solid #ffffff55;border-radius:99px;padding:5px 10px;font-size:12px}.preview-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,.8fr);gap:18px;margin-top:20px}.preview-card{background:#fff;border:1px solid #e3e9f3;border-radius:17px;padding:22px;min-width:0}.preview-card h2{color:#101b3d;margin-top:0}.lesson-copy{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;color:#26344f}.question-option{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid #e2e8f2;border-radius:12px;margin:9px 0;cursor:pointer}.question-option:has(input:checked){border-color:#3157d5;background:#eef3ff}.question-option input{margin-top:5px}.action{display:inline-flex;background:#3157d5;color:white;border:0;border-radius:10px;padding:11px 16px;font-weight:800;text-decoration:none;cursor:pointer}.feedback{min-height:30px;color:#185c51;font-weight:700}.signin{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-top:20px;background:#f0f4fb;border-radius:16px;padding:20px}.signin p{margin:5px 0;color:#53617a}.muted{color:#65718a}.error{background:#fff5e4;border:1px solid #f0d9a8;border-radius:14px;padding:18px;color:#604400}@media(max-width:720px){.preview-grid{grid-template-columns:1fr}.signin{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="learning-page-top"><a class="learning-brand" href="./"><span class="learning-brand-mark">Z</span><span>ZEEROZ ACADEMY<small>LEARN • GROW • SUCCEED</small></span></a><nav class="learning-page-nav"><a href="./">Home</a><a href="./catalog.html">Courses</a><a href="./student-login.html">Student Portal</a><label>Language <select id="previewLanguage" aria-label="Choose preview language"><option value="en">English</option><option value="ur">اردو</option><option value="sd">سنڌي</option></select></label></nav></header>
+<main class="preview-wrap">
+<section class="preview-hero"><span id="previewTier" class="tier">PUBLIC LESSON PREVIEW</span><h1 id="previewTitle">Loading course preview…</h1><p id="previewDescription">A selected lesson and practice question are available here without signing in.</p><div id="previewMeta" class="preview-meta"></div></section>
+<div id="previewError" hidden class="error" role="status"></div>
+<div id="previewGrid" class="preview-grid" hidden><article class="preview-card"><h2 id="lessonTitle">Lesson preview</h2><p id="lessonNote" class="muted"></p><div id="lessonContent" class="lesson-copy"></div></article><aside class="preview-card"><h2>Check your understanding</h2><p id="questionText"></p><form id="questionForm"><div id="questionOptions"></div><button class="action" type="submit">Check answer</button></form><p id="questionFeedback" class="feedback" aria-live="polite"></p></aside></div>
+<section class="signin"><div><strong>Want to continue learning?</strong><p>Sign in to access published course chapters, full practice banks and your learning progress. Availability depends on the course's published status.</p></div><a class="action" href="./student-login.html">Open Student Portal →</a></section>
+</main>
+<script type="module" src="./public-course-preview.js?v=20261226"></script>
+</body></html>

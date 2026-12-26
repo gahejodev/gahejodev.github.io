@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:51:36.851771+00:00",
+  "generatedAt": "2026-12-25T11:00:12.229412+00:00",
   "successfulChecks": 7,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "name": "National Jobs Portal",
       "url": "https://njp.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-24T10:50:31.411218+00:00",
+      "checkedAt": "2026-12-25T10:59:08.397074+00:00",
       "candidateCount": 0,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
@@ -17,7 +17,7 @@
       "name": "Federal Public Service Commission",
       "url": "https://www.fpsc.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-24T10:50:33.391315+00:00",
+      "checkedAt": "2026-12-25T10:59:10.306150+00:00",
       "candidateCount": 0,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
@@ -26,7 +26,7 @@
       "name": "Sindh Public Service Commission",
       "url": "https://spsc.gov.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:50:35.249782+00:00",
+      "checkedAt": "2026-12-25T10:59:12.377404+00:00",
       "candidateCount": 17
     },
     {
@@ -34,7 +34,7 @@
       "name": "Punjab Public Service Commission",
       "url": "https://www.ppsc.gop.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-24T10:50:38.399012+00:00",
+      "checkedAt": "2026-12-25T10:59:14.977245+00:00",
       "candidateCount": 0,
       "error": "<urlopen error timed out>"
     },
@@ -43,15 +43,15 @@
       "name": "Khyber Pakhtunkhwa Public Service Commission",
       "url": "https://www.kppsc.gov.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:51:00.102704+00:00",
-      "candidateCount": 10
+      "checkedAt": "2026-12-25T10:59:36.369109+00:00",
+      "candidateCount": 11
     },
     {
       "id": "bpsc",
       "name": "Balochistan Public Service Commission",
       "url": "https://bpsc.gob.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:51:02.360795+00:00",
+      "checkedAt": "2026-12-25T10:59:38.248083+00:00",
       "candidateCount": 3
     },
     {
@@ -59,7 +59,7 @@
       "name": "National Testing Service",
       "url": "https://www.nts.org.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:51:05.553035+00:00",
+      "checkedAt": "2026-12-25T10:59:41.683368+00:00",
       "candidateCount": 0
     },
     {
@@ -67,7 +67,7 @@
       "name": "IBA Sukkur Testing Services",
       "url": "https://apply.sts.net.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:51:07.753834+00:00",
+      "checkedAt": "2026-12-25T10:59:43.114387+00:00",
       "candidateCount": 0
     },
     {
@@ -75,7 +75,7 @@
       "name": "Higher Education Commission",
       "url": "https://www.hec.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-24T10:51:09.457542+00:00",
+      "checkedAt": "2026-12-25T10:59:45.043635+00:00",
       "candidateCount": 0,
       "error": "<urlopen error timed out>"
     },
@@ -84,7 +84,7 @@
       "name": "Sindh School Education & Literacy Department",
       "url": "https://sindheducation.gov.pk/",
       "status": "failed",
-      "checkedAt": "2026-12-24T10:51:31.267356+00:00",
+      "checkedAt": "2026-12-25T11:00:06.327015+00:00",
       "candidateCount": 0,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -93,7 +93,7 @@
       "name": "Federal Board of Revenue",
       "url": "https://www.fbr.gov.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:51:32.364170+00:00",
+      "checkedAt": "2026-12-25T11:00:07.468757+00:00",
       "candidateCount": 2
     },
     {
@@ -101,7 +101,7 @@
       "name": "Pakistan Software Export Board",
       "url": "https://pseb.org.pk/",
       "status": "ok",
-      "checkedAt": "2026-12-24T10:51:34.745213+00:00",
+      "checkedAt": "2026-12-25T11:00:09.898002+00:00",
       "candidateCount": 0
     }
   ],
