@@ -2,7 +2,7 @@
   "id": "physics-ix-x-dcar-2024",
   "title": "Physics IX–X (DCAR 2024)",
   "description": "Expanded Grade IX and X learning sequence for Sindh DCAR Physics 2024. Grade-wise domain clusters, worked examples, revision guidance and substantial chapter-specific practice. Unit headings are conceptual clusters, not invented STBB chapter numbers.",
-  "version": "4",
+  "version": "5",
   "curriculumAlignment": "Sindh Curriculum for Physics Grade IX–XII 2024 (DCAR), aligned with national curriculum. Grade IX and X learning clusters are organized by official grade outcomes. STBB listings show English Physics IX and X editions dated 2026; chapter numbers are intentionally not inferred.",
   "sourceReferences": [
     {
@@ -69,7 +69,29 @@
             "D": "Force"
           },
           "correctOption": "C",
-          "explanation": "Distance has magnitude only; displacement, velocity and force require direction."
+          "explanation": "Distance has magnitude only; displacement, velocity and force require direction.",
+          "translations": {
+            "ur": {
+              "question": "کون سی مقدار اسکیلر ہے؟",
+              "options": {
+                "A": "نقل مکانی",
+                "B": "سمتی رفتار",
+                "C": "فاصلہ",
+                "D": "قوت"
+              },
+              "explanation": "فاصلے کی صرف مقدار ہوتی ہے؛ نقل مکانی، سمتی رفتار اور قوت کے لیے سمت بھی ضروری ہے۔"
+            },
+            "sd": {
+              "question": "ڪهڙي مقدار اسڪيلر آهي؟",
+              "options": {
+                "A": "بي گھر ٿيڻ",
+                "B": "سمتي رفتار",
+                "C": "فاصلو",
+                "D": "قوت"
+              },
+              "explanation": "فاصلي ۾ رڳو مقدار هوندي آهي؛ بي گھر ٿيڻ، سمتي رفتار ۽ قوت لاءِ رخ به ضروري آهي۔"
+            }
+          }
         },
         {
           "question": "The SI base unit of electric current is:",
@@ -80,7 +102,29 @@
             "D": "Ohm"
           },
           "correctOption": "B",
-          "explanation": "Ampere (A) is one of the seven SI base units."
+          "explanation": "Ampere (A) is one of the seven SI base units.",
+          "translations": {
+            "ur": {
+              "question": "برقی رو کی SI بنیادی اکائی کیا ہے؟",
+              "options": {
+                "A": "وولٹ",
+                "B": "ایمپیئر",
+                "C": "کولم",
+                "D": "اوہم"
+              },
+              "explanation": "ایمپیئر (A) سات بنیادی SI اکائیوں میں سے ایک ہے۔"
+            },
+            "sd": {
+              "question": "برقي وهڪري جي SI بنيادي ايڪائي ڪهڙي آهي؟",
+              "options": {
+                "A": "وولٽ",
+                "B": "ايمپيئر",
+                "C": "ڪولم",
+                "D": "اوهم"
+              },
+              "explanation": "ايمپيئر (A) ستن بنيادي SI ايڪاين مان هڪ آهي."
+            }
+          }
         },
         {
           "question": "A student measures a desk as 1.20 m. The number of significant figures is:",
@@ -91,7 +135,29 @@
             "D": "4"
           },
           "correctOption": "C",
-          "explanation": "The digits 1, 2 and the measured trailing zero are significant."
+          "explanation": "The digits 1, 2 and the measured trailing zero are significant.",
+          "translations": {
+            "ur": {
+              "question": "ایک طالب علم میز کی لمبائی 1.20 m ناپتا ہے۔ اہم ہندسوں کی تعداد کتنی ہے؟",
+              "options": {
+                "A": "1",
+                "B": "2",
+                "C": "3",
+                "D": "4"
+              },
+              "explanation": "1، 2 اور ناپا گیا آخری صفر اہم ہندسے ہیں۔"
+            },
+            "sd": {
+              "question": "هڪ شاگرد ميز جي ڊيگهه 1.20 m ماپي ٿو. اهم انگن جو تعداد ڪيترو آهي؟",
+              "options": {
+                "A": "1",
+                "B": "2",
+                "C": "3",
+                "D": "4"
+              },
+              "explanation": "1، 2 ۽ ماپيل آخري صفر اهم انگ آهن."
+            }
+          }
         },
         {
           "question": "Which instrument is most suitable for measuring the diameter of a thin wire?",
@@ -102,7 +168,29 @@
             "D": "Micrometer screw gauge"
           },
           "correctOption": "D",
-          "explanation": "A micrometer screw gauge has a small least count suitable for thin-wire diameter."
+          "explanation": "A micrometer screw gauge has a small least count suitable for thin-wire diameter.",
+          "translations": {
+            "ur": {
+              "question": "باریک تار کا قطر ناپنے کے لیے کون سا آلہ زیادہ موزوں ہے؟",
+              "options": {
+                "A": "میٹر رول",
+                "B": "ماپنے والی ٹیپ",
+                "C": "اسٹاپ واچ",
+                "D": "مائیکرو میٹر سکرو گیج"
+              },
+              "explanation": "مائیکرو میٹر سکرو گیج کی کم از کم پیمائشی قدر چھوٹی ہوتی ہے، اس لیے یہ باریک تار کے لیے موزوں ہے۔"
+            },
+            "sd": {
+              "question": "سنهي تار جو قطر ماپڻ لاءِ ڪهڙو اوزار وڌيڪ مناسب آهي؟",
+              "options": {
+                "A": "ميٽر رول",
+                "B": "ماپڻ واري ٽيپ",
+                "C": "اسٽاپ واچ",
+                "D": "مائڪرو ميٽر اسڪرو گيج"
+              },
+              "explanation": "مائڪرو ميٽر اسڪرو گيج جي گهٽ ۾ گهٽ ماپ ننڍي هوندي آهي، تنهنڪري اها سنهي تار لاءِ مناسب آهي."
+            }
+          }
         },
         {
           "question": "The gradient of a distance–time graph gives:",
@@ -113,7 +201,29 @@
             "D": "Momentum"
           },
           "correctOption": "A",
-          "explanation": "Gradient is change in distance divided by time."
+          "explanation": "Gradient is change in distance divided by time.",
+          "translations": {
+            "ur": {
+              "question": "فاصلہ-وقت گراف کی ڈھلوان کیا ظاہر کرتی ہے؟",
+              "options": {
+                "A": "رفتار",
+                "B": "تعجیل",
+                "C": "قوت",
+                "D": "مومینٹم"
+              },
+              "explanation": "ڈھلوان فاصلے میں تبدیلی کو وقت سے تقسیم کرنے کے برابر ہے، یعنی رفتار۔"
+            },
+            "sd": {
+              "question": "فاصلو-وقت گراف جي ڍلان ڇا ڏيکاري ٿي؟",
+              "options": {
+                "A": "رفتار",
+                "B": "تعجيل",
+                "C": "قوت",
+                "D": "مومينٽم"
+              },
+              "explanation": "ڍلان فاصلي جي تبديليءَ کي وقت سان ورهائڻ برابر آهي، يعني رفتار."
+            }
+          }
         },
         {
           "question": "A car travels 150 m in 10 s. Its average speed is:",
@@ -124,7 +234,29 @@
             "D": "0.15 m/s"
           },
           "correctOption": "B",
-          "explanation": "Average speed = distance/time = 150/10 = 15 m/s."
+          "explanation": "Average speed = distance/time = 150/10 = 15 m/s.",
+          "translations": {
+            "ur": {
+              "question": "ایک گاڑی 10 s میں 150 m طے کرتی ہے۔ اس کی اوسط رفتار کیا ہے؟",
+              "options": {
+                "A": "10 m/s",
+                "B": "15 m/s",
+                "C": "1500 m/s",
+                "D": "0.15 m/s"
+              },
+              "explanation": "اوسط رفتار = فاصلہ ÷ وقت = 150 ÷ 10 = 15 m/s۔"
+            },
+            "sd": {
+              "question": "هڪ گاڏي 10 s ۾ 150 m فاصلو طئي ڪري ٿي. ان جي سراسري رفتار ڪيتري آهي؟",
+              "options": {
+                "A": "10 m/s",
+                "B": "15 m/s",
+                "C": "1500 m/s",
+                "D": "0.15 m/s"
+              },
+              "explanation": "سراسري رفتار = فاصلو ÷ وقت = 150 ÷ 10 = 15 m/s."
+            }
+          }
         },
         {
           "question": "A body moving with constant velocity has:",
@@ -135,7 +267,29 @@
             "D": "Changing direction"
           },
           "correctOption": "B",
-          "explanation": "Newton's first law states that constant velocity corresponds to zero resultant force."
+          "explanation": "Newton's first law states that constant velocity corresponds to zero resultant force.",
+          "translations": {
+            "ur": {
+              "question": "یکساں سمتی رفتار سے حرکت کرنے والے جسم پر کیا قوت ہوتی ہے؟",
+              "options": {
+                "A": "بڑھتی ہوئی تعجیل",
+                "B": "صفر محصل قوت",
+                "C": "بڑھتی ہوئی رفتار",
+                "D": "بدلتی ہوئی سمت"
+              },
+              "explanation": "نیوٹن کے پہلے قانون کے مطابق مستقل سمتی رفتار کے لیے محصل قوت صفر ہوتی ہے۔"
+            },
+            "sd": {
+              "question": "هڪجهڙي سمتي رفتار سان هلندڙ جسم تي نتيجي واري قوت ڪيتري هوندي آهي؟",
+              "options": {
+                "A": "وڌندڙ تعجيل",
+                "B": "صفر نتيجي واري قوت",
+                "C": "وڌندڙ رفتار",
+                "D": "بدلجندڙ رخ"
+              },
+              "explanation": "نيوٽن جي پهرئين قانون موجب مستقل سمتي رفتار لاءِ نتيجي واري قوت صفر هوندي آهي."
+            }
+          }
         },
         {
           "question": "The weight of a 5 kg mass near Earth's surface (g = 9.8 N/kg) is:",
@@ -146,7 +300,29 @@
             "D": "98 N"
           },
           "correctOption": "C",
-          "explanation": "Weight = mg = 5 × 9.8 = 49 N."
+          "explanation": "Weight = mg = 5 × 9.8 = 49 N.",
+          "translations": {
+            "ur": {
+              "question": "زمین کے قریب 5 kg کمیت کا وزن کتنا ہوگا؟ g = 9.8 N/kg",
+              "options": {
+                "A": "0.51 N",
+                "B": "5 N",
+                "C": "49 N",
+                "D": "98 N"
+              },
+              "explanation": "وزن = mg = 5 × 9.8 = 49 N۔"
+            },
+            "sd": {
+              "question": "زمين جي ويجهو 5 kg ڪاميٽي جو وزن ڪيترو ٿيندو؟ g = 9.8 N/kg",
+              "options": {
+                "A": "0.51 N",
+                "B": "5 N",
+                "C": "49 N",
+                "D": "98 N"
+              },
+              "explanation": "وزن = mg = 5 × 9.8 = 49 N."
+            }
+          }
         },
         {
           "question": "Momentum is calculated as:",
@@ -157,7 +333,29 @@
             "D": "Work/time"
           },
           "correctOption": "A",
-          "explanation": "Linear momentum p = mv and its SI unit is kg m/s."
+          "explanation": "Linear momentum p = mv and its SI unit is kg m/s.",
+          "translations": {
+            "ur": {
+              "question": "مقدارِ حرکت (momentum) کس طرح معلوم کی جاتی ہے؟",
+              "options": {
+                "A": "کمیت × سمتی رفتار",
+                "B": "کمیت × تعجیل",
+                "C": "قوت × رقبہ",
+                "D": "کام ÷ وقت"
+              },
+              "explanation": "خطی مقدارِ حرکت p = mv ہے اور اس کی SI اکائی kg m/s ہے۔"
+            },
+            "sd": {
+              "question": "مومينٽم ڪيئن ڳڻيو ويندو آهي؟",
+              "options": {
+                "A": "ڪاميٽي × سمتي رفتار",
+                "B": "ڪاميٽي × تعجيل",
+                "C": "قوت × ايراضي",
+                "D": "ڪم ÷ وقت"
+              },
+              "explanation": "خطي مومينٽم p = mv آهي ۽ ان جي SI ايڪائي kg m/s آهي."
+            }
+          }
         },
         {
           "question": "A 2 kg object accelerates at 3 m/s². The resultant force is:",
@@ -168,7 +366,29 @@
             "D": "9 N"
           },
           "correctOption": "C",
-          "explanation": "Newton's second law: F = ma = 2 × 3 = 6 N."
+          "explanation": "Newton's second law: F = ma = 2 × 3 = 6 N.",
+          "translations": {
+            "ur": {
+              "question": "ایک 2 kg جسم کی تعجیل 3 m/s² ہے۔ محصل قوت کتنی ہے؟",
+              "options": {
+                "A": "1.5 N",
+                "B": "5 N",
+                "C": "6 N",
+                "D": "9 N"
+              },
+              "explanation": "نیوٹن کا دوسرا قانون: F = ma = 2 × 3 = 6 N۔"
+            },
+            "sd": {
+              "question": "هڪ 2 kg جسم جي تعجيل 3 m/s² آهي. نتيجي واري قوت ڪيتري آهي؟",
+              "options": {
+                "A": "1.5 N",
+                "B": "5 N",
+                "C": "6 N",
+                "D": "9 N"
+              },
+              "explanation": "نيوٽن جو ٻيو قانون: F = ma = 2 × 3 = 6 N."
+            }
+          }
         },
         {
           "question": "The density of a 200 g sample occupying 50 cm³ is:",
@@ -179,7 +399,29 @@
             "D": "250 g/cm³"
           },
           "correctOption": "B",
-          "explanation": "Density = mass/volume = 200/50 = 4 g/cm³."
+          "explanation": "Density = mass/volume = 200/50 = 4 g/cm³.",
+          "translations": {
+            "ur": {
+              "question": "200 g کمیت اور 50 cm³ حجم والے نمونے کی کثافت کیا ہے؟",
+              "options": {
+                "A": "0.25 g/cm³",
+                "B": "4 g/cm³",
+                "C": "10 g/cm³",
+                "D": "250 g/cm³"
+              },
+              "explanation": "کثافت = کمیت ÷ حجم = 200 ÷ 50 = 4 g/cm³۔"
+            },
+            "sd": {
+              "question": "200 g ڪاميٽي ۽ 50 cm³ حجم واري نموني جي ڪثافت ڪيتري آهي؟",
+              "options": {
+                "A": "0.25 g/cm³",
+                "B": "4 g/cm³",
+                "C": "10 g/cm³",
+                "D": "250 g/cm³"
+              },
+              "explanation": "ڪثافت = ڪاميٽي ÷ حجم = 200 ÷ 50 = 4 g/cm³."
+            }
+          }
         },
         {
           "question": "Pressure increases when the same force acts on:",
@@ -190,7 +432,29 @@
             "D": "A lighter colour"
           },
           "correctOption": "B",
-          "explanation": "Pressure = force/area; reducing area increases pressure."
+          "explanation": "Pressure = force/area; reducing area increases pressure.",
+          "translations": {
+            "ur": {
+              "question": "ایک ہی قوت کس صورت میں زیادہ دباؤ پیدا کرے گی؟",
+              "options": {
+                "A": "بڑے رقبے پر",
+                "B": "چھوٹے رقبے پر",
+                "C": "کسی سطح کے بغیر",
+                "D": "ہلکے رنگ پر"
+              },
+              "explanation": "دباؤ = قوت ÷ رقبہ؛ رقبہ کم کرنے سے دباؤ بڑھتا ہے۔"
+            },
+            "sd": {
+              "question": "ساڳي قوت ڪهڙي حالت ۾ وڌيڪ دٻاءُ پيدا ڪندي؟",
+              "options": {
+                "A": "وڏي ايراضيءَ تي",
+                "B": "ننڍي ايراضيءَ تي",
+                "C": "ڪنهن سطح کان سواءِ",
+                "D": "هلڪي رنگ تي"
+              },
+              "explanation": "دٻاءُ = قوت ÷ ايراضي؛ ايراضي گهٽائڻ سان دٻاءُ وڌي ٿو."
+            }
+          }
         },
         {
           "question": "The pressure in a liquid at rest generally increases with:",
@@ -201,7 +465,29 @@
             "D": "Distance from the equator"
           },
           "correctOption": "A",
-          "explanation": "Hydrostatic pressure depends on liquid density, gravitational field strength and depth."
+          "explanation": "Hydrostatic pressure depends on liquid density, gravitational field strength and depth.",
+          "translations": {
+            "ur": {
+              "question": "ساکن مائع میں دباؤ عام طور پر کس چیز کے ساتھ بڑھتا ہے؟",
+              "options": {
+                "A": "گہرائی",
+                "B": "برتن کا رنگ",
+                "C": "صرف سطح کی شکل",
+                "D": "خطِ استوا سے فاصلہ"
+              },
+              "explanation": "ہائیڈروسٹیٹک دباؤ مائع کی کثافت، ثقلی شدت اور گہرائی پر منحصر ہوتا ہے۔"
+            },
+            "sd": {
+              "question": "سڪون واري مائع ۾ دٻاءُ عام طور ڪهڙي شيءِ سان وڌي ٿو؟",
+              "options": {
+                "A": "اونهائي",
+                "B": "ٿانوَ جو رنگ",
+                "C": "رڳو سطح جي شڪل",
+                "D": "خطِ استوا کان فاصلو"
+              },
+              "explanation": "مائع جو دٻاءُ مائع جي ڪثافت، ڪششِ ثقل جي شدت ۽ اونهائيءَ تي دارومدار رکي ٿو."
+            }
+          }
         },
         {
           "question": "Which heat-transfer process can occur through a vacuum?",
@@ -212,7 +498,29 @@
             "D": "All three equally"
           },
           "correctOption": "C",
-          "explanation": "Thermal radiation transfers energy by electromagnetic waves and needs no material medium."
+          "explanation": "Thermal radiation transfers energy by electromagnetic waves and needs no material medium.",
+          "translations": {
+            "ur": {
+              "question": "حرارت کی منتقلی کا کون سا طریقہ خلا میں بھی ہو سکتا ہے؟",
+              "options": {
+                "A": "ترسیل",
+                "B": "حمل",
+                "C": "اشعاع",
+                "D": "تینوں یکساں طور پر"
+              },
+              "explanation": "حرارتی اشعاع برقی مقناطیسی موجوں سے توانائی منتقل کرتا ہے اور اسے مادی واسطے کی ضرورت نہیں ہوتی۔"
+            },
+            "sd": {
+              "question": "گرميءَ جي منتقليءَ جو ڪهڙو طريقو خال ۾ به ٿي سگهي ٿو؟",
+              "options": {
+                "A": "ترسيل",
+                "B": "حمل",
+                "C": "اشعاع",
+                "D": "ٽيئي هڪجهڙا"
+              },
+              "explanation": "حرارتي اشعاع برقي مقناطيسي لهرن وسيلي توانائي منتقل ڪري ٿو ۽ ان کي مادي واسطي جي ضرورت ناهي."
+            }
+          }
         },
         {
           "question": "In a transverse wave, particles vibrate:",
@@ -223,7 +531,29 @@
             "D": "Not at all"
           },
           "correctOption": "B",
-          "explanation": "The oscillation direction is perpendicular to the direction of energy transfer."
+          "explanation": "The oscillation direction is perpendicular to the direction of energy transfer.",
+          "translations": {
+            "ur": {
+              "question": "عرضی موج میں ذرّات کس سمت ارتعاش کرتے ہیں؟",
+              "options": {
+                "A": "موج کے سفر کے متوازی",
+                "B": "موج کے سفر کے عموداً",
+                "C": "صرف دائروں میں",
+                "D": "بالکل نہیں"
+              },
+              "explanation": "ارتعاش کی سمت توانائی کی منتقلی کی سمت کے عموداً ہوتی ہے۔"
+            },
+            "sd": {
+              "question": "عرضي لهر ۾ ذرڙا ڪهڙي رخ ۾ ارتعاش ڪندا آهن؟",
+              "options": {
+                "A": "لهر جي سفر جي متوازي",
+                "B": "لهر جي سفر تي عمودي",
+                "C": "رڳو گول چڪر ۾",
+                "D": "بلڪل نه"
+              },
+              "explanation": "ارتعاش جو رخ توانائيءَ جي منتقليءَ جي رخ تي عمودي هوندو آهي."
+            }
+          }
         }
       ],
       "writtenQuestions": [
