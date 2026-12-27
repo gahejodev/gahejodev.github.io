@@ -455,3 +455,9 @@ body footer h1,body footer h2,body footer h3,body footer h4{
 }
 body .jobs-brand-caption strong{color:#fff!important}
 body .jobs-drawer-card h2,body .jobs-drawer-card h3{color:var(--za-heading-strong)!important}
+
+
+/* 2026-12-27 — WCAG text contrast for champagne-gold actions. */
+body .btn.primary,body .btn,body .tool-action,body .platform-icon-button,body .action,body .open{
+  color:#292929!important;
+}
