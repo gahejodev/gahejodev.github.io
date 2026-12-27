@@ -94,6 +94,29 @@ onAuthStateChanged(window.ZeerozFirebase.auth,async user=>{
   const stats=node("div","course-stats");
   [["CHAPTERS",chapters.length],["LESSONS",lessonTotal],["MCQs",mcqTotal],["WRITTEN QUESTIONS",writtenTotal]].forEach(([label,value])=>{const box=node("div","course-stat");box.append(node("span","",label),node("strong","",String(value)));stats.append(box)});
   host.append(stats);
+  let savedAttempts=[];
+  try{
+   const progressSnap=await getDocs(query(collection(db(),"students",user.uid,"quizAttempts"),where("courseId","==",id)));
+   savedAttempts=progressSnap.docs.map(d=>d.data());
+  }catch(progressError){console.warn("Course progress is temporarily unavailable.",progressError);}
+  const latestByChapter=new Map();
+  savedAttempts.forEach(attempt=>{
+   if(!attempt.chapterId||attempt.chapterId==="all")return;
+   const stamp=attempt.createdAt?.seconds||0,old=latestByChapter.get(attempt.chapterId);
+   if(!old||stamp>(old.createdAt?.seconds||0))latestByChapter.set(attempt.chapterId,attempt);
+  });
+  const completedChapters=prepared.filter(({chapter,mcqCount})=>mcqCount>0&&latestByChapter.has(chapter.id)).length;
+  const averageAccuracy=[...latestByChapter.values()].filter(x=>Number.isFinite(Number(x.percentage))).reduce((sum,x,_,arr)=>sum+Number(x.percentage)/arr.length,0);
+  const progressPanel=node("section","course-progress-panel");
+  progressPanel.style.cssText="margin:0 0 20px;padding:18px;border:1px solid #ead9aa;border-radius:16px;background:#fffdf7;color:#25324a";
+  progressPanel.append(node("h2","chapter-title","Your course progress"));
+  const progressMeta=node("p","chapter-description",completedChapters+" of "+prepared.filter(x=>x.mcqCount>0).length+" chapters attempted · "+(latestByChapter.size?Math.round(averageAccuracy)+"% average latest quiz accuracy":"No quiz attempts yet"));
+  progressPanel.append(progressMeta);
+  const progressBar=node("progress","course-progress-meter");
+  progressBar.max=Math.max(1,prepared.filter(x=>x.mcqCount>0).length);progressBar.value=completedChapters;progressBar.setAttribute("aria-label","Chapters with a saved quiz attempt");progressBar.style.cssText="width:100%;height:12px;accent-color:#c79a35";
+  progressPanel.append(progressBar);
+  if(!latestByChapter.size)progressPanel.append(node("p","muted","Start a chapter quiz to begin building your personal progress report."));
+  host.append(progressPanel);
   if(mcqTotal&&!selectedChapter){
    const fullMock=node("a","quiz-button","Full course timed mock · "+Math.max(10,Math.ceil(mcqTotal*0.75))+" min");
    fullMock.href="./quiz.html?courseId="+encodeURIComponent(id)+"&chapterId=all&mode=mock&minutes="+Math.max(10,Math.ceil(mcqTotal*0.75));
@@ -132,7 +155,13 @@ onAuthStateChanged(window.ZeerozFirebase.auth,async user=>{
     card.append(item);
    });
    if(written.length){const practice=node("section","written-practice");const crqCount=written.filter(q=>q.type==="crq").length,erqCount=written.filter(q=>q.type==="erq").length;practice.append(node("h3","chapter-title","Written practice — "+crqCount+" CRQs and "+erqCount+" ERQs"));written.forEach((q,qi)=>{const block=node("article","written-question");block.append(node("h4","lesson-title",(q.type||"").toUpperCase()+" "+(qi+1)+" · "+(q.marks||0)+" marks"));const tq=q.translations?.[selectedLanguage]||{};const questionText=selectedLanguage==="en"?(q.question||""):(tq.question||q.question||"");block.append(node("p","lesson-paragraph",questionText));const details=node("details","answer-details");details.append(node("summary","",selectedLanguage==="ur"?"ماڈل جواب اور مارکنگ گائیڈ دیکھیں":selectedLanguage==="sd"?"ماڊل جواب ۽ مارڪنگ گائيڊ ڏسو":"View model answer and marking guide"));const answer=node("div","lesson-content");renderMarkdown(answer,selectedLanguage==="en"?(q.modelAnswer||""):(tq.modelAnswer||q.modelAnswer||""));details.append(answer);const rubricItems=selectedLanguage==="en"?(q.rubric||[]):(tq.rubric||q.rubric||[]);if(Array.isArray(rubricItems)&&rubricItems.length){const rubric=node("ul","lesson-list");rubricItems.forEach(item=>rubric.append(node("li","",item)));details.append(node("h4","lesson-title",selectedLanguage==="ur"?"مارکنگ گائیڈ":selectedLanguage==="sd"?"مارڪنگ گائيڊ":"Marking guide"),rubric)}block.append(details);practice.append(block)});card.append(practice)}
+   const latestAttempt=latestByChapter.get(chapter.id);
    if(mcqCount){
+    const progressLine=node("div","chapter-progress-line");
+    progressLine.style.cssText="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0";
+    const meter=node("progress","chapter-progress-meter");meter.max=100;meter.value=latestAttempt?Math.max(0,Math.min(100,Number(latestAttempt.percentage)||0)):0;meter.setAttribute("aria-label","Latest chapter quiz accuracy");meter.style.cssText="width:min(220px,55%);height:10px;accent-color:#c79a35";
+    progressLine.append(meter,node("span","muted",latestAttempt?"Latest quiz: "+(Number(latestAttempt.percentage)||0)+"%":"Not attempted yet"));
+    card.append(progressLine);
     const quizLink=node("a","quiz-button","Start MCQ practice ("+mcqCount+") →");quizLink.href="./quiz.html?courseId="+encodeURIComponent(id)+"&chapterId="+encodeURIComponent(chapter.id);card.append(quizLink);
     const mockMinutes=Math.max(5,Math.ceil(mcqCount*0.75));
     const mockLink=node("a","quiz-button","Timed mock · "+mockMinutes+" min");mockLink.href="./quiz.html?courseId="+encodeURIComponent(id)+"&chapterId="+encodeURIComponent(chapter.id)+"&mode=mock&minutes="+mockMinutes;mockLink.style.marginLeft="8px";card.append(mockLink);
