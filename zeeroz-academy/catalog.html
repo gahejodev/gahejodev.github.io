@@ -41,6 +41,36 @@ footer{background:#0d1734;color:#dbe4ff;padding:24px 0;font-size:12px}footer a{c
 .published-course-card[hidden]{display:none!important}
 .published-course-empty{padding:16px;background:#f7f9fd;border:1px solid #e5ebf5;border-radius:13px;color:#65738c;font-size:13px}
 @media(max-width:640px){.career-published{padding:22px 0 4px}.career-published .published-head{text-align:left}.published-course-grid{grid-template-columns:1fr}.published-course-card{padding:15px}}
+
+/* 2026-12-27: one-screen class discovery and illustrated subject explorers */
+.catalog-breadcrumb{display:flex;align-items:center;gap:10px;margin:0 0 18px;color:#82745c;font-size:12px;font-weight:800}
+.catalog-breadcrumb a{color:#9a7b46;text-decoration:none}.catalog-breadcrumb strong{color:#292929}
+.subject-explorer{overflow:hidden;border:1px solid #e7dfd0;border-radius:22px;background:#fff;box-shadow:0 8px 28px rgba(83,65,34,.055);margin:0 0 15px;transition:box-shadow .2s,border-color .2s}
+.subject-explorer[open]{border-color:#c5a875;box-shadow:0 14px 34px rgba(83,65,34,.09)}
+.subject-explorer>summary{list-style:none;display:flex;align-items:center;gap:16px;padding:17px 20px;cursor:pointer;min-height:108px}
+.subject-explorer>summary::-webkit-details-marker{display:none}
+.subject-art{width:76px;height:76px;flex:none;object-fit:contain;border-radius:18px;background:#fffdf9;border:1px solid #eee5d5;padding:5px}
+.subject-explorer__title{display:grid;gap:2px;min-width:0;flex:1}.subject-explorer__title small{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#9a7b46;font-weight:900}.subject-explorer__title strong{font-size:20px;line-height:1.25;color:#292929}.subject-explorer__title em{font-style:normal;color:#777166;font-size:12px}
+.subject-explorer__toggle{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#f5efe4;color:#8b7042;font-size:21px;font-weight:800;flex:none}.subject-explorer[open] .subject-explorer__toggle{transform:rotate(45deg);background:#b69762;color:#fff}
+.subject-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;padding:0 18px 18px}
+.chapter-tile{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border:1px solid #eee7da;border-radius:15px;background:#fffdf9}.chapter-tile__copy{min-width:0}.chapter-tile h3{margin:4px 0;color:#292929;font-size:14px;line-height:1.4}.chapter-tile p{margin:0;color:#777166;font-size:11px}.chapter-open{flex:none;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:11px;background:#b69762;color:#fff;font-size:11px;font-weight:850;white-space:nowrap}.chapter-open:hover{background:#967642}
+.subject-explorer .readiness-tier{font-size:9px}.subject-explorer .tier-exam-ready{background:#e9f4ed;color:#176b4c}.subject-explorer .tier-developing{background:#fff3dc;color:#815500}
+@media(max-width:680px){.subject-explorer>summary{padding:13px;min-height:88px;gap:11px}.subject-art{width:60px;height:60px;border-radius:15px}.subject-explorer__title strong{font-size:17px}.subject-explorer__title em{font-size:10px}.subject-chapters{grid-template-columns:1fr;padding:0 12px 12px;gap:8px}.chapter-tile{padding:12px}.chapter-open{padding:10px;font-size:10px}}
+
+/* White and champagne-gold learning identity for the school catalogue */
+body:has(#schoolCatalogue:not([hidden])){background:#fffdf9;color:#292929}
+body:has(#schoolCatalogue:not([hidden])) .hero{background:radial-gradient(ellipse at 88% 0%,#eadfc9 0,transparent 34%),linear-gradient(125deg,#fff 0%,#fffdf9 65%,#f8f1e6 100%);color:#292929;border-bottom:1px solid #e7dfd0;padding:42px 0}
+body:has(#schoolCatalogue:not([hidden])) .hero .eyebrow{color:#927646}
+body:has(#schoolCatalogue:not([hidden])) .hero h1{color:#292929}
+body:has(#schoolCatalogue:not([hidden])) .hero p{color:#6e6a62}
+body:has(#schoolCatalogue:not([hidden])) main{padding-top:24px}
+body:has(#schoolCatalogue:not([hidden])) .filter.active{background:#b69762;border-color:#b69762;color:#fff}
+body:has(#schoolCatalogue:not([hidden])) .selection-card{border-color:#e7dfd0;background:linear-gradient(145deg,#fff,#fffdf9);box-shadow:0 10px 26px rgba(83,65,34,.06)}
+body:has(#schoolCatalogue:not([hidden])) .selection-card:hover{border-color:#c5a875;box-shadow:0 16px 32px rgba(83,65,34,.11)}
+body:has(#schoolCatalogue:not([hidden])) .selection-card .selection-kicker{color:#9a7b46}
+body:has(#schoolCatalogue:not([hidden])) .selection-card .selection-arrow{color:#9a7b46}
+body:has(#schoolCatalogue:not([hidden])) .selection-card:focus-visible,body:has(#schoolCatalogue:not([hidden])) .search:focus-visible{outline-color:#b69762}
+body:has(#schoolCatalogue:not([hidden])) footer{background:#292929}
 </style>
 <!-- Google Analytics 4: Zeeroz Academy -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4XY9QLGCM"></script>
@@ -131,7 +161,7 @@ footer{background:#0d1734;color:#dbe4ff;padding:24px 0;font-size:12px}footer a{c
  <p class="career-disclaimer">Preparation content is educational support, not an affiliation or endorsement by IBA, STS, CBA, SPSC, FPSC, NTS, PM&DC or any university. Always follow the latest official notice for eligibility, syllabus, dates, fees and test rules.</p>
 </div>
 <div id="schoolCatalogue">
- <div class="pathbar" id="catalogPath" aria-label="Your selection"><button type="button" class="path-step active" data-step="0" aria-current="step">1 · Class</button><button type="button" class="path-step" data-step="1" disabled>2 · Subject</button><button type="button" class="path-step" data-step="2" disabled>3 · Chapter</button></div><div class="toolbar"><button type="button" class="clear-search" id="catalogBack" hidden>← Back</button><input id="courseSearch" class="search" type="search" placeholder="Search subjects or chapters…" aria-label="Search subjects or chapters"></div>
+ <div class="catalog-breadcrumb" id="catalogPath" aria-label="Your location"><a href="./index.html">Academy</a><span aria-hidden="true">›</span><strong id="catalogCurrentPath">Choose a class</strong></div><div class="toolbar"><button type="button" class="clear-search" id="catalogBack" hidden>← Back</button><input id="courseSearch" class="search" type="search" placeholder="Search subjects or chapters…" aria-label="Search subjects or chapters"></div>
  <p id="catalogSummary" class="summary" role="status" aria-live="polite" aria-atomic="true">Loading published course registry…</p>
  <div id="courseGrid" class="catalog-groups"><div class="empty">Loading published courses…</div></div>
 </div>
@@ -143,10 +173,10 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
  const params=new URLSearchParams(location.search);let level=(params.get('level')||'all').toUpperCase();if(!['IX','X','XI','XII','JOBS','ALL'].includes(level))level='all';
  const $=id=>document.getElementById(id),grid=$('courseGrid'),summary=$('catalogSummary'),search=$('courseSearch');
  const langKey='zeerozCourseLanguage';let language='en';try{language=localStorage.getItem(langKey)||'en'}catch(_){}if(!['en','ur','sd'].includes(language))language='en';
- const words={en:{home:'Home',login:'Student Login',language:'Language',class:'Class',subject:'Subject',chapter:'Chapter',back:'← Back',searchSubjects:'Search subjects…',searchChapters:'Search chapters…',start:'Start by selecting your class. Subjects and chapters will appear in sequence.',selectClass:'Choose a class to begin',classes:'School classes',chooseClass:'Choose Class',subjects:'subjects',packages:'course packages',selectSubject:'Select a subject to view its chapters.',chapters:'chapter entries',coursePackages:'course packages',chooseSubject:'Choose subject',openChapter:'Open chapter →',lessons:'lessons',mcqs:'MCQs',written:'written questions',chapterSummary:'chapter entries. Select a chapter to continue to student learning.',tierExam:'Exam-ready',tierDeveloping:'Developing',tierFoundation:'Starter',tierOutline:'Outline only',noSubjects:'No subjects match your search.',noChapters:'No chapters match your search.',allCourses:'Published school courses',jobTitle:'Zeeroz Career & Test Preparation'},ur:{home:'ہوم',login:'طالب علم لاگ اِن',language:'زبان',class:'جماعت',subject:'مضمون',chapter:'باب',back:'← واپس',searchSubjects:'مضامین تلاش کریں…',searchChapters:'ابواب تلاش کریں…',start:'شروع کرنے کے لیے اپنی جماعت منتخب کریں۔ اس کے بعد مضامین اور ابواب سامنے آئیں گے۔',selectClass:'آغاز کے لیے جماعت منتخب کریں',classes:'اسکول کی جماعتیں',chooseClass:'جماعت منتخب کریں',subjects:'مضامین',packages:'کورس پیکجز',selectSubject:'ابواب دیکھنے کے لیے مضمون منتخب کریں۔',chapters:'ابواب',coursePackages:'کورس پیکجز',chooseSubject:'مضمون منتخب کریں',openChapter:'باب کھولیں ←',lessons:'اسباق',mcqs:'MCQs',written:'تحریری سوالات',chapterSummary:'ابواب۔ سیکھنا جاری رکھنے کے لیے ایک باب منتخب کریں۔',tierExam:'امتحان کے لیے تیار',tierDeveloping:'ترقی کے مراحل میں',tierFoundation:'ابتدائی مواد',tierOutline:'صرف خاکہ',noSubjects:'آپ کی تلاش سے کوئی مضمون نہیں ملا۔',noChapters:'آپ کی تلاش سے کوئی باب نہیں ملا۔',allCourses:'شائع شدہ اسکول کورسز',jobTitle:'کیریئر اور ٹیسٹ کی تیاری'},sd:{home:'گهر',login:'شاگرد لاگ اِن',language:'ٻولي',class:'ڪلاس',subject:'مضمون',chapter:'باب',back:'← واپس',searchSubjects:'مضمون ڳوليو…',searchChapters:'باب ڳوليو…',start:'شروع ڪرڻ لاءِ پنهنجو ڪلاس چونڊيو. پوءِ مضمون ۽ باب نظر ايندا.',selectClass:'شروع ڪرڻ لاءِ ڪلاس چونڊيو',classes:'اسڪول جا ڪلاس',chooseClass:'ڪلاس چونڊيو',subjects:'مضمون',packages:'ڪورس پيڪيج',selectSubject:'باب ڏسڻ لاءِ مضمون چونڊيو.',chapters:'باب',coursePackages:'ڪورس پيڪيج',chooseSubject:'مضمون چونڊيو',openChapter:'باب کوليو ←',lessons:'سبق',mcqs:'MCQs',written:'لکيل سوال',chapterSummary:'باب. سکيا جاري رکڻ لاءِ هڪ باب چونڊيو.',tierExam:'امتحان لاءِ تيار',tierDeveloping:'تياري جاري',tierFoundation:'شروعاتي مواد',tierOutline:'صرف خاڪو',noSubjects:'توهان جي ڳولا سان ڪو مضمون نه مليو.',noChapters:'توهان جي ڳولا سان ڪو باب نه مليو.',allCourses:'شايع ٿيل اسڪول ڪورس',jobTitle:'نوڪري ۽ ٽيسٽ جي تياري'}};
+ const words={en:{home:'Home',login:'Student Login',language:'Language',class:'Class',subject:'Subject',chapter:'Chapter',back:'← Back',searchSubjects:'Search subjects…',searchChapters:'Search chapters…',start:'Start by selecting your class. Subjects and chapters will appear in sequence.',classIntro:'Choose your class once. Explore subjects, open chapters and start learning from one screen.',selectClass:'Choose a class to begin',classes:'School classes',chooseClass:'Choose Class',subjects:'subjects',packages:'course packages',selectSubject:'Select a subject to view its chapters.',chapters:'chapter entries',coursePackages:'course packages',chooseSubject:'Choose subject',openChapter:'Open chapter →',lessons:'lessons',mcqs:'MCQs',written:'written questions',chapterSummary:'chapter entries. Select a chapter to continue to student learning.',tierExam:'Exam-ready',tierDeveloping:'Developing',tierFoundation:'Starter',tierOutline:'Outline only',noSubjects:'No subjects match your search.',noChapters:'No chapters match your search.',allCourses:'Published school courses',jobTitle:'Zeeroz Career & Test Preparation'},ur:{home:'ہوم',login:'طالب علم لاگ اِن',language:'زبان',class:'جماعت',subject:'مضمون',chapter:'باب',back:'← واپس',searchSubjects:'مضامین تلاش کریں…',searchChapters:'ابواب تلاش کریں…',start:'شروع کرنے کے لیے اپنی جماعت منتخب کریں۔ اس کے بعد مضامین اور ابواب سامنے آئیں گے۔',classIntro:'ایک بار اپنی جماعت منتخب کریں۔ اسی صفحے پر مضامین دیکھیں، باب کھولیں اور سیکھنا شروع کریں۔',selectClass:'آغاز کے لیے جماعت منتخب کریں',classes:'اسکول کی جماعتیں',chooseClass:'جماعت منتخب کریں',subjects:'مضامین',packages:'کورس پیکجز',selectSubject:'ابواب دیکھنے کے لیے مضمون منتخب کریں۔',chapters:'ابواب',coursePackages:'کورس پیکجز',chooseSubject:'مضمون منتخب کریں',openChapter:'باب کھولیں ←',lessons:'اسباق',mcqs:'MCQs',written:'تحریری سوالات',chapterSummary:'ابواب۔ سیکھنا جاری رکھنے کے لیے ایک باب منتخب کریں۔',tierExam:'امتحان کے لیے تیار',tierDeveloping:'ترقی کے مراحل میں',tierFoundation:'ابتدائی مواد',tierOutline:'صرف خاکہ',noSubjects:'آپ کی تلاش سے کوئی مضمون نہیں ملا۔',noChapters:'آپ کی تلاش سے کوئی باب نہیں ملا۔',allCourses:'شائع شدہ اسکول کورسز',jobTitle:'کیریئر اور ٹیسٹ کی تیاری'},sd:{home:'گهر',login:'شاگرد لاگ اِن',language:'ٻولي',class:'ڪلاس',subject:'مضمون',chapter:'باب',back:'← واپس',searchSubjects:'مضمون ڳوليو…',searchChapters:'باب ڳوليو…',start:'شروع ڪرڻ لاءِ پنهنجو ڪلاس چونڊيو. پوءِ مضمون ۽ باب نظر ايندا.',classIntro:'پنهنجو ڪلاس هڪ ڀيرو چونڊيو. ساڳئي صفحي تي مضمون ڏسو، باب کوليو ۽ سکيا شروع ڪريو.',selectClass:'شروع ڪرڻ لاءِ ڪلاس چونڊيو',classes:'اسڪول جا ڪلاس',chooseClass:'ڪلاس چونڊيو',subjects:'مضمون',packages:'ڪورس پيڪيج',selectSubject:'باب ڏسڻ لاءِ مضمون چونڊيو.',chapters:'باب',coursePackages:'ڪورس پيڪيج',chooseSubject:'مضمون چونڊيو',openChapter:'باب کوليو ←',lessons:'سبق',mcqs:'MCQs',written:'لکيل سوال',chapterSummary:'باب. سکيا جاري رکڻ لاءِ هڪ باب چونڊيو.',tierExam:'امتحان لاءِ تيار',tierDeveloping:'تياري جاري',tierFoundation:'شروعاتي مواد',tierOutline:'صرف خاڪو',noSubjects:'توهان جي ڳولا سان ڪو مضمون نه مليو.',noChapters:'توهان جي ڳولا سان ڪو باب نه مليو.',allCourses:'شايع ٿيل اسڪول ڪورس',jobTitle:'نوڪري ۽ ٽيسٽ جي تياري'}};
  const t=key=>words[language][key]||words.en[key]||key;
  const select=$('catalogLanguage');if(select){select.value=language;select.addEventListener('change',()=>{language=select.value;try{localStorage.setItem(langKey,language)}catch(_){}applyLanguage();if(level!=='JOBS')draw();});}
- function applyLanguage(){document.documentElement.lang=language;document.documentElement.dir=language==='ur'?'rtl':'ltr';document.querySelector('.navlinks a[href="./index.html"]').textContent=t('home');document.querySelector('.navlinks a[href="./student-login.html"]').textContent=t('login');document.querySelector('.global-language span').textContent=t('language');$('catalogBack').textContent=t('back');search.placeholder=t('searchSubjects');search.setAttribute('aria-label',search.placeholder);$('pageIntro').textContent=level==='JOBS'?t('jobTitle'):'Browse published courses and choose a class, subject, then chapter.';}
+ function applyLanguage(){document.documentElement.lang=language;document.documentElement.dir=language==='ur'?'rtl':'ltr';document.querySelector('.navlinks a[href="./index.html"]').textContent=t('home');document.querySelector('.navlinks a[href="./student-login.html"]').textContent=t('login');document.querySelector('.global-language span').textContent=t('language');$('catalogBack').textContent=t('back');search.placeholder=t('searchSubjects');search.setAttribute('aria-label',search.placeholder);$('pageIntro').textContent=level==='JOBS'?t('jobTitle'):t('classIntro');}
  applyLanguage();
  const titleMap={IX:'Class IX courses',X:'Class X courses',XI:'Class XI courses',XII:'Class XII courses',JOBS:'Job preparation',ALL:'Published school courses'};
  if(level==='JOBS'){
@@ -193,17 +223,17 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
   $('resetDemo').addEventListener('click',()=>{stopTimer();seconds=300;paintClock();document.querySelectorAll('#demoQuestions input').forEach(input=>input.checked=false);result.textContent='Ready when you are. This demo does not save marks to your student account.';startTimer()});
   paintClock();startTimer();filterCards();return;
  }
- $('pageTitle').textContent=level==='JOBS'?t('jobTitle'):t('allCourses');
+ $('pageTitle').textContent=level==='JOBS'?t('jobTitle'):selectedClass?'Class '+selectedClass+' · Subjects and chapters':t('allCourses');
  let records=[];
  const classesOf=item=>getGrades(item);
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- let selectedClass=null,selectedSubject=null;
+ let selectedClass=['IX','X','XI','XII'].includes(level)?level:null;
  function updatePath(){
-  const active=selectedClass===null?0:selectedSubject===null?1:2,steps=[...document.querySelectorAll('.path-step')];
-  steps.forEach((el,i)=>{el.classList.toggle('active',i===active);el.disabled=i>active;if(i===active)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current');el.textContent=(i+1)+' · '+t(['class','subject','chapter'][i]);});
   $('catalogBack').hidden=selectedClass===null;
   search.hidden=selectedClass===null;
-  search.placeholder=selectedSubject===null?t('searchSubjects'):t('searchChapters');
+  search.placeholder=selectedClass===null?t('searchSubjects'):t('searchChapters');
+  const current=$('catalogCurrentPath');
+  if(current)current.textContent=selectedClass===null?t('selectClass'):t('class')+' '+selectedClass+' · '+t('subjects')+' & '+t('chapters');
  }
  function draw(){
   updatePath();
@@ -213,25 +243,24 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
    const counts=['IX','X','XI','XII'].map(g=>({g,subjects:new Set(records.filter(r=>r.levels.includes(g)).map(r=>r.subject)).size,packages:records.filter(r=>r.levels.includes(g)).length}));
    summary.textContent=t('start');
    grid.innerHTML='<div class="selection-topline"><strong>'+t('selectClass')+'</strong><span>'+t('classes')+' IX–XII</span></div><div class="selection-grid" role="group" aria-label="Select a class">'+counts.map(x=>'<button class="selection-card" type="button" data-class="'+x.g+'" aria-label="'+t('chooseClass')+' '+x.g+'"><span class="selection-kicker">'+t('class')+' '+x.g+'</span><strong>'+t('class')+' '+x.g+'</strong><span>'+x.subjects+' '+t('subjects')+' · '+x.packages+' '+t('packages')+'</span><span class="selection-arrow">'+t('chooseClass')+' →</span></button>').join('')+'</div>';
-   grid.querySelectorAll('[data-class]').forEach(b=>b.addEventListener('click',()=>{selectedClass=b.dataset.class;selectedSubject=null;search.value='';$('pageTitle').textContent='Class '+selectedClass+' · Select a subject';draw()}));
+   grid.querySelectorAll('[data-class]').forEach(b=>b.addEventListener('click',()=>{selectedClass=b.dataset.class;search.value='';$('pageTitle').textContent='Class '+selectedClass+' · Subjects and chapters';draw()}));
    return;
   }
-  if(selectedSubject===null){
-   const subjects=[...new Set(inClass.map(r=>r.subject))].sort((a,b)=>a.localeCompare(b));
-   const filtered=subjects.filter(x=>x.toLowerCase().includes(q));
-   summary.textContent=t('class')+' '+selectedClass+': '+t('selectSubject');
-   grid.innerHTML=filtered.length?'<div class="selection-topline"><strong>'+t('class')+' '+selectedClass+' · '+t('chooseSubject')+'</strong><span>'+filtered.length+' '+t('subjects')+'</span></div><div class="selection-grid" role="group" aria-label="Select a subject">'+filtered.map(sub=>{const items=inClass.filter(r=>r.subject===sub);const chapters=items.reduce((n,r)=>n+r.chapters,0);return '<button class="selection-card" type="button" data-subject="'+esc(sub)+'" aria-label="'+t('chooseSubject')+': '+esc(sub)+'"><span class="selection-kicker">'+t('subject')+'</span><strong>'+esc(sub)+'</strong><span>'+chapters+' '+t('chapters')+' · '+items.length+' '+t('coursePackages')+'</span><span class="selection-arrow">'+t('chooseSubject')+' →</span></button>'}).join('')+'</div>':'<div class="empty" role="status">'+t('noSubjects')+'</div>';
-   grid.querySelectorAll('[data-subject]').forEach(b=>b.addEventListener('click',()=>{selectedSubject=b.dataset.subject;search.value='';$('pageTitle').textContent='Class '+selectedClass+' · '+selectedSubject;draw()}));
-   return;
-  }
-  const packages=inClass.filter(r=>r.subject===selectedSubject);
-  const chapters=packages.flatMap(r=>r.chapterNames.map((name,i)=>({name,course:r,number:i+1,tier:r.chapterTiers[i]||r.contentTier||'exam-ready',chapterGrades:getGrades(name)})).filter(c=>c.chapterGrades.length?c.chapterGrades.includes(selectedClass):r.levels.length===1&&r.levels[0]===selectedClass));
-  const filtered=chapters.filter(c=>c.name.toLowerCase().includes(q));
-  summary.textContent=t('class')+' '+selectedClass+' · '+selectedSubject+': '+chapters.length+' '+t('chapterSummary');
-  grid.innerHTML=filtered.length?'<div class="selection-topline"><strong>'+selectedSubject+' · '+t('chapter')+'</strong><span>'+filtered.length+' / '+chapters.length+'</span></div><div class="chapter-list" role="list">'+filtered.map(c=>'<article class="chapter-row" role="listitem"><div><span class="readiness-tier tier-'+esc(c.tier)+'">'+t(c.tier==='exam-ready'?'tierExam':c.tier==='developing'?'tierDeveloping':c.tier==='foundation'?'tierFoundation':'tierOutline')+'</span><h3>'+esc(c.name)+'</h3><p>'+esc(c.course.title)+' · '+c.course.lessons+' '+t('lessons')+' · '+c.course.mcqs+' '+t('mcqs')+' · '+c.course.written+' '+t('written')+'</p></div><a class="btn" href="'+(c.course.id==='biology-ix-chapter-1-introduction'&&c.number===1?'./biology-ix-chapter-1-introduction.html':'./public-course-preview.html?id='+encodeURIComponent(c.course.id)+'&chapter='+c.number)+'">'+t('openChapter')+'</a></article>').join('')+'</div>':'<div class="empty" role="status">'+t('noChapters')+'</div>';
+  const subjects=[...new Set(inClass.map(r=>r.subject))].sort((a,b)=>a.localeCompare(b));
+  const subjectRows=subjects.map(sub=>{
+   const items=inClass.filter(r=>r.subject===sub);
+   const chapters=items.flatMap(course=>course.chapterNames.map((name,i)=>({name,course,number:i+1,tier:course.chapterTiers[i]||course.contentTier||'exam-ready',chapterGrades:getGrades(name)})).filter(c=>c.chapterGrades.length?c.chapterGrades.includes(selectedClass):course.levels.length===1&&course.levels[0]===selectedClass));
+   const matching=chapters.filter(c=>c.name.toLowerCase().includes(q));
+   const subjectMatch=sub.toLowerCase().includes(q);
+   return {sub,items,chapters,visible:!q||subjectMatch||matching.length,shown:subjectMatch?chapters:matching};
+  }).filter(x=>x.visible);
+  const artFor=sub=>/biolog/i.test(sub)?'biology':/chem/i.test(sub)?'chemistry':/physic/i.test(sub)?'physics':/math/i.test(sub)?'mathematics':/computer|ict|informat/i.test(sub)?'computer-science':'general-science';
+  const chapterCard=c=>'<article class="chapter-tile"><div class="chapter-tile__copy"><span class="readiness-tier tier-'+esc(c.tier)+'">'+t(c.tier==='exam-ready'?'tierExam':c.tier==='developing'?'tierDeveloping':c.tier==='foundation'?'tierFoundation':'tierOutline')+'</span><h3>'+esc(c.name)+'</h3><p>'+c.course.lessons+' '+t('lessons')+' · '+c.course.mcqs+' '+t('mcqs')+' · '+c.course.written+' '+t('written')+'</p></div><a class="chapter-open" href="'+(c.course.id==='biology-ix-chapter-1-introduction'&&c.number===1?'./biology-ix-chapter-1-introduction.html':'./public-course-preview.html?id='+encodeURIComponent(c.course.id)+'&chapter='+c.number)+'">'+t('openChapter')+'</a></article>';
+  summary.textContent=t('class')+' '+selectedClass+': '+subjects.length+' '+t('subjects')+' · '+inClass.reduce((n,r)=>n+r.chapters,0)+' '+t('chapters')+'. Open a subject to see its chapters without leaving this page.';
+  grid.innerHTML=subjectRows.length?subjectRows.map((row,i)=>'<details class="subject-explorer" '+(i===0?'open':'')+'><summary><img class="subject-art" src="./assets/images/subjects/'+artFor(row.sub)+'.svg" alt="" loading="lazy" width="76" height="76"><span class="subject-explorer__title"><small>'+t('subject')+'</small><strong>'+esc(row.sub)+'</strong><em>'+row.chapters.length+' '+t('chapters')+' · '+row.items.length+' '+t('coursePackages')+'</em></span><span class="subject-explorer__toggle" aria-hidden="true">＋</span></summary><div class="subject-chapters">'+(row.shown.length?row.shown.map(chapterCard).join(''):'<p class="empty">'+t('noChapters')+'</p>')+'</div></details>').join(''):'<div class="empty" role="status">'+t('noSubjects')+'</div>';
+
  }
- $('catalogBack').addEventListener('click',()=>{if(selectedSubject!==null){selectedSubject=null;$('pageTitle').textContent=t('class')+' '+selectedClass+' · '+t('chooseSubject')}else if(selectedClass!==null){selectedClass=null;$('pageTitle').textContent=t('selectClass')}search.value='';draw()});
- document.querySelectorAll('.path-step').forEach((button,i)=>button.addEventListener('click',()=>{if(button.disabled)return;if(i===0){selectedClass=null;selectedSubject=null}else if(i===1){selectedSubject=null}search.value='';draw()}));
+ $('catalogBack').addEventListener('click',()=>{selectedClass=null;search.value='';$('pageTitle').textContent=t('selectClass');draw()});
  search.addEventListener('input',draw);
  async function load(){
   try{
