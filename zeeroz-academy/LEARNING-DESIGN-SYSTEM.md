@@ -35,3 +35,14 @@ Do not remove or replace the Zeeroz logo assets or orbital animation. Preserve e
 ## QA boundary
 
 CSS/source updates do not prove visual correctness in a browser. Before calling the redesign fully verified, test homepage, class catalogue, public preview, course detail, student dashboard, sign-in and admin on desktop and Vivo Y04; verify English/Urdu/Sindhi switching, Urdu RTL, quiz feedback, keyboard focus, scroll, logo animation and app navigation. Record screenshots and any defects before closing the workstream.
+
+
+## Class discovery and lesson navigation (27 December 2026)
+
+- Class links such as `catalog.html?level=IX` must open directly into that class; do not ask the learner to choose the same class again.
+- The class catalogue presents all available subjects on one page. Each illustrated subject panel expands inline to reveal chapter cards and direct preview links.
+- The signed-in student dashboard follows the same pattern: choose a class once, then open a subject accordion and launch a chapter directly. Do not recreate a separate subject-selection screen.
+- Public lesson previews show a matching subject illustration and provide a direct return link to the originating class.
+- Original, local SVG artwork lives in `assets/images/subjects/`; the catalogue, student dashboard and public preview reuse the same image family. Avoid remote stock-image dependencies.
+- Public lesson preview renders authored local Markdown image references as accessible figures. PWA shell cache v12 pre-caches the subject illustrations for offline return visits.
+
