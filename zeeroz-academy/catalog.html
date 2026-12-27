@@ -188,10 +188,10 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
   async function loadPublishedCareerPackages(){
    if(!publishedHost)return;
    try{
-    const response=await fetch('./content/courses/index.json',{cache:'no-store'});if(!response.ok)throw new Error('Course registry unavailable ('+response.status+')');
+    const response=await fetchWithTimeout('./content/courses/index.json',{cache:'no-store'});if(!response.ok)throw new Error('Course registry unavailable ('+response.status+')');
     const registry=await response.json(),items=(registry.packages||[]).filter(item=>!getGrades(item).length);
     const loaded=await Promise.all(items.map(async item=>{
-     try{const path=String(item.path||'').replace(/^zeeroz-academy\//,'./');const res=await fetch(path,{cache:'no-store'});if(!res.ok)throw new Error('Package unavailable');const data=await res.json(),chapters=Array.isArray(data.chapters)?data.chapters:[];return {item,data,chapters};}
+     try{const path=String(item.path||'').replace(/^zeeroz-academy\//,'./');const res=await fetchWithTimeout(path,{cache:'no-store'});if(!res.ok)throw new Error('Package unavailable');const data=await res.json(),chapters=Array.isArray(data.chapters)?data.chapters:[];return {item,data,chapters};}
      catch(error){console.warn('Career package could not be loaded:',item.id,error);return null;}
     }));
     publishedHost.replaceChildren();publishedCards=[];
@@ -227,6 +227,7 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
  let records=[];
  const classesOf=item=>getGrades(item);
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const fetchWithTimeout=(url,options={},ms=12000)=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),ms);return fetch(url,{...options,signal:controller.signal}).finally(()=>clearTimeout(timer));};
  let selectedClass=['IX','X','XI','XII'].includes(level)?level:null;
  function updatePath(){
   $('catalogBack').hidden=selectedClass===null;
@@ -264,13 +265,14 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
  search.addEventListener('input',draw);
  async function load(){
   try{
-   const response=await fetch('./content/courses/index.json',{cache:'no-store'});if(!response.ok)throw new Error('Registry request failed ('+response.status+')');
-   const registry=await response.json(),packages=Array.isArray(registry.packages)?registry.packages:[];
+   if(level==='JOBS'){summary.textContent='Explore published jobs and professional preparation resources below.';grid.replaceChildren();return;}
+   const response=await fetchWithTimeout('./content/courses/index.json',{cache:'no-store'});if(!response.ok)throw new Error('Registry request failed ('+response.status+')');
+   const registry=await response.json(),allPackages=Array.isArray(registry.packages)?registry.packages:[],packages=selectedClass?allPackages.filter(item=>classesOf(item).includes(selectedClass)):allPackages;
    const loaded=await Promise.all(packages.map(async item=>{
     try{
      const rawPath=String(item.path||'');
      const path=rawPath.startsWith('zeeroz-academy/')?'./'+rawPath.slice('zeeroz-academy/'.length):rawPath;
-     const res=await fetch(path,{cache:'no-store'});if(!res.ok)throw new Error('package unavailable');
+     const res=await fetchWithTimeout(path,{cache:'no-store'});if(!res.ok)throw new Error('package unavailable');
      const data=await res.json(),chapters=sortSequence(Array.isArray(data.chapters)?data.chapters:[]);
      const levelNames=classesOf(item);if(!levelNames.length)return null;
      const chapterNames=chapters.map(c=>c.title||'Chapter');
