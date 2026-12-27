@@ -2,7 +2,7 @@
   "id": "physics-ix-x-dcar-2024",
   "title": "Physics IX–X (DCAR 2024)",
   "description": "Expanded Grade IX and X learning sequence for Sindh DCAR Physics 2024. Grade-wise domain clusters, worked examples, revision guidance and substantial chapter-specific practice. Unit headings are conceptual clusters, not invented STBB chapter numbers.",
-  "version": "6",
+  "version": "7",
   "curriculumAlignment": "Sindh Curriculum for Physics Grade IX–XII 2024 (DCAR), aligned with national curriculum. Grade IX and X learning clusters are organized by official grade outcomes. STBB listings show English Physics IX and X editions dated 2026; chapter numbers are intentionally not inferred.",
   "sourceReferences": [
     {
@@ -749,19 +749,35 @@
       "lessons": [
         {
           "title": "Unit 1: Thermal physics and gas behaviour",
-          "content": "Use particle theory to explain changes of state, internal energy and heating/cooling curves. Apply Boyle's, Charles's and pressure laws within their stated conditions and explain diffusion in terms of particle motion.\n\nLearning focus: Explain gas behaviour using particle theory and the gas laws under stated conditions. Key terms: particle model, internal energy, pressure, absolute temperature. Worked example: At constant temperature, a gas volume halved causes its pressure to double if the amount of gas remains fixed.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
+          "content": "Use particle theory to explain changes of state, internal energy and heating/cooling curves. Apply Boyle's, Charles's and pressure laws within their stated conditions and explain diffusion in terms of particle motion.\n\nLearning focus: Explain gas behaviour using particle theory and the gas laws under stated conditions. Key terms: particle model, internal energy, pressure, absolute temperature. Worked example: At constant temperature, a gas volume halved causes its pressure to double if the amount of gas remains fixed.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nاس سبق میں آپ ذرّاتی نظریے کی مدد سے مادّے کی حالتوں، اندرونی توانائی اور حرارت دینے یا نکالنے کے منحنی خطوط کو سمجھیں گے۔ بوائل، چارلس اور دباؤ کے قوانین صرف ان کی مقررہ شرائط کے تحت استعمال کریں گے۔\n\n## ذرّاتی نظریہ اور اندرونی توانائی\nٹھوس میں ذرّات قریب قریب اپنی جگہ پر ارتعاش کرتے ہیں، مائع میں ایک دوسرے کے پاس رہتے ہوئے حرکت کر سکتے ہیں، جبکہ گیس میں ذرّات دور اور تیزی سے بے قاعدہ حرکت کرتے ہیں۔ درجۂ حرارت ذرّات کی اوسط حرکی توانائی سے متعلق ہے۔ اندرونی توانائی ذرّات کی مجموعی حرکی اور باہمی ممکنہ توانائی پر مشتمل ہوتی ہے۔\n\n## حالت کی تبدیلی اور حرارتی منحنی\nپگھلنے اور اُبلنے کے دوران خالص مادّے کا درجۂ حرارت کچھ وقت مستقل رہ سکتا ہے کیونکہ فراہم کردہ توانائی ذرّات کے درمیان کشش پر قابو پانے میں استعمال ہوتی ہے۔ ٹھنڈا ہونے پر یہی عمل الٹی سمت میں ہوتا ہے۔\n\n## گیس کے قوانین\nمقررہ مقدار کی گیس کے لیے مستقل درجۂ حرارت پر بوائل کا قانون P₁V₁=P₂V₂ ہے۔ مستقل دباؤ پر چارلس کا قانون V₁/T₁=V₂/T₂ ہے۔ گیس کے قوانین میں درجۂ حرارت ہمیشہ کیلون میں لکھیں۔\n\n## حل شدہ مثال\nاگر مستقل درجۂ حرارت پر گیس کا حجم نصف ہو جائے تو بوائل کے قانون کے مطابق دباؤ دوگنا ہو جاتا ہے، بشرطیکہ گیس کی مقدار تبدیل نہ ہو۔\n\n## اپنی سمجھ جانچیں\nچارلس کے قانون میں سیلسیس کے بجائے کیلون استعمال کرنا کیوں ضروری ہے؟",
+            "sd": "## سکيا جا مقصد\nهن سبق ۾ اوهان ذرڙي واري نظريي سان مادي جي حالتن، اندروني توانائي ۽ گرم ڪرڻ يا ٿڌو ڪرڻ جي گرافن کي سمجهندا. بوائل، چارلس ۽ دٻاءَ جا قانون رڳو انهن جي مقرر شرطن هيٺ استعمال ڪندا.\n\n## ذرڙي وارو نظريو ۽ اندروني توانائي\nٺوس ۾ ذرڙا هڪ ٻئي جي ويجهو پنهنجي جاءِ تي ڏڪندا رهن ٿا، مائع ۾ ويجهو رهندي هڪ ٻئي وٽان لنگهي سگهن ٿا، جڏهن ته گئس ۾ ذرڙا پري پري ۽ بي ترتيب تيزيءَ سان هلن ٿا. گرمي پد ذرڙن جي سراسري حرڪي توانائي سان لاڳاپيل آهي. اندروني توانائي ذرڙن جي حرڪي ۽ پاڻ ۾ امڪاني توانائيءَ جو مجموعو آهي.\n\n## حالت جي تبديلي ۽ حرارتي گراف\nپگهرڻ ۽ اُبالڻ دوران خالص مادي جو گرمي پد ڪجهه وقت ساڳيو رهي سگهي ٿو، ڇاڪاڻ⁠تہ ڏنل توانائي ذرڙن جي وچ واري ڇڪ کي گهٽائڻ ۾ خرچ ٿئي ٿي. ٿڌو ٿيڻ وقت اهو عمل ابتڙ رخ ۾ ٿئي ٿو.\n\n## گئس جا قانون\nمقرر مقدار واري گئس لاءِ مستقل گرمي پد تي بوائل جو قانون P₁V₁=P₂V₂ آهي. مستقل دٻاءَ تي چارلس جو قانون V₁/T₁=V₂/T₂ آهي. گئس جي قانونن ۾ گرمي پد هميشه ڪيلون ۾ لکيو.\n\n## حل ڪيل مثال\nجيڪڏهن مستقل گرمي پد تي گئس جو حجم اڌ ٿي وڃي ته بوائل جي قانون موجب دٻاءُ ٻيڻو ٿي وڃي ٿو، بشرطيڪه گئس جو مقدار ساڳيو رهي.\n\n## پنهنجي سمجهه جاچيو\nچارلس جي قانون ۾ سيلسيس بدران ڪيلون استعمال ڪرڻ ڇو ضروري آهي؟"
+          }
         },
         {
           "title": "Unit 2: Waves, light and optics",
-          "content": "Describe wave speed, frequency and wavelength. Explain reflection and refraction, use refractive index and Snell's law for simple calculations, and describe image formation by plane mirrors and lenses.\n\nLearning focus: Relate wave speed, frequency and wavelength and apply reflection/refraction rules. Key terms: frequency, wavelength, refraction, normal, focal length. Worked example: For f = 50 Hz and λ = 0.40 m, wave speed v = fλ = 20 m/s.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
+          "content": "Describe wave speed, frequency and wavelength. Explain reflection and refraction, use refractive index and Snell's law for simple calculations, and describe image formation by plane mirrors and lenses.\n\nLearning focus: Relate wave speed, frequency and wavelength and apply reflection/refraction rules. Key terms: frequency, wavelength, refraction, normal, focal length. Worked example: For f = 50 Hz and λ = 0.40 m, wave speed v = fλ = 20 m/s.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nآپ موج کی رفتار، تعدد اور طولِ موج کا تعلق بیان کریں گے، انعکاس اور انعطاف سمجھیں گے، اور سادہ صورتوں میں انعطافی اشاریہ اور اسنیل کا قانون استعمال کریں گے۔\n\n## موجوں کی خصوصیات\nتعدد f ایک سیکنڈ میں مکمل ارتعاشات کی تعداد ہے، طولِ موج λ دو یکساں متواتر نقاط کے درمیان فاصلہ ہے۔ موج کی رفتار v=fλ سے معلوم ہوتی ہے۔\n\n## انعکاس اور انعطاف\nانعکاس میں زاویۂ ورود زاویۂ انعکاس کے برابر ہوتا ہے؛ دونوں زاویے سطح کے عمود (normal) سے ناپے جاتے ہیں۔ جب روشنی ہوا سے شیشے میں داخل ہوتی ہے تو اس کی رفتار کم ہوتی ہے اور شعاع عمود کی طرف مڑتی ہے۔ شیشے سے ہوا میں نکلتے وقت شعاع عمود سے دور مڑتی ہے۔\n\n## عدسے\nمحدب عدسہ متوازی شعاعوں کو ایک نقطے پر جمع کرتا ہے۔ جب شے فوکل فاصلے سے باہر ہو تو حقیقی عکس بن سکتا ہے؛ فوکل فاصلے کے اندر شے رکھنے پر عموماً مجازی، سیدھا اور بڑا عکس بنتا ہے۔\n\n## حل شدہ مثال\nاگر f=50 Hz اور λ=0.40 m ہو تو v=fλ=50×0.40=20 m/s۔\n\n## اپنی سمجھ جانچیں\nہوا سے شیشے میں داخل ہونے والی روشنی عموماً عمود کی طرف کیوں مڑتی ہے؟",
+            "sd": "## سکيا جا مقصد\nاوهان لهر جي رفتار، تعدد ۽ طولِ موج جو لاڳاپو بيان ڪندا، انعڪاس ۽ انڪسار سمجهندا ۽ سادي حالتن ۾ انڪساري عدد ۽ سنيل جو قانون استعمال ڪندا.\n\n## لهرن جون خاصيتون\nتعدد f هڪ سيڪنڊ ۾ مڪمل ارتعاشن جو تعداد آهي، طولِ موج λ ٻن هڪجهڙن لڳاتار نقطن جي وچ وارو فاصلو آهي. لهر جي رفتار v=fλ سان معلوم ٿئي ٿي.\n\n## انعڪاس ۽ انڪسار\nانعڪاس ۾ اچڻ جو زاويه، موٽڻ جي زاويي برابر هوندو آهي؛ ٻئي زاويه سطح جي عمودي ليڪ (normal) کان ماپيا ويندا آهن. جڏهن روشني هوا مان شيشي ۾ داخل ٿئي ٿي ته ان جي رفتار گهٽجي ٿي ۽ شعاع عمودي ليڪ ڏانهن مڙي ٿي. شيشي مان هوا ۾ نڪرندي شعاع عمودي ليڪ کان پري مڙي ٿي.\n\n## عدسا\nمحدب عدسو متوازي شعاعن کي هڪ نقطي تي گڏ ڪري ٿو. جڏهن شيءِ فوڪل فاصلي کان ٻاهر هجي ته حقيقي عڪس ٺهي سگهي ٿو؛ فوڪل فاصلي جي اندر شيءِ رکڻ سان عام طور خيالي، سڌو ۽ وڏو عڪس ٺهي ٿو.\n\n## حل ڪيل مثال\nجيڪڏهن f=50 Hz ۽ λ=0.40 m هجي ته v=fλ=50×0.40=20 m/s.\n\n## پنهنجي سمجهه جاچيو\nهوا مان شيشي ۾ داخل ٿيندڙ روشني عام طور عمودي ليڪ ڏانهن ڇو مڙي ٿي؟"
+          }
         },
         {
           "title": "Unit 3: Electricity, magnetism and circuits",
-          "content": "Relate current, potential difference and resistance using Ohm's law. Analyze series and parallel circuits, electrical power and energy, magnetic effects of current and basic electromagnetic induction.\n\nLearning focus: Use Ohm's law and analyse series/parallel circuits, power and energy. Key terms: current, potential difference, resistance, series, parallel, power. Worked example: A 10 Ω resistor across 5 V draws I = V/R = 0.5 A.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
+          "content": "Relate current, potential difference and resistance using Ohm's law. Analyze series and parallel circuits, electrical power and energy, magnetic effects of current and basic electromagnetic induction.\n\nLearning focus: Use Ohm's law and analyse series/parallel circuits, power and energy. Key terms: current, potential difference, resistance, series, parallel, power. Worked example: A 10 Ω resistor across 5 V draws I = V/R = 0.5 A.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nآپ برقی رو، پوٹینشل فرق اور مزاحمت کے تعلق کو اوہم کے قانون سے بیان کریں گے، سلسلہ وار اور متوازی سرکٹس کا تجزیہ کریں گے، اور برقی طاقت و توانائی معلوم کریں گے۔\n\n## بنیادی مقداریں\nبرقی رو چارج کے بہاؤ کی شرح ہے اور ایمپیئر میں ناپی جاتی ہے۔ پوٹینشل فرق فی اکائی چارج منتقل ہونے والی توانائی ہے اور وولٹ میں ناپا جاتا ہے۔ مزاحمت رو کے بہاؤ کی مخالفت کرتی ہے اور اوہم میں ناپی جاتی ہے۔ مستقل طبعی حالات میں اوہم کا قانون V=IR ہے۔\n\n## سلسلہ وار اور متوازی سرکٹ\nسلسلہ وار سرکٹ میں ہر جزو سے ایک ہی رو گزرتی ہے اور کل مزاحمت جمع ہوتی ہے۔ متوازی سرکٹ میں ہر شاخ کے سروں پر پوٹینشل فرق یکساں ہوتا ہے، جبکہ رو شاخوں میں تقسیم ہو جاتی ہے۔\n\n## طاقت اور مقناطیسیت\nبرقی طاقت P=VI ہے اور توانائی E=Pt سے معلوم کی جا سکتی ہے۔ رو بردار سیدھی تار کے گرد مقناطیسی میدان دائروی ہوتا ہے۔ مقناطیسی بہاؤ میں تبدیلی سے برقی محرک قوت پیدا ہو سکتی ہے؛ اسے برقی مقناطیسی القا کہتے ہیں۔\n\n## حل شدہ مثال\n10 Ω مزاحمت کو 5 V سے جوڑیں تو I=V/R=5/10=0.5 A۔\n\n## اپنی سمجھ جانچیں\nمتوازی سرکٹ کی ہر شاخ پر پوٹینشل فرق ایک جیسا کیوں ہوتا ہے؟",
+            "sd": "## سکيا جا مقصد\nاوهان برقي ڪرنٽ، پوٽينشل فرق ۽ مزاحمت جو لاڳاپو اوهم جي قانون سان بيان ڪندا، سيريز ۽ متوازي سرڪٽن جو تجزيو ڪندا ۽ برقي طاقت ۽ توانائي ڳڻيندا.\n\n## بنيادي مقدارون\nبرقي ڪرنٽ چارج جي وهڪري جي شرح آهي ۽ ايمپيئر ۾ ماپيو وڃي ٿو. پوٽينشل فرق في ايڪائي چارج منتقل ٿيندڙ توانائي آهي ۽ وولٽ ۾ ماپجي ٿو. مزاحمت ڪرنٽ جي وهڪري جي مخالفت ڪري ٿي ۽ اوهم ۾ ماپجي ٿي. مستقل طبعياتي حالتن ۾ اوهم جو قانون V=IR آهي.\n\n## سيريز ۽ متوازي سرڪٽ\nسيريز سرڪٽ ۾ هر جزو مان ساڳيو ڪرنٽ وهي ٿو ۽ ڪل مزاحمتون گڏ ٿين ٿيون. متوازي سرڪٽ ۾ هر شاخ جي ٻن ڇيڙن تي پوٽينشل فرق ساڳيو هوندو آهي، جڏهن ته ڪرنٽ شاخن ۾ ورهائجي ٿو.\n\n## طاقت ۽ مقناطيسيت\nبرقي طاقت P=VI آهي ۽ توانائي E=Pt سان معلوم ڪري سگهجي ٿي. ڪرنٽ واري سڌي تار جي چوڌاري مقناطيسي ميدان گول هوندو آهي. مقناطيسي وهڪري ۾ تبديليءَ سان برقي محرڪ قوت پيدا ٿي سگهي ٿي؛ ان کي برقي مقناطيسي القا چئبو آهي.\n\n## حل ڪيل مثال\n10 Ω مزاحمت کي 5 V سان ڳنڍڻ تي I=V/R=5/10=0.5 A.\n\n## پنهنجي سمجهه جاچيو\nمتوازي سرڪٽ جي هر شاخ تي پوٽينشل فرق ساڳيو ڇو هوندو آهي؟"
+          }
         },
         {
           "title": "Unit 4: Atomic physics and experimental skills",
-          "content": "Describe atomic and nuclear structure, isotopes and basic radiation concepts. Evaluate experimental methods, control variables, reduce random/systematic errors and interpret data with appropriate graphs.\n\nLearning focus: Explain magnetic effects, electromagnetic induction, isotopes and radiation safety. Key terms: magnetic field, induction, isotope, alpha, beta, gamma. Worked example: A radioactive sample with half-life 6 hours falls to one quarter of its initial activity after 12 hours.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable."
+          "content": "Describe atomic and nuclear structure, isotopes and basic radiation concepts. Evaluate experimental methods, control variables, reduce random/systematic errors and interpret data with appropriate graphs.\n\nLearning focus: Explain magnetic effects, electromagnetic induction, isotopes and radiation safety. Key terms: magnetic field, induction, isotope, alpha, beta, gamma. Worked example: A radioactive sample with half-life 6 hours falls to one quarter of its initial activity after 12 hours.\nRevision summary: identify the governing quantity and unit first, select the correct relationship, substitute values with units, calculate carefully and state assumptions. Check whether the result is physically reasonable.",
+          "explanations": {
+            "ur": "## سیکھنے کے مقاصد\nآپ ایٹم اور نیوکلیئس کی ساخت، آئسوٹوپس اور تابکاری کی بنیادی خصوصیات بیان کریں گے، اور تجربات میں متغیرات قابو کرنے، غلطیوں کو کم کرنے اور اعداد و شمار سمجھنے کی مشق کریں گے۔\n\n## ایٹمی ساخت اور آئسوٹوپس\nایٹم میں مثبت پروٹون اور غیر چارج شدہ نیوٹران نیوکلیئس میں ہوتے ہیں، جبکہ منفی الیکٹران اس کے گرد پائے جاتے ہیں۔ ایک ہی عنصر کے آئسوٹوپس میں پروٹونوں کی تعداد برابر مگر نیوٹرانوں کی تعداد مختلف ہوتی ہے۔\n\n## تابکاری\nالفا ذرّات ہیلیم کے نیوکلیئس ہوتے ہیں؛ ان کی آئن سازی زیادہ اور نفوذ کم ہوتا ہے۔ بیٹا تابکاری تیز رفتار الیکٹران یا پوزیٹرون پر مشتمل ہو سکتی ہے۔ گاما تابکاری برقی مقناطیسی موج ہے، جس کی نفوذی صلاحیت زیادہ ہوتی ہے۔ تابکار ذرائع سے فاصلہ رکھیں، وقت کم کریں اور مناسب حفاظتی ڈھال استعمال کریں۔\n\n## تجرباتی مہارت\nمنصفانہ تجربے میں ایک آزاد متغیر تبدیل کریں، تابع متغیر ناپیں اور دوسرے اہم عوامل مستقل رکھیں۔ پیمائشیں دہرانے سے اتفاقی غلطی کا اثر کم اور اوسط زیادہ قابلِ اعتماد ہوتا ہے۔\n\n## حل شدہ مثال\nچھ گھنٹے نصف عمر والے نمونے کی سرگرمی بارہ گھنٹے بعد ابتدائی مقدار کے ایک چوتھائی رہ جاتی ہے؛ دو نصف عمریں گزر چکی ہیں۔\n\n## اپنی سمجھ جانچیں\nآئسوٹوپس میں کون سی تعداد یکساں اور کون سی مختلف ہوتی ہے؟",
+            "sd": "## سکيا جا مقصد\nاوهان ائٽم ۽ نيوڪليس جي بناوت، آئسوٽوپن ۽ تابڪاري جون بنيادي خاصيتون بيان ڪندا، ۽ تجربن ۾ متغيرن کي ڪنٽرول ڪرڻ، غلطيون گهٽائڻ ۽ انگن اکرن کي سمجهڻ جي مشق ڪندا.\n\n## ائٽمي بناوت ۽ آئسوٽوپ\nائٽم ۾ مثبت پروٽان ۽ بنا چارج نيوٽران نيوڪليس ۾ هوندا آهن، جڏهن⁠تہ منفي اليڪٽران ان جي چوڌاري هوندا آهن. ساڳئي عنصر جي آئسوٽوپن ۾ پروٽانن جو تعداد برابر، پر نيوٽرانن جو تعداد مختلف هوندو آهي.\n\n## تابڪاري\nالفا ذرڙا هيليم جا نيوڪليس هوندا آهن؛ انهن جي آئن ٺاهڻ جي صلاحيت وڌيڪ ۽ اندر گهڙڻ جي صلاحيت گهٽ هوندي آهي. بيٽا تابڪاري تيز رفتار اليڪٽران يا پوزيٽرون تي مشتمل ٿي سگهي ٿي. گاما تابڪاري برقي مقناطيسي لهر آهي، جنهن جي اندر گهڙڻ جي صلاحيت وڌيڪ هوندي آهي. تابڪاري ذريعن کان فاصلو رکو، وقت گهٽ ڪريو ۽ مناسب بچاءَ واري ڍال استعمال ڪريو.\n\n## تجرباتي مهارت\nمنصفاڻي تجربي ۾ هڪ آزاد متغير بدلايو، تابع متغير ماپيو ۽ ٻيا اهم عامل ساڳيا رکو. ماپون ورجائڻ سان اتفاقي غلطيءَ جو اثر گهٽجي ٿو ۽ سراسري قدر وڌيڪ ڀروسي جوڳو ٿئي ٿو.\n\n## حل ڪيل مثال\nڇهه ڪلاڪ اڌ عمر واري نموني جي سرگرمي ٻارهن ڪلاڪن کان پوءِ شروعاتي مقدار جو چوٿون حصو رهجي وڃي ٿي؛ ٻه اڌ عمريون گذري چڪيون آهن.\n\n## پنهنجي سمجهه جاچيو\nآئسوٽوپن ۾ ڪهڙو تعداد ساڳيو ۽ ڪهڙو مختلف هوندو آهي؟"
+          }
         }
       ],
       "questions": [
@@ -774,7 +790,29 @@
             "D": "Pressure unit"
           },
           "correctOption": "A",
-          "explanation": "For an ideal gas, average translational kinetic energy is proportional to absolute temperature."
+          "explanation": "For an ideal gas, average translational kinetic energy is proportional to absolute temperature.",
+          "translations": {
+            "ur": {
+              "question": "گیس کے ذرّات کی اوسط حرکی توانائی کس مقدار سے براہِ راست متعلق ہے؟",
+              "options": {
+                "A": "مطلق درجۂ حرارت",
+                "B": "برتن کا رنگ",
+                "C": "صرف گیس کی کمیت",
+                "D": "دباؤ کی اکائی"
+              },
+              "explanation": "مثالی گیس میں اوسط انتقالی حرکی توانائی مطلق درجۂ حرارت کے متناسب ہوتی ہے۔"
+            },
+            "sd": {
+              "question": "گئس جي ذرڙن جي سراسري حرڪي توانائي ڪهڙي مقدار سان سڌي طرح لاڳاپيل آهي؟",
+              "options": {
+                "A": "مطلق گرمي پد",
+                "B": "ٿانوَ جو رنگ",
+                "C": "رڳو گئس جي ڪاميٽي",
+                "D": "دٻاءَ جي ايڪائي"
+              },
+              "explanation": "مثالي گئس ۾ سراسري حرڪي توانائي مطلق گرمي پد سان سڌي نسبت رکي ٿي۔"
+            }
+          }
         },
         {
           "question": "At constant temperature, Boyle's law states that pressure is:",
@@ -785,7 +823,29 @@
             "D": "Equal to temperature"
           },
           "correctOption": "B",
-          "explanation": "For a fixed mass of gas at constant temperature, PV is constant."
+          "explanation": "For a fixed mass of gas at constant temperature, PV is constant.",
+          "translations": {
+            "ur": {
+              "question": "مستقل درجۂ حرارت پر بوائل کے قانون کے مطابق دباؤ کس طرح بدلتا ہے؟",
+              "options": {
+                "A": "حجم کے براہِ راست متناسب",
+                "B": "حجم کے الٹا متناسب",
+                "C": "حجم سے غیر متعلق",
+                "D": "درجۂ حرارت کے برابر"
+              },
+              "explanation": "مقررہ مقدار کی گیس کے لیے مستقل درجۂ حرارت پر PV مستقل رہتا ہے۔"
+            },
+            "sd": {
+              "question": "مستقل گرمي پد تي بوائل جي قانون موجب دٻاءُ ڪيئن بدلجي ٿو؟",
+              "options": {
+                "A": "حجم سان سڌي نسبت ۾",
+                "B": "حجم سان ابتڙ نسبت ۾",
+                "C": "حجم کان غير لاڳاپيل",
+                "D": "گرمي پد جي برابر"
+              },
+              "explanation": "مقرر مقدار واري گئس لاءِ مستقل گرمي پد تي PV مستقل رهي ٿو۔"
+            }
+          }
         },
         {
           "question": "A wave has frequency 5 Hz and wavelength 2 m. Its speed is:",
@@ -796,7 +856,29 @@
             "D": "20 m/s"
           },
           "correctOption": "C",
-          "explanation": "Wave speed v = fλ = 5 × 2 = 10 m/s."
+          "explanation": "Wave speed v = fλ = 5 × 2 = 10 m/s.",
+          "translations": {
+            "ur": {
+              "question": "ایک موج کی تعدد 5 Hz اور طولِ موج 2 m ہے۔ اس کی رفتار کتنی ہے؟",
+              "options": {
+                "A": "2.5 m/s",
+                "B": "7 m/s",
+                "C": "10 m/s",
+                "D": "20 m/s"
+              },
+              "explanation": "موج کی رفتار v=fλ=5×2=10 m/s ہے۔"
+            },
+            "sd": {
+              "question": "هڪ لهر جو تعدد 5 Hz ۽ طولِ موج 2 m آهي. ان جي رفتار ڪيتري آهي؟",
+              "options": {
+                "A": "2.5 m/s",
+                "B": "7 m/s",
+                "C": "10 m/s",
+                "D": "20 m/s"
+              },
+              "explanation": "لهر جي رفتار v=fλ=5×2=10 m/s آهي۔"
+            }
+          }
         },
         {
           "question": "When light enters glass from air at an angle, it usually bends:",
@@ -807,7 +889,29 @@
             "D": "Back into air immediately"
           },
           "correctOption": "B",
-          "explanation": "Light slows on entering the optically denser glass and refracts towards the normal."
+          "explanation": "Light slows on entering the optically denser glass and refracts towards the normal.",
+          "translations": {
+            "ur": {
+              "question": "جب روشنی ہوا سے شیشے میں داخل ہوتی ہے تو عموماً کس طرف مڑتی ہے؟",
+              "options": {
+                "A": "عمود سے دور",
+                "B": "عمود کی طرف",
+                "C": "سطح کے ساتھ",
+                "D": "فوراً واپس ہوا میں"
+              },
+              "explanation": "شیشے میں داخل ہوتے وقت روشنی کی رفتار کم ہوتی ہے اور شعاع عمود کی طرف مڑتی ہے۔"
+            },
+            "sd": {
+              "question": "جڏهن روشني هوا مان شيشي ۾ داخل ٿئي ٿي ته عام طور ڪهڙي پاسي مڙي ٿي؟",
+              "options": {
+                "A": "عمودي ليڪ کان پري",
+                "B": "عمودي ليڪ ڏانهن",
+                "C": "سطح سان گڏ",
+                "D": "فوري طور هوا ۾ واپس"
+              },
+              "explanation": "شيشي ۾ داخل ٿيڻ وقت روشنيءَ جي رفتار گهٽجي ٿي ۽ شعاع عمودي ليڪ ڏانهن مڙي ٿي۔"
+            }
+          }
         },
         {
           "question": "The angle of incidence is measured between the incident ray and:",
@@ -818,7 +922,29 @@
             "D": "Lens axis"
           },
           "correctOption": "B",
-          "explanation": "Angles of incidence and reflection are measured from the normal."
+          "explanation": "Angles of incidence and reflection are measured from the normal.",
+          "translations": {
+            "ur": {
+              "question": "زاویۂ ورود کس کے درمیان ناپا جاتا ہے؟",
+              "options": {
+                "A": "آئینے کی سطح اور شعاع",
+                "B": "شعاع اور عمود",
+                "C": "منعکس شعاع",
+                "D": "عدسے کا محور"
+              },
+              "explanation": "زاویۂ ورود اور انعکاس عمود سے ناپے جاتے ہیں۔"
+            },
+            "sd": {
+              "question": "اچڻ جو زاويه ڪهڙن جي وچ ۾ ماپيو ويندو آهي؟",
+              "options": {
+                "A": "آئيني جي سطح ۽ شعاع",
+                "B": "شعاع ۽ عمودي ليڪ",
+                "C": "موٽيل شعاع",
+                "D": "عدسي جو محور"
+              },
+              "explanation": "اچڻ ۽ موٽڻ جا زاويه عمودي ليڪ کان ماپيا وڃن ٿا۔"
+            }
+          }
         },
         {
           "question": "A convex lens can form a real image when the object is:",
@@ -829,7 +955,29 @@
             "D": "Behind the lens"
           },
           "correctOption": "B",
-          "explanation": "For an object beyond the focal length, a converging convex lens can form a real image."
+          "explanation": "For an object beyond the focal length, a converging convex lens can form a real image.",
+          "translations": {
+            "ur": {
+              "question": "محدب عدسہ حقیقی عکس کب بنا سکتا ہے؟",
+              "options": {
+                "A": "صرف بصری مرکز پر شے ہو",
+                "B": "شے فوکل فاصلے سے باہر ہو",
+                "C": "شے صرف فوکل فاصلے کے اندر ہو",
+                "D": "شے عدسے کے پیچھے ہو"
+              },
+              "explanation": "فوکل فاصلے سے باہر موجود شے کے لیے محدب عدسہ حقیقی عکس بنا سکتا ہے۔"
+            },
+            "sd": {
+              "question": "محدب عدسو حقيقي عڪس ڪڏهن ٺاهي سگهي ٿو؟",
+              "options": {
+                "A": "شيءِ رڳو بصري مرڪز تي هجي",
+                "B": "شيءِ فوڪل فاصلي کان ٻاهر هجي",
+                "C": "شيءِ رڳو فوڪل فاصلي اندر هجي",
+                "D": "شيءِ عدسي جي پٺيان هجي"
+              },
+              "explanation": "فوڪل فاصلي کان ٻاهر رکيل شيءِ لاءِ محدب عدسو حقيقي عڪس ٺاهي سگهي ٿو۔"
+            }
+          }
         },
         {
           "question": "Ohm's law for a conductor at constant physical conditions is:",
@@ -840,7 +988,29 @@
             "D": "ρ = mV"
           },
           "correctOption": "A",
-          "explanation": "Potential difference is proportional to current; resistance is the proportionality constant."
+          "explanation": "Potential difference is proportional to current; resistance is the proportionality constant.",
+          "translations": {
+            "ur": {
+              "question": "مستقل طبعی حالات میں اوہم کا قانون کیا ہے؟",
+              "options": {
+                "A": "V = IR",
+                "B": "P = F/A",
+                "C": "v = fλ",
+                "D": "ρ = mV"
+              },
+              "explanation": "پوٹینشل فرق رو کے متناسب ہے اور مزاحمت تناسب کا مستقل ہے۔"
+            },
+            "sd": {
+              "question": "مستقل طبعياتي حالتن ۾ اوهم جو قانون ڪهڙو آهي؟",
+              "options": {
+                "A": "V = IR",
+                "B": "P = F/A",
+                "C": "v = fλ",
+                "D": "ρ = mV"
+              },
+              "explanation": "پوٽينشل فرق ڪرنٽ سان سڌي نسبت رکي ٿو ۽ مزاحمت تناسب جو مستقل آهي۔"
+            }
+          }
         },
         {
           "question": "A 6 Ω resistor connected to 12 V draws a current of:",
@@ -851,7 +1021,29 @@
             "D": "72 A"
           },
           "correctOption": "B",
-          "explanation": "I = V/R = 12/6 = 2 A."
+          "explanation": "I = V/R = 12/6 = 2 A.",
+          "translations": {
+            "ur": {
+              "question": "12 V سے جڑے 6 Ω مزاحمتی جزو میں رو کتنی ہوگی؟",
+              "options": {
+                "A": "0.5 A",
+                "B": "2 A",
+                "C": "6 A",
+                "D": "72 A"
+              },
+              "explanation": "I=V/R=12/6=2 A۔"
+            },
+            "sd": {
+              "question": "12 V سان ڳنڍيل 6 Ω مزاحمت مان ڪرنٽ ڪيترو وهندو؟",
+              "options": {
+                "A": "0.5 A",
+                "B": "2 A",
+                "C": "6 A",
+                "D": "72 A"
+              },
+              "explanation": "I=V/R=12/6=2 A۔"
+            }
+          }
         },
         {
           "question": "In a parallel circuit, the potential difference across each branch is:",
@@ -862,7 +1054,29 @@
             "D": "Always different"
           },
           "correctOption": "A",
-          "explanation": "Each branch is connected across the same two nodes of the supply."
+          "explanation": "Each branch is connected across the same two nodes of the supply.",
+          "translations": {
+            "ur": {
+              "question": "متوازی سرکٹ میں ہر شاخ کے سروں پر پوٹینشل فرق کیسا ہوتا ہے؟",
+              "options": {
+                "A": "یکساں",
+                "B": "ہمیشہ صفر",
+                "C": "شاخوں کی تعداد سے تقسیم",
+                "D": "ہمیشہ مختلف"
+              },
+              "explanation": "ہر شاخ سپلائی کے انہی دو نقاط سے جڑی ہوتی ہے، اس لیے پوٹینشل فرق یکساں ہے۔"
+            },
+            "sd": {
+              "question": "متوازي سرڪٽ ۾ هر شاخ جي ڇيڙن تي پوٽينشل فرق ڪهڙو هوندو آهي؟",
+              "options": {
+                "A": "ساڳيو",
+                "B": "هميشه صفر",
+                "C": "شاخن جي تعداد سان ورهايل",
+                "D": "هميشه مختلف"
+              },
+              "explanation": "هر شاخ سپلاءِ جي ساڳين ٻن نقطن سان ڳنڍيل هوندي آهي، تنهنڪري پوٽينشل فرق ساڳيو هوندو آهي۔"
+            }
+          }
         },
         {
           "question": "Electrical power is calculated by:",
@@ -873,7 +1087,29 @@
             "D": "P = I/R"
           },
           "correctOption": "A",
-          "explanation": "Electrical power equals potential difference multiplied by current."
+          "explanation": "Electrical power equals potential difference multiplied by current.",
+          "translations": {
+            "ur": {
+              "question": "برقی طاقت کس فارمولے سے معلوم ہوتی ہے؟",
+              "options": {
+                "A": "P = VI",
+                "B": "P = V/I",
+                "C": "P = IR",
+                "D": "P = I/R"
+              },
+              "explanation": "برقی طاقت پوٹینشل فرق اور رو کے حاصلِ ضرب کے برابر ہے۔"
+            },
+            "sd": {
+              "question": "برقي طاقت ڪهڙي فارمولي سان معلوم ٿئي ٿي؟",
+              "options": {
+                "A": "P = VI",
+                "B": "P = V/I",
+                "C": "P = IR",
+                "D": "P = I/R"
+              },
+              "explanation": "برقي طاقت پوٽينشل فرق ۽ ڪرنٽ جي حاصلِ ضرب آهي۔"
+            }
+          }
         },
         {
           "question": "The magnetic field around a straight current-carrying wire forms:",
@@ -884,7 +1120,29 @@
             "D": "A triangle"
           },
           "correctOption": "B",
-          "explanation": "The right-hand grip rule gives concentric circular magnetic field lines."
+          "explanation": "The right-hand grip rule gives concentric circular magnetic field lines.",
+          "translations": {
+            "ur": {
+              "question": "رو بردار سیدھی تار کے گرد مقناطیسی میدان کی لکیریں کس شکل میں ہوتی ہیں؟",
+              "options": {
+                "A": "سڌيون متوازي ليڪون",
+                "B": "مرڪزي دائرا",
+                "C": "رڳو هڪ نقطو",
+                "D": "ٽڪنڊو"
+              },
+              "explanation": "دائیں ہاتھ کے اصول کے مطابق تار کے گرد دائروی مقناطیسی میدان بنتا ہے۔"
+            },
+            "sd": {
+              "question": "ڪرنٽ واري سڌي تار جي چوڌاري مقناطيسي ميدان جون ليڪون ڪهڙي شڪل جون هونديون آهن؟",
+              "options": {
+                "A": "سڌيون متوازي ليڪون",
+                "B": "مرڪزي دائرا",
+                "C": "رڳو هڪ نقطو",
+                "D": "ٽڪنڊو"
+              },
+              "explanation": "ساڄي هٿ جي اصول موجب تار جي چوڌاري گول مقناطيسي ميدان ٺهي ٿو۔"
+            }
+          }
         },
         {
           "question": "Electromagnetic induction occurs when:",
@@ -895,7 +1153,29 @@
             "D": "A battery is disconnected from every circuit"
           },
           "correctOption": "A",
-          "explanation": "A changing magnetic flux linkage induces an electromotive force."
+          "explanation": "A changing magnetic flux linkage induces an electromotive force.",
+          "translations": {
+            "ur": {
+              "question": "برقی مقناطیسی القا کب پیدا ہوتا ہے؟",
+              "options": {
+                "A": "مقناطیسی بہاؤ ربط میں تبدیلی سے",
+                "B": "مزاحمت کو رنگنے سے",
+                "C": "تار کو موصل کرنے سے",
+                "D": "بیٹری کو ہر سرکٹ سے الگ کرنے سے"
+              },
+              "explanation": "مقناطیسی بہاؤ ربط میں تبدیلی برقی محرک قوت پیدا کرتی ہے۔"
+            },
+            "sd": {
+              "question": "برقي مقناطيسي القا ڪڏهن پيدا ٿئي ٿو؟",
+              "options": {
+                "A": "مقناطيسي وهڪري جي ڳانڍاپي ۾ تبديليءَ سان",
+                "B": "مزاحمت کي رنگڻ سان",
+                "C": "تار کي موصل ڪرڻ سان",
+                "D": "بيٽري کي هر سرڪٽ کان الڳ ڪرڻ سان"
+              },
+              "explanation": "مقناطيسي وهڪري جي ڳانڍاپي ۾ تبديلي برقي محرڪ قوت پيدا ڪري ٿي۔"
+            }
+          }
         },
         {
           "question": "An isotope has the same number of:",
@@ -906,7 +1186,29 @@
             "D": "Electrons in every ion"
           },
           "correctOption": "B",
-          "explanation": "Isotopes are atoms of the same element with equal proton number but different neutron numbers."
+          "explanation": "Isotopes are atoms of the same element with equal proton number but different neutron numbers.",
+          "translations": {
+            "ur": {
+              "question": "آئسوٹوپس میں کس کی تعداد یکساں ہوتی ہے؟",
+              "options": {
+                "A": "نیوٹران",
+                "B": "پروٹان",
+                "C": "نیوکلیون",
+                "D": "ہر آئن میں الیکٹران"
+              },
+              "explanation": "آئسوٹوپس ایک ہی عنصر کے ایٹم ہیں، اس لیے پروٹان برابر اور نیوٹران مختلف ہوتے ہیں۔"
+            },
+            "sd": {
+              "question": "آئسوٽوپن ۾ ڪهڙي شيءِ جو تعداد ساڳيو هوندو آهي؟",
+              "options": {
+                "A": "نيوٽران",
+                "B": "پروٽان",
+                "C": "نيوڪليون",
+                "D": "هر آئن ۾ اليڪٽران"
+              },
+              "explanation": "آئسوٽوپ ساڳئي عنصر جا ائٽم آهن؛ تنهنڪري پروٽان برابر ۽ نيوٽران مختلف هوندا آهن۔"
+            }
+          }
         },
         {
           "question": "Which radiation has the greatest ionising power but the least penetrating power?",
@@ -917,7 +1219,29 @@
             "D": "Visible light"
           },
           "correctOption": "A",
-          "explanation": "Alpha particles are strongly ionising and are stopped by paper or the outer layer of skin."
+          "explanation": "Alpha particles are strongly ionising and are stopped by paper or the outer layer of skin.",
+          "translations": {
+            "ur": {
+              "question": "کس تابکاری کی آئن سازی سب سے زیادہ مگر نفوذ سب سے کم ہوتا ہے؟",
+              "options": {
+                "A": "الفا",
+                "B": "بیٹا",
+                "C": "گاما",
+                "D": "نظر ايندڙ روشني"
+              },
+              "explanation": "الفا ذرّات زیادہ آئن ساز اور کم نفوذ رکھنے والے ہوتے ہیں۔"
+            },
+            "sd": {
+              "question": "ڪهڙي تابڪاري جي آئن ٺاهڻ جي صلاحيت سڀ کان وڌيڪ پر اندر گهڙڻ جي صلاحيت سڀ کان گهٽ هوندي آهي؟",
+              "options": {
+                "A": "الفا",
+                "B": "بيٽا",
+                "C": "گاما",
+                "D": "نظر ايندڙ روشني"
+              },
+              "explanation": "الفا ذرڙا وڌيڪ آئن ٺاهيندڙ ۽ گهٽ اندر گهڙندڙ هوندا آهن۔"
+            }
+          }
         },
         {
           "question": "A fair test of how wire length affects resistance should keep constant:",
@@ -928,7 +1252,29 @@
             "D": "The independent variable"
           },
           "correctOption": "A",
-          "explanation": "Material, cross-sectional area and temperature should be controlled while length is varied."
+          "explanation": "Material, cross-sectional area and temperature should be controlled while length is varied.",
+          "translations": {
+            "ur": {
+              "question": "تار کی لمبائی کا مزاحمت پر اثر جانچنے کے لیے کون سی چیز مستقل رکھنی چاہیے؟",
+              "options": {
+                "A": "تار کا مادہ اور موٹائی",
+                "B": "صرف کمرے کا رنگ",
+                "C": "ناپی گئی مزاحمت",
+                "D": "آزاد متغیر"
+              },
+              "explanation": "مادّہ، مقطع کا رقبہ اور درجۂ حرارت قابو میں رکھیں۔"
+            },
+            "sd": {
+              "question": "تار جي ڊيگهه جو مزاحمت تي اثر جاچڻ لاءِ ڪهڙي شيءِ مستقل رکڻ گهرجي؟",
+              "options": {
+                "A": "تار جو مادو ۽ ٿولهه",
+                "B": "رڳو ڪمري جو رنگ",
+                "C": "ماپيل مزاحمت",
+                "D": "آزاد متغير"
+              },
+              "explanation": "مادي، تار جي ٿولهه ۽ گرمي پد کي ڪنٽرول ۾ رکو۔"
+            }
+          }
         }
       ],
       "writtenQuestions": [
@@ -943,7 +1289,31 @@
             "Substitution (1)",
             "Correct answer 2.0 (1)",
             "Unit metre (1)"
-          ]
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک موج 300 m/s کی رفتار سے سفر کرتی ہے اور اس کی تعدد 150 Hz ہے۔ طولِ موج معلوم کریں اور استعمال شدہ مساوات لکھیں۔",
+              "modelAnswer": "v=fλ، اس لیے λ=v/f=300/150=2.0 m۔",
+              "rubric": [
+                "موج کی درست مساوات (1)",
+                "درست ترتیبِ مساوات (1)",
+                "درست قیمتیں رکھنا (1)",
+                "درست جواب 2.0 (1)",
+                "اکائی میٹر (1)"
+              ]
+            },
+            "sd": {
+              "question": "هڪ لهر 300 m/s رفتار سان هلي ٿي ۽ ان جو تعدد 150 Hz آهي. طولِ موج ڳڻيو ۽ استعمال ڪيل مساوات لکو.",
+              "modelAnswer": "v=fλ، تنهنڪري λ=v/f=300/150=2.0 m.",
+              "rubric": [
+                "لهر جي صحيح مساوات (1)",
+                "صحيح ترتيب (1)",
+                "صحيح قيمتون رکڻ (1)",
+                "صحيح جواب 2.0 (1)",
+                "ايڪائي ميٽر (1)"
+              ]
+            }
+          }
         },
         {
           "type": "crq",
@@ -956,7 +1326,31 @@
             "Power equation (1)",
             "Substitution (1)",
             "36 W with unit (1)"
-          ]
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک 4 Ω مزاحمت کو 12 V سپلائی سے جوڑا گیا ہے۔ رو اور طاقت معلوم کریں۔",
+              "modelAnswer": "I=V/R=12/4=3 A۔ P=VI=12×3=36 W۔",
+              "rubric": [
+                "اوہم کا قانون (1)",
+                "رو 3 A (1)",
+                "طاقت کی مساوات (1)",
+                "درست قیمتیں رکھنا (1)",
+                "36 W اور اکائی (1)"
+              ]
+            },
+            "sd": {
+              "question": "هڪ 4 Ω مزاحمت کي 12 V سپلاءِ سان ڳنڍيو ويو آهي. ڪرنٽ ۽ طاقت ڳڻيو.",
+              "modelAnswer": "I=V/R=12/4=3 A. P=VI=12×3=36 W.",
+              "rubric": [
+                "اوهم جو قانون (1)",
+                "ڪرنٽ 3 A (1)",
+                "طاقت جي مساوات (1)",
+                "صحيح قيمتون رکڻ (1)",
+                "36 W ۽ ايڪائي (1)"
+              ]
+            }
+          }
         },
         {
           "type": "crq",
@@ -968,7 +1362,29 @@
             "Gamma nature/charge (1)",
             "Correct comparison of penetration/ionisation (2)",
             "Relevant safety precaution (1)"
-          ]
+          ],
+          "translations": {
+            "ur": {
+              "question": "الفا اور گاما تابکاری کے دو فرق بیان کریں اور ایک مناسب حفاظتی تدبیر لکھیں۔",
+              "modelAnswer": "الفا ہیلیم کا نیوکلیئس ہے، مثبت چارج رکھتا ہے، آئن سازی زیادہ اور نفوذ کم ہوتا ہے؛ گاما برقی مقناطیسی موج ہے، بے چارج اور کم آئن ساز مگر بہت زیادہ نفوذ رکھتی ہے۔ حفاظتی تدابیر میں مناسب ڈھال، کم وقت اور زیادہ فاصلہ شامل ہیں؛ ذرائع کو دور سے سنبھالیں۔",
+              "rubric": [
+                "الفا کی نوعیت/چارج (1)",
+                "گاما کی نوعیت/چارج (1)",
+                "نفوذ اور آئن سازی کا درست تقابل (2)",
+                "درست حفاظتی تدبیر (1)"
+              ]
+            },
+            "sd": {
+              "question": "الفا ۽ گاما تابڪاريءَ جا ٻه فرق بيان ڪريو ۽ هڪ مناسب حفاظتي قدم ٻڌايو.",
+              "modelAnswer": "الفا هيليم جو نيوڪليس آهي، مثبت چارج رکي ٿو، آئن ٺاهڻ جي صلاحيت وڌيڪ ۽ اندر گهڙڻ جي صلاحيت گهٽ آهي؛ گاما برقي مقناطيسي لهر آهي، بنا چارج ۽ گهٽ آئن ٺاهيندڙ پر تمام گهڻي اندر گهڙندڙ آهي. بچاءَ لاءِ مناسب ڍال، گهٽ وقت ۽ وڌيڪ فاصلو اختيار ڪريو؛ ذريعن کي پري کان سنڀاليو.",
+              "rubric": [
+                "الفا جي نوعيت/چارج (1)",
+                "گاما جي نوعيت/چارج (1)",
+                "اندر گهڙڻ ۽ آئن ٺاهڻ جو صحيح مقابلو (2)",
+                "صحيح حفاظتي قدم (1)"
+              ]
+            }
+          }
         },
         {
           "type": "erq",
@@ -982,7 +1398,33 @@
             "Parallel behaviour (1)",
             "Correct apparatus/connections (2)",
             "Safety and graph conclusion (2)"
-          ]
+          ],
+          "translations": {
+            "ur": {
+              "question": "ایک سادہ سرکٹ میں رو، پوٹینشل فرق اور مزاحمت کا تعلق بیان کریں۔ سلسلہ وار اور متوازی ترتیب کا تقابل کریں اور اوہم کے قانون کا محفوظ تجربہ بھی شامل کریں۔",
+              "modelAnswer": "رو چارج کے بہاؤ کی شرح ہے، پوٹینشل فرق فی اکائی چارج منتقل ہونے والی توانائی ہے اور مزاحمت رو کی مخالفت کرتی ہے۔ مستقل درجۂ حرارت پر اوہم کا قانون V=IR ہے۔ سلسلہ وار سرکٹ میں رو یکساں اور وولٹیج تقسیم ہوتا ہے؛ کل مزاحمت جمع ہوتی ہے۔ متوازی سرکٹ میں ہر شاخ پر وولٹیج یکساں، رو تقسیم اور مساوی مزاحمت چھوٹی ترین شاخی مزاحمت سے بھی کم ہوتی ہے۔ کم وولٹیج سپلائی، ایمیٹر سلسلہ وار، وولٹ میٹر متوازی، سوئچ اور متغیر مزاحمت استعمال کریں؛ کئی V-I پیمائشیں لیں، جزو کو زیادہ گرم نہ ہونے دیں اور V بمقابلہ I گراف بنائیں۔",
+              "rubric": [
+                "I، V اور R کی تعریفیں (2)",
+                "اوہم کا قانون اور شرط (2)",
+                "سلسلہ وار سرکٹ کا رویہ (1)",
+                "متوازی سرکٹ کا رویہ (1)",
+                "درست آلات اور کنکشن (2)",
+                "حفاظت اور گراف کا نتیجہ (2)"
+              ]
+            },
+            "sd": {
+              "question": "سادي سرڪٽ ۾ ڪرنٽ، پوٽينشل فرق ۽ مزاحمت جو لاڳاپو بيان ڪريو. سيريز ۽ متوازي ترتيبن جو مقابلو ڪريو ۽ اوهم جي قانون جو محفوظ تجربو به شامل ڪريو.",
+              "modelAnswer": "ڪرنٽ چارج جي وهڪري جي شرح آهي، پوٽينشل فرق في ايڪائي چارج منتقل ٿيندڙ توانائي آهي ۽ مزاحمت ڪرنٽ جي مخالفت ڪري ٿي. مستقل گرمي پد تي اوهم جو قانون V=IR آهي. سيريز سرڪٽ ۾ ڪرنٽ ساڳيو ۽ وولٽيج ورهائجي ٿو؛ ڪل مزاحمت گڏ ٿئي ٿي. متوازي سرڪٽ ۾ هر شاخ تي وولٽيج ساڳيو، ڪرنٽ ورهائجي ٿو ۽ برابر مزاحمت ننڍي ۾ ننڍي شاخي مزاحمت کان گهٽ هوندي آهي. گهٽ وولٽيج سپلاءِ، ايمميٽر سيريز ۾، وولٽ ميٽر متوازي، سوئچ ۽ بدلجندڙ مزاحمت استعمال ڪريو؛ گهڻيون V-I ماپون وٺو، جزو کي گهڻو گرم ٿيڻ نه ڏيو ۽ V بمقابلہ I گراف ٺاهيو.",
+              "rubric": [
+                "I، V ۽ R جون وصفون (2)",
+                "اوهم جو قانون ۽ شرط (2)",
+                "سيريز سرڪٽ جو رويو (1)",
+                "متوازي سرڪٽ جو رويو (1)",
+                "صحيح اوزار ۽ ڳانڍاپا (2)",
+                "حفاظت ۽ گراف جو نتيجو (2)"
+              ]
+            }
+          }
         },
         {
           "type": "erq",
@@ -995,10 +1437,34 @@
             "Correct method and normal (2)",
             "Angles measured from normal/repeats/table (2)",
             "Snell's law and error/safety consideration (2)"
-          ]
+          ],
+          "translations": {
+            "ur": {
+              "question": "شیشے کے بلاک سے روشنی کے انعطاف کی وضاحت کریں اور زاویۂ ورود و زاویۂ انعطاف کے تعلق کی تحقیق کا طریقہ بیان کریں۔",
+              "modelAnswer": "ہوا اور شیشے کی حد پر روشنی کی رفتار بدلتی ہے اور سمت بھی بدل سکتی ہے۔ ہوا سے شیشے میں داخل ہوتے وقت شعاع عمود کی طرف اور شیشے سے ہوا میں نکلتے وقت عمود سے دور مڑتی ہے۔ سطح پر عمود کھینچیں، شعاعی ڈبے یا پنوں سے آنے اور نکلنے والی شعاع کا راستہ معلوم کریں، پروٹریکٹر سے زاویے عمود کے لحاظ سے ناپیں اور مختلف زاویوں کے لیے دہرائیں۔ جدول بنائیں اور sin i کو sin r سے ملائیں؛ مقررہ دو واسطوں کے لیے ان کا تناسب مستقل رہتا ہے (اسنیل کا قانون)۔ بلاک اور ترتیب یکساں رکھیں، زاویائی غلطی سے بچیں اور کم شدت کا منبع استعمال کریں۔",
+              "rubric": [
+                "رفتار میں تبدیلی اور مڑنے کی وضاحت (2)",
+                "عمود کی طرف/دور مڑنے کی سمت (2)",
+                "درست طریقہ اور عمود (2)",
+                "زاویے عمود سے ناپنا، تکرار اور جدول (2)",
+                "اسنیل کا قانون اور غلطی/حفاظت (2)"
+              ]
+            },
+            "sd": {
+              "question": "شيشي جي بلاڪ مان روشنيءَ جي انڪسار جي وضاحت ڪريو ۽ اچڻ ۽ انڪسار جي زاويي جي لاڳاپي جي جاچ جو طريقو بيان ڪريو.",
+              "modelAnswer": "هوا ۽ شيشي جي حد تي روشنيءَ جي رفتار بدلجي ٿي ۽ رخ به بدلجي سگهي ٿو. هوا مان شيشي ۾ داخل ٿيندي شعاع عمودي ليڪ ڏانهن ۽ شيشي مان هوا ۾ نڪرندي عمودي ليڪ کان پري مڙي ٿي. سطح تي عمودي ليڪ ڪڍو، شعاع واري دٻي يا پنن سان ايندڙ ۽ نڪرندڙ شعاع جو رستو معلوم ڪريو، پروٽريڪٽر سان زاويه عمودي ليڪ کان ماپيو ۽ مختلف اچڻ وارن زاويَن لاءِ ورجايو. جدول ٺاهيو ۽ sin i کي sin r سان ڀيٽيو؛ مقرر ٻن واسطن لاءِ انهن جو تناسب مستقل رهي ٿو (سنيل جو قانون). بلاڪ ۽ ترتيب ساڳيا رکو، اک جي غلطي کان بچو ۽ گهٽ شدت وارو روشنيءَ جو ذريعو استعمال ڪريو.",
+              "rubric": [
+                "رفتار جي تبديلي ۽ مڙڻ جي وضاحت (2)",
+                "عمودي ليڪ ڏانهن/پري مڙڻ (2)",
+                "صحيح طريقو ۽ عمودي ليڪ (2)",
+                "زاويه عمودي ليڪ کان ماپڻ، ورجاءُ ۽ جدول (2)",
+                "سنيل جو قانون ۽ غلطي/حفاظت (2)"
+              ]
+            }
+          }
         }
       ],
-      "contentTier": "developing",
+      "contentTier": "exam-ready",
       "learningOutcomes": [
         "Explain gas behaviour using particle theory and the gas laws under stated conditions.",
         "Relate wave speed, frequency and wavelength and apply reflection/refraction rules.",
