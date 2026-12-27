@@ -415,3 +415,43 @@ body:has(.preview-wrap) .action{background:#b69762!important;color:#fff!importan
 body:has(.preview-wrap) .signin{background:#faf7f0!important;border:1px solid #e7dfd0!important}
 body:has(.preview-wrap) .feedback{color:#16845f!important}
 @media(max-width:720px){body:has(.preview-wrap) .preview-wrap{margin:16px auto 92px}}
+
+
+/* 2026-12-27 — accessible heading contrast pass.
+   Keep the approved white/champagne-gold visual language, but never use pale gold or muted grey for primary headings. */
+:root{
+  --za-heading:#17233f;
+  --za-heading-strong:#101b34;
+  --za-gold-heading:#76551f;
+}
+body h1,body h2,body h3,body h4,body h5,body h6{
+  color:var(--za-heading)!important;
+  opacity:1!important;
+  text-shadow:none;
+}
+body .hero h1,body .hero h2,body .section-head h2,
+body .group h2,body .section-title,body .page-title{
+  color:var(--za-heading-strong)!important;
+  opacity:1!important;
+}
+body .hero h1 span,body .hero h2 span,
+body .section-head h2 span,body .gold-heading{
+  color:var(--za-gold-heading)!important;
+}
+body .path-card h3,body .card h2,body .card h3,
+body .tool-card h2,body .tool-card h3,body .dashboard-card h2,body .dashboard-card h3,
+body .visual-card h2,body .visual-card h3,body .job-card h2,body .job-card h3,
+body .preview-card h2,body .preview-card h3{
+  color:var(--za-heading)!important;
+  opacity:1!important;
+}
+/* Dark promotional panels retain white headings for readable contrast. */
+body .welcome h1,body .welcome h2,body .welcome h3,
+body .intro h1,body .intro h2,body .intro h3,
+body .admin-hero h1,body .admin-hero h2,body .admin-hero h3,
+body footer h1,body footer h2,body footer h3,body footer h4{
+  color:#fff!important;
+  opacity:1!important;
+}
+body .jobs-brand-caption strong{color:#fff!important}
+body .jobs-drawer-card h2,body .jobs-drawer-card h3{color:var(--za-heading-strong)!important}
