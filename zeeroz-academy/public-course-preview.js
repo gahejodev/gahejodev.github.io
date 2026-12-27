@@ -1,4 +1,4 @@
-import {sortSequence} from "./course-order.mjs";
+import {getGrades,sortSequence} from "./course-order.mjs";
 const $=id=>document.getElementById(id);
 const params=new URLSearchParams(location.search),courseId=params.get("id"),chapterIndex=Math.max(0,Number(params.get("chapter")||1)-1);
 const languageNames={en:"English",ur:"اردو",sd:"سنڌي"};
@@ -9,6 +9,39 @@ $("previewLanguage").addEventListener("change",()=>{selectedLanguage=$("previewL
 let activePackage=null;
 function textFor(obj,field){const translated=obj?.translations?.[selectedLanguage]?.[field];return typeof translated==="string"&&translated.trim()?translated:obj?.[field]||""}
 function tierLabel(tier){return ({"exam-ready":"Exam-ready","developing":"Developing","foundation":"Starter preview","outline":"Outline only","mixed":"Mixed readiness"})[tier]||"Starter preview"}
+function artworkFor(title){
+ const value=String(title||"").toLowerCase();
+ if(value.includes("biolog"))return "biology";
+ if(value.includes("chem"))return "chemistry";
+ if(value.includes("physic"))return "physics";
+ if(value.includes("math"))return "mathematics";
+ if(value.includes("computer")||value.includes("ict"))return "computer-science";
+ if(/spsc|fpsc|nts|iba|test|recruit|veterinary|dvm|licence/.test(value))return "test-preparation";
+ return "general-science";
+}
+function renderLessonContent(host,source){
+ host.replaceChildren();
+ const safeImagePath=value=>/^(?:\.\/)?assets\/images\/[A-Za-z0-9_./-]+\.(?:webp|png|jpe?g|svg)$/i.test(value);
+ const appendInline=(parent,line)=>{
+  const pattern=/(!\[([^\]]*)\]\(([^)]+)\))|(\*\*([^*]+)\*\*)/g;let last=0,m;
+  while((m=pattern.exec(line))){
+   if(m.index>last)parent.append(document.createTextNode(line.slice(last,m.index)));
+   if(m[1]&&safeImagePath(m[3])){const figure=document.createElement("figure"),img=document.createElement("img");img.src="./"+m[3].replace(/^\.\//,"");img.alt=m[2]||"Educational illustration";img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>figure.remove());figure.append(img);if(m[2]){const cap=document.createElement("figcaption");cap.textContent=m[2];figure.append(cap)}parent.append(figure)}
+   else if(m[4]){const strong=document.createElement("strong");strong.textContent=m[5];parent.append(strong)}
+   else parent.append(document.createTextNode(m[0]));
+   last=pattern.lastIndex;
+  }
+  if(last<line.length)parent.append(document.createTextNode(line.slice(last)));
+ };
+ String(source||"").replace(/\r/g,"").split("\n").forEach(line=>{
+  const value=line.trim();if(!value)return;
+  const heading=value.match(/^#{1,3}\s+(.+)$/);
+  if(heading){const h=document.createElement("h3");appendInline(h,heading[1]);host.append(h);return}
+  if(/^[-*]\s+/.test(value)){let list=host.lastElementChild;if(!list||list.tagName!=="UL"){list=document.createElement("ul");host.append(list)}const li=document.createElement("li");appendInline(li,value.replace(/^[-*]\s+/,""));list.append(li);return}
+  const p=document.createElement("p");appendInline(p,value);host.append(p);
+ });
+}
+
 function showError(message){$("previewError").hidden=false;$("previewError").textContent=message;$("previewGrid").hidden=true}
 function render(pkg){
  if(!pkg)return;
@@ -16,11 +49,13 @@ function render(pkg){
  const tier=chapter.contentTier||item.contentTier||data.contentTier||"foundation";
  document.documentElement.lang=selectedLanguage;document.documentElement.dir=selectedLanguage==="ur"?"rtl":"ltr";
  $("previewTitle").textContent=data.title||item.title;$("previewDescription").textContent=data.description||"Explore a selected lesson from this learning package.";
+ const artwork=artworkFor(data.title||item.title);$("previewSubjectArt").src="./assets/images/subjects/"+artwork+".svg";$("previewSubjectArt").alt=(data.title||item.title)+" learning illustration";
+ const grades=getGrades(item);$("previewBack").href=grades.length?"./catalog.html?level="+encodeURIComponent(grades[0]):"./catalog.html";$("previewBack").textContent=grades.length?"← Back to Class "+grades[0]+" subjects":"← Back to courses";
  $("previewTier").textContent=tierLabel(tier);$("previewMeta").replaceChildren();
  [[chapter.title||"Selected chapter"],[languageNames[selectedLanguage]],[(lessons.length+" lessons in this chapter")]].forEach(([v])=>{const el=document.createElement("span");el.textContent=v;$("previewMeta").append(el)});
  if(!lesson){showError("This package has a chapter outline, but no readable lesson is available for public preview yet. The student portal may contain other published material.");return}
  $("lessonTitle").textContent=lesson.title||"Lesson preview";$("lessonNote").textContent="Free public preview · "+languageNames[selectedLanguage];
- const translated=lesson.explanations?.[selectedLanguage];$("lessonContent").textContent=selectedLanguage==="en"||!translated?lesson.content||"Lesson text is not available yet.":translated;
+ const translated=lesson.explanations?.[selectedLanguage];renderLessonContent($("lessonContent"),selectedLanguage==="en"||!translated?lesson.content||"Lesson text is not available yet.":translated);
  if(selectedLanguage!=="en"&&!translated){$("lessonNote").textContent+=" · Translation not yet available; showing the original English lesson."}
  activeQuestion=question||null;$("questionOptions").replaceChildren();$("questionFeedback").textContent="";
  if(question){
