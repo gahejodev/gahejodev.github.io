@@ -654,12 +654,52 @@
       "contentTier": "foundation"
     },
     {
+      "id": "fpsc-test-preparation",
+      "title": "FPSC Test Preparation — Foundation Courses",
+      "path": "zeeroz-academy/content/courses/fpsc-test-preparation.json",
+      "version": "1",
+      "order": 22,
+      "contentTier": "foundation"
+    },
+    {
+      "id": "iba-sts-test-preparation",
+      "title": "IBA / STS Test Preparation — Foundation Courses",
+      "path": "zeeroz-academy/content/courses/iba-sts-test-preparation.json",
+      "version": "1",
+      "order": 21,
+      "contentTier": "foundation"
+    },
+    {
+      "id": "iba-karachi-test-preparation",
+      "title": "IBA Karachi Test Preparation — Foundation Courses",
+      "path": "zeeroz-academy/content/courses/iba-karachi-test-preparation.json",
+      "version": "1",
+      "order": 24,
+      "contentTier": "foundation"
+    },
+    {
+      "id": "nts-test-preparation",
+      "title": "NTS Test Preparation — Foundation Courses",
+      "path": "zeeroz-academy/content/courses/nts-test-preparation.json",
+      "version": "1",
+      "order": 23,
+      "contentTier": "foundation"
+    },
+    {
       "id": "sindh-teaching-licence-elementary-prep",
       "title": "Sindh Teaching Licence Test Preparation — Elementary (2024 syllabus)",
       "path": "zeeroz-academy/content/courses/sindh-teaching-licence-elementary-prep.json",
       "version": "1",
       "order": 1,
       "contentTier": "developing"
+    },
+    {
+      "id": "spsc-test-preparation",
+      "title": "SPSC Test Preparation — Foundation Courses",
+      "path": "zeeroz-academy/content/courses/spsc-test-preparation.json",
+      "version": "1",
+      "order": 20,
+      "contentTier": "foundation"
     },
     {
       "id": "veterinary-officer-jobs-pakistan-preparation",
@@ -679,5 +719,5 @@
     }
   ],
   "auditTimestamp": "2026-12-04",
-  "lastUpdated": "2026-12-23"
+  "lastUpdated": "2026-12-27"
 }
