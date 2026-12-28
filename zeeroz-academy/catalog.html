@@ -250,7 +250,7 @@ import {getGrades,getSubject,sortCoursePackages,sortSequence} from "./course-ord
   const subjects=[...new Set(inClass.map(r=>r.subject))].sort((a,b)=>a.localeCompare(b));
   const subjectRows=subjects.map(sub=>{
    const items=inClass.filter(r=>r.subject===sub);
-   const chapters=items.flatMap(course=>course.chapterNames.map((name,i)=>({name,course,number:i+1,tier:course.chapterTiers[i]||course.contentTier||'exam-ready',chapterGrades:getGrades(name),isGradeUnit:/^Grade\\s+(?:IX|X|XI|XII)\\s*[:—–-]/i.test(name),lessonCount:course.chapterLessonCounts[i]||0,mcqCount:course.chapterMcqCounts[i]||0,writtenCount:course.chapterWrittenCounts[i]||0})).filter(c=>c.chapterGrades.length?c.chapterGrades.includes(selectedClass):course.levels.length===1&&course.levels[0]===selectedClass));
+   const chapters=items.flatMap(course=>course.chapterNames.map((name,i)=>({name,course,number:i+1,tier:course.chapterTiers[i]||course.contentTier||'exam-ready',chapterGrades:getGrades(name),isGradeUnit:/^Grade\s+(?:IX|X|XI|XII)\s*[:—–-]/i.test(name),lessonCount:course.chapterLessonCounts[i]||0,mcqCount:course.chapterMcqCounts[i]||0,writtenCount:course.chapterWrittenCounts[i]||0})).filter(c=>c.chapterGrades.length?c.chapterGrades.includes(selectedClass):course.levels.length===1&&course.levels[0]===selectedClass));
    const matching=chapters.filter(c=>c.name.toLowerCase().includes(q));
    const subjectMatch=sub.toLowerCase().includes(q);
    return {sub,items,chapters,visible:!q||subjectMatch||matching.length,shown:subjectMatch?chapters:matching};
