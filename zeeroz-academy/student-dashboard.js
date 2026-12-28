@@ -35,7 +35,7 @@ function addStyles(){
  document.head.append(style);
 }
 let courseRecords=[],selectedGrade=null;
-function chapterBelongsToGrade(ch,record,grade){const match=String(ch.title||"").match(/^Grade\\s+(XII|XI|IX|X)\\b/i);return match?match[1].toUpperCase()===grade:record.grades.length===1&&record.grades[0]===grade;}
+function chapterBelongsToGrade(ch,record,grade){const chapterGrades=getGrades(ch.title||"");return chapterGrades.length?chapterGrades.includes(grade):record.grades.length===1&&record.grades[0]===grade;}
 function subjectArtwork(subject){
  const value=String(subject||"").toLowerCase();
  if(value.includes("biolog"))return "biology";
