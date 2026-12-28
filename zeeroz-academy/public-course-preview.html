@@ -4,7 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101b3d">
 <title>Free course preview | Zeeroz Academy</title>
-<meta name="description" content="Explore a free public lesson and practice question from a Zeeroz Academy learning package. No sign-in is required for this preview.">\n<meta name="robots" content="noindex,follow">\n<meta property="og:title" content="Free course lesson preview | Zeeroz Academy">\n<meta property="og:description" content="Read a selected lesson and try a practice question without signing in.">\n<meta property="og:url" content="https://gahejodev.github.io/zeeroz-academy/public-course-preview.html">
+<meta name="description" content="Explore a free public lesson and practice question from a Zeeroz Academy learning package. No sign-in is required for this preview.">
+<meta name="robots" content="noindex,follow">
+<meta property="og:title" content="Free course lesson preview | Zeeroz Academy">
+<meta property="og:description" content="Read a selected lesson and try a practice question without signing in.">
+<meta property="og:url" content="https://gahejodev.github.io/zeeroz-academy/public-course-preview.html">
 <link rel="canonical" href="https://gahejodev.github.io/zeeroz-academy/public-course-preview.html"><meta property="og:image" content="https://gahejodev.github.io/zeeroz-academy/og-zeeroz-academy.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Zeeroz Academy — free Class IX–XII learning and test preparation in Pakistan">
 <link rel="stylesheet" href="./platform.css?v=20261205-mobile-ui2">
 <style>
@@ -23,6 +27,17 @@ body{background:#fffdf9!important;color:#292929!important}
 .question-option:has(input:checked){border-color:#b69762;background:#faf5eb}.action{background:#b69762;color:#fff}.feedback{color:#176b4c}
 .signin{background:#f5efe4;border:1px solid #e7dfd0}.signin p{color:#6e6a62}
 @media(max-width:720px){.preview-hero{grid-template-columns:1fr;gap:8px}.preview-hero__art{min-height:100px;order:-1}.preview-hero__art img{width:150px}.preview-hero__copy{text-align:left}}
+
+/* Stable responsive header for the public lesson preview. */
+.learning-page-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(4%,calc((100% - 1050px)/2));min-height:72px}
+.learning-brand{display:inline-flex;align-items:center;gap:10px;flex:none;color:#292929;text-decoration:none;font-weight:900;letter-spacing:.3px;line-height:1.3}
+.learning-brand small{display:block;margin-top:2px;font-size:9px;letter-spacing:1.7px;line-height:1.3}
+.learning-brand-mark{display:grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid #d8c8a9;border-radius:12px;background:#faf7f0;color:#8b7042;font-weight:950}
+.learning-page-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,2vw,22px);flex-wrap:wrap;color:#6e6a62;font-size:13px;font-weight:750}
+.learning-page-nav a{display:inline-flex;align-items:center;min-height:38px;white-space:nowrap}
+.learning-page-nav label{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.learning-page-nav select{min-height:38px;max-width:112px;padding:6px 9px;border:1px solid #d8c8a9;border-radius:9px;background:#fff;color:#292929;font:inherit}
+@media(max-width:700px){.learning-page-top{align-items:flex-start;gap:8px;padding:10px 4% 12px}.learning-brand{font-size:13px}.learning-brand-mark{width:34px;height:34px}.learning-page-nav{width:100%;justify-content:flex-start;gap:6px 16px;font-size:12px}.learning-page-nav a{min-height:32px}.learning-page-nav label{margin-left:auto}.learning-page-nav select{min-height:34px}}
 </style>
 </head>
 <body>
