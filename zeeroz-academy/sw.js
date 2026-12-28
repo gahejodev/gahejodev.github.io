@@ -1,4 +1,4 @@
-const CACHE="zeeroz-academy-v14";
+const CACHE="zeeroz-academy-v15";
 const SHELL=["./","./index.html","./platform.css?v=20261227-contrast2","./platform.js","./hero-redesign.css","./homepage-posters.css","./hero-redesign.js","./learning-tools.css","./vocabulary-doctor.html","./vocabulary-doctor.js","./public-preview.html","./public-preview.js","./public-course-preview.html","./public-course-preview.js","./manifest.webmanifest","./offline.html","./icons/icon-192.svg","./icons/icon-512.svg","./jobs.html","./jobs.css","./jobs.js","./jobs-data.json","./jobs-cover.js","./assets/images/subjects/biology.svg","./assets/images/subjects/chemistry.svg","./assets/images/subjects/physics.svg","./assets/images/subjects/mathematics.svg","./assets/images/subjects/computer-science.svg","./assets/images/subjects/general-science.svg","./assets/images/subjects/test-preparation.svg"];
 
 self.addEventListener("install",event=>{
