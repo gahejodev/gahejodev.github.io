@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:04:43.556623+00:00",
+  "generatedAt": "2026-12-28T12:14:12.323440+00:00",
   "description": "Metadata-only index of public official Sindh education resource links. Open each source and verify the current syllabus/version before use.",
   "pages": [
     {
@@ -21,7 +21,7 @@
       "label": "DCAR Sindh",
       "kind": "official",
       "url": "https://dcar.gos.pk/",
-      "page_title": "Directorate of Curriculum, Assessment & Research Sindh and Jamshoro. Right Social Media Sidebar Popup Banner",
+      "page_title": "Directorate of Curriculum, Assessment & Research Sindh and Jamshoro. Right Social Media Sidebar",
       "status": "ok"
     }
   ],
@@ -29,6 +29,12 @@
     {
       "title": "Annual Report 2024-25",
       "url": "https://www.dcar.gos.pk/other_notifications/DCAR Report 2024-25 Corrected.pdf",
+      "source": "DCAR official downloads",
+      "kind": "curriculum"
+    },
+    {
+      "title": "Curriculum Framework",
+      "url": "https://www.dcar.gos.pk/Framework.html",
       "source": "DCAR official downloads",
       "kind": "curriculum"
     },
@@ -41,6 +47,18 @@
     {
       "title": "Curriculum Review Reports",
       "url": "https://www.dcar.gos.pk/Addendum.html",
+      "source": "DCAR official downloads",
+      "kind": "curriculum"
+    },
+    {
+      "title": "Download",
+      "url": "https://www.dcar.gos.pk/other_notifications/National Education Policy.pdf",
+      "source": "DCAR official downloads",
+      "kind": "curriculum"
+    },
+    {
+      "title": "Download",
+      "url": "https://www.dcar.gos.pk/other_notifications/Curriculum ACT 2014.pdf",
       "source": "DCAR official downloads",
       "kind": "curriculum"
     },
@@ -59,12 +77,6 @@
     {
       "title": "Download",
       "url": "https://www.dcar.gos.pk/other_notifications/Cyber Security Advisory.pdf",
-      "source": "DCAR official downloads",
-      "kind": "curriculum"
-    },
-    {
-      "title": "Download",
-      "url": "https://www.dcar.gos.pk/other_notifications/Career Education Framework.pdf",
       "source": "DCAR official downloads",
       "kind": "curriculum"
     },
@@ -107,12 +119,6 @@
     {
       "title": "Download",
       "url": "https://www.dcar.gos.pk/other_notifications/Gender-Inclusive Checklist -2025.pdf",
-      "source": "DCAR official downloads",
-      "kind": "curriculum"
-    },
-    {
-      "title": "Download",
-      "url": "https://www.dcar.gos.pk/other_notifications/Inclusive Education Curriculum Final 10 Nov 2026.pdf",
       "source": "DCAR official downloads",
       "kind": "curriculum"
     },
@@ -280,12 +286,6 @@
     },
     {
       "title": "Download",
-      "url": "https://www.dcar.gos.pk/other_notifications/National Education Policy.pdf",
-      "source": "DCAR official downloads",
-      "kind": "curriculum"
-    },
-    {
-      "title": "Download",
       "url": "https://www.dcar.gos.pk/notifications/proactive disclosure of information under section-6 and section-7 of the sindh tranparenty and right to information act,2016.pdf",
       "source": "DCAR official downloads",
       "kind": "curriculum"
@@ -328,12 +328,6 @@
     },
     {
       "title": "Download",
-      "url": "https://www.dcar.gos.pk/other_notifications/CIF-Sindh Implementation Curriculum Framework.pdf",
-      "source": "DCAR official downloads",
-      "kind": "curriculum"
-    },
-    {
-      "title": "Download",
       "url": "https://www.dcar.gos.pk/other_notifications/Textbook and Learning Materials Policy.pdf",
       "source": "DCAR official downloads",
       "kind": "curriculum"
@@ -369,14 +363,14 @@
       "kind": "curriculum"
     },
     {
-      "title": "Download",
-      "url": "https://www.dcar.gos.pk/other_notifications/Curriculum ACT 2014.pdf",
+      "title": "National Curriculum",
+      "url": "https://www.dcar.gos.pk/National Curriculum.html",
       "source": "DCAR official downloads",
       "kind": "curriculum"
     },
     {
-      "title": "National Curriculum",
-      "url": "https://www.dcar.gos.pk/National Curriculum.html",
+      "title": "Non-Credit Curriculum",
+      "url": "https://www.dcar.gos.pk/Non-credit.html",
       "source": "DCAR official downloads",
       "kind": "curriculum"
     },
@@ -401,6 +395,18 @@
     {
       "title": "Annual Report 2024-25",
       "url": "https://dcar.gos.pk/other_notifications/DCAR Report 2024-25 Corrected.pdf",
+      "source": "DCAR Sindh",
+      "kind": "official"
+    },
+    {
+      "title": "Curriculum Act 2014",
+      "url": "https://dcar.gos.pk/other_notifications/Curriculum ACT 2014.pdf",
+      "source": "DCAR Sindh",
+      "kind": "official"
+    },
+    {
+      "title": "Curriculum Framework",
+      "url": "https://dcar.gos.pk/Framework.html",
       "source": "DCAR Sindh",
       "kind": "official"
     },
@@ -437,6 +443,18 @@
     {
       "title": "National Curriculum National Curriculum 2006 and above from Ministry of Education.",
       "url": "https://dcar.gos.pk/National Curriculum.html",
+      "source": "DCAR Sindh",
+      "kind": "official"
+    },
+    {
+      "title": "National Curriculum Policy",
+      "url": "https://dcar.gos.pk/other_notifications/National Education Policy.pdf",
+      "source": "DCAR Sindh",
+      "kind": "official"
+    },
+    {
+      "title": "Non-Credit Curriculum",
+      "url": "https://dcar.gos.pk/Non-credit.html",
       "source": "DCAR Sindh",
       "kind": "official"
     },
