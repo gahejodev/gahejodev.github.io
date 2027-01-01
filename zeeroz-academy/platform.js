@@ -6,7 +6,7 @@
  const today=()=>new Date().toISOString().slice(0,10);
  const reduceMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
  // Lazy-load any non-critical images without changing layout or source URLs.
- $("img").forEach((img,i)=>{if(i>0){img.loading="lazy";img.decoding="async"}});
+ $$("img").forEach((img,i)=>{if(i>0){img.loading="lazy";img.decoding="async"}});
  // Accessible skip navigation
  if(!$(".skip-link")){const a=document.createElement("a");a.className="skip-link";a.href="#main-content";a.textContent="Skip to content";document.body.prepend(a)}
  const main=$("main");if(main&&!main.id)main.id="main-content";
@@ -69,7 +69,7 @@
  function safeUrl(v){try{const u=new URL(v,location.href);return u.origin===location.origin?u.href:"#pathways"}catch(_){return "#pathways"}}
  document.addEventListener("click",e=>{const a=e.target.closest('a[href*="catalog.html"],a[href*="lesson"],a[data-course-title]');if(!a)return;const title=a.dataset.courseTitle||a.textContent.trim()||"Learning resource",url=a.getAttribute("href");const rows=store.get("za-recent-learning",[]).filter(x=>x.url!==url);rows.unshift({title,url});store.set("za-recent-learning",rows.slice(0,8))});
  // Subtle reveals; content remains visible when observer is unavailable or motion is reduced.
- if(!reduceMotion&&"IntersectionObserver"in window){document.documentElement.classList.add("reveal-ready");const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("revealed");io.unobserve(entry.target)}}),{threshold:.08});$("main section .section-head, .home-searchable, .service-poster, .visual-card").forEach(el=>{el.dataset.reveal="";io.observe(el)})}
+ if(!reduceMotion&&"IntersectionObserver"in window){document.documentElement.classList.add("reveal-ready");const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("revealed");io.unobserve(entry.target)}}),{threshold:.08});$$("main section .section-head, .home-searchable, .service-poster, .visual-card").forEach(el=>{el.dataset.reveal="";io.observe(el)})}
 
  // Bookmarks are kept locally and never uploaded without consent.
  $$(".path-card").forEach(card=>{if(card.querySelector(".bookmark-toggle"))return;const b=document.createElement("button");b.type="button";b.className="bookmark-toggle";b.textContent="Save";b.setAttribute("aria-label","Save "+($("h3",card)?.textContent.trim()||"pathway"));b.setAttribute("aria-pressed","false");b.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const title=$("h3",card)?.textContent.trim()||"Learning pathway";const url=card.querySelector("a[href]")?.getAttribute("href")||"#pathways";let rows=store.get("za-bookmarks",[]);if(rows.some(x=>x.url===url)){rows=rows.filter(x=>x.url!==url);b.textContent="Save";b.setAttribute("aria-pressed","false")}else{rows.unshift({title,url});b.textContent="Saved";b.setAttribute("aria-pressed","true")}store.set("za-bookmarks",rows)});card.append(b)});
