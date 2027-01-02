@@ -28,7 +28,7 @@
  }).catch(()=>{$$(".live-count").forEach(b=>{b.classList.remove("skeleton");b.textContent="Catalogue temporarily unavailable"});return []});
  // Global instant search, slash shortcut, keyboard navigation.
  const layer=$("#searchLayer"),input=$("#globalSearchInput"),results=$("#globalSearchResults");let searchRows=[],activeResult=0;
- const staticRows=[...$(".home-searchable")].map(c=>({title:$("h3",c)?.textContent.trim()||"Learning pathway",url:c.querySelector("a[href]")?.getAttribute("href")||"#pathways",kind:"Learning pathway"}));
+ const staticRows=$(".home-searchable").map(c=>({title:$("h3",c)?.textContent.trim()||"Learning pathway",url:c.querySelector("a[href]")?.getAttribute("href")||"#pathways",kind:"Learning pathway"}));
  const toolsRows=[["Classes IX–XII","#pathways","Learning"],["Testing Services","#testing-services","Preparation"],["Visual Learning Lab","#visual-learning-lab","Interactive learning"],["Veterinary Doctor","veterinary-dashboard.html","Specialist learning"],["Vocabulary Doctor","vocabulary-doctor.html","Language"],["Video Lessons","video-library.html","Lessons"]];
  const faqRows=[];
  function openSearch(){layer.hidden=false;document.body.classList.add("search-open");setTimeout(()=>input?.focus(),30);renderSearch(input?.value||"")}
